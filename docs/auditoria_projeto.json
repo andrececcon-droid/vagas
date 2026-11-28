@@ -1,10 +1,10 @@
 {
- "gerado": "28/11/2026 12:58",
+ "gerado": "28/11/2026 15:43",
  "modo_corrigir": true,
  "resumo": {
-  "ok": 20,
-  "aviso": 2,
-  "erro": 1,
+  "ok": 21,
+  "aviso": 1,
+  "erro": 0,
   "corrigidos": 0
  },
  "verificacoes": [
@@ -79,13 +79,6 @@
    "corrigido": false
   },
   {
-   "grupo": "Arquivos fora do lugar",
-   "titulo": "Outros arquivos na raiz",
-   "status": "aviso",
-   "detalhe": "não reconheço: LEIAME.md, alertas-2026-11-15.json, fontes_extras.json. Não mexi.",
-   "corrigido": false
-  },
-  {
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
@@ -103,7 +96,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 0 h (28/11/2026 12:58), 87 vaga(s)",
+   "detalhe": "há 3 h (28/11/2026 12:58), 87 vaga(s)",
    "corrigido": false
   },
   {
@@ -136,16 +129,16 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: última rodada",
+   "titulo": "Buscar vagas: rodando agora",
    "status": "ok",
-   "detalhe": "deu certo; 8 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar contatos de head hunters: última rodada",
-   "status": "erro",
-   "detalhe": "terminou com “failure”; passo com erro: buscar › Run git config user.name \"bot-vagas\"",
+   "titulo": "Buscar contatos de head hunters: rodando agora",
+   "status": "ok",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
@@ -171,10 +164,5 @@
   }
  ],
  "correcoes": [],
- "pendencias": [
-  {
-   "titulo": "Buscar contatos de head hunters: última rodada",
-   "passo": "Abra https://github.com/andrececcon-droid/vagas/actions/runs/46003012875 , clique no passo vermelho e me mande o texto do erro."
-  }
- ]
+ "pendencias": []
 }
