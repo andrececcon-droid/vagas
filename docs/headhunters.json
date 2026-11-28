@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28 18:54",
+ "gerado": "2026-11-28 20:52",
  "aviso": "Contatos publicados pelas próprias consultorias em seus sites. Use só para apresentação profissional e respeite pedidos de descadastro.",
  "busca": {
   "consultas": 23,
@@ -657,36 +657,6 @@
    ]
   },
   {
-   "empresa": "CIEE-RS",
-   "site": "https://www.cieers.org.br/",
-   "regiao_confirmada": true,
-   "pagina_contato": "https://www.cieers.org.br/portal/fale-conosco",
-   "tipo": "pessoa",
-   "nome": "Instituição de Ensino",
-   "cargo": "Projetos Sociais",
-   "emails": [],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "CIEE-RS",
-   "site": "https://www.cieers.org.br/",
-   "regiao_confirmada": true,
-   "pagina_contato": "https://www.cieers.org.br/portal/fale-conosco",
-   "tipo": "empresa",
-   "nome": "",
-   "cargo": "Contato geral / currículos",
-   "emails": [
-    "relacionamento@cieers.org.br"
-   ],
-   "telefones": [
-    "(51) 3363-1000"
-   ],
-   "whatsapp": [
-    "(51) 99992-9255"
-   ]
-  },
-  {
    "empresa": "Randstad Brasil",
    "site": "https://www.randstad.com.br/",
    "regiao_confirmada": false,
@@ -1100,22 +1070,10 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Save Job",
-   "cargo": "Business Immigration Associate - LA",
-   "emails": [],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Alice Wallace",
+   "nome": "Mario Hernandez",
    "cargo": "Senior Research Associate",
    "emails": [
-    "alicewallace@pageexecutive.com"
+    "mariohernandez@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1126,10 +1084,24 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Trang Huynh",
-   "cargo": "Research Associate",
+   "nome": "Celest Wen",
+   "cargo": "Associate Partner",
    "emails": [
-    "tranghuynh@pageexecutive.com"
+    "celestwen@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Yasemin Durbak",
+   "cargo": "Associate Partner",
+   "emails": [
+    "yasemindurbak@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1143,12 +1115,12 @@
    "nome": "",
    "cargo": "Contato geral / currículos",
    "emails": [
-    "andygeorgeson@pageexecutive.com",
-    "aurorepoumette@pageexecutive.com",
-    "bencarr@pageexecutive.com",
-    "danielknott@pageexecutive.com",
-    "sabrinazhang@pageexecutive.com",
-    "susielyall@pageexecutive.com"
+    "angelayyang@pageexecutive.com",
+    "guillermomarcet@pageexecutive.com",
+    "ilaria.dinoi@pageexecutive.com",
+    "lisabest@pageexecutive.com",
+    "luca.danelon@pageexecutive.com",
+    "samiabenchekroun@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1645,10 +1617,10 @@
    "site": "https://www.cieers.org.br/",
    "dominio": "cieers.org.br",
    "empresa": "CIEE-RS",
-   "status": "ok",
-   "paginas": 6,
-   "emails": 1,
-   "telefones": 2
+   "status": "erro: ReadTimeout · sem contato público encontrado",
+   "paginas": 0,
+   "emails": 0,
+   "telefones": 0
   },
   {
    "site": "https://www.randstad.com.br/",
@@ -1672,8 +1644,8 @@
    "site": "https://www.luandre.com.br/",
    "dominio": "luandre.com.br",
    "empresa": "Luandre RH",
-   "status": "HTTP 503 · sem contato público encontrado",
-   "paginas": 0,
+   "status": "ok · sem contato público encontrado",
+   "paginas": 4,
    "emails": 0,
    "telefones": 0
   },
@@ -1872,7 +1844,7 @@
    "empresa": "Page Executive",
    "status": "ok",
    "paginas": 2,
-   "emails": 8,
+   "emails": 9,
    "telefones": 0
   }
  ]
