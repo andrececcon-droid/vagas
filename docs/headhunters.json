@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-27 13:10",
+ "gerado": "2026-11-28 18:54",
  "aviso": "Contatos publicados pelas próprias consultorias em seus sites. Use só para apresentação profissional e respeite pedidos de descadastro.",
  "busca": {
   "consultas": 23,
@@ -657,6 +657,36 @@
    ]
   },
   {
+   "empresa": "CIEE-RS",
+   "site": "https://www.cieers.org.br/",
+   "regiao_confirmada": true,
+   "pagina_contato": "https://www.cieers.org.br/portal/fale-conosco",
+   "tipo": "pessoa",
+   "nome": "Instituição de Ensino",
+   "cargo": "Projetos Sociais",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "CIEE-RS",
+   "site": "https://www.cieers.org.br/",
+   "regiao_confirmada": true,
+   "pagina_contato": "https://www.cieers.org.br/portal/fale-conosco",
+   "tipo": "empresa",
+   "nome": "",
+   "cargo": "Contato geral / currículos",
+   "emails": [
+    "relacionamento@cieers.org.br"
+   ],
+   "telefones": [
+    "(51) 3363-1000"
+   ],
+   "whatsapp": [
+    "(51) 99992-9255"
+   ]
+  },
+  {
    "empresa": "Randstad Brasil",
    "site": "https://www.randstad.com.br/",
    "regiao_confirmada": false,
@@ -679,18 +709,6 @@
    "emails": [
     "candidato@randstad.com.br"
    ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Luandre RH",
-   "site": "https://www.luandre.com.br/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.luandre.com.br/",
-   "tipo": "pessoa",
-   "nome": "Onde Estamos",
-   "cargo": "Acompanhe nas redes sociais",
-   "emails": [],
    "telefones": [],
    "whatsapp": []
   },
@@ -1082,50 +1100,8 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Nicole Cheah",
-   "cargo": "Senior Research Associate",
-   "emails": [
-    "nicolecheah@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Louise Edgar",
-   "cargo": "Senior Research Associate",
-   "emails": [
-    "louiseedgar@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Holly Antonia Butler",
-   "cargo": "Associate Partner",
-   "emails": [
-    "hollyantoniabutler@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Kerry May",
-   "cargo": "Associate Partner",
+   "nome": "Save Job",
+   "cargo": "Business Immigration Associate - LA",
    "emails": [],
    "telefones": [],
    "whatsapp": []
@@ -1136,10 +1112,10 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Yasemin Durbak",
-   "cargo": "Associate Partner",
+   "nome": "Alice Wallace",
+   "cargo": "Senior Research Associate",
    "emails": [
-    "yasemindurbak@pageexecutive.com"
+    "alicewallace@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1150,10 +1126,10 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Camilla Strachan",
-   "cargo": "Associate Partner",
+   "nome": "Trang Huynh",
+   "cargo": "Research Associate",
    "emails": [
-    "camillastrachan@pageexecutive.com"
+    "tranghuynh@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1167,9 +1143,12 @@
    "nome": "",
    "cargo": "Contato geral / currículos",
    "emails": [
+    "andygeorgeson@pageexecutive.com",
     "aurorepoumette@pageexecutive.com",
-    "jaimedominguez@pageexecutive.com",
-    "ninabuttle@pageexecutive.com"
+    "bencarr@pageexecutive.com",
+    "danielknott@pageexecutive.com",
+    "sabrinazhang@pageexecutive.com",
+    "susielyall@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1666,10 +1645,10 @@
    "site": "https://www.cieers.org.br/",
    "dominio": "cieers.org.br",
    "empresa": "CIEE-RS",
-   "status": "erro: ReadTimeout · sem contato público encontrado",
-   "paginas": 0,
-   "emails": 0,
-   "telefones": 0
+   "status": "ok",
+   "paginas": 6,
+   "emails": 1,
+   "telefones": 2
   },
   {
    "site": "https://www.randstad.com.br/",
@@ -1684,8 +1663,8 @@
    "site": "https://www.gigroup.com.br/",
    "dominio": "gigroup.com.br",
    "empresa": "Gi Group Brasil",
-   "status": "ok · sem contato público encontrado",
-   "paginas": 5,
+   "status": "erro: TooManyRedirects · sem contato público encontrado",
+   "paginas": 0,
    "emails": 0,
    "telefones": 0
   },
@@ -1693,8 +1672,8 @@
    "site": "https://www.luandre.com.br/",
    "dominio": "luandre.com.br",
    "empresa": "Luandre RH",
-   "status": "ok",
-   "paginas": 6,
+   "status": "HTTP 503 · sem contato público encontrado",
+   "paginas": 0,
    "emails": 0,
    "telefones": 0
   },
