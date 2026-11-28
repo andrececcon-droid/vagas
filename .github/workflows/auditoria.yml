@@ -43,4 +43,11 @@ jobs:
           git add -A
           git reset -q auditoria-aviso.md 2>/dev/null || true
           git commit -m "Auditoria: conferência e correções automáticas" || echo "sem mudanças"
-          for i in 1 2 3; do git pull --rebase && git push && break || sleep 5; done
+          ok=0
+          for i in 1 2 3 4; do
+            if git pull --rebase --autostash -X theirs && git push; then ok=1; break; fi
+            echo "tentativa $i falhou; tentando de novo"
+            git rebase --abort 2>/dev/null || true
+            sleep 8
+          done
+          [ "$ok" = 1 ]

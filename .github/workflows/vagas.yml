@@ -65,13 +65,20 @@ jobs:
           merge-multiple: true
           path: parciais
       - run: python buscar_vagas.py montar --entrada parciais
-      - run: |
+      - name: Guardar no GitHub (tenta de novo se esbarrar em outra gravação)
+        run: |
           git config user.name "bot-vagas"
           git config user.email "bot-vagas@users.noreply.github.com"
           git add dados docs
           git commit -m "Atualização automática" || echo "sem mudanças"
-          git pull --rebase
-          git push
+          ok=0
+          for i in 1 2 3 4; do
+            if git pull --rebase --autostash -X theirs && git push; then ok=1; break; fi
+            echo "tentativa $i falhou; tentando de novo"
+            git rebase --abort 2>/dev/null || true
+            sleep 8
+          done
+          [ "$ok" = 1 ]
 
       # Aviso por e-mail: o GitHub manda para você quando aparecer vaga Alta nova
       - name: Avisar vagas novas
