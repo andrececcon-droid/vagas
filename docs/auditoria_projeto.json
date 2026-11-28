@@ -1,9 +1,9 @@
 {
- "gerado": "28/11/2026 17:52",
+ "gerado": "28/11/2026 18:01",
  "modo_corrigir": true,
  "resumo": {
-  "ok": 21,
-  "aviso": 1,
+  "ok": 22,
+  "aviso": 0,
   "erro": 0,
   "corrigidos": 0
  },
@@ -82,7 +82,7 @@
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
-   "detalhe": "painel gerado (1308 KB)",
+   "detalhe": "painel gerado (1342 KB)",
    "corrigido": false
   },
   {
@@ -96,7 +96,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 1 h (28/11/2026 17:04), 87 vaga(s)",
+   "detalhe": "há 0 h (28/11/2026 18:00), 89 vaga(s)",
    "corrigido": false
   },
   {
@@ -129,9 +129,9 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: rodando agora",
+   "titulo": "Buscar vagas: última rodada",
    "status": "ok",
-   "detalhe": "tem uma rodada em andamento",
+   "detalhe": "deu certo; 8 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
@@ -144,15 +144,15 @@
   {
    "grupo": "O planejado, na prática",
    "titulo": "Todas as suas fontes foram visitadas?",
-   "status": "aviso",
-   "detalhe": "6 de 213 ainda não apareceram na memória do robô (ex.: Staff RH (Selecty), Dinamiza RH, Sistema FIERGS (Senai e Sesi), Sicredi). Entram na próxima rodada. (6 fonte(s) de alerta por e-mail ficam de fora de propósito: LinkedIn, Indeed, Infojobs, Catho...)",
+   "status": "ok",
+   "detalhe": "as 213 fontes de página do fontes.json já foram visitadas pelo robô (6 fonte(s) de alerta por e-mail ficam de fora de propósito: LinkedIn, Indeed, Infojobs, Catho...)",
    "corrigido": false
   },
   {
    "grupo": "O planejado, na prática",
    "titulo": "Aprendizado por fonte (5 dias)",
    "status": "ok",
-   "detalhe": "funcionando: 213 fonte(s) na memória; dia 1 de 5 de observação",
+   "detalhe": "funcionando: 219 fonte(s) na memória; dia 1 de 5 de observação",
    "corrigido": false
   },
   {
