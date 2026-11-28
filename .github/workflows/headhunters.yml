@@ -20,10 +20,17 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
       - run: python buscar_headhunters.py
-      - run: |
+      - name: Guardar no GitHub (tenta de novo se esbarrar em outra gravação)
+        run: |
           git config user.name "bot-vagas"
           git config user.email "bot-vagas@users.noreply.github.com"
-          git add docs/headhunters.json dados/headhunters.csv
+          git add -A docs dados
           git commit -m "Contatos de head hunters" || echo "sem mudanças"
-          git pull --rebase
-          git push
+          ok=0
+          for i in 1 2 3 4; do
+            if git pull --rebase --autostash -X theirs && git push; then ok=1; break; fi
+            echo "tentativa $i falhou; tentando de novo"
+            git rebase --abort 2>/dev/null || true
+            sleep 8
+          done
+          [ "$ok" = 1 ]
