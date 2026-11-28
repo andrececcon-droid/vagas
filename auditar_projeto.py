@@ -37,9 +37,9 @@ HORAS_MAX = 30          # depois disso o painel é considerado desatualizado
 # ---------------------------------------------------------------- o que o projeto PRECISA ter
 # marcas = textos que provam que é a versão nova (e não um arquivo antigo baixado por engano)
 ARQUIVOS = {
-    "buscar_vagas.py": {"marcas": ["DIAS_APRENDER", "CFO_RE", "def veredito"],
-                        "nome": "robô de vagas (com CFO e aprendizado por fonte)"},
-    "modelo.html": {"marcas": ["drawHoje", "Aprendizado por fonte", "auditoria_projeto.json"], "unico": "__DADOS__",
+    "buscar_vagas.py": {"marcas": ["DIAS_APRENDER", "CFO_RE", "def veredito", "tentar_mesmo_assim", "vagas_do_json"],
+                        "nome": "robô de vagas (CFO, aprendizado por fonte, sites em JavaScript)"},
+    "modelo.html": {"marcas": ["drawHoje", "Aprendizado por fonte", "auditoria_projeto.json", "a decisão é sua"], "unico": "__DADOS__",
                     "nome": "painel (aba Hoje, aprendizado e auditoria do projeto)"},
     "buscar_headhunters.py": {"marcas": ["headhunters_sementes.json"], "nome": "busca de head hunters"},
     "headhunters_sementes.json": {"marcas": ["effetive"], "json": True, "nome": "lista inicial de head hunters"},
@@ -409,14 +409,23 @@ def checar_pratica():
     g = "O planejado, na prática"
     fontes = _json(RAIZ / "fontes.json") or []
     hist = _json(RAIZ / "dados" / "historico.json") or {}
-    vistas = set((hist.get("fontes") or {}).keys())
-    nomes = [f.get("nome") for f in fontes if isinstance(f, dict) and f.get("nome")]
+    ap_ = _json(RAIZ / "dados" / "aprendizado.json") or {}
+    vistas = set((hist.get("fontes") or {}).keys()) | set(ap_.keys())
+    so_alerta_hosts = ("linkedin.com", "indeed.com", "glassdoor", "infojobs.com", "catho.com", "vagas.com.br")   # igual ao robô
+
+    def so_alerta(f):
+        u = (f.get("url") or "").lower()
+        return f.get("tipo") == "alerta" and (not u or f.get("grupo") == "Alerta por e-mail" or any(h in u for h in so_alerta_hosts))
+
+    nomes = [f["nome"] for f in fontes if isinstance(f, dict) and f.get("nome") and f.get("tipo") != "gupy" and not so_alerta(f)]
+    por_email = sum(1 for f in fontes if isinstance(f, dict) and so_alerta(f))
     if nomes and vistas:
         nunca = [n for n in nomes if n not in vistas]
+        extra = f" ({por_email} fonte(s) de alerta por e-mail ficam de fora de propósito: LinkedIn, Indeed, Infojobs, Catho...)" if por_email else ""
         if nunca:
-            reg(g, "Todas as suas fontes foram visitadas?", "aviso", f"{len(nunca)} de {len(nomes)} nunca apareceram no histórico (ex.: {', '.join(nunca[:4])}). Podem ser fontes novas, que entram na próxima rodada.")
+            reg(g, "Todas as suas fontes foram visitadas?", "aviso", f"{len(nunca)} de {len(nomes)} ainda não apareceram na memória do robô (ex.: {', '.join(nunca[:4])}). Entram na próxima rodada.{extra}")
         else:
-            reg(g, "Todas as suas fontes foram visitadas?", "ok", f"as {len(nomes)} fontes do fontes.json já foram visitadas pelo robô")
+            reg(g, "Todas as suas fontes foram visitadas?", "ok", f"as {len(nomes)} fontes de página do fontes.json já foram visitadas pelo robô{extra}")
     elif nomes:
         reg(g, "Todas as suas fontes foram visitadas?", "aviso", "o histórico ainda está vazio (o robô ainda não rodou)")
     ap = _json(RAIZ / "dados" / "aprendizado.json")

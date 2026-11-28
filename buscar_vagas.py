@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Busca diária de vagas: testa cada fonte de fontes.json e gera docs/index.html."""
+import html as html_mod
 import base64, json, os, random, re, sys, time, unicodedata, datetime as dt
 from contextlib import nullcontext
 from pathlib import Path
@@ -102,6 +103,7 @@ def limpar_titulo(t):
     m = CORTE_TITULO.search(t)
     t = t[:m.start()] if m else t
     t = re.sub(r"^NOVA\s+BM VAGAS\s+Unidade\s+\w+\s+", "", t, flags=re.I)
+    t = re.sub(r"\s*\((?:c[óo]d(?:igo)?\.?:?|ref\.?:?|vaga)\s*:?\s*\w+\)\s*$", "", t, flags=re.I)   # "(cód.: 1600)" no fim
     ach = achar_local_uf(t)
     if ach and ach[0] >= 8:
         t = t[:ach[0]]                       # a cidade que vem dentro do título não faz parte do cargo
@@ -188,10 +190,84 @@ def nivel(titulo):
     return None
 
 
+# Sites feitos em JavaScript costumam carregar a lista por uma chamada interna (JSON) e desenhar cartões sem <a>.
+# O navegador do robô guarda esses JSONs e transforma cada vaga achada em um link, para o resto do robô tratar igual.
+JSON_TITULO = ("title", "titulo", "título", "jobTitle", "job_title", "jobName", "vacancyTitle", "vacancy_title", "cargo",
+               "position", "role", "name", "nome", "occupation")
+JSON_LINK = ("url", "link", "href", "jobUrl", "job_url", "applyUrl", "apply_url", "publicUrl", "public_url", "vacancyUrl",
+             "detailUrl", "detail_url", "permalink", "canonical", "shareUrl")
+JSON_ID = ("id", "jobId", "job_id", "codigo", "código", "code", "slug", "vacancyId", "uuid")
+JSON_LOCAL = ("city", "cidade", "location", "local", "localizacao", "localização", "state", "estado", "uf", "region")
+
+
+def _txt_local(d):
+    partes = []
+    for k in JSON_LOCAL:
+        v = d.get(k)
+        if isinstance(v, str) and v.strip():
+            partes.append(v.strip())
+        elif isinstance(v, dict):
+            partes += [str(x).strip() for x in v.values() if isinstance(x, str) and 1 < len(x.strip()) < 40][:3]
+    return " / ".join(dict.fromkeys(partes))[:80]
+
+
+def vagas_do_json(obj, saida, nivel_=0):
+    """Percorre um JSON e junta {titulo, link, id, local} de tudo que parece uma vaga (título com palavra de cargo)."""
+    if nivel_ > 7 or len(saida) >= 400:
+        return
+    if isinstance(obj, list):
+        for x in obj[:600]:
+            vagas_do_json(x, saida, nivel_ + 1)
+    elif isinstance(obj, dict):
+        titulo = next((str(obj[k]).strip() for k in JSON_TITULO if isinstance(obj.get(k), str) and 8 <= len(obj[k].strip()) <= 140
+                       and CARGO_RE.search(obj[k].lower())), None)
+        if titulo:
+            link = next((obj[k].strip() for k in JSON_LINK if isinstance(obj.get(k), str) and obj[k].strip()[:1] in ("h", "/")), "")
+            ident = next((str(obj[k]) for k in JSON_ID if obj.get(k) not in (None, "") and not isinstance(obj[k], (dict, list))), "")
+            saida.append({"titulo": titulo, "link": link, "id": ident, "local": _txt_local(obj)})
+        for v in obj.values():
+            if isinstance(v, (list, dict)):
+                vagas_do_json(v, saida, nivel_ + 1)
+
+
+def html_das_vagas_da_rede(jsons, pagina):
+    """Bloco HTML (um link por vaga) para somar ao HTML da página. Sem link direto, o link aponta para a própria lista."""
+    achadas, vistos = [], set()
+    for j in jsons:
+        tmp = []
+        vagas_do_json(j, tmp)
+        for v in tmp:
+            k = (v["titulo"].lower(), v["id"] or v["link"])
+            if k not in vistos:
+                vistos.add(k)
+                achadas.append(v)
+    if not achadas:
+        return ""
+    base = pagina.split("#")[0]
+    linhas = []
+    for i, v in enumerate(achadas[:300]):
+        href = urljoin(pagina, v["link"]) if v["link"] else f"{base}#vaga-{v['id'] or i}"
+        linhas.append(f'<div class="vaga-rede"><a href="{html_mod.escape(href, quote=True)}">{html_mod.escape(v["titulo"])}</a> '
+                      f'<span>{html_mod.escape(v["local"])}</span></div>')
+    return '<div id="vagas-via-rede">' + "".join(linhas) + "</div>"
+
+
 def baixar(url, browser):
     t0 = time.time()
     if browser:
         pg = browser.new_page(user_agent=UA)
+        jsons = []
+
+        def _resp(resp):
+            try:
+                if len(jsons) < 20 and "json" in (resp.headers.get("content-type") or "").lower() \
+                        and resp.request.resource_type in ("xhr", "fetch"):
+                    corpo = resp.body()
+                    if 20 < len(corpo) < 3_000_000:
+                        jsons.append(json.loads(corpo.decode("utf-8", "replace")))
+            except Exception:  # noqa
+                pass
+        pg.on("response", _resp)
         try:
             r = pg.goto(url, wait_until="domcontentloaded", timeout=30000)
             pg.wait_for_timeout(3000)
@@ -202,7 +278,8 @@ def baixar(url, browser):
                 if nova == altura:
                     break
                 altura = nova
-            return (r.status if r else 0), pg.content(), int((time.time() - t0) * 1000)
+            pg.wait_for_timeout(600)
+            return (r.status if r else 0), pg.content() + html_das_vagas_da_rede(jsons, url), int((time.time() - t0) * 1000)
         finally:
             pg.close()
     r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
@@ -266,6 +343,25 @@ def links_de_lista(html, base):
 GENERICO = re.compile(r"^(?:ver|veja|saiba|conhe[çc]a)\b.{0,20}|^candidat\w+.{0,20}|^detalhes?$|^mais (?:detalhes|informa[çc][õo]es)$|^inscreva.{0,15}$", re.I)
 
 
+ROTULO_CARGO = re.compile(r"^(?:cargo|vaga|fun[çc][ãa]o|posi[çc][ãa]o|t[íi]tulo da vaga)\s*:?\s*$", re.I)
+ROTULO_CARGO_INLINE = re.compile(r"^(?:cargo|vaga|fun[çc][ãa]o|posi[çc][ãa]o|t[íi]tulo da vaga)\s*:\s*(.{6,160})$", re.I)
+
+
+def _cargo_por_rotulo(a):
+    """Cartões do tipo  'Cargo: Analista Financeiro ... [VER DETALHES]': o título vem depois do rótulo, sem ser um <h*>."""
+    alvo = [" ".join(str(s).split()) for s in a.find_all_previous(string=True, limit=45)]     # do mais perto para o mais longe
+    alvo = [s for s in alvo if s]
+    for i, s in enumerate(alvo):
+        if GENERICO.match(s) and len(s) <= 40:        # botão do cartão anterior: acabou o cartão atual
+            return ""
+        m = ROTULO_CARGO_INLINE.match(s)
+        if m:
+            return m.group(1).strip()
+        if ROTULO_CARGO.match(s):
+            return alvo[i - 1] if i > 0 else ""       # o texto logo depois do rótulo, na ordem de leitura
+    return ""
+
+
 def titulo_do_cartao(a):
     """Quando o link diz só 'Ver vaga', o cargo está num título perto dele: sobe até 4 níveis e devolve (título, bloco)."""
     node = a.parent
@@ -277,6 +373,13 @@ def titulo_do_cartao(a):
             if 8 <= len(t) <= 140 and CARGO_RE.search(t):
                 return t, node
         node = node.parent
+    t = _cargo_por_rotulo(a)
+    if 8 <= len(t) <= 140 and CARGO_RE.search(t):
+        node = a.parent
+        for _ in range(3):
+            if node is not None and node.parent is not None and len(node.get_text(" ", strip=True)) < 400:
+                node = node.parent
+        return t, node
     return "", None
 
 
@@ -765,11 +868,16 @@ def veredito(m):
     return "observando", "Em observação"
 
 
+def aprende(r):
+    """Fonte que entra na memória de aprendizado: páginas e também sites antes marcados só como alerta que o robô agora tenta."""
+    return r.get("tipo") == "pagina" or (r.get("tipo") == "alerta" and r.get("prof") is not None)
+
+
 def atualizar_aprendizado(mem, resultado, dia):
     """Soma o que cada fonte mostrou nesta rodada à memória: erros, o que funcionou, onde está a lista, lições."""
     d_br = f"{dia[8:10]}/{dia[5:7]}"
     for r in resultado:
-        if r.get("tipo") != "pagina" or r["status"].startswith(("Não rodou", "Pausada")):
+        if not aprende(r) or r["status"].startswith(("Não rodou", "Pausada")):
             continue
         m = mem.setdefault(r["nome"], {"primeiro": dia, "dias": [], "rodadas": 0, "lidas_ok": 0, "dias_lista": 0,
                                        "candidatos": 0, "aceitos": 0, "erros": {}, "licoes": [], "dias_lista_set": []})
@@ -811,7 +919,7 @@ def atualizar_aprendizado(mem, resultado, dia):
 
 
 def resumo_aprendizado(mem, resultado):
-    nomes = {r["nome"]: r for r in resultado if r.get("tipo") == "pagina"}
+    nomes = {r["nome"]: r for r in resultado if aprende(r)}
     lista, cont = [], {"ok": 0, "aprendendo": 0, "ajuda": 0, "excluir": 0, "observando": 0}
     for nome, m in mem.items():
         if nome not in nomes:
@@ -963,8 +1071,22 @@ def explorar(f, browser, r):
     return achadas
 
 
+# Sites que de fato bloqueiam robôs (ou são spam): só entram por alerta de e-mail. Qualquer outra fonte marcada
+# como "alerta" em fontes.json é TENTADA mesmo assim, com a escada de tentativas e o aprendizado de 5 dias.
+SO_ALERTA_HOSTS = ("linkedin.com", "indeed.com", "glassdoor", "infojobs.com", "catho.com", "vagas.com.br")
+
+
+def tentar_mesmo_assim(f):
+    u = (f.get("url") or "").lower()
+    if not u or f.get("grupo") == "Alerta por e-mail":
+        return False
+    return not any(h in u for h in SO_ALERTA_HOSTS)
+
+
 def processar_fonte(f, browser, hist_fontes=None):
     """Abre uma fonte e devolve (resultado da fonte, vagas candidatas)."""
+    if f["tipo"] == "alerta" and tentar_mesmo_assim(f):
+        f = dict(f, tipo="pagina")       # antes ficava só em “alerta” sem nunca ser aberto; agora é tentado e aprende
     r = {"nome": f["nome"], "url": f.get("url", ""), "tipo": f["tipo"], "grupo": f.get("grupo", ""),
          "status": "", "detalhe": ""}
     achadas = []
@@ -976,7 +1098,7 @@ def processar_fonte(f, browser, hist_fontes=None):
         r["pausada"] = True
         return r, achadas
     try:
-        if f["tipo"] == "alerta":
+        if f["tipo"] == "alerta" and not tentar_mesmo_assim(f):
             r["status"] = "Não lida (exige login ou bloqueia robôs)"
             r["detalhe"] = f.get("nota") or "Use alerta por e-mail nesse site"
         elif f["tipo"] == "gupy":
@@ -1228,10 +1350,9 @@ def montar(parciais, fontes):
     saude = {"total": len(resultado), "ok": contar("OK"), "sem_vaga": contar("Carregou, "),
              "sem_leitura": contar("Carregou sem lista", "Não achou", "Abriu a página"), "falhou": contar("Falhou"), "pausadas": contar("Pausada"),
              "nao_lidas": contar("Não lida", "Não rodou", "Sem link")}
-    limpeza = [{"nome": r["nome"], "url": r["url"], "grupo": r["grupo"], "rodadas": hf[r["nome"]]["rodadas"]}
-               for r in resultado if r["tipo"] == "pagina" and r.get("grupo") != "Favorita" and r["nome"] in hf
-               and hf[r["nome"]].get("rodadas", 0) >= 15 and hf[r["nome"]].get("vagas_total", 0) == 0
-               and not r["status"].startswith(("Pausada", "Falhou"))]
+    # Sugestão de limpeza = só o veredito do aprendizado (mínimo de dias de observação); nada some sozinho.
+    limpeza = [{"nome": x["nome"], "url": x["url"], "grupo": x["grupo"], "rodadas": x["rodadas"]}
+               for x in aprendizado["lista"] if x["cat"] == "excluir"]
 
     aud = {}
     for v in lista:
