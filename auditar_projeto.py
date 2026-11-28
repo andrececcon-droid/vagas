@@ -52,7 +52,8 @@ WORKFLOWS = {
 }
 CRON_VAGAS = "7 10,15,19 * * *"
 ARQUIVOS_APP = ["icon-192.png", "icon-512.png", "manifest.webmanifest", "sw.js", "index.html"]
-CONHECIDOS_RAIZ = {"controle.json", "rotina-gmail.gs", "auditar_projeto.py", ".gitignore", ".gitattributes", "license"}
+CONHECIDOS_RAIZ = {"controle.json", "rotina-gmail.gs", "auditar_projeto.py", ".gitignore", ".gitattributes", "license",
+                    "fontes_extras.json", "perfil.json"}
 DUP = re.compile(r"^(?P<base>.+?) \((?P<n>\d+)\)(?P<ext>\.[^.]+)?$")
 
 V, C, MANUAL = [], [], []          # verificações, correções feitas, pendências manuais
@@ -258,7 +259,7 @@ def checar_fora_do_lugar():
     if not achou:
         reg(g, "Nada solto ou repetido na raiz", "ok", "a raiz está limpa")
     sobra = sorted(p.name for p in RAIZ.iterdir() if p.is_file() and p.name not in ARQUIVOS and p.name not in CONHECIDOS_RAIZ
-                   and not DUP.match(p.name) and not p.name.lower().startswith(("leia-me", "readme", "aviso", "parcial"))
+                   and not DUP.match(p.name) and not p.name.lower().startswith(("leia-me", "leiame", "readme", "aviso", "parcial", "alertas-"))
                    and p.name not in ARQUIVOS_APP and p.name not in WORKFLOWS)
     if sobra:
         reg(g, "Outros arquivos na raiz", "aviso", "não reconheço: " + ", ".join(sobra[:12]) + ". Não mexi.")
