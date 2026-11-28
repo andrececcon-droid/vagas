@@ -1,5 +1,5 @@
 {
- "gerado": "28/11/2026 17:40",
+ "gerado": "28/11/2026 17:52",
  "modo_corrigir": true,
  "resumo": {
   "ok": 21,
@@ -129,16 +129,16 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: última rodada",
+   "titulo": "Buscar vagas: rodando agora",
    "status": "ok",
-   "detalhe": "deu certo; 7 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar contatos de head hunters: rodando agora",
+   "titulo": "Buscar contatos de head hunters: última rodada",
    "status": "ok",
-   "detalhe": "tem uma rodada em andamento",
+   "detalhe": "deu certo; 2 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
@@ -159,7 +159,7 @@
    "grupo": "O planejado, na prática",
    "titulo": "Head hunters",
    "status": "ok",
-   "detalhe": "lista gerada (86 item(ns))",
+   "detalhe": "lista gerada (84 item(ns))",
    "corrigido": false
   }
  ],
