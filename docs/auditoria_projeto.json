@@ -1,10 +1,10 @@
 {
- "gerado": "29/11/2026 07:54",
+ "gerado": "29/11/2026 08:05",
  "modo_corrigir": true,
  "resumo": {
-  "ok": 21,
+  "ok": 22,
   "aviso": 0,
-  "erro": 1,
+  "erro": 0,
   "corrigidos": 0
  },
  "verificacoes": [
@@ -129,16 +129,16 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: última rodada",
-   "status": "erro",
-   "detalhe": "terminou com “None”",
+   "titulo": "Buscar vagas: rodando agora",
+   "status": "ok",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar contatos de head hunters: rodando agora",
+   "titulo": "Buscar contatos de head hunters: última rodada",
    "status": "ok",
-   "detalhe": "tem uma rodada em andamento",
+   "detalhe": "deu certo; 3 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
@@ -159,15 +159,10 @@
    "grupo": "O planejado, na prática",
    "titulo": "Head hunters",
    "status": "ok",
-   "detalhe": "lista gerada (84 item(ns))",
+   "detalhe": "lista gerada (88 item(ns))",
    "corrigido": false
   }
  ],
  "correcoes": [],
- "pendencias": [
-  {
-   "titulo": "Buscar vagas: última rodada",
-   "passo": "Abra https://github.com/andrececcon-droid/vagas/actions/runs/46254594851 , clique no passo vermelho e me mande o texto do erro."
-  }
- ]
+ "pendencias": []
 }
