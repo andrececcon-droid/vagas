@@ -1,10 +1,10 @@
 {
- "gerado": "29/11/2026 07:53",
+ "gerado": "29/11/2026 07:54",
  "modo_corrigir": true,
  "resumo": {
-  "ok": 22,
+  "ok": 21,
   "aviso": 0,
-  "erro": 0,
+  "erro": 1,
   "corrigidos": 0
  },
  "verificacoes": [
@@ -130,8 +130,8 @@
   {
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar vagas: última rodada",
-   "status": "ok",
-   "detalhe": "deu certo; 6 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "status": "erro",
+   "detalhe": "terminou com “None”",
    "corrigido": false
   },
   {
@@ -164,5 +164,10 @@
   }
  ],
  "correcoes": [],
- "pendencias": []
+ "pendencias": [
+  {
+   "titulo": "Buscar vagas: última rodada",
+   "passo": "Abra https://github.com/andrececcon-droid/vagas/actions/runs/46254594851 , clique no passo vermelho e me mande o texto do erro."
+  }
+ ]
 }
