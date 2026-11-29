@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28 20:52",
+ "gerado": "2026-11-29 11:05",
  "aviso": "Contatos publicados pelas próprias consultorias em seus sites. Use só para apresentação profissional e respeite pedidos de descadastro.",
  "busca": {
   "consultas": 23,
@@ -8,6 +8,30 @@
  },
  "sites_visitados": 80,
  "contatos": [
+  {
+   "empresa": "Desde 2006 conectando Empresas & Profissionais em todo o Brasil.",
+   "site": "https://www.orientha.com.br/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.orientha.com.br/",
+   "tipo": "pessoa",
+   "nome": "Carlos Carmona",
+   "cargo": "Sócio-fundador | Headhunter - Executive Search",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Desde 2006 conectando Empresas & Profissionais em todo o Brasil.",
+   "site": "https://www.orientha.com.br/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.orientha.com.br/",
+   "tipo": "pessoa",
+   "nome": "Tânia Abiko",
+   "cargo": "Sócia-fundadora | Head de Outplacement",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
   {
    "empresa": "PROPOSITO",
    "site": "https://www.proposito.com.br/",
@@ -657,6 +681,36 @@
    ]
   },
   {
+   "empresa": "CIEE-RS",
+   "site": "https://www.cieers.org.br/",
+   "regiao_confirmada": true,
+   "pagina_contato": "https://www.cieers.org.br/portal/fale-conosco",
+   "tipo": "pessoa",
+   "nome": "Instituição de Ensino",
+   "cargo": "Projetos Sociais",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "CIEE-RS",
+   "site": "https://www.cieers.org.br/",
+   "regiao_confirmada": true,
+   "pagina_contato": "https://www.cieers.org.br/portal/fale-conosco",
+   "tipo": "empresa",
+   "nome": "",
+   "cargo": "Contato geral / currículos",
+   "emails": [
+    "relacionamento@cieers.org.br"
+   ],
+   "telefones": [
+    "(51) 3363-1000"
+   ],
+   "whatsapp": [
+    "(51) 99992-9255"
+   ]
+  },
+  {
    "empresa": "Randstad Brasil",
    "site": "https://www.randstad.com.br/",
    "regiao_confirmada": false,
@@ -1070,39 +1124,35 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Mario Hernandez",
+   "nome": "Save Job",
+   "cargo": "Associate, Executive Compensation & Benefits",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Prasun Gadi",
+   "cargo": "Research Associate",
+   "emails": [
+    "prasungadi@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Jana Raab",
    "cargo": "Senior Research Associate",
-   "emails": [
-    "mariohernandez@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Celest Wen",
-   "cargo": "Associate Partner",
-   "emails": [
-    "celestwen@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Yasemin Durbak",
-   "cargo": "Associate Partner",
-   "emails": [
-    "yasemindurbak@pageexecutive.com"
-   ],
+   "emails": [],
    "telefones": [],
    "whatsapp": []
   },
@@ -1115,12 +1165,13 @@
    "nome": "",
    "cargo": "Contato geral / currículos",
    "emails": [
+    "alexiaduro@pageexecutive.com",
     "angelayyang@pageexecutive.com",
-    "guillermomarcet@pageexecutive.com",
-    "ilaria.dinoi@pageexecutive.com",
-    "lisabest@pageexecutive.com",
-    "luca.danelon@pageexecutive.com",
-    "samiabenchekroun@pageexecutive.com"
+    "anselmxavier@pageexecutive.com",
+    "blancavela@pageexecutive.com",
+    "jacominnaar@pageexecutive.com",
+    "lorenagutierrez@pageexecutive.com",
+    "steveparkes@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1131,8 +1182,8 @@
    "site": "https://www.orientha.com.br/",
    "dominio": "orientha.com.br",
    "empresa": "",
-   "status": "HTTP 429 · sem contato público encontrado",
-   "paginas": 0,
+   "status": "ok",
+   "paginas": 4,
    "emails": 0,
    "telefones": 0
   },
@@ -1141,7 +1192,7 @@
    "dominio": "proposito.com.br",
    "empresa": "",
    "status": "ok",
-   "paginas": 4,
+   "paginas": 3,
    "emails": 2,
    "telefones": 0
   },
@@ -1617,10 +1668,10 @@
    "site": "https://www.cieers.org.br/",
    "dominio": "cieers.org.br",
    "empresa": "CIEE-RS",
-   "status": "erro: ReadTimeout · sem contato público encontrado",
-   "paginas": 0,
-   "emails": 0,
-   "telefones": 0
+   "status": "ok",
+   "paginas": 6,
+   "emails": 1,
+   "telefones": 2
   },
   {
    "site": "https://www.randstad.com.br/",
@@ -1644,8 +1695,8 @@
    "site": "https://www.luandre.com.br/",
    "dominio": "luandre.com.br",
    "empresa": "Luandre RH",
-   "status": "ok · sem contato público encontrado",
-   "paginas": 4,
+   "status": "HTTP 503 · sem contato público encontrado",
+   "paginas": 0,
    "emails": 0,
    "telefones": 0
   },
@@ -1843,8 +1894,8 @@
    "dominio": "pageexecutive.com",
    "empresa": "Page Executive",
    "status": "ok",
-   "paginas": 2,
-   "emails": 9,
+   "paginas": 3,
+   "emails": 8,
    "telefones": 0
   }
  ]
