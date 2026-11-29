@@ -58,6 +58,26 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 .hj-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.hj-b button{padding:9px 14px;border:1px solid var(--bd);border-radius:99px;background:var(--card);cursor:pointer;font-size:14px}
 .hj-main .acts{margin-top:12px}
 @media(max-width:640px){main{padding:12px 10px 70px}.grid{grid-template-columns:1fr}h1{font-size:20px}}
+/* ---------- aba Mapa ---------- */
+.mp-h{font-size:20px;font-weight:700;margin:4px 0 4px;letter-spacing:-.01em}.mp-s{font-size:13px;color:var(--mut);margin:0 0 10px}
+.mp-pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.mp-pills button{padding:6px 12px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;font-size:13px}
+.mp-pills button.on{outline:2px solid var(--ac);outline-offset:1px}.mp-dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.mp-vv{background:var(--ok);color:#fff;border-color:var(--ok)}.mp-vl{background:var(--okb);color:var(--ok);border:1.5px solid var(--ok)}
+.mp-am{background:var(--mdb);color:var(--md);border:1.5px solid var(--md)}.mp-ve{background:var(--er);color:#fff;border-color:var(--er)}.mp-cz{background:#b8bfcc;color:#fff;border-color:#b8bfcc}
+.mp-grp{margin:12px 0}.mp-gt{font-size:13px;font-weight:700;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.mp-gt span{font-weight:400;color:var(--mut);font-size:12px}
+.mp-tiles{display:flex;flex-wrap:wrap;gap:4px}.mp-tile{width:26px;height:26px;border-radius:7px;border:1px solid transparent;font-size:10px;font-weight:700;cursor:pointer;padding:0;line-height:1}
+.mp-tile.sel{outline:3px solid var(--ac);outline-offset:1px}.mp-tile.dim{opacity:.18}
+.mp-det{border:1px solid var(--bd);border-radius:14px;background:var(--card);padding:14px;margin:12px 0;box-shadow:var(--sh)}.mp-det h3{font-size:16px;margin:0 0 4px}
+.mp-det .st{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700;margin:2px 0 8px}
+.mp-det h4{font-size:13px;margin:12px 0 4px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}.mp-det ol,.mp-det ul{margin:0;padding-left:18px;font-size:13px}.mp-det li{margin:4px 0;word-break:break-word}
+.mp-det a{color:var(--ac)}.mp-x{float:right;border:0;background:none;font-size:20px;cursor:pointer;color:var(--mut)}
+.mp-svgw{border:1px solid var(--bd);border-radius:14px;background:var(--card);padding:6px;margin:8px 0}.mp-svgw svg{width:100%;height:auto;display:block}
+.mp-svgw .bg{fill:var(--acb)}.mp-svgw .gr{stroke:var(--bd);stroke-width:.6}.mp-svgw .ref{fill:var(--mut);opacity:.5}.mp-svgw .rl{fill:var(--mut);font-size:9px}
+.mp-svgw .pt{fill:var(--ac);fill-opacity:.82;stroke:#fff;stroke-width:1.5;cursor:pointer}.mp-svgw .pt.sel{fill:var(--er)}.mp-svgw .pn{fill:#fff;font-size:11px;font-weight:700;text-anchor:middle;pointer-events:none}.mp-svgw .pl{fill:var(--tx);font-size:10.5px;text-anchor:middle;pointer-events:none;font-weight:600}
+.mp-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.mp-chips button{padding:6px 12px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;font-size:13px}.mp-chips button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.mp-v{display:block;border:1px solid var(--bd);border-radius:12px;padding:10px 12px;margin:6px 0;background:var(--card);text-decoration:none;color:var(--tx)}.mp-v b{display:block;font-size:14px}.mp-v small{color:var(--mut)}
+.mp-ok{color:var(--ok);font-weight:700}.mp-no{color:var(--md);font-weight:700}.mp-frame{width:100%;height:320px;border:1px solid var(--bd);border-radius:12px;margin-top:8px}
+.mp-rec{font-size:12px;color:var(--mut);margin:8px 0}.mp-btn{padding:8px 14px;border:1px solid var(--bd);border-radius:99px;background:var(--card);color:var(--tx);cursor:pointer;font-size:13px;text-decoration:none;display:inline-block;margin:4px 6px 0 0}
 </style></head><body><main>
 <header><h1>Minhas vagas</h1><button class="btn" id="up">🔄 Buscar agora</button><button class="ghost" id="bcfg" title="Configurações">⚙️</button></header>
 <div class="sub" id="ger"></div><div class="sub" id="ust"></div>
@@ -91,7 +111,7 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 <div class="sub" style="margin-top:10px"><a href="#" id="lm">Limpar marcações deste aparelho</a> · <a href="#" id="alApagar">Apagar vagas importadas de e-mail</a> <span id="av" hidden style="color:var(--er)">· Não consegui gravar neste navegador.</span></div>
 </section>
 
-<nav class="tabs"><button data-t="hoje" class="on">Hoje</button><button data-t="vagas">Vagas</button><button data-t="candidaturas">Candidaturas <span id="ncand"></span></button><button data-t="auditoria">Auditoria</button><button data-t="spam">Spam <span id="nspam"></span></button><button data-t="hh">Head hunters <span id="nhh"></span></button><button data-t="fx">Minhas fontes</button></nav>
+<nav class="tabs"><button data-t="hoje" class="on">Hoje</button><button data-t="vagas">Vagas</button><button data-t="mapa">Mapa</button><button data-t="candidaturas">Candidaturas <span id="ncand"></span></button><button data-t="auditoria">Auditoria</button><button data-t="spam">Spam <span id="nspam"></span></button><button data-t="hh">Head hunters <span id="nhh"></span></button><button data-t="fx">Minhas fontes</button></nav>
 
 <section id="t-hoje"><div id="hoje"></div></section>
 
@@ -104,6 +124,8 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 <select id="fg"><option value="nota">Agrupar por nota</option><option value="cargo">Agrupar por cargo</option><option value="">Sem grupos</option></select></div>
 <div id="lista"></div>
 </section>
+
+<section id="t-mapa" hidden><div id="mapa"></div></section>
 
 <section id="t-candidaturas" hidden>
 <div class="row" style="margin-bottom:10px"><button class="btn" id="csv">⬇ Exportar para Excel</button><span class="sub">Cada vaga marcada como “Me candidatei” aparece aqui. Anote o andamento.</span></div>
@@ -496,9 +518,93 @@ $("hoje").addEventListener("click",function(e){var g=e.target.closest("[data-go]
  var b=e.target.closest("[data-hi]");if(!b)return;var v=D.vagas[b.getAttribute("data-hi")];marcar(v,b.getAttribute("data-t"));salvar();draw();drawCand()});
 var _draw=draw;draw=function(){_draw();drawHoje()};
 var _hhDraw=hhDraw;hhDraw=function(){_hhDraw();drawHoje()};
-function aba(n){["hoje","vagas","candidaturas","auditoria","spam","hh","fx"].forEach(function(x){$("t-"+x).hidden=(x!==n)});document.querySelectorAll(".tabs button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-t")===n)})}
+/* ---------- aba Mapa: para onde o robô foi + onde ficam as vagas ---------- */
+var MP={filtro:"",fonte:null,cidade:"",zoom:"grande",osm:false};
+var MP_CLS={vv:["Trouxe vagas compatíveis","mp-vv"],vl:["Abriu e leu a lista (nenhuma vaga compatível hoje)","mp-vl"],am:["Abriu, mas não achei a lista de vagas","mp-am"],ve:["Não abriu (falhou)","mp-ve"],cz:["Só por alerta de e-mail (de propósito)","mp-cz"]};
+function mpCls(r){var s=r.status||"";if(r.tipo==="alerta"||/^(Não lida|Sem link|Não rodou)/.test(s))return "cz";if(/^OK/.test(s))return "vv";if(/^Carregou,/.test(s))return "vl";
+ if(/^(Não achou a lista|Carregou sem lista|Abriu a página)/.test(s))return "am";if(/^(Falhou|Pausada)/.test(s))return "ve";return "am"}
+function mpApr(nome){var l=(D.auditoria&&D.auditoria.aprendizado&&D.auditoria.aprendizado.lista)||[];for(var i=0;i<l.length;i++)if(l[i].nome===nome)return l[i];return null}
+function mpOrdemGrupos(){return ["Favorita","Gupy","Agregador","Recrutamento","Empresa","Minhas fontes","Outra fonte","Alerta por e-mail"]}
+function mpRota(){var F=D.fontes||[],cnt={vv:0,vl:0,am:0,ve:0,cz:0},gr={};
+ F.forEach(function(r,i){r._c=mpCls(r);cnt[r._c]++;var g=r.grupo||"Outra fonte";(gr[g]=gr[g]||[]).push(i)});
+ var h='<div class="mp-h">🗺️ Para onde o robô foi</div><p class="mp-s">Rodada de '+esc(D.gerado||"")+'. Cada quadrado é uma fonte que você cadastrou. Toque para ver o caminho que o robô fez, os links e o que ele aprendeu.</p>';
+ h+='<div class="mp-pills"><button data-mf="" class="'+(MP.filtro===""?"on":"")+'">Todas ('+F.length+')</button>';
+ ["vv","vl","am","ve","cz"].forEach(function(k){h+='<button data-mf="'+k+'" class="'+(MP.filtro===k?"on":"")+'"><span class="mp-dot '+MP_CLS[k][1]+'"></span>'+MP_CLS[k][0].split(" (")[0]+' ('+cnt[k]+')</button>'});
+ h+='</div>';
+ var ord=mpOrdemGrupos();Object.keys(gr).forEach(function(g){if(ord.indexOf(g)<0)ord.push(g)});
+ ord.forEach(function(g){if(!gr[g])return;var c={vv:0,vl:0,am:0,ve:0,cz:0};gr[g].forEach(function(i){c[F[i]._c]++});
+  h+='<div class="mp-grp"><div class="mp-gt">'+esc(g)+' ('+gr[g].length+') <span>🟢 '+c.vv+' · ✅ '+c.vl+' · 🟡 '+c.am+' · 🔴 '+c.ve+' · ⚪ '+c.cz+'</span></div><div class="mp-tiles">';
+  gr[g].forEach(function(i){var r=F[i],dim=MP.filtro&&MP.filtro!==r._c;h+='<button class="mp-tile '+MP_CLS[r._c][1]+(MP.fonte===i?" sel":"")+(dim?" dim":"")+'" data-mn="'+i+'" title="'+esc(r.nome+" — "+(r.status||""))+'" aria-label="'+esc(r.nome+": "+MP_CLS[r._c][0])+'">'+esc((r.nome||"?").replace(/[^A-Za-zÀ-ú0-9]/g,"").slice(0,2))+'</button>'});
+  h+='</div></div>'});
+ h+='<div class="mp-rec">🟢 verde forte: a fonte trouxe vaga compatível · ✅ verde claro: o robô abriu e leu a lista, mas hoje não há vaga para o seu perfil · 🟡 abriu, mas não achou a lista (JavaScript ou login) · 🔴 não abriu · ⚪ LinkedIn, Indeed e similares: só entram por alerta de e-mail. Verde não prova que o site não tem outras vagas: prova que o robô conseguiu ler a lista dele.</div>';
+ $("mp-rota").innerHTML=h}
+function mpDet(){var el=$("mp-det");if(MP.fonte==null||!D.fontes[MP.fonte]){el.innerHTML="";return}
+ var r=D.fontes[MP.fonte],k=r._c||mpCls(r),ap=mpApr(r.nome),h='<div class="mp-det"><button class="mp-x" data-mn="-1" aria-label="Fechar">×</button><h3>'+esc(r.nome)+'</h3><span class="st '+MP_CLS[k][1]+'">'+MP_CLS[k][0]+'</span><div class="sub">Grupo: '+esc(r.grupo||"")+' · Status do robô: '+esc(r.status||"")+'</div>';
+ if(r.detalhe)h+='<div class="sub">'+esc(r.detalhe)+'</div>';
+ h+='<h4>Links</h4><ul>';if(r.url)h+='<li>Página cadastrada: <a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.url)+'</a></li>';
+ if(ap&&ap.lista_url&&ap.lista_url!==r.url)h+='<li>Lista de vagas que o robô achou: <a href="'+esc(ap.lista_url)+'" target="_blank" rel="noopener">'+esc(ap.lista_url)+'</a></li>';h+='</ul>';
+ var tr=r.trilha||[];if(!tr.length&&D.auditoria&&D.auditoria.trilhas){D.auditoria.trilhas.forEach(function(t){if(t.nome===r.nome)tr=t.trilha||[]})}
+ if(tr.length){h+='<h4>Caminho que o robô fez</h4><ol>';tr.forEach(function(p){h+='<li><b>'+esc(p.passo||"")+'</b> — <a href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(p.url)+'</a><br><small>HTTP '+esc(p.status)+' · '+(p.links||0)+' links · '+(p.candidatos||0)+' cargos parecidos · '+(p.aceitos||0)+' aceitos'+(p.titulo?' · “'+esc(p.titulo).slice(0,70)+'”':'')+'</small></li>'});h+='</ol>'}
+ else h+='<h4>Caminho que o robô fez</h4><div class="sub">'+(k==="cz"?"Esta fonte não é aberta pelo robô: ela entra pelos alertas de e-mail.":"O robô não registrou passos para esta fonte nesta rodada.")+'</div>';
+ if(ap){h+='<h4>O que o robô aprendeu</h4><div class="sub">'+esc(ap.veredito||"")+(ap.dias!=null?' · dias de observação: '+ap.dias+' de '+((D.auditoria.aprendizado||{}).dias_regra||5):'')+(ap.rodadas!=null?' · rodadas: '+ap.rodadas:'')+'</div>';
+  if(ap.erros&&ap.erros.length)h+='<div class="sub">Erros vistos: '+esc(ap.erros.join("; "))+'</div>';if(ap.licoes&&ap.licoes.length){h+='<ul>';ap.licoes.forEach(function(l){h+='<li>'+esc(l)+'</li>'});h+='</ul>'}}
+ var V=D.vagas.filter(function(v){return v.fonte===r.nome});h+='<h4>Vagas desta fonte ('+V.length+')</h4>';
+ if(!V.length)h+='<div class="sub">Nenhuma vaga compatível desta fonte nesta rodada.</div>';else V.forEach(function(v){h+=mpVaga(v)});
+ $("mp-det").innerHTML=h+'</div>'}
+function mpVaga(v){var ok=v.link_status==="ok";return '<a class="mp-v" href="'+esc(v.url)+'" target="_blank" rel="noopener"><b>'+esc(v.titulo)+'</b><small>'+esc(v.empresa||v.fonte||"")+(v.local?" · "+esc(v.local):"")+(v.nota!=null?" · nota "+v.nota:"")+'</small><br><small class="'+(ok?"mp-ok":"mp-no")+'">'+(ok?"✓ o robô abriu o link e a página cita o cargo":"⚠ link não conferido pelo robô")+'</small></a>'}
+/* cidades da Grande Porto Alegre e arredores: [latitude, longitude, nome] (posição da cidade, não do endereço) */
+var MP_CID={"porto alegre":[-30.0346,-51.2177,"Porto Alegre"],"canoas":[-29.9178,-51.1839,"Canoas"],"gravatai":[-29.944,-50.9928,"Gravataí"],"alvorada":[-29.9903,-51.0839,"Alvorada"],
+ "novo hamburgo":[-29.6783,-51.1306,"Novo Hamburgo"],"sao leopoldo":[-29.7604,-51.1472,"São Leopoldo"],"sapucaia do sul":[-29.8276,-51.145,"Sapucaia do Sul"],"esteio":[-29.861,-51.1788,"Esteio"],
+ "cachoeirinha":[-29.9472,-51.0942,"Cachoeirinha"],"viamao":[-30.0811,-51.0233,"Viamão"],"guaiba":[-30.1139,-51.325,"Guaíba"],"eldorado do sul":[-30.0847,-51.6186,"Eldorado do Sul"],
+ "nova santa rita":[-29.8517,-51.2806,"Nova Santa Rita"],"campo bom":[-29.6747,-51.0614,"Campo Bom"],"sapiranga":[-29.6347,-50.9703,"Sapiranga"],"estancia velha":[-29.6542,-51.1789,"Estância Velha"],
+ "ivoti":[-29.5947,-51.1511,"Ivoti"],"dois irmaos":[-29.5836,-51.0897,"Dois Irmãos"],"taquara":[-29.6503,-50.7753,"Taquara"],"montenegro":[-29.6886,-51.4611,"Montenegro"],
+ "charqueadas":[-29.9622,-51.6256,"Charqueadas"],"triunfo":[-29.9317,-51.7122,"Triunfo"],"portao":[-29.7003,-51.2425,"Portão"],"glorinha":[-29.8803,-50.7783,"Glorinha"],
+ "caxias do sul":[-29.1685,-51.1796,"Caxias do Sul"],"lajeado":[-29.4669,-51.9614,"Lajeado"],"santa maria":[-29.6842,-53.8069,"Santa Maria"],"pelotas":[-31.7654,-52.3376,"Pelotas"],
+ "passo fundo":[-28.2576,-52.4091,"Passo Fundo"],"rio grande":[-32.035,-52.0986,"Rio Grande"],"santa cruz do sul":[-29.7178,-52.4258,"Santa Cruz do Sul"],"bento goncalves":[-29.1661,-51.5194,"Bento Gonçalves"]};
+var MP_BBOX={grande:[-51.8,-50.7,-30.22,-29.55],rs:[-57.7,-49.6,-33.9,-27.0]};
+function mpCidade(local){var n=sem(local||"").replace(/\b(rs|brasil|brazil)\b/g," ").replace(/\s+/g," ").trim();if(!n)return {t:"sem"};
+ if(/\b(remoto|home office|remote)\b/.test(n))return {t:"remoto"};var ks=Object.keys(MP_CID).sort(function(a,b){return b.length-a.length});
+ for(var i=0;i<ks.length;i++)if((" "+n+" ").indexOf(" "+ks[i]+" ")>=0)return {t:"cid",k:ks[i]};return {t:"outra"}}
+function mpGeo(){var L=[];D.vagas.forEach(function(v){if(vista(v)==="")L.push(v)});var por={},sem_=[],rem=[],outra=[];
+ L.forEach(function(v){var c=mpCidade(v.local);if(c.t==="cid")(por[c.k]=por[c.k]||[]).push(v);else if(c.t==="remoto")rem.push(v);else if(c.t==="sem")sem_.push(v);else outra.push(v)});
+ var oc=D.vagas.length-L.length,conf=L.filter(function(v){return v.link_status==="ok"}).length;
+ var h='<div class="mp-h">📍 Onde ficam as vagas</div><p class="mp-s">'+L.length+' vagas da sua lista principal ('+conf+' com link conferido pelo robô). A posição é a <b>cidade escrita na vaga</b>, não o endereço da empresa.'+(oc?' Não entram aqui '+oc+' vagas escondidas (spam, “não aplicável” ou suas regras).':'')+'</p>';
+ var b=MP_BBOX[MP.zoom],W=640,k=Math.cos(30*Math.PI/180),Hh=Math.round(W*(b[3]-b[2])*1/((b[1]-b[0])*k));
+ function px(lon){return (lon-b[0])/(b[1]-b[0])*W}function py(lat){return (b[3]-lat)/(b[3]-b[2])*Hh}
+ var fora=0,s='<svg viewBox="0 0 '+W+' '+Hh+'" role="img" aria-label="Mapa esquemático das vagas por cidade"><rect class="bg" x="0" y="0" width="'+W+'" height="'+Hh+'" rx="10"/>';
+ var passo=MP.zoom==="rs"?1:0.25;for(var lo=Math.ceil(b[0]/passo)*passo;lo<b[1];lo+=passo)s+='<line class="gr" x1="'+px(lo)+'" y1="0" x2="'+px(lo)+'" y2="'+Hh+'"/>';for(var la=Math.ceil(b[2]/passo)*passo;la<b[3];la+=passo)s+='<line class="gr" x1="0" y1="'+py(la)+'" x2="'+W+'" y2="'+py(la)+'"/>';
+ Object.keys(MP_CID).forEach(function(c){if(por[c])return;var p=MP_CID[c];if(p[1]<b[0]||p[1]>b[1]||p[0]<b[2]||p[0]>b[3])return;s+='<circle class="ref" cx="'+px(p[1])+'" cy="'+py(p[0])+'" r="3"/><text class="rl" x="'+(px(p[1])+5)+'" y="'+(py(p[0])+3)+'">'+esc(p[2])+'</text>'});
+ var ks=Object.keys(por).sort(function(a,c){return por[c].length-por[a].length});
+ ks.forEach(function(c){var p=MP_CID[c];if(p[1]<b[0]||p[1]>b[1]||p[0]<b[2]||p[0]>b[3]){fora+=por[c].length;return}
+  var r=14+Math.min(16,Math.sqrt(por[c].length)*3.2),x=px(p[1]),y=py(p[0]);
+  s+='<circle class="pt'+(MP.cidade===c?" sel":"")+'" data-mc="'+c+'" cx="'+x+'" cy="'+y+'" r="'+r+'"><title>'+esc(p[2]+": "+por[c].length+" vaga(s)")+'</title></circle><text class="pn" x="'+x+'" y="'+(y+4)+'">'+por[c].length+'</text><text class="pl" x="'+x+'" y="'+(y+r+11)+'">'+esc(p[2])+'</text>'});
+ s+='</svg>';
+ h+='<div class="mp-pills"><button data-mz="grande" class="'+(MP.zoom==="grande"?"on":"")+'">Grande Porto Alegre</button><button data-mz="rs" class="'+(MP.zoom==="rs"?"on":"")+'">RS inteiro</button></div><div class="mp-svgw">'+s+'</div>';
+ if(fora)h+='<div class="mp-rec">'+fora+' vaga(s) em cidades fora desta área: use “RS inteiro”.</div>';
+ h+='<div class="mp-chips">';ks.forEach(function(c){h+='<button data-mc="'+c+'" class="'+(MP.cidade===c?"on":"")+'">'+esc(MP_CID[c][2])+' ('+por[c].length+')</button>'});
+ if(rem.length)h+='<button data-mc="_remoto" class="'+(MP.cidade==="_remoto"?"on":"")+'">Remoto ('+rem.length+')</button>';if(sem_.length)h+='<button data-mc="_sem" class="'+(MP.cidade==="_sem"?"on":"")+'">Sem cidade informada ('+sem_.length+')</button>';
+ if(outra.length)h+='<button data-mc="_outra" class="'+(MP.cidade==="_outra"?"on":"")+'">Cidade fora da lista ('+outra.length+')</button>';h+='</div>';
+ h+='<div class="mp-rec">Conferência: '+ks.map(function(c){return MP_CID[c][2]+" "+por[c].length}).concat(rem.length?["Remoto "+rem.length]:[],sem_.length?["Sem cidade "+sem_.length]:[],outra.length?["Fora da lista "+outra.length]:[]).join(" + ")+" = "+L.length+" vagas.</div>";
+ var sel=MP.cidade,V=sel==="_remoto"?rem:sel==="_sem"?sem_:sel==="_outra"?outra:(por[sel]||[]);
+ if(sel){var nome=sel==="_remoto"?"Remoto":sel==="_sem"?"Sem cidade informada":sel==="_outra"?"Cidade fora da lista":MP_CID[sel][2];
+  h+='<div class="mp-det"><button class="mp-x" data-mc="" aria-label="Fechar">×</button><h3>'+esc(nome)+' — '+V.length+' vaga(s)</h3>';
+  if(MP_CID[sel]){var p=MP_CID[sel],q=encodeURIComponent(p[2]+", RS, Brasil");
+   h+='<a class="mp-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+q+'">Abrir no Google Maps ↗</a><button class="mp-btn" data-mosm="1">'+(MP.osm?"Esconder":"Ver")+' mapa real (OpenStreetMap)</button>';
+   if(MP.osm)h+='<iframe class="mp-frame" loading="lazy" title="OpenStreetMap" src="https://www.openstreetmap.org/export/embed.html?bbox='+(p[1]-.09)+'%2C'+(p[0]-.06)+'%2C'+(p[1]+.09)+'%2C'+(p[0]+.06)+'&amp;layer=mapnik&amp;marker='+p[0]+'%2C'+p[1]+'"></iframe><div class="mp-rec"><a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat='+p[0]+'&amp;mlon='+p[1]+'#map=12/'+p[0]+'/'+p[1]+'">Ampliar no OpenStreetMap ↗</a> · o mapa real carrega da internet, do site do OpenStreetMap.</div>'}
+  V.slice().sort(function(a,c){return notaDe(c)-notaDe(a)}).forEach(function(v){h+=mpVaga(v)});h+='</div>'}
+ $("mp-geo").innerHTML=h}
+function drawMapa(){if(!$("mapa"))return;if(!$("mp-rota")){$("mapa").innerHTML='<div id="mp-rota"></div><div id="mp-det"></div><div id="mp-geo"></div>'}mpRota();mpDet();mpGeo()}
+$("mapa").addEventListener("click",function(e){var t=e.target.closest("[data-mf],[data-mn],[data-mc],[data-mz],[data-mosm]");if(!t)return;
+ if(t.hasAttribute("data-mf")){MP.filtro=t.getAttribute("data-mf");mpRota();return}
+ if(t.hasAttribute("data-mn")){var i=+t.getAttribute("data-mn");MP.fonte=(i<0||MP.fonte===i)?null:i;mpRota();mpDet();if(MP.fonte!=null)$("mp-det").scrollIntoView({block:"nearest",behavior:"smooth"});return}
+ if(t.hasAttribute("data-mz")){MP.zoom=t.getAttribute("data-mz");mpGeo();return}
+ if(t.hasAttribute("data-mosm")){MP.osm=!MP.osm;mpGeo();return}
+ if(t.hasAttribute("data-mc")){var c=t.getAttribute("data-mc");MP.cidade=(MP.cidade===c)?"":c;MP.osm=false;mpGeo()}});
+var _draw3=draw;draw=function(){_draw3();drawMapa()};
+
+function aba(n){["hoje","vagas","mapa","candidaturas","auditoria","spam","hh","fx"].forEach(function(x){$("t-"+x).hidden=(x!==n)});document.querySelectorAll(".tabs button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-t")===n)})}
 document.querySelector(".tabs").addEventListener("click",function(e){var n=e.target.getAttribute("data-t");if(n){aba(n);try{history.replaceState(null,"","#"+n)}catch(x){}}});
-var h0=location.hash.slice(1);if(["hoje","vagas","candidaturas","auditoria","spam","hh","fx"].indexOf(h0)>=0)aba(h0);else aba("hoje");drawHoje();
+var h0=location.hash.slice(1);if(["hoje","vagas","mapa","candidaturas","auditoria","spam","hh","fx"].indexOf(h0)>=0)aba(h0);else aba("hoje");drawHoje();drawMapa();
 $("bcfg").addEventListener("click",function(){$("cfg").hidden=!$("cfg").hidden});
 var dp=null;window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;$("binst").hidden=false});
 $("binst").addEventListener("click",function(){if(dp){dp.prompt();dp=null;$("binst").hidden=true}});
