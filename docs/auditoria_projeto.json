@@ -1,5 +1,5 @@
 {
- "gerado": "29/11/2026 07:39",
+ "gerado": "29/11/2026 07:53",
  "modo_corrigir": true,
  "resumo": {
   "ok": 22,
@@ -17,7 +17,7 @@
   },
   {
    "grupo": "Arquivos do projeto",
-   "titulo": "modelo.html: painel (aba Hoje, aprendizado e auditoria do projeto)",
+   "titulo": "modelo.html: painel (aba Hoje, Mapa, aprendizado e auditoria do projeto)",
    "status": "ok",
    "detalhe": "no lugar certo e na versão certa",
    "corrigido": false
@@ -131,14 +131,14 @@
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar vagas: última rodada",
    "status": "ok",
-   "detalhe": "deu certo; 7 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "deu certo; 6 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar contatos de head hunters: última rodada",
+   "titulo": "Buscar contatos de head hunters: rodando agora",
    "status": "ok",
-   "detalhe": "deu certo; 2 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
