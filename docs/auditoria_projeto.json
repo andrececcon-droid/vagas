@@ -1,9 +1,9 @@
 {
- "gerado": "30/11/2026 13:17",
+ "gerado": "30/11/2026 16:26",
  "modo_corrigir": true,
  "resumo": {
   "ok": 21,
-  "aviso": 0,
+  "aviso": 1,
   "erro": 1,
   "corrigidos": 0
  },
@@ -79,6 +79,13 @@
    "corrigido": false
   },
   {
+   "grupo": "Arquivos fora do lugar",
+   "titulo": "Outros arquivos na raiz",
+   "status": "aviso",
+   "detalhe": "não reconheço: melhorador.py. Não mexi.",
+   "corrigido": false
+  },
+  {
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
@@ -96,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 0 h (30/11/2026 13:17), 61 vaga(s)",
+   "detalhe": "há 3 h (30/11/2026 13:17), 61 vaga(s)",
    "corrigido": false
   },
   {
@@ -129,16 +136,16 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: última rodada",
+   "titulo": "Buscar vagas: rodando agora",
    "status": "ok",
-   "detalhe": "deu certo; 8 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar contatos de head hunters: última rodada",
    "status": "erro",
-   "detalhe": "terminou com “cancelled”",
+   "detalhe": "terminou com “None”",
    "corrigido": false
   },
   {
@@ -167,7 +174,7 @@
  "pendencias": [
   {
    "titulo": "Buscar contatos de head hunters: última rodada",
-   "passo": "Abra https://github.com/andrececcon-droid/vagas/actions/runs/46426858826 , clique no passo vermelho e me mande o texto do erro."
+   "passo": "Abra https://github.com/andrececcon-droid/vagas/actions/runs/46495270668 , clique no passo vermelho e me mande o texto do erro."
   }
  ]
 }
