@@ -30,6 +30,8 @@ ALTA = ["gerente administrativo financeiro", "gerente administrativo e financeir
 CFO_RE = re.compile(r"\bcfo\b", re.I)   # sigla CFO só como palavra inteira (não confundir com CFOP)
 MEDIA = ["financeiro", "financeira", "administrativo", "contas a pagar", "contas a receber", "contábil",
          "contabil", "orçamento", "faturamento", "custos", "tesoureiro", "business partner financeiro", "finanças", "financas"]
+SAL_MIN = 7000        # Grande POA / remoto: salário informado abaixo disso é descartado
+SAL_INTERIOR = 12000  # interior do RS só vale com salário acima disso (se informado)
 NOTA_MIN = 65   # vaga com nota menor que isso não aparece no painel (fica na Auditoria, com o motivo)
 # Cargos fora do nível dele (palavras inteiras)
 EXCLUIR = ["estágio", "estagiário", "estagiario", "aprendiz", "trainee", "júnior", "junior", "jr", "jr.",
@@ -126,7 +128,9 @@ ESTADOS_FORA = ["minas gerais", "são paulo", "rio de janeiro", "santa catarina"
 GRANDE_POA = ["porto alegre", "canoas", "são leopoldo", "novo hamburgo", "gravataí", "cachoeirinha",
               "alvorada", "viamão", "esteio", "sapucaia do sul", "guaíba", "eldorado do sul",
               "campo bom", "sapiranga", "estância velha", "ivoti", "dois irmãos", "nova santa rita",
-              "charqueadas", "taquara", "parobé", "glorinha"]
+              "charqueadas", "taquara", "parobé", "glorinha", "araricá", "arroio dos ratos", "barão do triunfo",
+              "butiá", "capela de santana", "igrejinha", "montenegro", "nova hartz", "portão", "rolante",
+              "santo antônio da patrulha", "são jerônimo", "são sebastião do caí", "triunfo"]
 _W = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ][\wáéíóúâêôãõç']+"
 _CID = rf"((?:{_W}\s+(?:(?:do|de|da|dos|das)\s+)?){{0,2}}{_W})"
 CIDADE_UF = re.compile(_CID + rf"\s*[-–/,]\s*({UF_FORA})\b")
@@ -625,10 +629,40 @@ def sem_txt(s):
     return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in s if unicodedata.category(c) != "Mn")).strip()
 
 
-def chave_dup(v):
-    emp = sem_txt(v.get("empresa", ""))
-    return f"{sem_txt(v['titulo'])}|{emp}|{sem_txt(v.get('local', ''))}" if emp else ""
+EMPRESA_VAZIA = ("", "confidencial", "empresa confidencial", "nao informada", "nao informado", "anonima", "sigilosa")
 
+
+def titulo_base(s):
+    """título sem código, gênero, 'PCD' e números finais (para reconhecer a mesma vaga em sites diferentes)"""
+    s = re.sub(r"\([^)]*\)", " ", s or "")
+    s = re.sub(r"\b(pcd|urgente|vaga afirmativa|home office|remoto|hibrido|híbrido|presencial)\b", " ", s, flags=re.I)
+    s = re.sub(r"\s*[-–|]\s*[\d][\d\-./]*\s*$", " ", s)
+    s = re.sub(r"\s*[-–|]\s*[A-Z]{2,5}[\d\-./]+\s*$", " ", s)
+    return sem_txt(s)
+
+
+def empresa_base(s):
+    e = sem_txt(s)
+    e = re.sub(r"\b(ltda|sa|s a|me|eireli|epp|do brasil|brasil|grupo)\b", " ", e)
+    e = " ".join(e.split())
+    return "" if e in EMPRESA_VAZIA else e
+
+
+def cidade_base(s):
+    c = sem_txt(re.split(r"\s[-–,/]\s|,", s or "")[0])
+    return c
+
+
+def chave_dup(v):
+    """chave firme: mesmo cargo + mesma empresa + mesma cidade"""
+    emp = empresa_base(v.get("empresa", ""))
+    return f"{titulo_base(v['titulo'])}|{emp}|{cidade_base(v.get('local', ''))}" if emp else ""
+
+
+def chave_solta(v):
+    """chave sem empresa: mesmo cargo + mesma cidade (vagas de agência costumam esconder a empresa)"""
+    t = titulo_base(v["titulo"])
+    return f"{t}|{cidade_base(v.get('local', ''))}" if len(t) >= 8 else ""
 
 
 def _ler(html, final):
@@ -685,6 +719,28 @@ def auditar_link(v, final, info, texto):
         v["link_status"] = "ok" if (achou_info or (palavras and all(w in corpo for w in palavras))) else "incerto"
 
 
+SAL_CTX = re.compile(r"(?:sal[áa]rio|remunera[çc][ãa]o|faixa salarial|proventos|ganhos)[^\n]{0,60}", re.I)
+SAL_VAL = re.compile(r"R\$\s*([\d]{1,3}(?:\.\d{3})+|\d{4,6})(?:,\d{2})?(?:\s*(?:a|à|até|-|–)\s*(?:R\$\s*)?([\d]{1,3}(?:\.\d{3})+|\d{4,6}))?|(\d{1,3})\s*(?:mil|k)\b", re.I)
+PCD_RE = re.compile(r"\bpcd\b|pessoas? com defici[êe]ncia|vagas? exclusivas? (?:para )?(?:pessoas? com )?(?:pcd|defici)", re.I)
+
+
+def salario_max(texto):
+    """Maior valor mensal citado perto de 'salário/remuneração'. Devolve número (R$) ou None se a vaga não informa."""
+    achados = []
+    for m in SAL_CTX.finditer(texto or ""):
+        for x in SAL_VAL.finditer(m.group(0)):
+            try:
+                if x.group(3):
+                    val = int(x.group(3)) * 1000
+                else:
+                    val = max(int(g.replace(".", "")) for g in (x.group(1), x.group(2)) if g)
+            except ValueError:
+                continue
+            if 1000 <= val <= 200000:
+                achados.append(val)
+    return max(achados) if achados else None
+
+
 def competencias(texto):
     return [k for k, rx in COMP_RE.items() if rx.search(texto)]
 
@@ -738,12 +794,21 @@ def avaliar(v):
                       else "; só o título foi lido, sem descrição (competências 12/35)")
                    + f"; local {d['local']}/15; atualidade {d['atualidade']}/10")
     v["descartar"] = ""
+    sal = salario_max(v.get("titulo", "") + " \n" + desc)
+    v["salario_max"] = sal
+    v["salario_aviso"] = bool(sal is None and v.get("regiao") == "rs")   # interior do RS sem salário informado
     if v.get("link_status") == "geral":
         v["descartar"] = "O link leva à página inicial do site, e não à vaga"
     elif v.get("encerrada"):
         v["descartar"] = "Vaga encerrada (prazo de inscrição vencido)"
     elif CRC_RE.search(desc):
         v["descartar"] = "Exige ser contador (registro no CRC)"
+    elif PCD_RE.search(v.get("titulo", "")) or re.search(r"exclusiv[ao]s? (?:para )?(?:pessoas? com defici|pcd)", desc, re.I):
+        v["descartar"] = "Vaga exclusiva para PCD"
+    elif sal is not None and v.get("regiao") == "rs" and sal < SAL_INTERIOR:
+        v["descartar"] = f"Interior do RS com salário até R$ {sal:,}".replace(",", ".") + f" (só vale acima de R$ {SAL_INTERIOR // 1000} mil)"
+    elif sal is not None and v.get("regiao") != "rs" and sal < SAL_MIN:
+        v["descartar"] = f"Salário até R$ {sal:,}".replace(",", ".") + f" (abaixo de R$ {SAL_MIN // 1000} mil)"
     elif nota < NOTA_MIN:
         v["descartar"] = f"Nota {nota} abaixo do mínimo {NOTA_MIN}"
 
@@ -1283,20 +1348,33 @@ def montar(parciais, fontes):
 
     for u in [u for u in vagas if "jobsora" in u.lower()]:
         del vagas[u]          # Jobsora não é usado (pedido do André)
-    # a mesma vaga (mesmo cargo, empresa e local) vinda de várias fontes vira um cartão só
-    unicos, grupos = {}, {}
+    # a mesma vaga vinda de várias fontes/empresas vira um cartão só (os outros links ficam em "Também em")
+    unicos, firmes, soltas, repetidas = {}, {}, {}, 0
     for url, v in sorted(vagas.items(), key=lambda kv: kv[1].get("ordem", 10 ** 9)):
-        k = chave_dup(v)
-        if k and k in grupos:
-            g = grupos[k]
-            g.setdefault("tambem", []).append({"fonte": v["fonte"], "url": url})
+        kf, ks_ = chave_dup(v), chave_solta(v)
+        g, provavel = None, False
+        if kf and kf in firmes:
+            g = firmes[kf]
+        elif ks_ and ks_ in soltas:
+            cand = soltas[ks_]
+            # sem empresa conhecida em um dos lados: provavelmente é a mesma vaga publicada por agência
+            if not empresa_base(v.get("empresa", "")) or not empresa_base(cand.get("empresa", "")):
+                g, provavel = cand, True
+        if g is not None:
+            g.setdefault("tambem", []).append({"fonte": v["fonte"], "url": url, "provavel": provavel})
             if v.get("data_iso") and not g.get("data_iso"):
                 g["data_iso"] = v["data_iso"]
+            if not empresa_base(g.get("empresa", "")) and empresa_base(v.get("empresa", "")):
+                g["empresa"] = v["empresa"]
+            repetidas += 1
             continue
         unicos[url] = v
-        if k:
-            grupos[k] = v
+        if kf:
+            firmes[kf] = v
+        if ks_:
+            soltas.setdefault(ks_, v)
     vagas = unicos
+    print(f"Vagas repetidas entre fontes juntadas: {repetidas}")
 
     resultado = []
     for i, f in enumerate(fontes):
@@ -1331,8 +1409,16 @@ def montar(parciais, fontes):
 
     lista, novas_alta = [], []
     for url, v in vagas.items():
+        chv = chave_solta(v)
+        visto = hist.setdefault("chaves", {}).get(chv) if chv else None
+        if url not in hist["vagas"] and visto and visto.get("primeira") != dia:
+            # a mesma vaga já tinha aparecido (em outra fonte/empresa) em dia anterior: não é novidade
+            hist["vagas"][url] = {"primeira": visto["primeira"], "avisada": True, "repetida_de": visto.get("url", "")}
+            v["ja_vista_em"] = visto["primeira"]
         h = hist["vagas"].setdefault(url, {"primeira": dia})
         h.update({"titulo": v["titulo"], "ultima": dia})
+        if chv and chv not in hist["chaves"]:
+            hist["chaves"][chv] = {"primeira": h["primeira"], "url": url}
         v["nova"] = h["primeira"] == dia
         v["primeira"] = h["primeira"]
         if v["nivel"] == "Alta" and not h.get("avisada"):

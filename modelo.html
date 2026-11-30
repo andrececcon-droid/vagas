@@ -171,12 +171,23 @@ var K={est:"vagas_estado_v1",cand:"vagas_cand_v1",info:"vagas_info_v1",reg:"vaga
 function ler(k,d){try{return JSON.parse(localStorage.getItem(k)||"null")||d}catch(e){return d}}
 var E=ler(K.est,{}),C=ler(K.cand,{}),INFO=ler(K.info,{}),R=Object.assign({auto:true,manual:[],dias:0,ignoradas:[],liberadas:{}},ler(K.reg,{})),
     AX=Object.assign({vagas:[],ult:""},ler(K.al,{})),G=Object.assign({url:"",key:"",ult:0,msg:""},ler(K.gas,{})),RG={pal:{},dias:0,ap:{palavras:[]}};
-function salvar(){try{localStorage.setItem(K.est,JSON.stringify(E));localStorage.setItem(K.cand,JSON.stringify(C));localStorage.setItem(K.info,JSON.stringify(INFO));localStorage.setItem(K.reg,JSON.stringify(R));localStorage.setItem(K.al,JSON.stringify(AX));localStorage.setItem(K.gas,JSON.stringify(G))}catch(e){$("av").hidden=false}}
+function salvar(){indexarCand();try{localStorage.setItem(K.est,JSON.stringify(E));localStorage.setItem(K.cand,JSON.stringify(C));localStorage.setItem(K.info,JSON.stringify(INFO));localStorage.setItem(K.reg,JSON.stringify(R));localStorage.setItem(K.al,JSON.stringify(AX));localStorage.setItem(K.gas,JSON.stringify(G))}catch(e){$("av").hidden=false}}
 function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
 function nrm(u){try{var x=new URL(u);if(x.hostname!=="mail.google.com")x.hash="";["utm_source","utm_medium","utm_campaign","jobBoardSource"].forEach(function(k){x.searchParams.delete(k)});return x.toString()}catch(e){return u}}
 function sem(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim()}
-function ks(v){return [nrm(v.url),"t:"+sem(v.titulo)+"|"+sem(v.empresa||v.fonte)+"|"+sem(v.local)]}
-function est(v){var k=ks(v);return E[k[0]]||E[k[1]]||""}
+function tb(s){return sem(String(s||"").replace(/\([^)]*\)/g," ").replace(/\b(pcd|urgente|vaga afirmativa|home office|remoto|h[ií]brido|presencial)\b/ig," ").replace(/\s*[-–|]\s*\d[\d\-.\/]*\s*$/," "))}
+function eb(s){var e=sem(s).replace(/\b(ltda|sa|s a|me|eireli|epp|do brasil|brasil|grupo)\b/g," ").replace(/\s+/g," ").trim();return /^(|confidencial|empresa confidencial|nao informada|nao informado|anonima|sigilosa)$/.test(e)?"":e}
+function cb(s){return sem(String(s||"").split(/\s[-–,\/]\s|,/)[0])}
+function kFirme(v){var e=eb(v.empresa);return e&&tb(v.titulo)?"f:"+tb(v.titulo)+"|"+e+"|"+cb(v.local):""}
+function kSolta(v){var x=tb(v.titulo);return x.length>=8?x+"|"+cb(v.local):""}
+/* chaves de uma vaga: link, título+empresa+local (antigo), mesma vaga em outra empresa/fonte e os links "também em" */
+function ks(v){var k=[nrm(v.url),"t:"+sem(v.titulo)+"|"+sem(v.empresa||v.fonte)+"|"+sem(v.local)],f=kFirme(v);if(f)k.push(f);(v.tambem||[]).forEach(function(x){if(x&&x.url)k.push(nrm(x.url))});return k}
+function est(v){var k=ks(v);for(var i=0;i<k.length;i++)if(E[k[i]])return E[k[i]];return CF[kFirme(v)]||""}
+/* candidaturas já feitas: reconhecidas também pela mesma vaga publicada por outra fonte */
+var CF={},CS={};
+function indexarCand(){CF={};CS={};Object.keys(C).forEach(function(k){var c=C[k],f=kFirme(c),s=kSolta(c);if(f)CF[f]="c";if(s)CS[s]=c})}
+function parecidaCand(v){var s=kSolta(v);return s&&CS[s]&&!(est(v))?CS[s]:null}
+indexarCand();
 function hojeLocal(){var d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
 function dias(a,b){return (Date.parse(a)-Date.parse(b))/864e5}
 function fmtData(i){return i?i.slice(8,10)+"/"+i.slice(5,7)+"/"+i.slice(0,4):""}
@@ -209,7 +220,7 @@ function vista(v){var s=est(v);if(s)return s;if(ehSpam(v))return "z";if(R.libera
 
 /* ---------- vagas de e-mail entram junto ---------- */
 AX.vagas=(AX.vagas||[]).filter(function(a){return a&&a.url&&dias(HOJE,a.primeira||HOJE)<=30});
-function ckey(v){return sem(v.titulo)+"|"+sem(v.empresa||"")}
+function ckey(v){return tb(v.titulo)+"|"+eb(v.empresa||"")}
 function semJobsora(){D.vagas=D.vagas.filter(function(v){return !/jobsora/i.test((v.url||"")+" "+(v.fonte||""))})}
 function mesclarAlertas(){semJobsora();var vistos={},cks={};D.vagas.forEach(function(v){vistos[nrm(v.url)]=1;if(v.empresa)cks[ckey(v)]=1});
  AX.vagas.forEach(function(a){if(vistos[nrm(a.url)]||(a.empresa&&cks[ckey(a)]))return;D.vagas.push(a);vistos[nrm(a.url)]=1})}
@@ -236,7 +247,7 @@ function card(v,i){var s=est(v),n=v.nota,lk=LINK[v.link_status]||LINK.nao_testad
  var det=v.nota_det?'Cargo '+v.nota_det.cargo+'/40 · Competências '+v.nota_det.competencias+'/35 · Local '+v.nota_det.local+'/15 · Atualidade '+v.nota_det.atualidade+'/10':"";
  return '<div class="card"><div class="top">'+ring+'<div><h3>'+esc(v.titulo)+'</h3><div class="meta">'+esc(v.empresa||v.fonte)+'</div><div class="loc">'+loc+'</div></div></div>'+
  '<div class="meta">'+comp+'</div>'+(cvx?'<div class="meta">📄 Seu currículo: você tem <b>'+cvx.tem.length+' de '+cvx.pede+'</b>'+(cvx.falta.length?' · falta: '+cvx.falta.slice(0,3).map(esc).join(", ")+(cvx.falta.length>3?"…":""):" ✓")+'</div>':'')+
- '<div class="chips">'+(v.nova?'<span class="chip nv">Nova</span>':'')+'<span class="chip '+lk[1]+'">'+lk[0]+'</span><span class="chip">'+(v.data_iso?"Publicada "+fmtData(v.data_iso):"Vista em "+fmtData(v.primeira))+'</span><span class="chip">'+esc(v.fonte)+'</span></div>'+
+ '<div class="chips">'+(v.nova?'<span class="chip nv">Nova</span>':'')+(v.salario_max?'<span class="chip">💰 até R$ '+Number(v.salario_max).toLocaleString('pt-BR')+'</span>':'')+(v.salario_aviso?'<span class="chip md" title="Interior do RS só vale com salário acima de R$ 12 mil">💰 salário não informado (interior: só vale acima de R$ 12 mil)</span>':'')+(v.tambem&&v.tambem.length?'<span class="chip" title="A mesma vaga apareceu em mais de uma fonte; juntei num cartão só">🔗 também em '+v.tambem.length+' fonte'+(v.tambem.length>1?"s":"")+(v.tambem.some(function(x){return x.provavel})?" (provável)":"")+'</span>':'')+(v.ja_vista_em?'<span class="chip" title="O robô já tinha achado esta vaga em outra fonte">já vista em '+fmtData(v.ja_vista_em)+'</span>':'')+(function(){var pc=parecidaCand(v);return pc?'<span class="chip md" title="Mesmo cargo e cidade de uma candidatura sua; a empresa não aparece nesta vaga">⚠ parece a vaga que você já enviou: '+esc((pc.empresa||pc.fonte||"")+" — "+pc.titulo)+'</span>':""})()+'<span class="chip '+lk[1]+'">'+lk[0]+'</span><span class="chip">'+(v.data_iso?"Publicada "+fmtData(v.data_iso):"Vista em "+fmtData(v.primeira))+'</span><span class="chip">'+esc(v.fonte)+'</span></div>'+
  (mo?'<div class="meta">🧠 Oculta por regra: '+esc(mo)+' <a href="#" data-lib="'+i+'">Liberar</a></div>':'')+
  '<details class="why"><summary>Por que essa nota?</summary><div>'+(det?det+'<br>':'')+esc(v.porque||"")+(v.tambem&&v.tambem.length?'<br>Também em: '+v.tambem.map(function(t){return '<a href="'+esc(t.url)+'" target="_blank" rel="noopener">'+esc(t.fonte)+'</a>'}).join(", "):"")+'</div></details>'+
  '<div class="acts"><a class="go" href="'+esc(v.url)+'" target="_blank" rel="noopener">Abrir vaga →</a>'+(v.email_url&&v.email_url!==v.url?'<a class="tg" href="'+esc(v.email_url)+'" target="_blank" rel="noopener" style="text-decoration:none">✉ E-mail</a>':'')+
