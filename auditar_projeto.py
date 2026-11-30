@@ -417,7 +417,7 @@ def checar_pratica():
         u = (f.get("url") or "").lower()
         return f.get("tipo") == "alerta" and (not u or f.get("grupo") == "Alerta por e-mail" or any(h in u for h in so_alerta_hosts))
 
-    nomes = [f["nome"] for f in fontes if isinstance(f, dict) and f.get("nome") and f.get("tipo") != "gupy" and not so_alerta(f)]
+    nomes = [f["nome"] for f in fontes if isinstance(f, dict) and f.get("nome") and f.get("tipo") not in ("gupy", "plataformas") and not so_alerta(f)]
     por_email = sum(1 for f in fontes if isinstance(f, dict) and so_alerta(f))
     if nomes and vistas:
         nunca = [n for n in nomes if n not in vistas]

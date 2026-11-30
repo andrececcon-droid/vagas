@@ -160,7 +160,7 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 <textarea id="himp" rows="3" style="width:100%;margin-top:8px" placeholder="Para trazer a lista de outro aparelho, cole aqui o texto copiado e toque em Importar"></textarea><p><button class="btn" id="himpb">Importar</button></p></div>
 </section>
 
-<section id="t-spam" hidden><div class="box sub">Vagas cujo link aponta para <b>Infojobs</b>, <b>Catho</b> ou <b>Vagas.com.br</b>. Ficam separadas da lista principal. Se marcar “Me candidatei” ou “Não aplicável”, saem daqui.</div><div id="lspam"></div></section>
+<section id="t-spam" hidden><div class="box sub">Vagas de <b>Infojobs</b>, <b>Catho</b>, <b>Vagas.com.br</b> e dos sites que você marcou com <b>🚫 Site é spam</b> em qualquer cartão. Ficam separadas da lista principal. Se marcar “Me candidatei” ou “Não aplicável”, saem daqui.</div><div id="sdbox"></div><div id="lspam"></div></section>
 
 <section id="t-auditoria" hidden><div id="aud"></div></section>
 <div id="toast"></div>
@@ -214,7 +214,13 @@ function regras(){var ap=aprender(),pal={};R.manual.forEach(function(w){pal[w]="
  var d=+R.dias||0,o="sua regra";if(!d&&R.auto&&ap.velhasN>=3&&ap.velhasC===0){d=30;o="aprendida"}return {pal:pal,dias:d,diasOrigem:o,ap:ap}}
 function motivoOculta(v,rg){var t=sem(v.titulo).split(" ");for(var w in rg.pal){if(t.indexOf(w)>=0)return "contém “"+w+"” ("+rg.pal[w]+")"}
  if(rg.dias&&v.data_iso&&dias(HOJE,v.data_iso)>rg.dias)return "publicada há mais de "+rg.dias+" dias ("+rg.diasOrigem+")";return ""}
-function ehSpam(v){return /(^|\.)(infojobs\.com\.br|catho\.com\.br|vagas\.com\.br)/i.test(hostDe(v.url||""))}
+var SD_K="vagas_spam_dom_v1";
+function sdLoad(){try{return JSON.parse(localStorage.getItem(SD_K)||"[]")}catch(x){return []}}
+var SD=sdLoad();function sdSave(){try{localStorage.setItem(SD_K,JSON.stringify(SD))}catch(x){}}
+function sdBase(h){return String(h||"").toLowerCase().replace(/^www\./,"")}
+function sdLista(){var o={};SD.forEach(function(d){o[d]=1});(D.spam_dominios||[]).forEach(function(d){o[sdBase(d)]=1});return Object.keys(o).sort()}
+function sdSite(v){var h=sdBase(hostDe(v.url||""));return /mail\.google\.com$/.test(h)?"":h}
+function ehSpam(v){var h=hostDe(v.url||"");if(/(^|\.)(infojobs\.com\.br|catho\.com\.br|vagas\.com\.br)/i.test(h))return true;h=sdBase(h);return sdLista().some(function(d){return h===d||h.slice(-d.length-1)==="."+d})}
 function hostDe(u){try{return new URL(u).hostname}catch(x){return ""}}
 function vista(v){var s=est(v);if(s)return s;if(ehSpam(v))return "z";if(R.liberadas[ks(v)[0]])return "";return motivoOculta(v,RG)?"o":""}
 
@@ -252,7 +258,7 @@ function card(v,i){var s=est(v),n=v.nota,lk=LINK[v.link_status]||LINK.nao_testad
  '<details class="why"><summary>Por que essa nota?</summary><div>'+(det?det+'<br>':'')+esc(v.porque||"")+(v.tambem&&v.tambem.length?'<br>Também em: '+v.tambem.map(function(t){return '<a href="'+esc(t.url)+'" target="_blank" rel="noopener">'+esc(t.fonte)+'</a>'}).join(", "):"")+'</div></details>'+
  '<div class="acts"><a class="go" href="'+esc(v.url)+'" target="_blank" rel="noopener">Abrir vaga →</a>'+(v.email_url&&v.email_url!==v.url?'<a class="tg" href="'+esc(v.email_url)+'" target="_blank" rel="noopener" style="text-decoration:none">✉ E-mail</a>':'')+
  '<button class="tg c'+(s=="c"?" on":"")+'" data-i="'+i+'" data-t="c">✓ Me candidatei</button><button class="tg n'+(s=="n"?" on":"")+'" data-i="'+i+'" data-t="n">✕ Não aplicável</button>'+
- '<button class="tg" data-cp="'+i+'" title="Copiar a vaga para pedir ajuda ao Claude">📋</button></div></div>'}
+ '<button class="tg" data-cp="'+i+'" title="Copiar a vaga para pedir ajuda ao Claude">📋</button>'+(sdSite(v)&&!ehSpam(v)?'<button class="tg" data-sp="'+i+'" title="Manda todas as vagas deste site para a aba Spam">🚫 Site é spam</button>':'')+'</div></div>'}
 function filtrar(){var t=q.value.toLowerCase(),L=[];
  D.vagas.forEach(function(v,i){if(vista(v)!=fm.value)return;if(fr.value&&(v.regiao||"?")!=fr.value)return;if(t&&(v.titulo+" "+(v.empresa||"")).toLowerCase().indexOf(t)<0)return;L.push([v,i])});
  var o=fo.value;
@@ -271,11 +277,20 @@ function draw(){RG=regras();var c=0,n=0,p=0,oc=0,hi=0,nv=0;
   gs.forEach(function(g){var A=L.filter(function(x){return g[1](x[0])});if(A.length)h+='<div class="grp">'+g[0]+' · '+A.length+'</div><div class="grid">'+A.map(function(x){return card(x[0],x[1])}).join("")+'</div>'})}
  else if(fg.value==="cargo"){CATS.forEach(function(ct){var A=L.filter(function(x){return categoria(x[0])===ct[0]});if(A.length)h+='<div class="grp">'+esc(ct[1])+' · '+A.length+'</div><div class="grid">'+A.map(function(x){return card(x[0],x[1])}).join("")+'</div>'})}
  else h='<div class="grid">'+L.map(function(x){return card(x[0],x[1])}).join("")+'</div>';
- $("lista").innerHTML=h;$("nspam").textContent=sp?"("+sp+")":"";var hs="";D.vagas.forEach(function(v,i){if(vista(v)==="z")hs+=card(v,i)});$("lspam").innerHTML=hs?'<div class="grid">'+hs+"</div>":'<div class="box">Nenhuma vaga de Infojobs, Catho ou Vagas.com.br nesta rodada.</div>';drawRegras()}
-function cliqueCartao(e){var b=e.target.closest("[data-i],[data-cp],[data-lib]");if(!b)return;
+ $("lista").innerHTML=h;$("nspam").textContent=sp?"("+sp+")":"";var hs="";D.vagas.forEach(function(v,i){if(vista(v)==="z")hs+=card(v,i)});sdDraw();$("lspam").innerHTML=hs?'<div class="grid">'+hs+"</div>":'<div class="box">Nenhuma vaga de Infojobs, Catho ou Vagas.com.br nesta rodada.</div>';drawRegras()}
+function cliqueCartao(e){var b=e.target.closest("[data-i],[data-cp],[data-lib],[data-sp]");if(!b)return;
+ if(b.hasAttribute("data-sp")){var d=sdSite(D.vagas[b.getAttribute("data-sp")]);if(d&&SD.indexOf(d)<0){SD.push(d);sdSave()}draw();toast("🚫 "+d+" agora é spam: todas as vagas desse site foram para a aba Spam.");return}
  if(b.hasAttribute("data-lib")){e.preventDefault();R.liberadas[ks(D.vagas[b.getAttribute("data-lib")])[0]]=1;salvar();draw();return}
  if(b.hasAttribute("data-cp")){copiar(textoClaude(D.vagas[b.getAttribute("data-cp")]),function(){toast("Copiado! Cole no chat do Claude.")});return}
  var v=D.vagas[b.getAttribute("data-i")],t=b.getAttribute("data-t");marcar(v,est(v)===t?"":t);salvar();draw();drawCand()}
+function sdDraw(){var el=$("sdbox");if(!el)return;var L=SD.slice();
+ el.innerHTML=L.length?'<div class="box"><b>Sites que você marcou como spam ('+L.length+')</b><div style="margin-top:6px">'+L.map(function(d){return '<span class="tag">'+esc(d)+' <a href="#" data-sdrm="'+esc(d)+'" title="Desfazer">✕</a></span> '}).join("")+'</div><p style="margin-top:8px"><button class="btn" id="sdenv">Enviar para o robô</button> <button class="btn" id="sdcopy">Copiar JSON</button> <span class="sub" id="sdmsg"></span></p><div class="sub">Enviar grava spam_dominios.json no GitHub (precisa do token da engrenagem ⚙); assim o robô e seus outros aparelhos passam a tratar esses sites como spam.</div></div>':""}
+function sdJson(){return JSON.stringify(sdLista(),null,1)}
+document.addEventListener("click",function(e){var r=e.target.closest("[data-sdrm]");if(r){e.preventDefault();var d=r.getAttribute("data-sdrm");SD=SD.filter(function(x){return x!==d});sdSave();draw();return}
+ if(e.target.id==="sdcopy"){var s=sdJson();(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){$("sdmsg").textContent="Copiado. Crie spam_dominios.json no GitHub e cole."}).catch(function(){prompt("Copie:",s)});return}
+ if(e.target.id==="sdenv"){var t=tok();if(!t){$("sdmsg").textContent="Salve o token na engrenagem ⚙ ou use “Copiar JSON”.";return}
+  var url="https://api.github.com/repos/"+REPO+"/contents/spam_dominios.json",hd={"Authorization":"Bearer "+t,"Accept":"application/vnd.github+json"};$("sdmsg").textContent="Enviando...";
+  fetch(url,{headers:hd}).then(function(r){return r.status==200?r.json():(r.status==404?{}:Promise.reject(r.status))}).then(function(cur){var c={message:"Sites spam (painel)",content:btoa(unescape(encodeURIComponent(sdJson())))};if(cur.sha)c.sha=cur.sha;return fetch(url,{method:"PUT",headers:hd,body:JSON.stringify(c)})}).then(function(r){if(!r.ok)return Promise.reject(r.status);$("sdmsg").textContent="Enviado. O robô usa na próxima rodada."}).catch(function(c){$("sdmsg").textContent="Não consegui enviar ("+c+"). Use “Copiar JSON”."})}});
 $("lista").addEventListener("click",cliqueCartao);$("lspam").addEventListener("click",cliqueCartao);
 [q,fm,fr,fo,fg].forEach(function(e){e.addEventListener("input",draw)});
 

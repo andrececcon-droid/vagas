@@ -468,17 +468,22 @@ def gupy():
     """Busca no portal público do Gupy. Tenta os endereços conhecidos até um responder."""
     achadas, erros, ok = {}, [], None
     hoje = dt.date.today().isoformat()
-    for termo in ["gerente administrativo financeiro", "gerente financeiro", "controller", "coordenador financeiro",
-                  "coordenador administrativo", "analista financeiro", "controladoria", "fp&a",
-                  "planejamento financeiro", "tesouraria", "administrativo financeiro", "gestor financeiro",
-                  "gerente de finanças", "finanças", "cfo", "diretor financeiro", "head de finanças"] + [c for c in PERFIL["cargos"][:6]]:
+    termos = ["gerente administrativo financeiro", "gerente financeiro", "controller", "coordenador financeiro",
+              "coordenador administrativo", "analista financeiro", "controladoria", "fp&a",
+              "planejamento financeiro", "tesouraria", "administrativo financeiro", "gestor financeiro",
+              "gerente de finanças", "finanças", "cfo", "diretor financeiro", "head de finanças"] + [c for c in PERFIL["cargos"][:6]]
+    # Três varreduras: Porto Alegre, o RS inteiro (interior só vale com salário acima de R$ 12 mil) e vagas remotas de todo o Brasil
+    varreduras = [({"city": "Porto Alegre", "state": "Rio Grande do Sul"}, termos, 600),
+                  ({"state": "Rio Grande do Sul"}, termos[:12], 300),
+                  ({"workplaceType": "remote"}, termos[:10], 300)]
+    for filtro, lista_termos, limite in varreduras:
+      for termo in lista_termos:
         dados = []
-        for off in range(0, 600, 100):
+        for off in range(0, limite, 100):
             pagina = None
             for base, campo in ([ok] if ok else GUPY_APIS):
                 try:
-                    r = requests.get(base, params={campo: termo, "city": "Porto Alegre",
-                                                   "state": "Rio Grande do Sul",
+                    r = requests.get(base, params={campo: termo, **filtro,
                                                    "limit": 100, "offset": off},
                                      headers={"User-Agent": UA}, timeout=30)
                     if r.status_code == 200:
@@ -831,6 +836,7 @@ def variantes(url):
 DIAS_APRENDER = 5
 MODOS = ["navegador", "direto", "cabecalho"]     # formas de abrir a página (além das variantes de endereço)
 ORCAMENTO_S = 90                                  # tempo máximo tentando abrir UMA página
+TODAS_URLS = []                                   # páginas de todas as fontes (a busca por plataformas usa para descobrir empresas)
 MEM = {}                                          # memória carregada de dados/aprendizado.json
 CTX = {"nome": None, "eventos": [], "melhor": None}
 
@@ -1170,6 +1176,13 @@ def processar_fonte(f, browser, hist_fontes=None):
             n, achadas, erro, info = gupy()
             r["status"] = "Falhou" if erro and not n else ("OK, com vagas compatíveis" if n else "Carregou, sem vaga compatível hoje")
             r["detalhe"] = erro or f"{n} vagas via {info}"
+        elif f["tipo"] == "plataformas":
+            import plataformas
+            urls = list(TODAS_URLS)
+            n, achadas, erro, info = plataformas.buscar({"nivel": nivel, "detectar_local": detectar_local,
+                                                          "vagas_do_json": vagas_do_json}, urls)
+            r["status"] = "Falhou" if erro and not n else ("OK, com vagas compatíveis" if n else "Carregou, sem vaga compatível hoje")
+            r["detalhe"] = erro or info
         elif not f.get("url"):
             r["status"] = "Sem link cadastrado"
             r["detalhe"] = "Preencha o campo url em fontes.json"
@@ -1196,6 +1209,7 @@ def separar_fora(vagas, fora):
 
 def coletar(fontes, indices):
     """Roda um lote de fontes (os índices dados), abre o link de cada vaga e já filtra, pontua e audita."""
+    TODAS_URLS[:] = [x["url"] for x in fontes if isinstance(x, dict) and x.get("tipo") == "pagina" and x.get("url", "").startswith("http")]
     resultado, vagas = [], {}
     hp = RAIZ / "dados" / "historico.json"
     hist_fontes = json.loads(hp.read_text("utf-8")).get("fontes", {}) if hp.exists() else {}
@@ -1518,7 +1532,8 @@ def montar(parciais, fontes):
 
     dados = {"gerado": carimbo, "vagas": lista, "fontes": resultado, "execucoes": hist["execucoes"][-14:],
              "fora": fora[:60], "saude": saude, "limpeza": limpeza, "auditoria_links": auditoria, "auditoria": audit_geral,
-             "competencias": COMPETENCIAS, "perfil": PERFIL if PERFIL["competencias"] or PERFIL["cargos"] else None}
+             "competencias": COMPETENCIAS, "perfil": PERFIL if PERFIL["competencias"] or PERFIL["cargos"] else None,
+             "spam_dominios": spam_dominios()}
     html = (RAIZ / "modelo.html").read_text("utf-8").replace(
         "__DADOS__", json.dumps(dados, ensure_ascii=False).replace("</", "<\\/"))
     (RAIZ / "docs").mkdir(exist_ok=True)
@@ -1530,6 +1545,17 @@ def montar(parciais, fontes):
 
 def opcao(args, nome, padrao=None):
     return args[args.index(nome) + 1] if nome in args else padrao
+
+
+def spam_dominios():
+    """Sites que o André marcou como spam no painel (spam_dominios.json). O painel manda as vagas deles para a aba Spam."""
+    p = RAIZ / "spam_dominios.json"
+    try:
+        lista = json.loads(p.read_text("utf-8")) if p.exists() else []
+        lista = lista if isinstance(lista, list) else lista.get("dominios", [])
+        return sorted({re.sub(r"^www\.", "", str(d).strip().lower()) for d in lista if str(d).strip()})
+    except Exception:
+        return []
 
 
 def com_extras(fontes):

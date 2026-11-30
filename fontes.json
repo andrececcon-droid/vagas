@@ -5,6 +5,12 @@
   "grupo": "Gupy"
  },
  {
+  "nome": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
+  "tipo": "plataformas",
+  "url": "",
+  "grupo": "Agregador"
+ },
+ {
   "nome": "Recrutei – Porto Alegre",
   "tipo": "pagina",
   "url": "https://empregos.recrutei.com.br/vagas/em/porto-alegre-rs?regime=2",
@@ -1367,5 +1373,221 @@
   "url": "https://www.vagas.com.br/vagas-de-porto-alegre",
   "grupo": "Outra fonte",
   "nota": "Lista geral; o robô filtra pelos seus cargos."
+ },
+ {
+  "nome": "Jooble Brasil – gerente financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-gerente-financeiro/Porto-Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – gerente financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=gerente+financeiro&l=Porto+Alegre%2C+RS",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – gerente financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=gerente+financeiro&l=Porto+Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – gerente financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-gerente-financeiro/Rio-Grande-do-Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – gerente financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=gerente+financeiro&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – gerente financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=gerente+financeiro&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – gerente administrativo financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Porto-Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – gerente administrativo financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=gerente+administrativo+financeiro&l=Porto+Alegre%2C+RS",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – gerente administrativo financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=gerente+administrativo+financeiro&l=Porto+Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – gerente administrativo financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Rio-Grande-do-Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – gerente administrativo financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=gerente+administrativo+financeiro&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – gerente administrativo financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=gerente+administrativo+financeiro&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – controller – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-controller/Porto-Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – controller – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=controller&l=Porto+Alegre%2C+RS",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – controller – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=controller&l=Porto+Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – controller – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-controller/Rio-Grande-do-Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – controller – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=controller&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – controller – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=controller&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – coordenador financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-coordenador-financeiro/Porto-Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – coordenador financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=coordenador+financeiro&l=Porto+Alegre%2C+RS",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – coordenador financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=coordenador+financeiro&l=Porto+Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – coordenador financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-coordenador-financeiro/Rio-Grande-do-Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – coordenador financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=coordenador+financeiro&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – coordenador financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=coordenador+financeiro&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – fp&a – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-fpa/Porto-Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – fp&a – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=fp%26a&l=Porto+Alegre%2C+RS",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – fp&a – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=fp%26a&l=Porto+Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – fp&a – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-fpa/Rio-Grande-do-Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – fp&a – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=fp%26a&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – fp&a – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=fp%26a&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – diretor financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-diretor-financeiro/Porto-Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – diretor financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=diretor+financeiro&l=Porto+Alegre%2C+RS",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – diretor financeiro – Porto Alegre",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=diretor+financeiro&l=Porto+Alegre",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jooble Brasil – diretor financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jooble.org/emprego-diretor-financeiro/Rio-Grande-do-Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Talent.com Brasil – diretor financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.talent.com/jobs?k=diretor+financeiro&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
+ },
+ {
+  "nome": "Jobrapido Brasil – diretor financeiro – Rio Grande do Sul",
+  "tipo": "pagina",
+  "url": "https://br.jobrapido.com/?w=diretor+financeiro&l=Rio+Grande+do+Sul",
+  "grupo": "Agregador"
  }
 ]
