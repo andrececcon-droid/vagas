@@ -1,5 +1,5 @@
 {
- "gerado": "30/11/2026 16:35",
+ "gerado": "30/11/2026 16:48",
  "modo_corrigir": true,
  "resumo": {
   "ok": 22,
@@ -143,9 +143,9 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar contatos de head hunters: rodando agora",
+   "titulo": "Buscar contatos de head hunters: última rodada",
    "status": "ok",
-   "detalhe": "tem uma rodada em andamento",
+   "detalhe": "deu certo; 1 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
