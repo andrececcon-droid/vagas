@@ -1,6 +1,17 @@
 {
- "gerado": "30/11/2026 16:35",
+ "gerado": "30/11/2026 17:15",
  "agora": {
+  "quando": "30/11/2026 17:15",
+  "vagas": 65,
+  "reais": 24,
+  "boas": 11,
+  "fontes": 230,
+  "fontes_ok": 23,
+  "falhou": 66,
+  "sem_lista": 38,
+  "velhas": 3
+ },
+ "anterior": {
   "quando": "30/11/2026 16:35",
   "vagas": 64,
   "reais": 23,
@@ -11,7 +22,6 @@
   "sem_lista": 38,
   "velhas": 3
  },
- "anterior": null,
  "evolucao": [
   {
    "quando": "30/11/2026 16:35",
@@ -21,6 +31,17 @@
    "fontes": 230,
    "fontes_ok": 22,
    "falhou": 63,
+   "sem_lista": 38,
+   "velhas": 3
+  },
+  {
+   "quando": "30/11/2026 17:15",
+   "vagas": 65,
+   "reais": 24,
+   "boas": 11,
+   "fontes": 230,
+   "fontes_ok": 23,
+   "falhou": 66,
    "sem_lista": 38,
    "velhas": 3
   }
@@ -64,7 +85,7 @@
   },
   {
    "fonte": "Page Executive",
-   "vagas": 2,
+   "vagas": 3,
    "boas": 0,
    "velhas": 0
   },
@@ -94,13 +115,13 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 22,
-  "Carregou, sem vaga compatível hoje": 76,
+  "OK, com vagas compatíveis": 23,
+  "Carregou, sem vaga compatível hoje": 73,
+  "Falhou": 66,
   "Não achou a lista de vagas (ficou na página inicial)": 38,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Falhou": 63,
-  "Carregou, vagas descartadas pelos filtros": 10,
+  "Carregou, vagas descartadas pelos filtros": 9,
   "Abriu a página, mas sem nenhuma vaga listada": 6,
   "Carregou, só vagas fora do RS": 2,
   "Carregou, vagas já listadas por outra fonte": 3
@@ -168,6 +189,13 @@
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada"
+  },
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "grupo": "Favorita",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "Viver RH",
@@ -378,13 +406,6 @@
    "grupo": "Recrutamento",
    "status": "Falhou",
    "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fortus.com.br/"
-  },
-  {
-   "nome": "Funcional RH",
-   "url": "https://www.funcionalrh.com.br",
-   "grupo": "Outra fonte",
-   "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://funcionalrh.com.br/"
   }
  ],
  "cobertura_cargos": {
@@ -397,7 +418,7 @@
    "boas": 1
   },
   "Controller / Controladoria": {
-   "vagas": 8,
+   "vagas": 9,
    "boas": 7
   },
   "FP&A / planejamento financeiro": {
@@ -405,7 +426,7 @@
    "boas": 1
   },
   "CFO / Diretor financeiro": {
-   "vagas": 3,
+   "vagas": 4,
    "boas": 0
   },
   "Analista pleno/sênior": {
@@ -419,10 +440,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "41 das 64 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 23 vagas reais hoje.",
+  "41 das 65 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 24 vagas reais hoje.",
   "3 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "14 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "63 fontes falharam e 38 ficaram na página inicial de 230: é aqui que a busca mais perde vagas.",
+  "15 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "66 fontes falharam e 38 ficaram na página inicial de 230: é aqui que a busca mais perde vagas.",
   "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
  ],
  "velhas": [
