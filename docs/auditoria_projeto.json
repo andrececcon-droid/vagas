@@ -1,5 +1,5 @@
 {
- "gerado": "30/11/2026 07:20",
+ "gerado": "30/11/2026 07:55",
  "modo_corrigir": true,
  "resumo": {
   "ok": 22,
@@ -96,7 +96,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 0 h (30/11/2026 07:20), 90 vaga(s)",
+   "detalhe": "há 1 h (30/11/2026 07:20), 90 vaga(s)",
    "corrigido": false
   },
   {
@@ -131,14 +131,14 @@
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar vagas: última rodada",
    "status": "ok",
-   "detalhe": "deu certo; 4 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "deu certo; 3 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar contatos de head hunters: última rodada",
    "status": "ok",
-   "detalhe": "deu certo; 1 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "deu certo; 0 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
