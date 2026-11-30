@@ -1,10 +1,10 @@
 {
- "gerado": "30/11/2026 10:26",
+ "gerado": "30/11/2026 10:30",
  "modo_corrigir": true,
  "resumo": {
-  "ok": 22,
+  "ok": 21,
   "aviso": 0,
-  "erro": 0,
+  "erro": 1,
   "corrigidos": 0
  },
  "verificacoes": [
@@ -136,9 +136,9 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar contatos de head hunters: rodando agora",
-   "status": "ok",
-   "detalhe": "tem uma rodada em andamento",
+   "titulo": "Buscar contatos de head hunters: última rodada",
+   "status": "erro",
+   "detalhe": "terminou com “cancelled”",
    "corrigido": false
   },
   {
@@ -164,5 +164,10 @@
   }
  ],
  "correcoes": [],
- "pendencias": []
+ "pendencias": [
+  {
+   "titulo": "Buscar contatos de head hunters: última rodada",
+   "passo": "Abra https://github.com/andrececcon-droid/vagas/actions/runs/46426858826 , clique no passo vermelho e me mande o texto do erro."
+  }
+ ]
 }
