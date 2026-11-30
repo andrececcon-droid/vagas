@@ -128,8 +128,8 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 <section id="t-mapa" hidden><div id="mapa"></div></section>
 
 <section id="t-candidaturas" hidden>
-<div class="row" style="margin-bottom:10px"><button class="btn" id="csv">⬇ Exportar para Excel</button><span class="sub">Cada vaga marcada como “Me candidatei” aparece aqui. Anote o andamento.</span></div>
-<div class="grid" id="lc"></div>
+<div class="row" style="margin-bottom:10px"><button class="btn" id="csv">⬇ Exportar para Excel</button><label class="ghost" style="cursor:pointer">📥 Importar histórico (.json) <input type="file" id="hist" accept=".json,application/json" hidden></label><span class="sub" id="histMsg">Acompanhamento das candidaturas: dias desde o envio, andamento e entrevistas.</span></div>
+<div id="lc"></div>
 </section>
 
 <section id="t-fx" hidden>
@@ -279,17 +279,42 @@ function cliqueCartao(e){var b=e.target.closest("[data-i],[data-cp],[data-lib]")
 $("lista").addEventListener("click",cliqueCartao);$("lspam").addEventListener("click",cliqueCartao);
 [q,fm,fr,fo,fg].forEach(function(e){e.addEventListener("input",draw)});
 
-/* ---------- Candidaturas ---------- */
-var STATUS=["Enviado","Entrevista","Retorno","Oferta","Recusa","Sem resposta"];
-function drawCand(){var ks_=Object.keys(C).sort(function(a,b){return (C[b].data||"").localeCompare(C[a].data||"")});$("ncand").textContent=ks_.length?"("+ks_.length+")":"";
- $("lc").innerHTML=ks_.length?ks_.map(function(k){var r=C[k];return '<div class="card cand" data-k="'+esc(k)+'"><h3>'+esc(r.titulo)+'</h3><div class="meta">'+esc(r.empresa)+(r.local?" · "+esc(r.local):"")+" · "+esc(r.fonte)+'</div>'+
+/* ---------- Candidaturas / acompanhamento ---------- */
+var STATUS=["Enviado","Entrevista","Retorno","Oferta","Recusa","Sem resposta","Não finalizada"],CV2={modo:"tabela",st:"",q:"",dias:0};
+function diasDesde(d){if(!d)return null;var n=Math.round((Date.parse(HOJE)-Date.parse(d))/864e5);return isNaN(n)?null:n}
+function sitDe(r){var n=diasDesde(r.data),s=r.status;if(n==null)return "";
+ if(s==="Oferta")return "🎉 oferta";if(s==="Recusa")return "encerrada (recusa)";if(s==="Não finalizada")return "⚠ não terminou de enviar";
+ var w=Math.floor(n/7),tx=n>=21?"⏰ "+w+" semanas":n>=14?"⏳ 2 semanas":n>=7?"1 semana":"recente";
+ if(s==="Enviado"||s==="Sem resposta")return tx+(n>=14?" sem resposta · vale um follow-up":(n>=7?" sem resposta":""));
+ if(s==="Entrevista")return n>=14?"⏰ entrevista há "+n+" dias · sem retorno?":"entrevista há "+n+" dias";
+ if(s==="Retorno")return n>=21?"retorno há "+n+" dias · próximo passo?":"retorno há "+n+" dias";return ""}
+function listaCand(){var q=sem(CV2.q);return Object.keys(C).filter(function(k){var r=C[k];if(CV2.st&&r.status!==CV2.st)return false;var n=diasDesde(r.data);if(CV2.dias&&!(n!=null&&n>=CV2.dias&&(r.status==="Enviado"||r.status==="Sem resposta")))return false;
+ return !q||sem(r.titulo+" "+r.empresa+" "+r.fonte+" "+(r.obs||"")).indexOf(q)>=0}).sort(function(a,b){return (C[b].data||"").localeCompare(C[a].data||"")})}
+function drawCand(){var all=Object.keys(C),ks_=listaCand();$("ncand").textContent=all.length?"("+all.length+")":"";
+ var cnt={};STATUS.forEach(function(s){cnt[s]=0});all.forEach(function(k){cnt[C[k].status]=(cnt[C[k].status]||0)+1});
+ var sr=all.filter(function(k){var r=C[k],n=diasDesde(r.data);return (r.status==="Enviado"||r.status==="Sem resposta")&&n!=null&&n>=21}).length;
+ var h='<div class="chips" style="margin-bottom:8px"><span class="chip"><b>'+all.length+'</b> candidaturas</span>'+STATUS.filter(function(s){return cnt[s]}).map(function(s){return '<span class="chip'+(s==="Entrevista"||s==="Oferta"?" ok":"")+'">'+s+': <b>'+cnt[s]+'</b></span>'}).join("")+(sr?'<span class="chip md">⏰ '+sr+' sem resposta há 3+ semanas</span>':'')+'</div>'+
+ '<div class="row" style="margin-bottom:8px"><select id="cvSt"><option value="">Todos os andamentos</option>'+STATUS.map(function(s){return '<option'+(CV2.st===s?" selected":"")+'>'+s+'</option>'}).join("")+'</select>'+
+ '<select id="cvDias"><option value="0">Qualquer prazo</option>'+[[7,"Sem resposta há 1+ semana"],[14,"Sem resposta há 2+ semanas"],[21,"Sem resposta há 3+ semanas"],[30,"Sem resposta há 30+ dias"]].map(function(x){return '<option value="'+x[0]+'"'+(CV2.dias==x[0]?" selected":"")+'>'+x[1]+'</option>'}).join("")+'</select>'+
+ '<input id="cvQ" placeholder="Buscar empresa, cargo ou nota…" value="'+esc(CV2.q)+'" style="flex:1;min-width:140px"><button class="ghost" id="cvModo">'+(CV2.modo==="tabela"?"Ver em cartões":"Ver em tabela")+'</button></div>';
+ if(!all.length)h+='<div class="box sub">Nenhuma candidatura ainda. Toque em “Me candidatei” numa vaga ou use “Importar histórico” acima.</div>';
+ else if(!ks_.length)h+='<div class="box sub">Nenhuma candidatura com esse filtro.</div>';
+ else if(CV2.modo==="tabela")h+='<div class="tw"><table><tr><th>Data</th><th>Vaga</th><th>Empresa</th><th>Fonte</th><th>Andamento</th><th>Situação</th><th>Observações</th><th></th></tr>'+ks_.map(function(k){var r=C[k];
+  return '<tr class="cand" data-k="'+esc(k)+'"><td style="white-space:nowrap"><input type="date" data-f="data" value="'+esc(r.data)+'" style="width:128px">'+(r.aprox?'<div class="sub" title="Data aproximada (semana do e-mail)">≈ aprox.</div>':"")+'</td><td>'+(r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</td><td>'+esc(r.empresa)+'</td><td>'+esc(r.fonte)+'</td>'+
+  '<td><select data-f="status">'+STATUS.map(function(s){return '<option'+(s===r.status?" selected":"")+'>'+s+'</option>'}).join("")+'</select></td><td>'+esc(sitDe(r))+'</td><td><textarea data-f="obs" rows="2" style="min-width:160px">'+esc(r.obs||"")+'</textarea></td><td><button class="tg" data-rm="1">✕</button></td></tr>'}).join("")+'</table></div>';
+ else h+='<div class="grid">'+ks_.map(function(k){var r=C[k];return '<div class="card cand" data-k="'+esc(k)+'"><h3>'+esc(r.titulo)+'</h3><div class="meta">'+esc(r.empresa)+(r.local?" · "+esc(r.local):"")+" · "+esc(r.fonte)+'</div><div class="meta">'+esc(sitDe(r))+'</div>'+
  '<div class="row"><label class="meta">Data <input type="date" data-f="data" value="'+esc(r.data)+'"></label><label class="meta">Andamento <select data-f="status">'+STATUS.map(function(s){return '<option'+(s===r.status?" selected":"")+'>'+s+'</option>'}).join("")+'</select></label></div>'+
- '<textarea data-f="obs" placeholder="Observações (contato, entrevista, retorno…)">'+esc(r.obs)+'</textarea><div class="acts">'+(r.url?'<a class="go" href="'+esc(r.url)+'" target="_blank" rel="noopener">Abrir vaga →</a>':'')+'<button class="tg" data-rm="1">Remover</button></div></div>'}).join(""):'<div class="box sub">Nenhuma candidatura ainda. Toque em “Me candidatei” numa vaga e ela aparece aqui.</div>'}
-$("lc").addEventListener("change",function(e){var c=e.target.closest(".cand"),f=e.target.getAttribute("data-f");if(!c||!f)return;var r=C[c.getAttribute("data-k")];if(!r)return;r[f]=e.target.value;r.atualizado=Date.now();salvar()});
-$("lc").addEventListener("click",function(e){if(!e.target.getAttribute("data-rm"))return;var c=e.target.closest(".cand"),k=c.getAttribute("data-k");if(confirm("Remover esta candidatura da lista?")){delete C[k];salvar();drawCand()}});
-$("csv").addEventListener("click",function(){var L=[["Data","Andamento","Cargo","Empresa","Local","Fonte","Link","Observações"]];
- Object.keys(C).map(function(k){return C[k]}).sort(function(a,b){return (b.data||"").localeCompare(a.data||"")}).forEach(function(r){L.push([fmtData(r.data),r.status,r.titulo,r.empresa,r.local,r.fonte,r.url,r.obs||""])});
- baixar("candidaturas.csv","\ufeff"+L.map(function(l){return l.map(function(c){return '"'+String(c==null?"":c).replace(/"/g,'""')+'"'}).join(";")}).join("\r\n"),"text/csv;charset=utf-8")});
+ '<textarea data-f="obs" placeholder="Observações (contato, entrevista, retorno…)">'+esc(r.obs||"")+'</textarea><div class="acts">'+(r.url?'<a class="go" href="'+esc(r.url)+'" target="_blank" rel="noopener">Abrir vaga →</a>':'')+'<button class="tg" data-rm="1">Remover</button></div></div>'}).join("")+'</div>';
+ var foco=document.activeElement&&document.activeElement.id;$("lc").innerHTML=h;if(foco==="cvQ"){var i=$("cvQ");i.focus();i.setSelectionRange(i.value.length,i.value.length)}}
+$("lc").addEventListener("input",function(e){if(e.target.id==="cvQ"){CV2.q=e.target.value;drawCand()}});
+$("lc").addEventListener("change",function(e){var t=e.target;if(t.id==="cvSt"){CV2.st=t.value;drawCand();return}if(t.id==="cvDias"){CV2.dias=+t.value;drawCand();return}
+ var c=t.closest(".cand"),f=t.getAttribute("data-f");if(!c||!f)return;var r=C[c.getAttribute("data-k")];if(!r)return;r[f]=t.value;if(f==="data")r.aprox=0;r.atualizado=Date.now();salvar();if(f!=="obs")drawCand()});
+$("lc").addEventListener("click",function(e){if(e.target.id==="cvModo"){CV2.modo=CV2.modo==="tabela"?"cartoes":"tabela";drawCand();return}
+ if(!e.target.getAttribute("data-rm"))return;var c=e.target.closest(".cand"),k=c.getAttribute("data-k");if(confirm("Remover esta candidatura da lista?")){delete C[k];salvar();drawCand()}});
+$("hist").addEventListener("change",function(e){var f=e.target.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){var o;try{o=JSON.parse(rd.result)}catch(x){alert("Esse arquivo não é um JSON válido.");return}$("histMsg").textContent=importarObj(o);e.target.value=""};rd.readAsText(f)});
+$("csv").addEventListener("click",function(){var L=[["Data","Dias desde o envio","Andamento","Situação","Cargo","Empresa","Local","Fonte","Link","Observações"]];
+ Object.keys(C).map(function(k){return C[k]}).sort(function(a,b){return (b.data||"").localeCompare(a.data||"")}).forEach(function(r){var n=diasDesde(r.data);L.push([fmtData(r.data)+(r.aprox?" (aprox.)":""),n==null?"":n,r.status,sitDe(r),r.titulo,r.empresa,r.local,r.fonte,r.url,r.obs||""])});
+ baixar("candidaturas.csv","﻿"+L.map(function(l){return l.map(function(c){return '"'+String(c==null?"":c).replace(/"/g,'""')+'"'}).join(";")}).join("\r\n"),"text/csv;charset=utf-8")});
 
 /* ---------- Auditoria ---------- */
 function pct(a,b){return b?Math.round(100*a/b):0}
@@ -366,9 +391,9 @@ function importarObj(o){if(o.auditoria){G.audit=o.auditoria;G.audit.quando=Date.
   var v={titulo:String(a.titulo),empresa:a.empresa||"",fonte:a.fonte||"Alerta de e-mail",grupo:"Alerta por e-mail",url:a.url,email_url:a.email_url||"",local:a.local||"",regiao:reg,nivel:alta?"Alta":"Média",nota:nota,prov:true,
    data_iso:/^\d{4}-\d{2}-\d{2}$/.test(a.data||"")?a.data:"",primeira:hoje,nova:true,comp:[],lida:false,verificada:null,link_status:"alerta",origem:"alerta",descricao:"",
    porque:"vinda de alerta de e-mail, triada só pelo título (nota provisória)"+(a.obs?" · "+a.obs:"")};AX.vagas.push(v);D.vagas.push(v);novos++});
- (o.candidaturas||[]).forEach(function(c){if(!c||!c.titulo)return;var k=nrm(c.url||("alerta:"+sem(c.titulo)+"|"+sem(c.empresa||"")));if(C[k]){cr++;return}
+ (o.candidaturas||[]).forEach(function(c){if(!c||!c.titulo)return;var k=nrm(c.chave||c.url||("alerta:"+sem(c.titulo)+"|"+sem(c.empresa||"")));if(C[k]){cr++;return}
   C[k]={titulo:c.titulo,empresa:c.empresa||"",local:c.local||"",fonte:c.fonte||"Alerta de e-mail",url:c.url||c.email_url||"",data:/^\d{4}-\d{2}-\d{2}$/.test(c.data||"")?c.data:hoje,
-   status:STATUS.indexOf(c.status)>=0?c.status:"Enviado",obs:c.obs||"",atualizado:Date.now()};cn++});
+   status:STATUS.indexOf(c.status)>=0?c.status:"Enviado",obs:c.obs||"",aprox:c.aprox?1:0,atualizado:Date.now()};cn++});
  AX.ult=hoje;salvar();draw();drawCand();drawAud();
  return novos+" vaga(s) nova(s) de e-mail, "+rep+" já existiam"+(fora?", "+fora+" fora do RS descartada(s)":"")+"; "+cn+" candidatura(s) lançada(s)"+(cr?", "+cr+" já estava(m) lançada(s)":"")+"."}
 function importarAlertas(txt){var i=txt.indexOf("{"),j=txt.lastIndexOf("}");if(i<0||j<=i){msgAl("Não achei o bloco. Cole tudo que o Claude devolveu.");return}

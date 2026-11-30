@@ -39,7 +39,7 @@ HORAS_MAX = 30          # depois disso o painel é considerado desatualizado
 ARQUIVOS = {
     "buscar_vagas.py": {"marcas": ["DIAS_APRENDER", "CFO_RE", "def veredito", "tentar_mesmo_assim", "vagas_do_json", "chave_solta", "salario_max"],
                         "nome": "robô de vagas (CFO, aprendizado por fonte, sites em JavaScript)"},
-    "modelo.html": {"marcas": ["drawHoje", "Aprendizado por fonte", "auditoria_projeto.json", "a decisão é sua", "Para onde o robô foi", "parecidaCand"], "unico": "__DADOS__",
+    "modelo.html": {"marcas": ["drawHoje", "Aprendizado por fonte", "auditoria_projeto.json", "a decisão é sua", "Para onde o robô foi", "parecidaCand", "Importar histórico"], "unico": "__DADOS__",
                     "nome": "painel (aba Hoje, Mapa, aprendizado e auditoria do projeto)"},
     "buscar_headhunters.py": {"marcas": ["headhunters_sementes.json"], "nome": "busca de head hunters"},
     "headhunters_sementes.json": {"marcas": ["effetive"], "json": True, "nome": "lista inicial de head hunters"},
