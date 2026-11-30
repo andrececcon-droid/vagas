@@ -1,6 +1,17 @@
 {
- "gerado": "30/11/2026 18:10",
+ "gerado": "30/11/2026 18:19",
  "agora": {
+  "quando": "30/11/2026 18:19",
+  "vagas": 94,
+  "reais": 44,
+  "boas": 21,
+  "fontes": 267,
+  "fontes_ok": 28,
+  "falhou": 82,
+  "sem_lista": 51,
+  "velhas": 9
+ },
+ "anterior": {
   "quando": "30/11/2026 18:10",
   "vagas": 97,
   "reais": 47,
@@ -10,17 +21,6 @@
   "falhou": 79,
   "sem_lista": 49,
   "velhas": 9
- },
- "anterior": {
-  "quando": "30/11/2026 17:15",
-  "vagas": 65,
-  "reais": 24,
-  "boas": 11,
-  "fontes": 230,
-  "fontes_ok": 23,
-  "falhou": 66,
-  "sem_lista": 38,
-  "velhas": 3
  },
  "evolucao": [
   {
@@ -55,6 +55,17 @@
    "falhou": 79,
    "sem_lista": 49,
    "velhas": 9
+  },
+  {
+   "quando": "30/11/2026 18:19",
+   "vagas": 94,
+   "reais": 44,
+   "boas": 21,
+   "fontes": 267,
+   "fontes_ok": 28,
+   "falhou": 82,
+   "sem_lista": 51,
+   "velhas": 9
   }
  ],
  "placar_fontes": [
@@ -66,18 +77,12 @@
   },
   {
    "fonte": "Jobrapido Brasil",
-   "vagas": 12,
-   "boas": 2,
+   "vagas": 9,
+   "boas": 1,
    "velhas": 1
   },
   {
    "fonte": "Robert Half POA",
-   "vagas": 2,
-   "boas": 1,
-   "velhas": 0
-  },
-  {
-   "fonte": "Michael Page",
    "vagas": 2,
    "boas": 1,
    "velhas": 0
@@ -97,6 +102,12 @@
   {
    "fonte": "Robert Half",
    "vagas": 3,
+   "boas": 0,
+   "velhas": 0
+  },
+  {
+   "fonte": "Remotar (vagas remotas)",
+   "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
@@ -123,19 +134,25 @@
    "vagas": 1,
    "boas": 0,
    "velhas": 0
+  },
+  {
+   "fonte": "Michael Page",
+   "vagas": 1,
+   "boas": 0,
+   "velhas": 0
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 29,
-  "Carregou, sem vaga compatível hoje": 77,
-  "Falhou": 79,
-  "Não achou a lista de vagas (ficou na página inicial)": 49,
+  "OK, com vagas compatíveis": 28,
+  "Carregou, sem vaga compatível hoje": 74,
+  "Falhou": 82,
+  "Não achou a lista de vagas (ficou na página inicial)": 51,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Carregou, vagas descartadas pelos filtros": 10,
   "Abriu a página, mas sem nenhuma vaga listada": 4,
-  "Carregou, só vagas fora do RS": 2,
-  "Carregou, vagas já listadas por outra fonte": 7
+  "Carregou, só vagas fora do RS": 3,
+  "Carregou, vagas já listadas por outra fonte": 5
  },
  "consertar": [
   {
@@ -370,6 +387,13 @@
    "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://desenvolvertalentos.com.br/"
   },
   {
+   "nome": "Employer RH",
+   "url": "https://www.employer.com.br",
+   "grupo": "Outra fonte",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 3 página(s) visitada(s) · lista: não encontrada"
+  },
+  {
    "nome": "Exclusiva RH",
    "url": "https://www.exclusivarh.com.br",
    "grupo": "Recrutamento",
@@ -410,30 +434,23 @@
    "grupo": "Recrutamento",
    "status": "Falhou",
    "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://focoempessoas.com.br/"
-  },
-  {
-   "nome": "Fortus Group RH",
-   "url": "https://www.fortus.com.br",
-   "grupo": "Recrutamento",
-   "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fortus.com.br/"
   }
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 5,
+   "vagas": 4,
    "boas": 1
   },
   "Coordenador adm-financeiro": {
    "vagas": 4,
-   "boas": 3
+   "boas": 2
   },
   "Controller / Controladoria": {
    "vagas": 13,
-   "boas": 9
+   "boas": 8
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 4,
+   "vagas": 3,
    "boas": 3
   },
   "CFO / Diretor financeiro": {
@@ -449,10 +466,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "50 das 97 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 47 vagas reais hoje.",
+  "50 das 94 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 44 vagas reais hoje.",
   "9 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "22 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "79 fontes falharam e 49 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
+  "20 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "82 fontes falharam e 51 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
   {
