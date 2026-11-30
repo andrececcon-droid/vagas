@@ -1,6 +1,17 @@
 {
- "gerado": "30/11/2026 17:15",
+ "gerado": "30/11/2026 18:10",
  "agora": {
+  "quando": "30/11/2026 18:10",
+  "vagas": 97,
+  "reais": 47,
+  "boas": 23,
+  "fontes": 267,
+  "fontes_ok": 29,
+  "falhou": 79,
+  "sem_lista": 49,
+  "velhas": 9
+ },
+ "anterior": {
   "quando": "30/11/2026 17:15",
   "vagas": 65,
   "reais": 24,
@@ -8,17 +19,6 @@
   "fontes": 230,
   "fontes_ok": 23,
   "falhou": 66,
-  "sem_lista": 38,
-  "velhas": 3
- },
- "anterior": {
-  "quando": "30/11/2026 16:35",
-  "vagas": 64,
-  "reais": 23,
-  "boas": 11,
-  "fontes": 230,
-  "fontes_ok": 22,
-  "falhou": 63,
   "sem_lista": 38,
   "velhas": 3
  },
@@ -44,14 +44,31 @@
    "falhou": 66,
    "sem_lista": 38,
    "velhas": 3
+  },
+  {
+   "quando": "30/11/2026 18:10",
+   "vagas": 97,
+   "reais": 47,
+   "boas": 23,
+   "fontes": 267,
+   "fontes_ok": 29,
+   "falhou": 79,
+   "sem_lista": 49,
+   "velhas": 9
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 8,
-   "boas": 7,
-   "velhas": 2
+   "vagas": 22,
+   "boas": 17,
+   "velhas": 7
+  },
+  {
+   "fonte": "Jobrapido Brasil",
+   "vagas": 12,
+   "boas": 2,
+   "velhas": 1
   },
   {
    "fonte": "Robert Half POA",
@@ -84,19 +101,13 @@
    "velhas": 0
   },
   {
-   "fonte": "Page Executive",
-   "vagas": 3,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
-   "fonte": "Remotar (vagas remotas)",
+   "fonte": "Stanton Chase Brasil",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Stanton Chase Brasil",
+   "fonte": "Page Executive",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
@@ -115,16 +126,16 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 23,
-  "Carregou, sem vaga compatível hoje": 73,
-  "Falhou": 66,
-  "Não achou a lista de vagas (ficou na página inicial)": 38,
+  "OK, com vagas compatíveis": 29,
+  "Carregou, sem vaga compatível hoje": 77,
+  "Falhou": 79,
+  "Não achou a lista de vagas (ficou na página inicial)": 49,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Carregou, vagas descartadas pelos filtros": 9,
-  "Abriu a página, mas sem nenhuma vaga listada": 6,
+  "Carregou, vagas descartadas pelos filtros": 10,
+  "Abriu a página, mas sem nenhuma vaga listada": 4,
   "Carregou, só vagas fora do RS": 2,
-  "Carregou, vagas já listadas por outra fonte": 3
+  "Carregou, vagas já listadas por outra fonte": 7
  },
  "consertar": [
   {
@@ -410,48 +421,63 @@
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 0,
-   "boas": 0
+   "vagas": 5,
+   "boas": 1
   },
   "Coordenador adm-financeiro": {
-   "vagas": 1,
-   "boas": 1
+   "vagas": 4,
+   "boas": 3
   },
   "Controller / Controladoria": {
-   "vagas": 9,
-   "boas": 7
+   "vagas": 13,
+   "boas": 9
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 1,
-   "boas": 1
+   "vagas": 4,
+   "boas": 3
   },
   "CFO / Diretor financeiro": {
    "vagas": 4,
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 11,
-   "boas": 6
+   "vagas": 19,
+   "boas": 12
   }
  },
- "lacunas": [
-  "Gerente adm-financeiro"
- ],
+ "lacunas": [],
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "41 das 65 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 24 vagas reais hoje.",
-  "3 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "15 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "66 fontes falharam e 38 ficaram na página inicial de 230: é aqui que a busca mais perde vagas.",
-  "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
+  "50 das 97 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 47 vagas reais hoje.",
+  "9 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "22 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "79 fontes falharam e 49 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
+  {
+   "titulo": "Analista de Controladoria (CÓPIA)",
+   "empresa": "INSPIRARH",
+   "url": "https://inspirarh.gupy.io/job/eyJqb2JJZCI6MzYwMTgwNywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
+   "dias": 1460
+  },
+  {
+   "titulo": "Analista Financeiro Pleno (Presencial)",
+   "empresa": "HT Micron",
+   "url": "https://htmicron.gupy.io/job/eyJqb2JJZCI6MTEwNDM1NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 250
+  },
   {
    "titulo": "Analista de Planejamento Comercial PL",
    "empresa": "Melnick",
    "url": "https://melnick.inhire.app/vagas/07850f9e-cf3a-4843-944e-d22bfa77a69e/analista-de-planejamento-comercial-pl",
    "dias": 69
+  },
+  {
+   "titulo": "Analista de FP&A Sênior | Business Partner de Varejo",
+   "empresa": "Grupo Panvel",
+   "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTI2NjYwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 59
   },
   {
    "titulo": "Analista de Controladoria",
@@ -460,10 +486,28 @@
    "dias": 97
   },
   {
+   "titulo": "Analista Financeiro de Grupos e Comissões Pleno - Rands | Consórcios",
+   "empresa": "Randoncorp",
+   "url": "https://randoncorp.gupy.io/job/eyJqb2JJZCI6MTIzOTU4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 60
+  },
+  {
+   "titulo": "Open job preview for: Gerente Administrativo Comercial | Unidade de Santo Ângelo - Santo Ângelo",
+   "empresa": "Oral Sin Implantes",
+   "url": "https://br.jobrapido.com/jobpreview/225130195181371392?redirectTo=https%253A%252F%252Fapply.jobrapido.jobcopilot.com%252Fe0811df3b2d4425b2d59c3a07ef5e32d%252Fapply%253Futm_source%253Djobrapido_organic%2526utm_term%253Djob_feed%2526utm_content%253DGerente%252BAdministrativo%252BComercial&w=gerente%20financeiro&l=estado%20do%20rio%20grande%20do%20sul&r=60&p=1",
+   "dias": 51
+  },
+  {
    "titulo": "Analista de Logística II (Financeiro) - Porto Alegre",
    "empresa": "Lojas Renner S.A.",
    "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI3MTY0MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 48
+  },
+  {
+   "titulo": "Analista Financeiro - DRSUL Caxias do Sul",
+   "empresa": "Grupo DRSUL Concessionárias",
+   "url": "https://grupodrsul.gupy.io/job/eyJqb2JJZCI6MTE2NDkwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 138
   }
  ]
 }
