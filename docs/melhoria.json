@@ -9,7 +9,8 @@
   "fontes_ok": 28,
   "falhou": 82,
   "sem_lista": 51,
-  "velhas": 9
+  "velhas": 10,
+  "resgatadas": 0
  },
  "anterior": {
   "quando": "30/11/2026 18:10",
@@ -73,7 +74,7 @@
    "fonte": "Gupy (API pública, Porto Alegre)",
    "vagas": 22,
    "boas": 17,
-   "velhas": 7
+   "velhas": 8
   },
   {
    "fonte": "Jobrapido Brasil",
@@ -467,7 +468,7 @@
  "empresas_com_entrevista": [],
  "recomendacoes": [
   "50 das 94 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 44 vagas reais hoje.",
-  "9 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "10 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "20 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "82 fontes falharam e 51 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
  ],
@@ -476,55 +477,61 @@
    "titulo": "Analista de Controladoria (CÓPIA)",
    "empresa": "INSPIRARH",
    "url": "https://inspirarh.gupy.io/job/eyJqb2JJZCI6MzYwMTgwNywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-   "dias": 1460
+   "dias": 1461
   },
   {
    "titulo": "Analista Financeiro Pleno (Presencial)",
    "empresa": "HT Micron",
    "url": "https://htmicron.gupy.io/job/eyJqb2JJZCI6MTEwNDM1NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 250
+   "dias": 251
   },
   {
    "titulo": "Analista de Planejamento Comercial PL",
    "empresa": "Melnick",
    "url": "https://melnick.inhire.app/vagas/07850f9e-cf3a-4843-944e-d22bfa77a69e/analista-de-planejamento-comercial-pl",
-   "dias": 69
+   "dias": 70
   },
   {
    "titulo": "Analista de FP&A Sênior | Business Partner de Varejo",
    "empresa": "Grupo Panvel",
    "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTI2NjYwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 59
+   "dias": 60
   },
   {
    "titulo": "Analista de Controladoria",
    "empresa": "Trabalhe Conosco-Confidencial",
    "url": "https://trabalheconoscoconf.gupy.io/job/eyJqb2JJZCI6MTIyNzg1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 97
+   "dias": 98
   },
   {
    "titulo": "Analista Financeiro de Grupos e Comissões Pleno - Rands | Consórcios",
    "empresa": "Randoncorp",
    "url": "https://randoncorp.gupy.io/job/eyJqb2JJZCI6MTIzOTU4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 60
+   "dias": 61
   },
   {
    "titulo": "Open job preview for: Gerente Administrativo Comercial | Unidade de Santo Ângelo - Santo Ângelo",
    "empresa": "Oral Sin Implantes",
    "url": "https://br.jobrapido.com/jobpreview/225130195181371392?redirectTo=https%253A%252F%252Fapply.jobrapido.jobcopilot.com%252Fe0811df3b2d4425b2d59c3a07ef5e32d%252Fapply%253Futm_source%253Djobrapido_organic%2526utm_term%253Djob_feed%2526utm_content%253DGerente%252BAdministrativo%252BComercial&w=gerente%20financeiro&l=estado%20do%20rio%20grande%20do%20sul&r=60&p=1",
-   "dias": 51
+   "dias": 52
+  },
+  {
+   "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
+   "empresa": "GABRIEL MALHEIROS ADVOGADOS",
+   "url": "https://gabrielmalheirosadvogados.gupy.io/job/eyJqb2JJZCI6MTI3Mzk5MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 46
   },
   {
    "titulo": "Analista de Logística II (Financeiro) - Porto Alegre",
    "empresa": "Lojas Renner S.A.",
    "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI3MTY0MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 48
+   "dias": 49
   },
   {
    "titulo": "Analista Financeiro - DRSUL Caxias do Sul",
    "empresa": "Grupo DRSUL Concessionárias",
    "url": "https://grupodrsul.gupy.io/job/eyJqb2JJZCI6MTE2NDkwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 138
+   "dias": 139
   }
  ]
 }
