@@ -385,7 +385,14 @@ function drawAud(){var A=D.auditoria,F=D.fontes||[],T={total:0,com:0,sem:0,js:0,
   if(AA.length)h+='<details class="rx"><summary>Ver as outras '+AA.length+' fontes (aprendendo ou funcionando)</summary><div class="tw"><table><tr><th>Fonte</th><th>Situação</th><th>Dias</th><th>Lições</th></tr>'+AA.map(function(x){return '<tr><td>'+esc(x.nome)+'</td><td>'+esc(x.veredito)+'</td><td>'+x.dias+'</td><td>'+(x.licoes.length?x.licoes.map(esc).join('<br>'):'—')+'</td></tr>'}).join("")+'</table></div></details>'}
  if(D.limpeza&&D.limpeza.length)h+='<h2>🧹 Sugestão de limpeza</h2><div class="sub">A lista dessas fontes foi lida por 5 dias ou mais e nenhuma vaga compatível apareceu. Vale tirar do fontes.json, mas a decisão é sua.</div><div class="tw"><table><tr><th>Fonte</th><th>Grupo</th><th>Rodadas sem vaga</th></tr>'+D.limpeza.map(function(r){return '<tr><td><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.nome)+'</a></td><td>'+esc(r.grupo)+'</td><td>'+r.rodadas+'</td></tr>'}).join("")+'</table></div>';
  h+='<h2>🕒 Últimas rodadas</h2><div class="tw"><table><tr><th>Quando</th><th>Vagas</th><th>Fontes que carregaram</th></tr>'+(D.execucoes||[]).slice().reverse().map(function(e){return '<tr><td>'+esc(e.quando)+'</td><td>'+e.vagas+'</td><td>'+e.fontes_ok+'</td></tr>'}).join("")+'</table></div>';
- h='<div id="melh"></div><div id="aprj"></div>'+h;$("aud").innerHTML=h;drawDesc();drawTrilhas();audProj();audMelh()}
+ h='<div id="melh"></div><div id="mad"></div><div id="aprj"></div>'+h;$("aud").innerHTML=h;drawDesc();drawTrilhas();audProj();audMelh();audMad()}
+function audMad(){var el=$("mad"),M=(D.auditoria||{}).madrugada;if(!el)return;
+if(!M){el.innerHTML='<div class="box"><b>🌙 Rodada profunda da madrugada</b><div class="sub">Ainda não rodou. Ela começa às 02h03 e testa todas as fontes de todas as formas; de dia o robô fica mais leve.</div></div>';return}
+var h='<div class="box"><b>🌙 Rodada profunda da madrugada</b> <span class="sub">'+esc(M.quando)+'</span>';
+h+='<div class="sub" style="margin-top:6px">'+M.testadas+' fontes testadas · '+M.abriram+' abriram · '+(M.resolveram||[]).length+' resolvidas na tentativa extra · '+M.resgatadas+' achadas pelo resgate · '+(M.sem_sucesso||[]).length+' ainda falham</div>';
+var md=M.modos||{},ks=Object.keys(md);if(ks.length)h+='<div class="sub">Forma que mais funcionou: '+ks.map(function(k){return esc(k)+' ('+md[k]+')'}).join(", ")+'</div>';
+if((M.sem_sucesso||[]).length){h+='<details style="margin-top:6px"><summary>Ainda falham ('+M.sem_sucesso.length+')</summary>'+M.sem_sucesso.map(function(x){return '<div class="sub"><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.nome)+'</a> — '+esc(x.erro)+'</div>'}).join("")+'</details>'}
+el.innerHTML=h+'</div>'}
 function audMelh(){var el=$("melh");if(!el)return;
  fetch("melhoria.json?"+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(R){
   var a=R.agora,b=R.anterior,dl=function(k){if(!b)return "";var x=a[k]-b[k];return x?' <span class="meta">('+(x>0?"+":"")+x+' desde a rodada anterior)</span>':""};

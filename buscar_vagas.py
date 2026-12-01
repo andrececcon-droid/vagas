@@ -834,6 +834,7 @@ def variantes(url):
 # seguinte começa pelo que aprendeu. Só sugere excluir uma fonte depois de DIAS_APRENDER dias de observação.
 # ---------------------------------------------------------------------------
 DIAS_APRENDER = 5
+PROFUNDO = os.environ.get("PROFUNDO") == "1"   # rodada da madrugada (02h–05h): mais tentativas, mais resgate
 MODOS = ["navegador", "direto", "cabecalho"]     # formas de abrir a página (além das variantes de endereço)
 ORCAMENTO_S = 90                                  # tempo máximo tentando abrir UMA página
 TODAS_URLS = []                                   # páginas de todas as fontes (a busca por plataformas usa para descobrir empresas)
@@ -865,7 +866,7 @@ def tipo_erro(status=0, exc=None, vazia=False):
 
 
 def _evento(modo, url, ok, erro=None):
-    if len(CTX["eventos"]) < 14:
+    if len(CTX["eventos"]) < (30 if PROFUNDO else 14):
         CTX["eventos"].append({"modo": modo, "url": url[:90], "ok": ok, "erro": erro})
 
 
@@ -909,6 +910,26 @@ def baixar_com_variantes(url, browser):
             vazia = 0 < st < 400 and len(html) < 600
             if 0 < st < 400 and not vazia:
                 _evento(modo, u, True)
+                if PROFUNDO and ie == 0:
+                    # madrugada: testa TODAS as formas de abrir (acertos e erros ficam registrados) e guarda a mais rápida
+                    ok_modos = {modo: (st, html, ms, u)}
+                    for outro in modos:
+                        if outro == modo:
+                            continue
+                        try:
+                            st2, h2, ms2 = baixar_modo(u, browser, outro)
+                        except Exception as e2:  # noqa
+                            _evento(outro, u, False, tipo_erro(exc=e2))
+                            continue
+                        if 0 < st2 < 400 and len(h2) >= 600:
+                            _evento(outro, u, True)
+                            ok_modos[outro] = (st2, h2, ms2, u)
+                        else:
+                            _evento(outro, u, False, tipo_erro(status=st2, vazia=0 < st2 < 400))
+                    mm = min(ok_modos, key=lambda k: ok_modos[k][2])
+                    CTX["melhor"] = mm
+                    CTX["modos_ok"] = sorted(ok_modos)
+                    return ok_modos[mm]
                 CTX["melhor"] = modo
                 return st, html, ms, u
             _evento(modo, u, False, tipo_erro(status=st, vazia=vazia))
@@ -979,6 +1000,13 @@ def atualizar_aprendizado(mem, resultado, dia):
             novas.append(f"{d_br}: {falhas[0]['erro']}; outra forma de abrir resolveu")
         if r["status"] == "Falhou" and falhas:
             novas.append(f"{d_br}: ainda falha ({falhas[-1]['erro']}) depois de {len(ev)} tentativa(s) com formas diferentes")
+        if r.get("resgate_feito"):
+            m["resgate_em"] = dia
+            m["resgate_achou"] = bool(r.get("resgate"))
+            if PROFUNDO and not r.get("resgate") and r["status"] == "Falhou":
+                novas.append(f"{d_br}: madrugada testou resgate (sitemap, busca na web, nome da empresa) e não achou a lista")
+        if obs.get("modos_ok") is not None:
+            m["modos_ok"] = obs["modos_ok"]
         lu = r.get("lista_url")
         if lu and lu != m.get("lista_url"):
             novas.append(f"{d_br}: achei a lista de vagas em {lu[:80]} → próxima vez abro direto")
@@ -1191,8 +1219,18 @@ def explorar(f, browser, r):
             except Exception:  # noqa
                 continue
     resgate = None
-    if pr["candidatos"] == 0:
-        for u_r, passo in resgate_urls(f, base_url, visitadas)[:5]:
+    pular_resgate = False
+    if pr["candidatos"] == 0 and not PROFUNDO:
+        mm_ = MEM.get(f["nome"], {})
+        try:
+            dias_ = (dt.datetime.now(BRT).date() - dt.date.fromisoformat(mm_.get("resgate_em", "2000-01-01"))).days
+        except Exception:  # noqa
+            dias_ = 999
+        if dias_ <= 3:
+            pular_resgate = True     # a madrugada já tentou o resgate: de dia só confere o que já aprendeu (rodada mais leve)
+    if pr["candidatos"] == 0 and not pular_resgate:
+        r["resgate_feito"] = True
+        for u_r, passo in resgate_urls(f, base_url, visitadas)[:(15 if PROFUNDO else 5)]:
             if u_r.split("#")[0] in visitadas:
                 continue
             try:
@@ -1240,6 +1278,8 @@ def explorar(f, browser, r):
     if resgate:
         r["resgate"] = resgate
         r["detalhe"] += f" · {resgate}"
+    if pular_resgate:
+        r["detalhe"] += " · resgate já feito na madrugada (de dia só confere)"
     if erro_primeiro and not achadas:
         r["detalhe"] += " · erro: " + str(erro_primeiro).split("\n")[0][:80]
     if (primeiro["status"] >= 400 or primeiro["status"] == 0) and not achadas:
@@ -1276,7 +1316,7 @@ def processar_fonte(f, browser, hist_fontes=None):
     r = {"nome": f["nome"], "url": f.get("url", ""), "tipo": f["tipo"], "grupo": f.get("grupo", ""),
          "status": "", "detalhe": ""}
     achadas = []
-    CTX.update({"nome": f["nome"], "eventos": [], "melhor": None})
+    CTX.update({"nome": f["nome"], "eventos": [], "melhor": None, "modos_ok": None})
     pz = pausada(f, hist_fontes or {}, dt.datetime.now(BRT).date())
     if pz and pz[1] is not None:
         r["status"] = "Pausada: falhou 3 rodadas seguidas"
@@ -1309,7 +1349,7 @@ def processar_fonte(f, browser, hist_fontes=None):
         r.setdefault("trilha", [{"passo": "página cadastrada", "url": f.get("url", ""), "status": 0, "links": 0, "candidatos": 0,
                                  "aceitos": 0, "titulo": "", "amostra": [], "ms": 0, "erro": r["detalhe"]}])
         r.setdefault("prof", {"links": 0, "candidatos": 0, "paginas": 0, "aceitos": 0, "visitadas": 1, "chegou_lista": False})
-    r["obs"] = {"eventos": list(CTX["eventos"]), "melhor": CTX["melhor"]}
+    r["obs"] = {"eventos": list(CTX["eventos"]), "melhor": CTX["melhor"], "modos_ok": CTX.get("modos_ok")}
     for v in achadas:
         v["fonte"], v["grupo"] = f["nome"], f.get("grupo", "")
     return r, achadas
@@ -1343,6 +1383,20 @@ def coletar(fontes, indices):
                 print("Navegador indisponível:", str(e)[:80])
         for i in indices:
             r, achadas = processar_fonte(fontes[i], browser, hist_fontes)
+            if PROFUNDO and (r.get("status") == "Falhou" or not achadas):
+                # madrugada: tenta de novo as fontes que falharam ou vieram vazias (até 2 vezes, com pausa)
+                for tent in (1, 2):
+                    time.sleep(20 * tent)
+                    try:
+                        r2, ach2 = processar_fonte(fontes[i], browser, hist_fontes)
+                    except Exception:  # noqa
+                        continue
+                    if ach2 or r2.get("status") != "Falhou":
+                        r, achadas = r2, ach2
+                        r["detalhe"] = (r.get("detalhe") or "") + f" · madrugada: deu certo na tentativa extra {tent}"
+                        break
+                else:
+                    r["detalhe"] = (r.get("detalhe") or "") + " · madrugada: 2 tentativas extras sem sucesso"
             r["ordem"] = i
             for v in achadas:
                 v["ordem"] = i
@@ -1454,6 +1508,36 @@ def teste_controle(lista, descartes, resultado):
     return {"total": len(saida), "vistas": vistas, "no_painel": sum(1 for s in saida if s["estado"] == "No painel"),
             "agregadores_lidos": lidos, "agregadores_total": sum(1 for r in resultado if r.get("grupo") == "Agregador"),
             "itens": saida, "data": json.loads(p.read_text("utf-8")).get("data", "")}
+
+
+def resumo_madrugada(resultado, agora):
+    """Resumo da última rodada profunda (02h–05h): o que testou, o que resolveu e o que ainda falha.
+    Rodadas de dia não apagam: mostram o último resumo guardado em dados/madrugada.json."""
+    arq = RAIZ / "dados" / "madrugada.json"
+    fez = [r for r in resultado if "madrugada:" in (r.get("detalhe") or "") or (r.get("obs") or {}).get("modos_ok") is not None]
+    if fez:
+        resolveu = [r["nome"] for r in fez if "deu certo na tentativa extra" in (r.get("detalhe") or "")]
+        sem = [{"nome": r["nome"], "url": r.get("url", ""), "erro": ((r.get("obs") or {}).get("eventos") or [{}])[-1].get("erro") or r.get("detalhe", "")[:80]}
+               for r in fez if "2 tentativas extras sem sucesso" in (r.get("detalhe") or "")]
+        modos = {}
+        for r in fez:
+            m = (r.get("obs") or {}).get("melhor")
+            if m:
+                modos[m] = modos.get(m, 0) + 1
+        out = {"quando": agora.strftime("%d/%m/%Y %H:%M"), "testadas": len(fez), "abriram": sum(1 for r in fez if r.get("status") != "Falhou"),
+               "resolveram": resolveu[:60], "sem_sucesso": sem[:80], "resgatadas": sum(1 for r in fez if r.get("resgate")),
+               "modos": modos}
+        try:
+            arq.parent.mkdir(exist_ok=True)
+            arq.write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
+        except Exception:  # noqa
+            pass
+        return out
+    try:
+        return json.loads(arq.read_text("utf-8"))
+    except Exception:  # noqa
+        return None
+
 
 
 def montar(parciais, fontes):
@@ -1641,6 +1725,7 @@ def montar(parciais, fontes):
                      "aberta": bool(v.get("verificada"))} for v in amostra],
         "controle": teste_controle(lista, todos_desc, resultado), "minha_lista": minha,
         "aprendizado": aprendizado,
+        "madrugada": resumo_madrugada(resultado, agora),
         "regras": {"nota_min": NOTA_MIN, "nota_alta": 80, "excluidos": EXCLUIR, "contabil": "contador, analista/coordenador contábil, exige CRC",
                    "local": "só Rio Grande do Sul (e remoto)", "paginas_max": 4, "rolagens_max": 4,
                    "navegador_reserva_max": 40, "abre_link_max": 250}}
