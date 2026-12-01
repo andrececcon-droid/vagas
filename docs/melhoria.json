@@ -1,6 +1,18 @@
 {
- "gerado": "01/12/2026 09:30",
+ "gerado": "01/12/2026 11:07",
  "agora": {
+  "quando": "01/12/2026 11:07",
+  "vagas": 154,
+  "reais": 130,
+  "boas": 19,
+  "fontes": 267,
+  "fontes_ok": 30,
+  "falhou": 66,
+  "sem_lista": 44,
+  "velhas": 10,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "01/12/2026 09:30",
   "vagas": 145,
   "reais": 101,
@@ -11,17 +23,6 @@
   "sem_lista": 48,
   "velhas": 9,
   "resgatadas": 2
- },
- "anterior": {
-  "quando": "30/11/2026 18:19",
-  "vagas": 94,
-  "reais": 44,
-  "boas": 21,
-  "fontes": 267,
-  "fontes_ok": 28,
-  "falhou": 82,
-  "sem_lista": 51,
-  "velhas": 9
  },
  "evolucao": [
   {
@@ -79,14 +80,38 @@
    "sem_lista": 48,
    "velhas": 9,
    "resgatadas": 2
+  },
+  {
+   "quando": "01/12/2026 11:07",
+   "vagas": 154,
+   "reais": 130,
+   "boas": 19,
+   "fontes": 267,
+   "fontes_ok": 30,
+   "falhou": 66,
+   "sem_lista": 44,
+   "velhas": 10,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 19,
+   "vagas": 18,
    "boas": 13,
    "velhas": 8
+  },
+  {
+   "fonte": "Jobrapido Brasil",
+   "vagas": 99,
+   "boas": 2,
+   "velhas": 1
+  },
+  {
+   "fonte": "Michael Page",
+   "vagas": 3,
+   "boas": 2,
+   "velhas": 0
   },
   {
    "fonte": "Robert Half POA",
@@ -101,12 +126,6 @@
    "velhas": 1
   },
   {
-   "fonte": "Jobrapido Brasil",
-   "vagas": 70,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
    "fonte": "Robert Half",
    "vagas": 3,
    "boas": 0,
@@ -114,12 +133,6 @@
   },
   {
    "fonte": "Page Executive",
-   "vagas": 2,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
-   "fonte": "Michael Page",
    "vagas": 2,
    "boas": 0,
    "velhas": 0
@@ -138,14 +151,15 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 27,
-  "Carregou, sem vaga compatível hoje": 80,
-  "Falhou": 79,
-  "Não achou a lista de vagas (ficou na página inicial)": 48,
-  "Carregou sem lista de vagas (JavaScript ou login)": 4,
-  "Não lida (exige login ou bloqueia robôs)": 6,
-  "Carregou, vagas descartadas pelos filtros": 12,
-  "Abriu a página, mas sem nenhuma vaga listada": 4,
+  "OK, com vagas compatíveis": 30,
+  "Carregou, sem vaga compatível hoje": 71,
+  "Falhou": 66,
+  "Não achou a lista de vagas (ficou na página inicial)": 44,
+  "Não rodou nesta rodada": 30,
+  "Carregou sem lista de vagas (JavaScript ou login)": 2,
+  "Não lida (exige login ou bloqueia robôs)": 5,
+  "Carregou, vagas descartadas pelos filtros": 10,
+  "Abriu a página, mas sem nenhuma vaga listada": 2,
   "Carregou, só vagas fora do RS": 4,
   "Carregou, vagas já listadas por outra fonte": 3
  },
@@ -177,13 +191,6 @@
    "grupo": "Favorita",
    "status": "Falhou",
    "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://grupofoco.com.br/"
-  },
-  {
-   "nome": "Hays",
-   "url": "https://www.hays.com.br/empregos-pesquisar/no-porto-alegre-brasil?q=&location=Porto%20Alegre,%20Brasil&jobSource=HaysGCJ",
-   "grupo": "Favorita",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 10 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "InNova RH",
@@ -221,13 +228,6 @@
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada"
   },
   {
-   "nome": "Viver RH",
-   "url": "https://www.rhviver.com/candidato/",
-   "grupo": "Favorita",
-   "status": "Falhou",
-   "detalhe": "HTTP 500 · 3 página(s) visitada(s) · lista: não encontrada"
-  },
-  {
    "nome": "AP RH",
    "url": "https://www.aprh.com.br",
    "grupo": "Outra fonte",
@@ -237,13 +237,6 @@
   {
    "nome": "Adzuna POA – Analista financeiro",
    "url": "https://www.adzuna.com.br/porto-alegre/analista-financeiro",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada"
-  },
-  {
-   "nome": "Adzuna POA – Controller",
-   "url": "https://www.adzuna.com.br/porto-alegre/controller",
    "grupo": "Agregador",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada"
@@ -326,13 +319,6 @@
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada"
   },
   {
-   "nome": "Cabalheiro Consultores",
-   "url": "https://www.cabalheiro.com.br",
-   "grupo": "Recrutamento",
-   "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cabalheiro.com.br/"
-  },
-  {
    "nome": "Camilla Terra Consultoria",
    "url": "https://www.camillaterra.com.br",
    "grupo": "Outra fonte",
@@ -382,13 +368,6 @@
    "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://desenvolvertalentos.com.br/"
   },
   {
-   "nome": "Employer RH",
-   "url": "https://www.employer.com.br",
-   "grupo": "Outra fonte",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 3 página(s) visitada(s) · lista: não encontrada"
-  },
-  {
    "nome": "Exclusiva RH",
    "url": "https://www.exclusivarh.com.br",
    "grupo": "Recrutamento",
@@ -417,43 +396,78 @@
    "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fesagroup.com.br/"
   },
   {
-   "nome": "Flow Executive Finders",
-   "url": "https://www.flowef.com.br",
-   "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 4 página(s) visitada(s) · lista: não encontrada"
-  },
-  {
    "nome": "Foco em Pessoas RH",
    "url": "https://www.focoempessoas.com.br",
    "grupo": "Recrutamento",
    "status": "Falhou",
    "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://focoempessoas.com.br/"
+  },
+  {
+   "nome": "Fortus Group RH",
+   "url": "https://www.fortus.com.br",
+   "grupo": "Recrutamento",
+   "status": "Falhou",
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fortus.com.br/"
+  },
+  {
+   "nome": "Funcional RH",
+   "url": "https://www.funcionalrh.com.br",
+   "grupo": "Outra fonte",
+   "status": "Falhou",
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://funcionalrh.com.br/"
+  },
+  {
+   "nome": "Gerdau",
+   "url": "https://www.gerdau.com/br/pt",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 404 · 2 página(s) visitada(s) · lista: não encontrada"
+  },
+  {
+   "nome": "Glassdoor POA – Gerente adm-financeiro",
+   "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-gerente-administrativo-financeiro-vagas-SRCH_IL.0,12_IC2417359_KO13,46.htm",
+   "grupo": "Agregador",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada"
+  },
+  {
+   "nome": "Gruphet RH",
+   "url": "https://www.gruphet.com.br",
+   "grupo": "Outra fonte",
+   "status": "Falhou",
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gruphet.com.br/"
+  },
+  {
+   "nome": "Grupo Razão RH",
+   "url": "https://www.razaorh.com.br",
+   "grupo": "Recrutamento",
+   "status": "Falhou",
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://razaorh.com.br/"
   }
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 11,
-   "boas": 0
-  },
-  "Coordenador adm-financeiro": {
-   "vagas": 14,
+   "vagas": 16,
    "boas": 2
   },
+  "Coordenador adm-financeiro": {
+   "vagas": 18,
+   "boas": 3
+  },
   "Controller / Controladoria": {
-   "vagas": 49,
-   "boas": 7
+   "vagas": 64,
+   "boas": 8
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 5,
+   "vagas": 9,
    "boas": 3
   },
   "CFO / Diretor financeiro": {
-   "vagas": 7,
+   "vagas": 8,
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 20,
+   "vagas": 25,
    "boas": 9
   }
  },
@@ -461,11 +475,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "44 das 145 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 101 vagas reais hoje.",
-  "9 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "81 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "79 fontes falharam e 48 ficaram na página inicial de 267: é aqui que a busca mais perde vagas.",
-  "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: ManpowerGroup Brasil, Tunni (vagas, salário a partir de R$ 7 mil)."
+  "24 das 154 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 130 vagas reais hoje.",
+  "10 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "110 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "66 fontes falharam e 44 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
   {
@@ -497,6 +510,12 @@
    "empresa": "Grupo Panvel",
    "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTI2NjYwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 60
+  },
+  {
+   "titulo": "Open job preview for: Gerente Administrativo Comercial | Unidade de Santo Ângelo - Santo Ângelo",
+   "empresa": "Oral Sin Implantes",
+   "url": "https://br.jobrapido.com/jobpreview/225130195181371392?redirectTo=https%253A%252F%252Fapply.jobrapido.jobcopilot.com%252Fe0811df3b2d4425b2d59c3a07ef5e32d%252Fapply%253Futm_source%253Djobrapido_organic%2526utm_term%253Djob_feed%2526utm_content%253DGerente%252BAdministrativo%252BComercial&w=gerente%20administrativo%20financeiro&l=estado%20do%20rio%20grande%20do%20sul&r=60&p=1",
+   "dias": 52
   },
   {
    "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
