@@ -1,10 +1,10 @@
 {
- "gerado": "01/12/2026 09:30",
+ "gerado": "01/12/2026 11:08",
  "modo_corrigir": true,
  "resumo": {
-  "ok": 22,
+  "ok": 21,
   "aviso": 1,
-  "erro": 0,
+  "erro": 1,
   "corrigidos": 0
  },
  "verificacoes": [
@@ -89,7 +89,7 @@
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
-   "detalhe": "painel gerado (1712 KB)",
+   "detalhe": "painel gerado (1695 KB)",
    "corrigido": false
   },
   {
@@ -103,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 0 h (01/12/2026 09:30), 145 vaga(s)",
+   "detalhe": "há 0 h (01/12/2026 11:07), 154 vaga(s)",
    "corrigido": false
   },
   {
@@ -137,8 +137,8 @@
   {
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar vagas: última rodada",
-   "status": "ok",
-   "detalhe": "deu certo; 10 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "status": "erro",
+   "detalhe": "terminou com “failure”; passo com erro: coletar (5) › Run pip install requests beautifulsoup4 playwright && playwright install --with-deps chromium",
    "corrigido": false
   },
   {
@@ -171,5 +171,10 @@
   }
  ],
  "correcoes": [],
- "pendencias": []
+ "pendencias": [
+  {
+   "titulo": "Buscar vagas: última rodada",
+   "passo": "Abra https://github.com/andrececcon-droid/vagas/actions/runs/46660935787 , clique no passo vermelho e me mande o texto do erro."
+  }
+ ]
 }
