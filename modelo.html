@@ -111,7 +111,7 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 <div class="sub" style="margin-top:10px"><a href="#" id="lm">Limpar marcações deste aparelho</a> · <a href="#" id="alApagar">Apagar vagas importadas de e-mail</a> <span id="av" hidden style="color:var(--er)">· Não consegui gravar neste navegador.</span></div>
 </section>
 
-<nav class="tabs"><button data-t="hoje" class="on">Hoje</button><button data-t="vagas">Vagas</button><button data-t="mapa">Mapa</button><button data-t="candidaturas">Candidaturas <span id="ncand"></span></button><button data-t="auditoria">Auditoria</button><button data-t="spam">Spam <span id="nspam"></span></button><button data-t="hh">Head hunters <span id="nhh"></span></button><button data-t="fx">Minhas fontes</button></nav>
+<nav class="tabs"><button data-t="hoje" class="on">Hoje</button><button data-t="vagas">Vagas</button><button data-t="mapa">Mapa</button><button data-t="candidaturas">Candidaturas <span id="ncand"></span></button><button data-t="auditoria">Auditoria</button><button data-t="spam">Spam <span id="nspam"></span></button><button data-t="hh">Head hunters <span id="nhh"></span></button><button data-t="rh">E-mail RH</button><button data-t="fx">Minhas fontes</button></nav>
 
 <section id="t-hoje"><div id="hoje"></div></section>
 
@@ -159,6 +159,20 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 <div class="box"><button class="btn" id="hcopy">Copiar lista (para o Claude)</button> <span id="hmsg" class="sub"></span>
 <textarea id="himp" rows="3" style="width:100%;margin-top:8px" placeholder="Para trazer a lista de outro aparelho, cole aqui o texto copiado e toque em Importar"></textarea><p><button class="btn" id="himpb">Importar</button></p></div>
 </section>
+<section id="t-rh" hidden>
+<div class="box"><b>E-mail para RH de empresas – Grande Porto Alegre</b>
+<div class="sub">Envio pelo Gmail conectado ao Claude: 20 empresas por dia a partir de 06/01/2027, com o currículo em anexo. Quem não responder recebe o retorno após 30 dias. Nada é enviado antes de você aprovar os textos aqui e usar o botão de primeiro envio.</div></div>
+<div class="box"><b>Seus dados (vão na assinatura)</b><div class="sub">São os mesmos da aba Head hunters.</div><div class="grid" style="margin-top:8px"><input id="rhnome" placeholder="Seu nome completo"><input id="rhtel" placeholder="Seu telefone/WhatsApp"><input id="rhmail" placeholder="Seu e-mail"><input id="rhlin" placeholder="Seu LinkedIn (link)"></div></div>
+<h2>Textos das mensagens</h2><div class="sub">Pode editar. Use {contato} para o primeiro nome, {empresa} para a empresa e {assinatura} para seus dados.</div><div id="rhtpl"></div>
+<h2>Empresas excluídas</h2>
+<div class="box"><div class="sub">Empresas onde você já trabalhou (do seu currículo). Nunca recebem e-mail.</div><div id="rhex" style="margin-top:8px"></div><div class="grid" style="margin-top:8px"><input id="rhnx" placeholder="Outra empresa para excluir"></div><p><button class="btn" id="rhax">Adicionar</button></p></div>
+<h2>Aprovação</h2>
+<div class="box"><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="rhok"> <b>Textos aprovados</b> (clique só quando estiver bom)</label>
+<div id="rhst" class="sub" style="margin-top:6px"></div>
+<p><button class="btn" id="rhcopy">Copiar aprovação (para o Claude)</button> <span id="rhmsg" class="sub"></span></p>
+<div class="sub">Depois de aprovar, toque em “Copiar aprovação” e cole no chat com o Claude. Ele guarda os textos e a lista de exclusão e só então prepara o envio.</div></div>
+</section>
+
 
 <section id="t-spam" hidden><div class="box sub">Vagas de <b>Infojobs</b>, <b>Catho</b>, <b>Vagas.com.br</b> e dos sites que você marcou com <b>🚫 Site é spam</b> em qualquer cartão. Ficam separadas da lista principal. Se marcar “Me candidatei” ou “Não aplicável”, saem daqui.</div><div id="sdbox"></div><div id="lspam"></div></section>
 
@@ -520,6 +534,28 @@ $("hhhoje").addEventListener("click",hhFiltraEv);$("hhlista").addEventListener("
 $("hhok").addEventListener("change",function(){HH.ok=this.checked;hhSave();hhDraw()});
 [["hhnome","nome"],["hhtel","tel"],["hhmail","mail"],["hhlin","lin"]].forEach(function(p){$(p[0]).addEventListener("input",function(){HH.perfil[p[1]]=this.value;hhSave()})});
 $("hhtpl").addEventListener("input",function(e){var t=e.target,k=t.getAttribute("data-k");if(!k)return;var n=t.getAttribute("data-e");HH.tpl[n]=HH.tpl[n]||{};HH.tpl[n][k]=t.value;hhSave()});
+
+/* ===== E-mail RH ===== */
+var RH_K="vagas_rh_v1";
+var RH_TPL={
+1:{a:"Apresentação profissional | Gestão Administrativa e Financeira",c:"Olá{contato},\n\nMeu nome é {nome}, sou profissional de gestão administrativa e financeira, de Porto Alegre/RS, e estou em busca de uma nova oportunidade.\n\nMeu foco são posições de Gerente Administrativo-Financeiro, Gerente Financeiro, Coordenador Administrativo-Financeiro, Controller e FP&A, com experiência em planejamento e controle financeiro, fluxo de caixa, orçamento, contas a pagar e receber, conciliações e relatórios gerenciais.\n\nSegue meu currículo em anexo. Fico à disposição para uma conversa rápida e, se houver oportunidades alinhadas a esse perfil na {empresa}, agradeço a lembrança.\n\nAtenciosamente,\n{assinatura}"},
+2:{a:"Retorno | Gestão Administrativa e Financeira – {nome}",c:"Olá{contato}, tudo bem?\n\nEntrei em contato há cerca de 30 dias e queria saber se surgiu alguma oportunidade de Gerente/Coordenador Administrativo-Financeiro, Controller ou FP&A na {empresa} ou em Porto Alegre e região.\n\nReenvio meu currículo atualizado em anexo e continuo à disposição. Caso prefira não receber estes contatos, é só me avisar e retiro seu nome da minha lista.\n\nAtenciosamente,\n{assinatura}"}};
+var RH_EX=["Indusmart","Vivoar","Gio Comunicação","Brasil Sul Informática","Santander (associação)","Cleannano"];
+function rhLoad(){var d={};try{d=JSON.parse(localStorage.getItem(RH_K)||"{}")}catch(x){}d.tpl=d.tpl||{};d.ex=d.ex||RH_EX.slice();d.ok=!!d.ok;d.quando=d.quando||"";return d}
+var RH=rhLoad();function rhSave(){try{localStorage.setItem(RH_K,JSON.stringify(RH))}catch(x){}}
+function rhTpl(e){var t=RH.tpl[e]||{};return {a:t.a||RH_TPL[e].a,c:t.c||RH_TPL[e].c}}
+function rhDraw(){var P=HH.perfil;$("rhnome").value=P.nome||"";$("rhtel").value=P.tel||"";$("rhmail").value=P.mail||"";$("rhlin").value=P.lin||"";
+var t="";[1,2].forEach(function(e){var v=rhTpl(e);t+='<div class="box"><b>'+["1. Apresentação","2. Retorno após 30 dias (só se não houver resposta)"][e-1]+'</b><input data-e="'+e+'" data-k="a" style="width:100%;margin:6px 0" value="'+esc(v.a)+'"><textarea data-e="'+e+'" data-k="c" rows="'+(e===1?10:9)+'" style="width:100%">'+esc(v.c)+'</textarea></div>'});$("rhtpl").innerHTML=t;
+$("rhex").innerHTML=RH.ex.map(function(n,i){return '<button class="btn" data-x="'+i+'" style="margin:0 6px 6px 0">'+esc(n)+' ✕</button>'}).join("")||'<span class="sub">Nenhuma.</span>';
+$("rhok").checked=RH.ok;$("rhst").textContent=RH.ok?("Aprovado em "+RH.quando+". Envio só a partir de 06/01/2027."):"Aguardando sua aprovação. Nada será enviado."}
+function rhPedido(){var h="APROVADO – e-mail para RH (Grande Porto Alegre)\nExcluir: "+RH.ex.join(", ")+"\n";[1,2].forEach(function(e){var v=rhTpl(e);h+="\n"+["1. APRESENTAÇÃO","2. RETORNO 30 DIAS"][e-1]+"\nAssunto: "+v.a+"\n"+v.c.replace(/\{assinatura\}/g,hhAssin()).replace(/\{nome\}/g,HH.perfil.nome||"[seu nome]")+"\n"});return h}
+$("rhtpl").addEventListener("input",function(e){var t=e.target,k=t.getAttribute("data-k");if(!k)return;var n=t.getAttribute("data-e");RH.tpl[n]=RH.tpl[n]||{};RH.tpl[n][k]=t.value;if(RH.ok){RH.ok=false;RH.quando="";$("rhok").checked=false;$("rhst").textContent="Texto alterado: aprove de novo."}rhSave()});
+["nome","tel","mail","lin"].forEach(function(k){$("rh"+k).addEventListener("input",function(){HH.perfil[k]=$("rh"+k).value;hhSave()})});
+$("rhex").addEventListener("click",function(e){var b=e.target.closest("[data-x]");if(!b)return;RH.ex.splice(+b.getAttribute("data-x"),1);RH.ok=false;RH.quando="";rhSave();rhDraw()});
+$("rhax").addEventListener("click",function(){var v=$("rhnx").value.trim();if(!v)return;RH.ex.push(v);$("rhnx").value="";RH.ok=false;RH.quando="";rhSave();rhDraw()});
+$("rhok").addEventListener("change",function(){RH.ok=$("rhok").checked;var d=new Date();RH.quando=RH.ok?("0"+d.getDate()).slice(-2)+"/"+("0"+(d.getMonth()+1)).slice(-2)+"/"+d.getFullYear():"";rhSave();rhDraw()});
+$("rhcopy").addEventListener("click",function(){if(!RH.ok){$("rhmsg").textContent="Marque “Textos aprovados” antes.";return}var t=rhPedido();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){$("rhmsg").textContent="Copiado. Cole no chat com o Claude."},function(){$("rhmsg").textContent="Não deu para copiar.";prompt("Copie:",t)})});
+rhDraw();
 $("hadd").addEventListener("click",function(){var x={nome:$("hn").value.trim(),empresa:$("he").value.trim(),mail:$("hm").value.trim(),whats:$("hw").value.trim(),fonte:$("hf").value,lin:$("hl").value.trim(),etapa:0,ultimo:"",proximo:""};if(!x.nome&&!x.empresa){alert("Informe o nome ou a consultoria.");return}if(!x.mail&&!x.whats){alert("Informe o e-mail ou o WhatsApp.");return}HH.lista.push(x);["hn","he","hm","hw","hl"].forEach(function(i){$(i).value=""});hhSave();hhDraw()});
 $("hcopy").addEventListener("click",function(){var s=JSON.stringify({hh:1,perfil:HH.perfil,aprovado:HH.ok,lista:HH.lista,textos:HH.tpl});(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){$("hmsg").textContent="Copiado."}).catch(function(){$("himp").value=s;$("hmsg").textContent="Copie o texto da caixa abaixo."})});
 $("himpb").addEventListener("click",function(){try{var d=JSON.parse($("himp").value);if(!d.hh)throw 0;HH.perfil=d.perfil||{};HH.ok=!!d.aprovado;HH.lista=d.lista||[];HH.tpl=d.textos||{};hhSave();hhDraw();$("himp").value="";$("hmsg").textContent="Importado."}catch(x){$("hmsg").textContent="Texto inválido."}});
@@ -663,9 +699,9 @@ $("mapa").addEventListener("click",function(e){var t=e.target.closest("[data-mf]
  if(t.hasAttribute("data-mc")){var c=t.getAttribute("data-mc");MP.cidade=(MP.cidade===c)?"":c;MP.osm=false;mpGeo()}});
 var _draw3=draw;draw=function(){_draw3();drawMapa()};
 
-function aba(n){["hoje","vagas","mapa","candidaturas","auditoria","spam","hh","fx"].forEach(function(x){$("t-"+x).hidden=(x!==n)});document.querySelectorAll(".tabs button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-t")===n)})}
+function aba(n){if(n==="rh"&&typeof rhDraw==="function")rhDraw();["hoje","vagas","mapa","candidaturas","auditoria","spam","hh","rh","fx"].forEach(function(x){$("t-"+x).hidden=(x!==n)});document.querySelectorAll(".tabs button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-t")===n)})}
 document.querySelector(".tabs").addEventListener("click",function(e){var n=e.target.getAttribute("data-t");if(n){aba(n);try{history.replaceState(null,"","#"+n)}catch(x){}}});
-var h0=location.hash.slice(1);if(["hoje","vagas","mapa","candidaturas","auditoria","spam","hh","fx"].indexOf(h0)>=0)aba(h0);else aba("hoje");drawHoje();drawMapa();
+var h0=location.hash.slice(1);if(["hoje","vagas","mapa","candidaturas","auditoria","spam","hh","rh","fx"].indexOf(h0)>=0)aba(h0);else aba("hoje");drawHoje();drawMapa();
 $("bcfg").addEventListener("click",function(){$("cfg").hidden=!$("cfg").hidden});
 var dp=null;window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;$("binst").hidden=false});
 $("binst").addEventListener("click",function(){if(dp){dp.prompt();dp=null;$("binst").hidden=true}});
