@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30 19:48",
+ "gerado": "2026-12-01 15:41",
  "aviso": "Contatos publicados pelas próprias consultorias em seus sites. Use só para apresentação profissional e respeite pedidos de descadastro.",
  "busca": {
   "consultas": 23,
@@ -707,6 +707,18 @@
    "whatsapp": []
   },
   {
+   "empresa": "Luandre RH",
+   "site": "https://www.luandre.com.br/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.luandre.com.br/",
+   "tipo": "pessoa",
+   "nome": "Onde Estamos",
+   "cargo": "Acompanhe nas redes sociais",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
    "empresa": "Employer RH",
    "site": "https://www.employer.com.br/",
    "regiao_confirmada": false,
@@ -1094,65 +1106,11 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Stanley Lobo",
-   "cargo": "Senior Research Associate",
+   "nome": "Gabriel Hagedorn",
+   "cargo": "Research Associate",
    "emails": [
-    "stanleylobo@pageexecutive.com"
+    "gabrielhagedorn@pageexecutive.com"
    ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Ryan Golangco",
-   "cargo": "Senior Research Associate",
-   "emails": [
-    "ryangolangco@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Holly Antonia Butler",
-   "cargo": "Associate Partner",
-   "emails": [
-    "hollyantoniabutler@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Camilla Strachan",
-   "cargo": "Associate Partner",
-   "emails": [
-    "camillastrachan@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Jana Raab",
-   "cargo": "Senior Research Associate",
-   "emails": [],
    "telefones": [],
    "whatsapp": []
   },
@@ -1165,11 +1123,14 @@
    "nome": "",
    "cargo": "Contato geral / currículos",
    "emails": [
-    "anselmxavier@pageexecutive.com",
-    "carolinevanbrakel@pageexecutive.com",
-    "imeiniarchandra@pageexecutive.com",
-    "pedroborgescaroco@pageexecutive.com",
-    "trishyabouman@pageexecutive.com"
+    "alexiaduro@pageexecutive.com",
+    "francoanzaldi@pageexecutive.com",
+    "lisabest@pageexecutive.com",
+    "lorrainelepomellec@pageexecutive.com",
+    "michalstarosciak@pageexecutive.com",
+    "miguelportillo@pageexecutive.com",
+    "sophiebayle@pageexecutive.com",
+    "susielyall@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1693,8 +1654,8 @@
    "site": "https://www.luandre.com.br/",
    "dominio": "luandre.com.br",
    "empresa": "Luandre RH",
-   "status": "HTTP 503 · sem contato público encontrado",
-   "paginas": 0,
+   "status": "ok",
+   "paginas": 6,
    "emails": 0,
    "telefones": 0
   },
@@ -1892,7 +1853,7 @@
    "dominio": "pageexecutive.com",
    "empresa": "Page Executive",
    "status": "ok",
-   "paginas": 3,
+   "paginas": 2,
    "emails": 9,
    "telefones": 0
   }
