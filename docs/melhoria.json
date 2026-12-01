@@ -1,6 +1,18 @@
 {
- "gerado": "01/12/2026 11:50",
+ "gerado": "01/12/2026 14:16",
  "agora": {
+  "quando": "01/12/2026 14:16",
+  "vagas": 107,
+  "reais": 67,
+  "boas": 18,
+  "fontes": 267,
+  "fontes_ok": 25,
+  "falhou": 80,
+  "sem_lista": 48,
+  "velhas": 10,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "01/12/2026 11:50",
   "vagas": 119,
   "reais": 77,
@@ -10,18 +22,6 @@
   "falhou": 78,
   "sem_lista": 47,
   "velhas": 9,
-  "resgatadas": 0
- },
- "anterior": {
-  "quando": "01/12/2026 11:07",
-  "vagas": 154,
-  "reais": 130,
-  "boas": 19,
-  "fontes": 267,
-  "fontes_ok": 30,
-  "falhou": 66,
-  "sem_lista": 44,
-  "velhas": 10,
   "resgatadas": 0
  },
  "evolucao": [
@@ -104,6 +104,18 @@
    "sem_lista": 47,
    "velhas": 9,
    "resgatadas": 0
+  },
+  {
+   "quando": "01/12/2026 14:16",
+   "vagas": 107,
+   "reais": 67,
+   "boas": 18,
+   "fontes": 267,
+   "fontes_ok": 25,
+   "falhou": 80,
+   "sem_lista": 48,
+   "velhas": 10,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -114,10 +126,10 @@
    "velhas": 8
   },
   {
-   "fonte": "Michael Page",
-   "vagas": 3,
-   "boas": 2,
-   "velhas": 0
+   "fonte": "Jobrapido Brasil",
+   "vagas": 37,
+   "boas": 1,
+   "velhas": 1
   },
   {
    "fonte": "Robert Half POA",
@@ -126,16 +138,16 @@
    "velhas": 0
   },
   {
+   "fonte": "Michael Page",
+   "vagas": 1,
+   "boas": 1,
+   "velhas": 0
+  },
+  {
    "fonte": "Melnick",
    "vagas": 1,
    "boas": 1,
    "velhas": 1
-  },
-  {
-   "fonte": "Jobrapido Brasil",
-   "vagas": 45,
-   "boas": 0,
-   "velhas": 0
   },
   {
    "fonte": "Robert Half",
@@ -169,15 +181,15 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 26,
-  "Carregou, sem vaga compatível hoje": 84,
-  "Não achou a lista de vagas (ficou na página inicial)": 47,
+  "OK, com vagas compatíveis": 25,
+  "Carregou, sem vaga compatível hoje": 81,
+  "Falhou": 80,
+  "Não achou a lista de vagas (ficou na página inicial)": 48,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Falhou": 78,
   "Carregou, vagas descartadas pelos filtros": 12,
   "Abriu a página, mas sem nenhuma vaga listada": 4,
-  "Carregou, só vagas fora do RS": 3,
+  "Carregou, só vagas fora do RS": 4,
   "Carregou, vagas já listadas por outra fonte": 3
  },
  "consertar": [
@@ -243,6 +255,13 @@
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada"
+  },
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "grupo": "Favorita",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "Viver RH",
@@ -453,38 +472,31 @@
    "grupo": "Recrutamento",
    "status": "Falhou",
    "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fortus.com.br/"
-  },
-  {
-   "nome": "Funcional RH",
-   "url": "https://www.funcionalrh.com.br",
-   "grupo": "Outra fonte",
-   "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://funcionalrh.com.br/"
   }
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 5,
+   "vagas": 8,
    "boas": 1
   },
   "Coordenador adm-financeiro": {
-   "vagas": 4,
+   "vagas": 6,
    "boas": 2
   },
   "Controller / Controladoria": {
-   "vagas": 42,
+   "vagas": 34,
    "boas": 8
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 5,
+   "vagas": 4,
    "boas": 3
   },
   "CFO / Diretor financeiro": {
-   "vagas": 6,
+   "vagas": 4,
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 22,
+   "vagas": 20,
    "boas": 10
   }
  },
@@ -492,10 +504,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "42 das 119 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 77 vagas reais hoje.",
-  "9 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "57 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "78 fontes falharam e 47 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
+  "40 das 107 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 67 vagas reais hoje.",
+  "10 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "46 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "80 fontes falharam e 48 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
   {
@@ -527,6 +539,12 @@
    "empresa": "Grupo Panvel",
    "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTI2NjYwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 60
+  },
+  {
+   "titulo": "Open job preview for: Gerente Administrativo Comercial | Unidade de Santo Ângelo - Santo Ângelo",
+   "empresa": "Oral Sin Implantes",
+   "url": "https://br.jobrapido.com/jobpreview/225130195181371392?redirectTo=https%253A%252F%252Fapply.jobrapido.jobcopilot.com%252Fe0811df3b2d4425b2d59c3a07ef5e32d%252Fapply%253Futm_source%253Djobrapido_organic%2526utm_term%253Djob_feed%2526utm_content%253DGerente%252BAdministrativo%252BComercial&w=gerente%20administrativo%20financeiro&l=estado%20do%20rio%20grande%20do%20sul&r=60&p=1",
+   "dias": 52
   },
   {
    "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
