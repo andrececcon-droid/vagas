@@ -120,6 +120,10 @@ def main():
     n_l = sum(1 for f in fontes if f.get("status", "").startswith("Não achou a lista"))
     if n_f or n_l:
         rec.append(f"{n_f} fontes falharam e {n_l} ficaram na página inicial de {len(fontes)}: é aqui que a busca mais perde vagas.")
+    resg = [f for f in fontes if f.get("resgate")]
+    if resg:
+        rec.append(f"{len(resg)} fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: "
+                   + ", ".join(f["nome"] for f in resg[:3]) + ".")
     if lacunas:
         rec.append("Cargos que você quer e que não apareceram hoje: " + ", ".join(lacunas) + ".")
     if lift:
@@ -128,7 +132,7 @@ def main():
     quando = (d.get("gerado") or datetime.datetime.now().strftime("%d/%m/%Y %H:%M"))
     ponto = {"quando": quando, "vagas": len(vagas), "reais": len(reais), "boas": len(boas),
              "fontes": len(fontes), "fontes_ok": st.get("OK, com vagas compatíveis", 0), "falhou": n_f, "sem_lista": n_l,
-             "velhas": len(velhas)}
+             "velhas": len(velhas), "resgatadas": len(resg)}
     hp = RAIZ / "dados" / "melhoria_hist.json"
     hist = jload(hp, [])
     if not hist or hist[-1].get("quando") != quando:

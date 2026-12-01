@@ -4,7 +4,7 @@ import html as html_mod
 import base64, json, os, random, re, sys, time, unicodedata, datetime as dt
 from contextlib import nullcontext
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import unquote, urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 try:
@@ -1031,6 +1031,96 @@ def amostra_links(html, base, n=6):
     return out
 
 
+RE_LISTA = re.compile(r"vaga|carreira|trabalhe|oportunidade|career|job|emprego|talent|recrut|selecao|seleção", re.I)
+HOSTS_NAO = ("linkedin.", "indeed.", "glassdoor.", "infojobs.", "catho.", "vagas.com.br", "facebook.", "instagram.", "youtube.",
+             "twitter.", "x.com", "wikipedia.", "jooble.", "adzuna.", "jobrapido.", "talent.com", "google.", "bing.", "duckduckgo.")
+
+
+def _loc_xml(txt):
+    return re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*(https?://[^<\s\]]+)", txt)
+
+
+def sitemap_vagas(raiz, limite=12):
+    """Lê robots.txt e sitemap.xml do site e devolve endereços que parecem página de vagas/carreiras (mais curtos primeiro)."""
+    cand = []
+    try:
+        rb = requests.get(raiz + "/robots.txt", headers={"User-Agent": UA}, timeout=10)
+        if rb.status_code == 200:
+            cand += re.findall(r"(?im)^sitemap:\s*(\S+)", rb.text)
+    except Exception:  # noqa
+        pass
+    cand += [raiz + "/sitemap.xml", raiz + "/sitemap_index.xml", raiz + "/wp-sitemap.xml"]
+    achados, vistos, fila = [], set(), cand[:5]
+    while fila and len(vistos) < 8:
+        sm = fila.pop(0)
+        if sm in vistos:
+            continue
+        vistos.add(sm)
+        try:
+            rr = requests.get(sm, headers={"User-Agent": UA}, timeout=12)
+            if rr.status_code != 200:
+                continue
+        except Exception:  # noqa
+            continue
+        for u in _loc_xml(rr.text[:2_000_000])[:3000]:
+            if u.lower().endswith(".xml") or ".xml?" in u.lower():
+                if len(fila) < 4 and (RE_LISTA.search(u) or len(vistos) < 3):
+                    fila.append(u)
+            elif RE_LISTA.search(urlparse(u).path):
+                achados.append(u)
+    achados = sorted(dict.fromkeys(achados), key=lambda x: (len(urlparse(x).path), x))
+    return achados[:limite]
+
+
+def busca_na_web(consulta, host=None, limite=6):
+    """Pergunta ao DuckDuckGo (sem chave). Com host, devolve só resultados desse site; sem host, de qualquer site."""
+    try:
+        rr = requests.get("https://html.duckduckgo.com/html/", params={"q": consulta}, headers={"User-Agent": UA}, timeout=15)
+        if rr.status_code != 200:
+            return []
+    except Exception:  # noqa
+        return []
+    saida = []
+    for u in re.findall(r"uddg=([^&\"']+)", rr.text):
+        u = unquote(u)
+        h = urlparse(u).netloc.lower().replace("www.", "")
+        if not u.startswith("http") or any(x in h for x in HOSTS_NAO):
+            continue
+        if host and not (h == host or h.endswith("." + host)):
+            continue
+        if u not in saida:
+            saida.append(u)
+    return saida[:limite]
+
+
+def resgate_urls(f, base_url, visitadas):
+    """Quando a página cadastrada não leva à lista de vagas: sitemap do site, busca na web restrita ao site e,
+    se o site mudou de endereço, busca pelo nome da empresa. Devolve [(endereço, descrição do passo)]."""
+    u = urlparse(base_url or f["url"])
+    host = u.netloc.lower().replace("www.", "")
+    raiz = f"{u.scheme}://{u.netloc}"
+    out = []
+    for x in sitemap_vagas(raiz):
+        out.append((x, "resgate: sitemap do site"))
+    q = f'site:{host} vagas OR carreiras OR "trabalhe conosco" OR oportunidades'
+    for x in busca_na_web(q, host=host):
+        out.append((x, "resgate: busca na web (site:)"))
+    nome = re.sub(r"\s*[–-].*$", "", f.get("nome", "")).strip()
+    toks = [t for t in re.findall(r"[a-z0-9]{4,}", sem_acento_min(nome)) if t not in ("vagas", "carreiras", "trabalhe", "conosco")]
+    if nome:
+        for x in busca_na_web(f"{nome} vagas trabalhe conosco Porto Alegre", limite=8):
+            h = urlparse(x).netloc.lower().replace("www.", "")
+            if h != host and any(t in h for t in toks):
+                out.append((x, "resgate: endereço novo achado pelo nome da empresa"))
+    vistos, final = set(), []
+    for x, p in out:
+        k = x.split("#")[0]
+        if k not in vistos and k not in visitadas:
+            vistos.add(k)
+            final.append((x, p))
+    return final
+
+
 def explorar(f, browser, r):
     """Abre a fonte e, se for a página inicial, procura a lista de vagas (até 3 links, 2 saltos e caminhos comuns).
     Registra a trilha percorrida em r['trilha'] para a auditoria."""
@@ -1045,9 +1135,16 @@ def explorar(f, browser, r):
                        "aceitos": len(ach), "titulo": titulo_pagina(html), "amostra": amostra_links(html, usada), "ms": ms})
         return status, html, usada, n_links, ach, pr
 
-    status, html, usada, n_links, achadas, pr = visitar(f["url"], "página cadastrada")
+    erro_primeiro = None
+    try:
+        status, html, usada, n_links, achadas, pr = visitar(f["url"], "página cadastrada")
+    except Exception as e:  # noqa
+        erro_primeiro = e                     # a página cadastrada não abriu: o resgate abaixo tenta achar o endereço certo
+        trilha.append({"passo": "página cadastrada", "url": f["url"], "status": 0, "links": 0, "candidatos": 0, "aceitos": 0,
+                       "titulo": "", "amostra": [], "ms": 0, "erro": str(e).split("\n")[0][:100]})
+        status, html, usada, n_links, achadas, pr = 0, "", f["url"], 0, [], {"candidatos": 0, "descartes": []}
     primeiro = {"status": status, "links": n_links}
-    base_html, base_url = html, usada
+    base_html, base_url = html, usada      # noqa
     aprendida = (MEM.get(f["nome"]) or {}).get("lista_url")
     if pr["candidatos"] == 0 and aprendida and aprendida.split("#")[0] not in visitadas:
         try:      # a lista de vagas que o robô achou numa rodada anterior: abre direto
@@ -1093,6 +1190,19 @@ def explorar(f, browser, r):
                     break
             except Exception:  # noqa
                 continue
+    resgate = None
+    if pr["candidatos"] == 0:
+        for u_r, passo in resgate_urls(f, base_url, visitadas)[:5]:
+            if u_r.split("#")[0] in visitadas:
+                continue
+            try:
+                st2, h2, u2, nl2, ach2, pr2 = visitar(u_r, passo)
+            except Exception:  # noqa
+                continue
+            if 0 < st2 < 400 and pr2["candidatos"] > 0:
+                status, html, usada, n_links, achadas, pr = st2, h2, u2, nl2, ach2, pr2
+                resgate = passo
+                break
     lista_ok = usada if pr["candidatos"] > 0 else None
     # paginação da lista encontrada
     paginas, vistas_pag = 1, {usada}
@@ -1127,7 +1237,12 @@ def explorar(f, browser, r):
                  "paginas": paginas, "aceitos": len(achadas), "visitadas": len(trilha), "chegou_lista": chegou}
     r["descartes_titulo"] = pr["descartes"][:60]
     r["detalhe"] = f"HTTP {primeiro['status']} · {len(trilha)} página(s) visitada(s) · lista: " + (usada[:70] if chegou else "não encontrada")
-    if primeiro["status"] >= 400 or primeiro["status"] == 0:
+    if resgate:
+        r["resgate"] = resgate
+        r["detalhe"] += f" · {resgate}"
+    if erro_primeiro and not achadas:
+        r["detalhe"] += " · erro: " + str(erro_primeiro).split("\n")[0][:80]
+    if (primeiro["status"] >= 400 or primeiro["status"] == 0) and not achadas:
         r["status"] = "Falhou"
     elif achadas:
         r["status"] = "OK, com vagas compatíveis"
