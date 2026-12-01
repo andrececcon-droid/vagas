@@ -40,7 +40,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests beautifulsoup4 playwright && playwright install --with-deps chromium
+      - run: pip install requests beautifulsoup4 playwright
+      - name: Instalar navegador (tenta de novo; se falhar, o lote segue sem ele)
+        run: |
+          for i in 1 2 3; do
+            if playwright install --with-deps chromium; then echo "navegador ok"; exit 0; fi
+            echo "instalação do navegador falhou (tentativa $i); tentando de novo"
+            sudo apt-get update || true
+            sleep 10
+          done
+          echo "Sem navegador neste lote: o robô segue só com requests."
+          exit 0
       - run: python buscar_vagas.py coletar --lote ${{ matrix.lote }} --total ${{ needs.plano.outputs.total }} --saida parcial-${{ matrix.lote }}.json
       - uses: actions/upload-artifact@v4
         with:
