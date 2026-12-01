@@ -1,6 +1,18 @@
 {
- "gerado": "30/11/2026 18:19",
+ "gerado": "01/12/2026 09:30",
  "agora": {
+  "quando": "01/12/2026 09:30",
+  "vagas": 145,
+  "reais": 101,
+  "boas": 15,
+  "fontes": 267,
+  "fontes_ok": 27,
+  "falhou": 79,
+  "sem_lista": 48,
+  "velhas": 9,
+  "resgatadas": 2
+ },
+ "anterior": {
   "quando": "30/11/2026 18:19",
   "vagas": 94,
   "reais": 44,
@@ -9,18 +21,6 @@
   "fontes_ok": 28,
   "falhou": 82,
   "sem_lista": 51,
-  "velhas": 10,
-  "resgatadas": 0
- },
- "anterior": {
-  "quando": "30/11/2026 18:10",
-  "vagas": 97,
-  "reais": 47,
-  "boas": 23,
-  "fontes": 267,
-  "fontes_ok": 29,
-  "falhou": 79,
-  "sem_lista": 49,
   "velhas": 9
  },
  "evolucao": [
@@ -67,20 +67,26 @@
    "falhou": 82,
    "sem_lista": 51,
    "velhas": 9
+  },
+  {
+   "quando": "01/12/2026 09:30",
+   "vagas": 145,
+   "reais": 101,
+   "boas": 15,
+   "fontes": 267,
+   "fontes_ok": 27,
+   "falhou": 79,
+   "sem_lista": 48,
+   "velhas": 9,
+   "resgatadas": 2
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 22,
-   "boas": 17,
+   "vagas": 19,
+   "boas": 13,
    "velhas": 8
-  },
-  {
-   "fonte": "Jobrapido Brasil",
-   "vagas": 9,
-   "boas": 1,
-   "velhas": 1
   },
   {
    "fonte": "Robert Half POA",
@@ -95,9 +101,9 @@
    "velhas": 1
   },
   {
-   "fonte": "Corsan / Aegea (Gupy)",
-   "vagas": 1,
-   "boas": 1,
+   "fonte": "Jobrapido Brasil",
+   "vagas": 70,
+   "boas": 0,
    "velhas": 0
   },
   {
@@ -107,8 +113,14 @@
    "velhas": 0
   },
   {
-   "fonte": "Remotar (vagas remotas)",
-   "vagas": 1,
+   "fonte": "Page Executive",
+   "vagas": 2,
+   "boas": 0,
+   "velhas": 0
+  },
+  {
+   "fonte": "Michael Page",
+   "vagas": 2,
    "boas": 0,
    "velhas": 0
   },
@@ -119,41 +131,23 @@
    "velhas": 0
   },
   {
-   "fonte": "Page Executive",
-   "vagas": 1,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
-   "fonte": "Grupo Hospitalar Conceição",
-   "vagas": 1,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
    "fonte": "Feevale",
-   "vagas": 1,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
-   "fonte": "Michael Page",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 28,
-  "Carregou, sem vaga compatível hoje": 74,
-  "Falhou": 82,
-  "Não achou a lista de vagas (ficou na página inicial)": 51,
+  "OK, com vagas compatíveis": 27,
+  "Carregou, sem vaga compatível hoje": 80,
+  "Falhou": 79,
+  "Não achou a lista de vagas (ficou na página inicial)": 48,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Carregou, vagas descartadas pelos filtros": 10,
+  "Carregou, vagas descartadas pelos filtros": 12,
   "Abriu a página, mas sem nenhuma vaga listada": 4,
-  "Carregou, só vagas fora do RS": 3,
-  "Carregou, vagas já listadas por outra fonte": 5
+  "Carregou, só vagas fora do RS": 4,
+  "Carregou, vagas já listadas por outra fonte": 3
  },
  "consertar": [
   {
@@ -175,21 +169,21 @@
    "url": "https://www.gelre.com.br/",
    "grupo": "Favorita",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gelre.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gelre.com.br/"
   },
   {
    "nome": "Grupo Foco",
    "url": "https://www.grupofoco.com.br/",
    "grupo": "Favorita",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://grupofoco.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://grupofoco.com.br/"
   },
   {
    "nome": "Hays",
    "url": "https://www.hays.com.br/empregos-pesquisar/no-porto-alegre-brasil?q=&location=Porto%20Alegre,%20Brasil&jobSource=HaysGCJ",
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 5 página(s) visitada(s) · lista: não encontrada"
+   "detalhe": "HTTP 200 · 10 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "InNova RH",
@@ -231,14 +225,14 @@
    "url": "https://www.rhviver.com/candidato/",
    "grupo": "Favorita",
    "status": "Falhou",
-   "detalhe": "HTTP 500 · 1 página(s) visitada(s) · lista: não encontrada"
+   "detalhe": "HTTP 500 · 3 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "AP RH",
    "url": "https://www.aprh.com.br",
    "grupo": "Outra fonte",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://aprh.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://aprh.com.br/"
   },
   {
    "nome": "Adzuna POA – Analista financeiro",
@@ -301,28 +295,28 @@
    "url": "https://www.amrop.com.br",
    "grupo": "Recrutamento",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada"
+   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "Asset Recruitment",
    "url": "https://www.assetrecruitment.com.br",
    "grupo": "Recrutamento",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://assetrecruitment.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://assetrecruitment.com.br/"
   },
   {
    "nome": "Base RH",
    "url": "https://www.baserh.com.br",
    "grupo": "Outra fonte",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://baserh.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://baserh.com.br/"
   },
   {
    "nome": "Boyden Executive Search",
    "url": "https://www.boyden.com.br",
    "grupo": "Recrutamento",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada"
+   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "CEEE Equatorial",
@@ -336,21 +330,21 @@
    "url": "https://www.cabalheiro.com.br",
    "grupo": "Recrutamento",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cabalheiro.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cabalheiro.com.br/"
   },
   {
    "nome": "Camilla Terra Consultoria",
    "url": "https://www.camillaterra.com.br",
    "grupo": "Outra fonte",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://camillaterra.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://camillaterra.com.br/"
   },
   {
    "nome": "Capta RH",
    "url": "https://www.captarh.com.br",
    "grupo": "Outra fonte",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://captarh.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://captarh.com.br/"
   },
   {
    "nome": "Conexão RH Porto Alegre",
@@ -364,7 +358,7 @@
    "url": "https://www.cursorrh.com.br",
    "grupo": "Outra fonte",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cursorrh.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cursorrh.com.br/"
   },
   {
    "nome": "Dell Technologies (Eldorado do Sul)",
@@ -378,14 +372,14 @@
    "url": "https://www.desenvolverrh.com.br",
    "grupo": "Outra fonte",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://desenvolverrh.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://desenvolverrh.com.br/"
   },
   {
    "nome": "Desenvolver Talentos RS",
    "url": "https://www.desenvolvertalentos.com.br",
    "grupo": "Recrutamento",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://desenvolvertalentos.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://desenvolvertalentos.com.br/"
   },
   {
    "nome": "Employer RH",
@@ -406,7 +400,7 @@
    "url": "https://www.exec.com.br/",
    "grupo": "Recrutamento",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada"
+   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "Experis Brasil",
@@ -420,7 +414,7 @@
    "url": "https://www.fesagroup.com.br",
    "grupo": "Recrutamento",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fesagroup.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fesagroup.com.br/"
   },
   {
    "nome": "Flow Executive Finders",
@@ -434,43 +428,44 @@
    "url": "https://www.focoempessoas.com.br",
    "grupo": "Recrutamento",
    "status": "Falhou",
-   "detalhe": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://focoempessoas.com.br/"
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://focoempessoas.com.br/"
   }
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 4,
-   "boas": 1
+   "vagas": 11,
+   "boas": 0
   },
   "Coordenador adm-financeiro": {
-   "vagas": 4,
+   "vagas": 14,
    "boas": 2
   },
   "Controller / Controladoria": {
-   "vagas": 13,
-   "boas": 8
+   "vagas": 49,
+   "boas": 7
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 3,
+   "vagas": 5,
    "boas": 3
   },
   "CFO / Diretor financeiro": {
-   "vagas": 4,
+   "vagas": 7,
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 19,
-   "boas": 12
+   "vagas": 20,
+   "boas": 9
   }
  },
  "lacunas": [],
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "50 das 94 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 44 vagas reais hoje.",
-  "10 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "20 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "82 fontes falharam e 51 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
+  "44 das 145 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 101 vagas reais hoje.",
+  "9 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "81 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "79 fontes falharam e 48 ficaram na página inicial de 267: é aqui que a busca mais perde vagas.",
+  "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: ManpowerGroup Brasil, Tunni (vagas, salário a partir de R$ 7 mil)."
  ],
  "velhas": [
   {
@@ -492,28 +487,16 @@
    "dias": 70
   },
   {
-   "titulo": "Analista de FP&A Sênior | Business Partner de Varejo",
-   "empresa": "Grupo Panvel",
-   "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTI2NjYwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 60
-  },
-  {
    "titulo": "Analista de Controladoria",
    "empresa": "Trabalhe Conosco-Confidencial",
    "url": "https://trabalheconoscoconf.gupy.io/job/eyJqb2JJZCI6MTIyNzg1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 98
   },
   {
-   "titulo": "Analista Financeiro de Grupos e Comissões Pleno - Rands | Consórcios",
-   "empresa": "Randoncorp",
-   "url": "https://randoncorp.gupy.io/job/eyJqb2JJZCI6MTIzOTU4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 61
-  },
-  {
-   "titulo": "Open job preview for: Gerente Administrativo Comercial | Unidade de Santo Ângelo - Santo Ângelo",
-   "empresa": "Oral Sin Implantes",
-   "url": "https://br.jobrapido.com/jobpreview/225130195181371392?redirectTo=https%253A%252F%252Fapply.jobrapido.jobcopilot.com%252Fe0811df3b2d4425b2d59c3a07ef5e32d%252Fapply%253Futm_source%253Djobrapido_organic%2526utm_term%253Djob_feed%2526utm_content%253DGerente%252BAdministrativo%252BComercial&w=gerente%20financeiro&l=estado%20do%20rio%20grande%20do%20sul&r=60&p=1",
-   "dias": 52
+   "titulo": "Analista de FP&A Sênior | Business Partner de Varejo",
+   "empresa": "Grupo Panvel",
+   "url": "https://corporativopanvel.gupy.io/job/eyJqb2JJZCI6MTI2NjYwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 60
   },
   {
    "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
@@ -526,6 +509,12 @@
    "empresa": "Lojas Renner S.A.",
    "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI3MTY0MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 49
+  },
+  {
+   "titulo": "Analista Financeiro de Grupos e Comissões Pleno - Rands | Consórcios",
+   "empresa": "Randoncorp",
+   "url": "https://randoncorp.gupy.io/job/eyJqb2JJZCI6MTIzOTU4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 61
   },
   {
    "titulo": "Analista Financeiro - DRSUL Caxias do Sul",
