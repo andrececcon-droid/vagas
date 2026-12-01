@@ -1,5 +1,5 @@
 {
- "gerado": "01/12/2026 11:50",
+ "gerado": "01/12/2026 12:41",
  "modo_corrigir": true,
  "resumo": {
   "ok": 22,
@@ -103,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 0 h (01/12/2026 11:50), 119 vaga(s)",
+   "detalhe": "há 1 h (01/12/2026 11:50), 119 vaga(s)",
    "corrigido": false
   },
   {
@@ -138,14 +138,14 @@
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar vagas: última rodada",
    "status": "ok",
-   "detalhe": "deu certo; 8 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "deu certo; 7 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar contatos de head hunters: última rodada",
    "status": "ok",
-   "detalhe": "deu certo; 1 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "deu certo; 2 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
@@ -166,7 +166,7 @@
    "grupo": "O planejado, na prática",
    "titulo": "Head hunters",
    "status": "ok",
-   "detalhe": "lista gerada (88 item(ns))",
+   "detalhe": "lista gerada (85 item(ns))",
    "corrigido": false
   }
  ],
