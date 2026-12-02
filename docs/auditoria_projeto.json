@@ -1,5 +1,5 @@
 {
- "gerado": "02/12/2026 08:17",
+ "gerado": "02/12/2026 08:28",
  "modo_corrigir": true,
  "resumo": {
   "ok": 22,
@@ -89,7 +89,7 @@
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
-   "detalhe": "painel gerado (1600 KB)",
+   "detalhe": "painel gerado (1580 KB)",
    "corrigido": false
   },
   {
@@ -103,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 3 h (02/12/2026 05:19), 96 vaga(s)",
+   "detalhe": "há 0 h (02/12/2026 08:27), 132 vaga(s)",
    "corrigido": false
   },
   {
@@ -136,16 +136,16 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: rodando agora",
+   "titulo": "Buscar vagas: última rodada",
    "status": "ok",
-   "detalhe": "tem uma rodada em andamento",
+   "detalhe": "deu certo; 6 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar contatos de head hunters: última rodada",
+   "titulo": "Buscar contatos de head hunters: rodando agora",
    "status": "ok",
-   "detalhe": "deu certo; 1 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
