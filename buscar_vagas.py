@@ -670,6 +670,47 @@ def chave_solta(v):
     return f"{t}|{cidade_base(v.get('local', ''))}" if len(t) >= 8 else ""
 
 
+FILLER = {"de", "da", "do", "das", "dos", "e", "para", "em", "a", "o", "na", "no", "vaga", "vagas", "com", "ao", "ou"}
+
+
+def tokens_titulo(v):
+    """palavras do cargo sem enchimento e sem ordem: 'Analista Financeiro Pleno' = 'Financeiro - Analista (Pleno)'"""
+    t = [w for w in titulo_base(v.get("titulo", "")).split() if w not in FILLER]
+    return " ".join(sorted(set(t)))
+
+
+def chave_tok_emp(v):
+    """mesmas palavras do cargo + mesma empresa (a cidade pode vir escrita de formas diferentes)"""
+    emp, t = empresa_base(v.get("empresa", "")), tokens_titulo(v)
+    return f"{t}|{emp}" if emp and len(t) >= 8 else ""
+
+
+def chave_tok_cid(v):
+    """mesmas palavras do cargo + mesma cidade (para vagas sem empresa conhecida)"""
+    t = tokens_titulo(v)
+    cid = re.sub(r"\b(e|na|da) regiao\b|\bregiao metropolitana\b", "", cidade_base(v.get("local", ""))).strip()
+    return f"{t}|{cid}" if len(t) >= 8 else ""
+
+
+def repetidas_aprendidas():
+    """Vagas que o André marcou como repetidas no painel (repetidas.json): mesma chave 'cargo|cidade' vira um cartão só."""
+    p = RAIZ / "repetidas.json"
+    try:
+        lista = json.loads(p.read_text("utf-8")) if p.exists() else []
+        lista = lista if isinstance(lista, list) else lista.get("repetidas", [])
+        out = {}
+        for x in lista:
+            if not isinstance(x, dict):
+                continue
+            fake = {"titulo": str(x.get("t", "")), "local": str(x.get("c", ""))}
+            for k in (chave_solta(fake), chave_tok_cid(fake)):
+                if k:
+                    out[k] = x
+        return out
+    except Exception:
+        return {}
+
+
 def _ler(html, final):
     info = info_estruturada(html)
     soup = BeautifulSoup(html, "html.parser")
@@ -834,6 +875,7 @@ def variantes(url):
 # seguinte começa pelo que aprendeu. Só sugere excluir uma fonte depois de DIAS_APRENDER dias de observação.
 # ---------------------------------------------------------------------------
 DIAS_APRENDER = 5
+REP_RESUMO = {}
 PROFUNDO = os.environ.get("PROFUNDO") == "1"   # rodada da madrugada (02h–05h): mais tentativas, mais resgate
 MODOS = ["navegador", "direto", "cabecalho"]     # formas de abrir a página (além das variantes de endereço)
 ORCAMENTO_S = 90                                  # tempo máximo tentando abrir UMA página
@@ -1563,18 +1605,32 @@ def montar(parciais, fontes):
         del vagas[u]          # Jobsora não é usado (pedido do André)
     # a mesma vaga vinda de várias fontes/empresas vira um cartão só (os outros links ficam em "Também em")
     unicos, firmes, soltas, repetidas = {}, {}, {}, 0
+    toks_emp, toks_cid, aprendidas = {}, {}, repetidas_aprendidas()
+    por_motivo = {"mesma empresa": 0, "palavras iguais": 0, "aprendida com você": 0, "sem empresa": 0}
     for url, v in sorted(vagas.items(), key=lambda kv: kv[1].get("ordem", 10 ** 9)):
         kf, ks_ = chave_dup(v), chave_solta(v)
-        g, provavel = None, False
+        kte, ktc = chave_tok_emp(v), chave_tok_cid(v)
+        g, provavel, motivo = None, False, ""
         if kf and kf in firmes:
-            g = firmes[kf]
+            g, motivo = firmes[kf], "mesma empresa"
+        elif ks_ and ks_ in soltas and (ks_ in aprendidas or ktc in aprendidas):
+            g, motivo = soltas[ks_], "aprendida com você"          # você marcou como repetida: junta mesmo com empresas diferentes
+        elif ktc and ktc in toks_cid and ktc in aprendidas:
+            g, motivo = toks_cid[ktc], "aprendida com você"
+        elif kte and kte in toks_emp:
+            g, motivo = toks_emp[kte], "palavras iguais"          # mesmo cargo escrito com outra ordem/enfeite, mesma empresa
         elif ks_ and ks_ in soltas:
             cand = soltas[ks_]
             # sem empresa conhecida em um dos lados: provavelmente é a mesma vaga publicada por agência
             if not empresa_base(v.get("empresa", "")) or not empresa_base(cand.get("empresa", "")):
-                g, provavel = cand, True
+                g, provavel, motivo = cand, True, "sem empresa"
+        if g is None and ktc and ktc in toks_cid:
+            cand = toks_cid[ktc]
+            if not empresa_base(v.get("empresa", "")) or not empresa_base(cand.get("empresa", "")):
+                g, provavel, motivo = cand, True, "sem empresa"
         if g is not None:
-            g.setdefault("tambem", []).append({"fonte": v["fonte"], "url": url, "provavel": provavel})
+            g.setdefault("tambem", []).append({"fonte": v["fonte"], "url": url, "provavel": provavel, "motivo": motivo})
+            por_motivo[motivo] = por_motivo.get(motivo, 0) + 1
             if v.get("data_iso") and not g.get("data_iso"):
                 g["data_iso"] = v["data_iso"]
             if not empresa_base(g.get("empresa", "")) and empresa_base(v.get("empresa", "")):
@@ -1586,8 +1642,13 @@ def montar(parciais, fontes):
             firmes[kf] = v
         if ks_:
             soltas.setdefault(ks_, v)
+        if kte:
+            toks_emp.setdefault(kte, v)
+        if ktc:
+            toks_cid.setdefault(ktc, v)
     vagas = unicos
-    print(f"Vagas repetidas entre fontes juntadas: {repetidas}")
+    REP_RESUMO.update({"total": repetidas, "motivos": por_motivo, "aprendidas": len(aprendidas)})
+    print(f"Vagas repetidas entre fontes juntadas: {repetidas} {por_motivo}")
 
     resultado = []
     for i, f in enumerate(fontes):
@@ -1726,6 +1787,7 @@ def montar(parciais, fontes):
         "controle": teste_controle(lista, todos_desc, resultado), "minha_lista": minha,
         "aprendizado": aprendizado,
         "madrugada": resumo_madrugada(resultado, agora),
+        "repetidas": dict(REP_RESUMO),
         "regras": {"nota_min": NOTA_MIN, "nota_alta": 80, "excluidos": EXCLUIR, "contabil": "contador, analista/coordenador contábil, exige CRC",
                    "local": "só Rio Grande do Sul (e remoto)", "paginas_max": 4, "rolagens_max": 4,
                    "navegador_reserva_max": 40, "abre_link_max": 250}}
