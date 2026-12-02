@@ -1,6 +1,18 @@
 {
- "gerado": "02/12/2026 08:27",
+ "gerado": "02/12/2026 09:24",
  "agora": {
+  "quando": "02/12/2026 09:24",
+  "vagas": 92,
+  "reais": 67,
+  "boas": 16,
+  "fontes": 267,
+  "fontes_ok": 22,
+  "falhou": 83,
+  "sem_lista": 61,
+  "velhas": 8,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "02/12/2026 08:27",
   "vagas": 132,
   "reais": 102,
@@ -9,18 +21,6 @@
   "fontes_ok": 26,
   "falhou": 81,
   "sem_lista": 61,
-  "velhas": 8,
-  "resgatadas": 0
- },
- "anterior": {
-  "quando": "02/12/2026 05:19",
-  "vagas": 96,
-  "reais": 72,
-  "boas": 16,
-  "fontes": 267,
-  "fontes_ok": 25,
-  "falhou": 81,
-  "sem_lista": 60,
   "velhas": 8,
   "resgatadas": 0
  },
@@ -152,6 +152,18 @@
    "sem_lista": 61,
    "velhas": 8,
    "resgatadas": 0
+  },
+  {
+   "quando": "02/12/2026 09:24",
+   "vagas": 92,
+   "reais": 67,
+   "boas": 16,
+   "fontes": 267,
+   "fontes_ok": 22,
+   "falhou": 83,
+   "sem_lista": 61,
+   "velhas": 8,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -163,8 +175,8 @@
   },
   {
    "fonte": "Jobrapido Brasil",
-   "vagas": 59,
-   "boas": 2,
+   "vagas": 24,
+   "boas": 1,
    "velhas": 1
   },
   {
@@ -205,14 +217,14 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 26,
+  "OK, com vagas compatíveis": 22,
   "Carregou, sem vaga compatível hoje": 67,
-  "Falhou": 81,
+  "Falhou": 83,
   "Não achou a lista de vagas (ficou na página inicial)": 61,
-  "Carregou sem lista de vagas (JavaScript ou login)": 7,
+  "Carregou sem lista de vagas (JavaScript ou login)": 8,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Carregou, vagas descartadas pelos filtros": 11,
-  "Abriu a página, mas sem nenhuma vaga listada": 3,
+  "Abriu a página, mas sem nenhuma vaga listada": 4,
   "Carregou, só vagas fora do RS": 2,
   "Carregou, vagas já listadas por outra fonte": 3
  },
@@ -449,13 +461,6 @@
    "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere) · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at ht"
   },
   {
-   "nome": "Dell Technologies (Eldorado do Sul)",
-   "url": "https://jobs.dell.com/",
-   "grupo": "Empresa",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
    "nome": "Desenvolver RH",
    "url": "https://www.desenvolverrh.com.br",
    "grupo": "Outra fonte",
@@ -496,6 +501,13 @@
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 10 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Fesa Group (.com.br)",
+   "url": "https://www.fesagroup.com.br",
+   "grupo": "Recrutamento",
+   "status": "Falhou",
+   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere) · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at ht"
   }
  ],
  "cobertura_cargos": {
@@ -504,11 +516,11 @@
    "boas": 1
   },
   "Coordenador adm-financeiro": {
-   "vagas": 18,
-   "boas": 3
+   "vagas": 11,
+   "boas": 2
   },
   "Controller / Controladoria": {
-   "vagas": 35,
+   "vagas": 14,
    "boas": 9
   },
   "FP&A / planejamento financeiro": {
@@ -516,7 +528,7 @@
    "boas": 2
   },
   "CFO / Diretor financeiro": {
-   "vagas": 6,
+   "vagas": 2,
    "boas": 0
   },
   "Analista pleno/sênior": {
@@ -528,10 +540,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "30 das 132 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 102 vagas reais hoje.",
+  "25 das 92 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 67 vagas reais hoje.",
   "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "84 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "81 fontes falharam e 61 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
+  "49 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "83 fontes falharam e 61 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
   {
