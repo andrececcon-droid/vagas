@@ -833,6 +833,67 @@ def vaga_parada(v, h, dia):
     return {"pontos": min(pontos, 100), "nivel": nivel, "sinais": sinais}
 
 
+def termometro_vaga(v):
+    """Temperatura de confiança da vaga (0-100): quente = parece real e atual, fria = confira antes de gastar tempo."""
+    pontos, bons, ruins = 60, [], []
+    ls = v.get("link_status")
+    if ls == "ok":
+        pontos += 20; bons.append("link conferido pelo robô")
+    elif ls == "nao_abre":
+        pontos -= 30; ruins.append("o link não abriu para o robô")
+    elif ls == "incerto":
+        ruins.append("link não confirmado")
+    if v.get("verificada") or v.get("lida"):
+        pontos += 5; bons.append("o robô leu a página da vaga")
+    emp = (v.get("empresa") or "").strip().lower()
+    if not emp or "confidencial" in emp:
+        pontos -= 10; ruins.append("empresa não informada")
+    else:
+        pontos += 5; bons.append("empresa informada")
+    if v.get("salario_max") is not None:
+        pontos += 5; bons.append("salário informado")
+    pr = v.get("parada") or {}
+    if pr.get("pontos"):
+        pontos -= int(pr["pontos"] * 0.6); ruins += pr.get("sinais", [])
+    elif v.get("data_iso"):
+        pontos += 10; bons.append("publicada há pouco tempo")
+    pontos = max(0, min(100, pontos))
+    return {"pontos": pontos, "nivel": "quente" if pontos >= 70 else "morna" if pontos >= 40 else "fria", "bons": bons, "ruins": ruins}
+
+
+def termometro_sites(lista, hist, dia):
+    """Temperatura de cada site, com dados do próprio robô: links que abrem, vagas paradas, frescor e se o site abre."""
+    grupos = {}
+    for v in lista:
+        grupos.setdefault((v.get("fonte") or "?").split(" – ")[0], []).append(v)
+    hoje = dt.date.fromisoformat(dia)
+    saida = []
+    for nome, vs in grupos.items():
+        testados = [v for v in vs if v.get("link_status") in ("ok", "incerto", "nao_abre")]
+        ok = sum(1 for v in testados if v["link_status"] == "ok")
+        paradas = sum(1 for v in vs if (v.get("parada") or {}).get("nivel") in ("médio", "alto"))
+        recentes = 0
+        for v in vs:
+            try:
+                recentes += (hoje - dt.date.fromisoformat(v["data_iso"])).days <= 14 if v.get("data_iso") else 0
+            except ValueError:
+                pass
+        falhas = max([(hist.get("fontes", {}).get(f, {}) or {}).get("falhas", 0)
+                      for f in {v.get("fonte") for v in vs}] or [0])
+        partes = []                      # (peso, valor 0-1)
+        if len(testados) >= 3:
+            partes.append((35, ok / len(testados)))
+        partes.append((25, 1 - paradas / len(vs)))
+        partes.append((20, recentes / len(vs)))
+        partes.append((20, 1.0 if falhas == 0 else 0.6 if falhas < 3 else 0.2))
+        pontos = round(100 * sum(p * x for p, x in partes) / sum(p for p, _ in partes))
+        nivel = "sem dados" if len(vs) < 3 else "quente" if pontos >= 70 else "morno" if pontos >= 40 else "frio"
+        saida.append({"nome": nome, "vagas": len(vs), "links_ok": ok, "links_testados": len(testados), "paradas": paradas,
+                      "recentes": recentes, "falhas": falhas, "pontos": pontos, "nivel": nivel})
+    saida.sort(key=lambda x: (x["nivel"] == "sem dados", -x["pontos"], -x["vagas"]))
+    return saida
+
+
 RITMO_MIN_RODADAS = 12     # rodadas de observação antes de mudar o ritmo de uma fonte (~3 dias)
 RITMO_FRIA_DIAS = 14       # sem trazer nenhuma vaga há tantos dias = fria
 RITMO_MORNA_TAXA = 0.25    # média de vagas por rodada abaixo disso = morna
@@ -1886,6 +1947,7 @@ def montar(parciais, fontes):
         v["nova"] = h["primeira"] == dia
         v["primeira"] = h["primeira"]
         v["parada"] = vaga_parada(v, h, dia)
+        v["temp"] = termometro_vaga(v)
         if v["nivel"] == "Alta" and not h.get("avisada"):
             if primeira_rodada:
                 h["avisada"] = True       # na 1ª rodada não manda aviso de tudo de uma vez
@@ -1893,6 +1955,10 @@ def montar(parciais, fontes):
                 novas_alta.append(v)
         lista.append(v)
     lista.sort(key=lambda v: (bool(v.get("ausente")), (v.get("parada") or {}).get("nivel") == "alto", v["nivel"] != "Alta", -len(v.get("comp", [])), not v["nova"]))
+    termo_sites = termometro_sites(lista, hist, dia)
+    nivel_site = {t["nome"]: t["nivel"] for t in termo_sites}
+    for v in lista:
+        v["temp"]["site"] = nivel_site.get((v.get("fonte") or "?").split(" – ")[0], "sem dados")
     for v in novas_alta[:20]:
         hist["vagas"][v["url"]]["avisada"] = True
     escrever_aviso(novas_alta[:20], len(novas_alta), carimbo)
@@ -1981,6 +2047,7 @@ def montar(parciais, fontes):
         "madrugada": resumo_madrugada(resultado, agora),
         "repetidas": dict(REP_RESUMO),
         "ritmo": resumo_ritmo(resultado),
+        "termometro_sites": termo_sites,
         "paradas": {"alto": sum(1 for v in lista if (v.get("parada") or {}).get("nivel") == "alto"),
                     "medio": sum(1 for v in lista if (v.get("parada") or {}).get("nivel") == "médio")},
         "regras": {"nota_min": NOTA_MIN, "nota_alta": 80, "excluidos": EXCLUIR, "contabil": "contador, analista/coordenador contábil, exige CRC",

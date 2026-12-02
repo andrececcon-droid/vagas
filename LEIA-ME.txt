@@ -1,5 +1,6 @@
-PACOTE 02/12 - Jobrapido excluído + Spam por cargo
+PACOTE 02/12 - TERMÔMETRO (vaga e site)  [já inclui o pacote Jobrapido + Spam por cargo]
 SUBIR NO GITHUB (raiz, substituindo): buscar_vagas.py, modelo.html, fontes.json
-Depois: Actions > Buscar vagas.
-- Jobrapido sai de vez (12 fontes removidas do fontes.json e bloqueado no robô, inclusive se cadastrado em "Minhas fontes").
-- Aba Spam agrupada por cargo: Gerente/Diretor/CFO, Controller, Coordenador/Supervisor, Analista, Outros (melhor nota primeiro em cada grupo).
+Depois: Actions > Buscar vagas e abrir o painel.
+- Cada cartão ganha o medidor 🌡️ (quente / morna / fria) com a razão ao passar o mouse ou tocar.
+- Auditoria > "Termômetro dos sites": nota de 0 a 100 por site.
+- O chip 👻 foi absorvido pelo medidor da vaga (os sinais de vaga parada continuam contando).
