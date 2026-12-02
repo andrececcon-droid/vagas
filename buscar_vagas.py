@@ -795,6 +795,15 @@ def termo_cargo(t, lista):
     return next((x for x in lista if x in t), "")
 
 
+ENCERRADA_RE = re.compile(
+    r"(?:esta\s+)?vaga\s+(?:j[aá]\s+)?(?:foi\s+|est[aá]\s+)?(?:encerrada|preenchida|expirada|fechada)|"
+    r"inscri[cç][oõ]es?\s+(?:j[aá]\s+)?(?:foram\s+|est[aã]o\s+)?encerradas?|"
+    r"n[aã]o\s+(?:est[aá]\s+mais\s+)?aceita(?:ndo)?\s+(?:mais\s+)?candidaturas|"
+    r"no\s+longer\s+accepting|this\s+job\s+is\s+no\s+longer|oportunidade\s+encerrada|processo\s+seletivo\s+encerrado", re.I)
+AUSENCIAS_MAX = 3      # rodadas seguidas sem aparecer na lista da própria fonte (que abriu normalmente) = encerrada
+ENCERRADAS_DIAS = 30   # quanto tempo a vaga encerrada fica visível na lista "Encerradas"
+
+
 def pontuar(v):
     """Nota 0–100 = cargo (40) + competências (35) + local (15) + atualidade (10). Regra fixa, sem 'achismo'."""
     alvo = v.get("cargo_alvo")
@@ -808,7 +817,7 @@ def pontuar(v):
     if v.get("data_iso"):
         try:
             d = (hoje_brt() - dt.date.fromisoformat(v["data_iso"])).days
-            c_data = 10 if d <= 7 else 7 if d <= 30 else 4 if d <= 60 else 0
+            c_data = 10 if d <= 7 else 7 if d <= 30 else 3 if d <= 45 else 0
         except ValueError:
             pass
     v["nota"] = c_cargo + c_comp + c_local + c_data
@@ -830,6 +839,9 @@ def avaliar(v):
         if m:
             v["data_iso"] = normalizar_data(m.group(1))
     t = v.get("titulo", "").lower()
+    if desc and ENCERRADA_RE.search(desc[:3000]):
+        v["encerrada"] = True
+        v["encerrada_motivo"] = "a própria página diz que a vaga foi encerrada"
     v["cargo_alvo"] = v["nivel"] == "Alta" and not (v["lida"] and not v["comp"])
     nota = pontuar(v)
     v["nivel"] = "Alta" if nota >= 80 else "Média"
@@ -846,7 +858,7 @@ def avaliar(v):
     if v.get("link_status") == "geral":
         v["descartar"] = "O link leva à página inicial do site, e não à vaga"
     elif v.get("encerrada"):
-        v["descartar"] = "Vaga encerrada (prazo de inscrição vencido)"
+        v["descartar"] = "Vaga encerrada (" + (v.get("encerrada_motivo") or "prazo de inscrição vencido") + ")"
     elif CRC_RE.search(desc):
         v["descartar"] = "Exige ser contador (registro no CRC)"
     elif PCD_RE.search(v.get("titulo", "")) or re.search(r"exclusiv[ao]s? (?:para )?(?:pessoas? com defici|pcd)", desc, re.I):
@@ -1582,6 +1594,88 @@ def resumo_madrugada(resultado, agora):
 
 
 
+def resultado_por_nome(por_ordem):
+    """nome da fonte -> status da rodada (para saber se a fonte abriu normalmente)."""
+    return {r["nome"]: r.get("status", "") for r in por_ordem.values()}
+
+
+def fonte_abriu(status):
+    return str(status).startswith(("OK", "Carregou, "))
+
+
+def acompanhar_ausentes(vagas, status_fonte, dia, fora=()):
+    """Guarda as vagas vistas (dados/vagas_vistas.json) e conta quantas rodadas seguidas cada uma sumiu da lista da
+    própria fonte QUANDO a fonte abriu normalmente (fonte que falhou não conta). Sumiu 1-2 rodadas: continua na lista com
+    aviso. Sumiu AUSENCIAS_MAX rodadas: vai para 'Encerradas' (fica ENCERRADAS_DIAS dias). Também manda para 'Encerradas'
+    a vaga cuja página diz que foi encerrada ou cujo prazo venceu. Nunca apaga nada sem registrar o motivo."""
+    caminho = RAIZ / "dados" / "vagas_vistas.json"
+    try:
+        est = json.loads(caminho.read_text("utf-8")) if caminho.exists() else {}
+    except (ValueError, OSError):
+        est = {}
+    vistas, enc = est.get("vistas", {}), est.get("encerradas", {})
+    atuais = dict(vagas)
+    for x in fora:     # vaga que você já tinha visto e que agora a página diz estar encerrada
+        u = x.get("url")
+        if u in vistas and str(x.get("motivo", "")).startswith("Vaga encerrada"):
+            enc[u] = {"v": vistas[u].get("v") or {}, "em": dia, "motivo": x["motivo"].replace("Vaga encerrada (", "").rstrip(")")}
+            del vistas[u]
+    chaves_atuais = {chave_dup(v) for v in atuais.values() if chave_dup(v)} | {chave_tok_emp(v) for v in atuais.values() if chave_tok_emp(v)}
+    carregadas, ausentes = {}, 0
+    for url, rec in list(vistas.items()):
+        if url in atuais:
+            continue
+        antiga = rec.get("v") or {}
+        if (chave_dup(antiga) and chave_dup(antiga) in chaves_atuais) or (chave_tok_emp(antiga) and chave_tok_emp(antiga) in chaves_atuais):
+            del vistas[url]          # é a mesma vaga com outro endereço: já está na lista
+            continue
+        if fonte_abriu(status_fonte.get(antiga.get("fonte", ""), "")):
+            rec["aus"] = rec.get("aus", 0) + 1
+        if rec.get("aus", 0) >= AUSENCIAS_MAX:
+            enc[url] = {"v": antiga, "em": dia, "motivo": f"sumiu da lista da fonte por {AUSENCIAS_MAX} rodadas seguidas"}
+            del vistas[url]
+            continue
+        try:
+            pontuar(antiga)          # a idade da vaga continua contando
+        except Exception:
+            pass
+        if antiga.get("nota") is not None:
+            antiga["nivel"] = "Alta" if antiga["nota"] >= 80 else "Média"
+        if antiga.get("nota", 100) < NOTA_MIN:
+            enc[url] = {"v": antiga, "em": dia, "motivo": f"velha demais: a nota caiu abaixo de {NOTA_MIN}"}
+            del vistas[url]
+            continue
+        antiga["ausente"] = rec.get("aus", 0)
+        antiga["nova"] = False
+        carregadas[url] = antiga
+        if rec.get("aus", 0):
+            ausentes += 1
+    for url, v in atuais.items():
+        if v.get("encerrada"):
+            enc[url] = {"v": dict(v), "em": dia, "motivo": v.get("encerrada_motivo") or "prazo de inscrição vencido"}
+            vistas.pop(url, None)
+            continue
+        vistas[url] = {"v": {k: x for k, x in v.items() if k not in ("tambem", "ausente")}, "ult": dia, "aus": 0}
+    for url in list(enc):
+        try:
+            if (hoje_brt() - dt.date.fromisoformat(enc[url]["em"])).days > ENCERRADAS_DIAS:
+                del enc[url]
+        except ValueError:
+            del enc[url]
+    for url in list(vistas):
+        if url in enc:
+            del vistas[url]
+    caminho.parent.mkdir(exist_ok=True)
+    caminho.write_text(json.dumps({"vistas": vistas, "encerradas": enc}, ensure_ascii=False), "utf-8")
+    saida = {u: v for u, v in atuais.items() if not v.get("encerrada")}
+    for u, v in carregadas.items():
+        saida.setdefault(u, v)
+    lista_enc = [{"titulo": e["v"].get("titulo", ""), "empresa": e["v"].get("empresa", ""), "local": e["v"].get("local", ""),
+                  "fonte": e["v"].get("fonte", ""), "url": u, "encerrada_em": e["em"], "motivo": e["motivo"]}
+                 for u, e in sorted(enc.items(), key=lambda kv: kv[1]["em"], reverse=True)][:150]
+    return saida, lista_enc, ausentes
+
+
 def montar(parciais, fontes):
     """Junta os lotes, atualiza o histórico e gera o painel (docs/index.html)."""
     agora = dt.datetime.now(BRT)
@@ -1603,6 +1697,7 @@ def montar(parciais, fontes):
 
     for u in [u for u in vagas if "jobsora" in u.lower()]:
         del vagas[u]          # Jobsora não é usado (pedido do André)
+    vagas, encerradas_lista, ausentes_n = acompanhar_ausentes(vagas, resultado_por_nome(por_ordem), dia, fora)
     # a mesma vaga vinda de várias fontes/empresas vira um cartão só (os outros links ficam em "Também em")
     unicos, firmes, soltas, repetidas = {}, {}, {}, 0
     toks_emp, toks_cid, aprendidas = {}, {}, repetidas_aprendidas()
@@ -1701,7 +1796,7 @@ def montar(parciais, fontes):
             else:
                 novas_alta.append(v)
         lista.append(v)
-    lista.sort(key=lambda v: (v["nivel"] != "Alta", -len(v.get("comp", [])), not v["nova"]))
+    lista.sort(key=lambda v: (bool(v.get("ausente")), v["nivel"] != "Alta", -len(v.get("comp", [])), not v["nova"]))
     for v in novas_alta[:20]:
         hist["vagas"][v["url"]]["avisada"] = True
     escrever_aviso(novas_alta[:20], len(novas_alta), carimbo)
@@ -1795,7 +1890,7 @@ def montar(parciais, fontes):
     dados = {"gerado": carimbo, "vagas": lista, "fontes": resultado, "execucoes": hist["execucoes"][-14:],
              "fora": fora[:60], "saude": saude, "limpeza": limpeza, "auditoria_links": auditoria, "auditoria": audit_geral,
              "competencias": COMPETENCIAS, "perfil": PERFIL if PERFIL["competencias"] or PERFIL["cargos"] else None,
-             "spam_dominios": spam_dominios()}
+             "spam_dominios": spam_dominios(), "encerradas": encerradas_lista}
     html = (RAIZ / "modelo.html").read_text("utf-8").replace(
         "__DADOS__", json.dumps(dados, ensure_ascii=False).replace("</", "<\\/"))
     (RAIZ / "docs").mkdir(exist_ok=True)

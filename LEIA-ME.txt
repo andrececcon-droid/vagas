@@ -1,3 +1,12 @@
-VAGA REPETIDA (02/12)
-Suba buscar_vagas.py e modelo.html na RAIZ do repositorio (Add file > Upload files > Commit) e rode Actions > Buscar vagas.
-No painel: botao "Vaga repetida" nos cartoes; aba Spam > "Vagas repetidas que voce marcou" > Enviar para o robo (precisa do token da engrenagem) ou Copiar JSON e criar repetidas.json na raiz.
+MELHORIA 3 - Vaga que sumiu = Encerrada, e vaga velha perde nota
+
+Suba os 2 arquivos na RAIZ do repositorio (Add file > Upload files) e rode Actions > Buscar vagas.
+
+O QUE MUDA
+- O robo guarda as vagas que ja viu (dados/vagas_vistas.json).
+- Se uma vaga some da lista da propria fonte, mas a fonte abriu normalmente, ela continua na lista com o aviso
+  "sumiu da fonte (1/3)" ou "(2/3)". Na 3a rodada seguida, vai para Encerradas.
+- Fonte que falhou NAO conta como ausencia (nao encerra vaga por erro do site).
+- Se a pagina da vaga diz que foi encerrada ou o prazo venceu, vai direto para Encerradas.
+- Vaga com mais de 30 dias perde nota (de 7 para 3 ate 45 dias; depois 0). Vaga carregada que cair abaixo de 65 vai para Encerradas.
+- No painel, aba Vagas: filtro novo "Encerradas (n)" com o motivo e a data. Ficam 30 dias.
