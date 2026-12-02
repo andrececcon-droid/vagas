@@ -1,5 +1,5 @@
 {
- "gerado": "02/12/2026 14:25",
+ "gerado": "02/12/2026 16:45",
  "modo_corrigir": true,
  "resumo": {
   "ok": 22,
@@ -103,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 0 h (02/12/2026 14:05), 141 vaga(s)",
+   "detalhe": "há 3 h (02/12/2026 14:05), 141 vaga(s)",
    "corrigido": false
   },
   {
@@ -136,9 +136,9 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: última rodada",
+   "titulo": "Buscar vagas: rodando agora",
    "status": "ok",
-   "detalhe": "deu certo; 9 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
