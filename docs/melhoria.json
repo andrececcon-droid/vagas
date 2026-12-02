@@ -1,6 +1,18 @@
 {
- "gerado": "02/12/2026 11:54",
+ "gerado": "02/12/2026 14:05",
  "agora": {
+  "quando": "02/12/2026 14:05",
+  "vagas": 141,
+  "reais": 111,
+  "boas": 18,
+  "fontes": 255,
+  "fontes_ok": 17,
+  "falhou": 11,
+  "sem_lista": 9,
+  "velhas": 8,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "02/12/2026 11:54",
   "vagas": 140,
   "reais": 110,
@@ -12,30 +24,7 @@
   "velhas": 8,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "02/12/2026 11:47",
-  "vagas": 140,
-  "reais": 108,
-  "boas": 17,
-  "fontes": 255,
-  "fontes_ok": 19,
-  "falhou": 20,
-  "sem_lista": 21,
-  "velhas": 8,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "30/11/2026 18:10",
-   "vagas": 97,
-   "reais": 47,
-   "boas": 23,
-   "fontes": 267,
-   "fontes_ok": 29,
-   "falhou": 79,
-   "sem_lista": 49,
-   "velhas": 9
-  },
   {
    "quando": "30/11/2026 18:19",
    "vagas": 94,
@@ -190,6 +179,18 @@
    "sem_lista": 21,
    "velhas": 8,
    "resgatadas": 0
+  },
+  {
+   "quando": "02/12/2026 14:05",
+   "vagas": 141,
+   "reais": 111,
+   "boas": 18,
+   "fontes": 255,
+   "fontes_ok": 17,
+   "falhou": 11,
+   "sem_lista": 9,
+   "velhas": 8,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -219,7 +220,7 @@
   },
   {
    "fonte": "Michael Page",
-   "vagas": 1,
+   "vagas": 2,
    "boas": 1,
    "velhas": 0
   },
@@ -239,13 +240,13 @@
  "status_fontes": {
   "OK, com vagas compatíveis": 17,
   "Carregou, sem vaga compatível hoje": 22,
-  "Falhou": 20,
-  "Não achou a lista de vagas (ficou na página inicial)": 21,
+  "Falhou": 11,
+  "Não achou a lista de vagas (ficou na página inicial)": 9,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 150,
+  "Não rodou (ritmo): descansa de dia": 172,
   "Carregou, só vagas fora do RS": 2,
-  "Carregou, vagas descartadas pelos filtros": 10,
+  "Carregou, vagas descartadas pelos filtros": 9,
   "Abriu a página, mas sem nenhuma vaga listada": 3
  },
  "consertar": [
@@ -324,14 +325,7 @@
    "url": "https://www.feevale.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 5 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Gi Group Brasil",
-   "url": "https://www.gigroup.com.br",
-   "grupo": "Outra fonte",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -341,20 +335,6 @@
    "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Jooble Brasil – controller – Porto Alegre",
-   "url": "https://br.jooble.org/emprego-controller/Porto-Alegre",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Jooble Brasil – controller – Rio Grande do Sul",
-   "url": "https://br.jooble.org/emprego-controller/Rio-Grande-do-Sul",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
    "nome": "Jooble Brasil – coordenador financeiro – Porto Alegre",
    "url": "https://br.jooble.org/emprego-coordenador-financeiro/Porto-Alegre",
    "grupo": "Agregador",
@@ -362,43 +342,8 @@
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Jooble Brasil – coordenador financeiro – Rio Grande do Sul",
-   "url": "https://br.jooble.org/emprego-coordenador-financeiro/Rio-Grande-do-Sul",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Jooble Brasil – diretor financeiro – Porto Alegre",
-   "url": "https://br.jooble.org/emprego-diretor-financeiro/Porto-Alegre",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Jooble Brasil – diretor financeiro – Rio Grande do Sul",
-   "url": "https://br.jooble.org/emprego-diretor-financeiro/Rio-Grande-do-Sul",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Jooble Brasil – fp&a – Porto Alegre",
-   "url": "https://br.jooble.org/emprego-fpa/Porto-Alegre",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
    "nome": "Jooble Brasil – fp&a – Rio Grande do Sul",
    "url": "https://br.jooble.org/emprego-fpa/Rio-Grande-do-Sul",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Jooble Brasil – gerente administrativo financeiro – Porto Alegre",
-   "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Porto-Alegre",
    "grupo": "Agregador",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
@@ -413,13 +358,6 @@
   {
    "nome": "Jooble Brasil – gerente financeiro – Porto Alegre",
    "url": "https://br.jooble.org/emprego-gerente-financeiro/Porto-Alegre",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Jooble Brasil – gerente financeiro – Rio Grande do Sul",
-   "url": "https://br.jooble.org/emprego-gerente-financeiro/Rio-Grande-do-Sul",
    "grupo": "Agregador",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
@@ -451,83 +389,6 @@
    "grupo": "Outra fonte",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – controller – Porto Alegre",
-   "url": "https://br.talent.com/jobs?k=controller&l=Porto+Alegre%2C+RS",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – coordenador financeiro – Porto Alegre",
-   "url": "https://br.talent.com/jobs?k=coordenador+financeiro&l=Porto+Alegre%2C+RS",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – coordenador financeiro – Rio Grande do Sul",
-   "url": "https://br.talent.com/jobs?k=coordenador+financeiro&l=Rio+Grande+do+Sul",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – diretor financeiro – Porto Alegre",
-   "url": "https://br.talent.com/jobs?k=diretor+financeiro&l=Porto+Alegre%2C+RS",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – diretor financeiro – Rio Grande do Sul",
-   "url": "https://br.talent.com/jobs?k=diretor+financeiro&l=Rio+Grande+do+Sul",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – fp&a – Porto Alegre",
-   "url": "https://br.talent.com/jobs?k=fp%26a&l=Porto+Alegre%2C+RS",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – fp&a – Rio Grande do Sul",
-   "url": "https://br.talent.com/jobs?k=fp%26a&l=Rio+Grande+do+Sul",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – gerente administrativo financeiro – Porto Alegre",
-   "url": "https://br.talent.com/jobs?k=gerente+administrativo+financeiro&l=Porto+Alegre%2C+RS",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – gerente administrativo financeiro – Rio Grande do Sul",
-   "url": "https://br.talent.com/jobs?k=gerente+administrativo+financeiro&l=Rio+Grande+do+Sul",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Talent.com Brasil – gerente financeiro – Porto Alegre",
-   "url": "https://br.talent.com/jobs?k=gerente+financeiro&l=Porto+Alegre%2C+RS",
-   "grupo": "Agregador",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -560,10 +421,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "30 das 140 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 110 vagas reais hoje.",
+  "30 das 141 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 111 vagas reais hoje.",
   "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "91 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "20 fontes falharam e 21 ficaram na página inicial de 255: é aqui que a busca mais perde vagas."
+  "92 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "11 fontes falharam e 9 ficaram na página inicial de 255: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
   {
