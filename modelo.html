@@ -755,7 +755,7 @@ function acomp(t0){var n=0;(function ciclo(){n++;fetch(API+"/runs?per_page=5&eve
  if(r&&r.status=="completed"){if(r.conclusion=="success"){msg("Busca concluída. A página recarrega em instantes…");setTimeout(function(){location.reload()},75000)}else msg("A busca falhou. Veja o erro na aba Actions do GitHub.");up.disabled=false;return}
  msg(r?"Buscando vagas… (leva alguns minutos)":"Aguardando o GitHub iniciar…");if(n<240)setTimeout(ciclo,15000);else{msg("Demorou demais. Confira na aba Actions.");up.disabled=false}
  }).catch(function(){if(n<240)setTimeout(ciclo,15000)})})()}
-up.addEventListener("click",function(){var t=tok();if(!t){$("cfg").hidden=false;toast("Cole o token do GitHub em Configurações.");return}
+up.addEventListener("click",function(){var t=tok();if(!t){$("cfg").hidden=false;toast("Cole o token do GitHub em Configurações.");return}if(G.url&&G.key)lerEmails(false);
  up.disabled=true;msg("Pedindo ao GitHub para buscar…");var t0=Date.now();
  fetch(API+"/dispatches",{method:"POST",headers:{Authorization:"Bearer "+t,Accept:"application/vnd.github+json"},body:JSON.stringify({ref:"main"})}).then(function(r){
   if(r.status==204){msg("Busca iniciada.");acomp(t0)}else{up.disabled=false;msg(r.status==401||r.status==403||r.status==404?"O token não funcionou (confira se tem permissão Actions: leitura e escrita).":"O GitHub recusou ("+r.status+").")}
@@ -765,5 +765,5 @@ up.addEventListener("click",function(){var t=tok();if(!t){$("cfg").hidden=false;
 $("ger").textContent="Última busca: "+(D.gerado||"—")+" (horário de Brasília). Só Rio Grande do Sul.";
 $("gurl").value=G.url;$("gkey").value=G.key;
 draw();drawCand();drawAud();gst();
-if(G.url&&G.key&&(!G.ult||Date.now()-G.ult>6*36e5))lerEmails(false);
+if(G.url&&G.key&&(!G.ult||Date.now()-G.ult>6*36e5||G.rodada!==D.gerado)){G.rodada=D.gerado;lerEmails(false)}
 </script></body></html>
