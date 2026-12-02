@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01 15:41",
+ "gerado": "2026-12-02 11:40",
  "aviso": "Contatos publicados pelas próprias consultorias em seus sites. Use só para apresentação profissional e respeite pedidos de descadastro.",
  "busca": {
   "consultas": 23,
@@ -1106,10 +1106,105 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Gabriel Hagedorn",
+   "nome": "Save Job",
+   "cargo": "Diretor Comercial Brasil",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Loïc Latournerie",
+   "cargo": "Senior Research Associate",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Stanley Lobo",
+   "cargo": "Senior Research Associate",
+   "emails": [
+    "stanleylobo@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Sam Gregory",
    "cargo": "Research Associate",
    "emails": [
-    "gabrielhagedorn@pageexecutive.com"
+    "samgregory@pageexecutive.com",
+    "samthomason@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Darin Chen",
+   "cargo": "Senior Research Associate",
+   "emails": [
+    "darinchen@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Fulvia Marona",
+   "cargo": "Senior Research Associate",
+   "emails": [
+    "fulvia.marona@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Trang Huynh",
+   "cargo": "Research Associate",
+   "emails": [
+    "tranghuynh@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Yasemin Durbak",
+   "cargo": "Associate Partner",
+   "emails": [
+    "yasemindurbak@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1123,14 +1218,8 @@
    "nome": "",
    "cargo": "Contato geral / currículos",
    "emails": [
-    "alexiaduro@pageexecutive.com",
-    "francoanzaldi@pageexecutive.com",
-    "lisabest@pageexecutive.com",
-    "lorrainelepomellec@pageexecutive.com",
-    "michalstarosciak@pageexecutive.com",
-    "miguelportillo@pageexecutive.com",
-    "sophiebayle@pageexecutive.com",
-    "susielyall@pageexecutive.com"
+    "jaimedominguez@pageexecutive.com",
+    "loiclatournerie@pageexecutive.com"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1646,7 +1735,7 @@
    "dominio": "gigroup.com.br",
    "empresa": "Gi Group Brasil",
    "status": "ok · sem contato público encontrado",
-   "paginas": 5,
+   "paginas": 4,
    "emails": 0,
    "telefones": 0
   },
