@@ -1,6 +1,18 @@
 {
- "gerado": "02/12/2026 11:29",
+ "gerado": "02/12/2026 11:47",
  "agora": {
+  "quando": "02/12/2026 11:47",
+  "vagas": 140,
+  "reais": 108,
+  "boas": 17,
+  "fontes": 255,
+  "fontes_ok": 19,
+  "falhou": 20,
+  "sem_lista": 21,
+  "velhas": 8,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "02/12/2026 11:29",
   "vagas": 139,
   "reais": 109,
@@ -12,30 +24,7 @@
   "velhas": 8,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "02/12/2026 11:12",
-  "vagas": 135,
-  "reais": 105,
-  "boas": 17,
-  "fontes": 267,
-  "fontes_ok": 28,
-  "falhou": 20,
-  "sem_lista": 21,
-  "velhas": 8,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "30/11/2026 16:35",
-   "vagas": 64,
-   "reais": 23,
-   "boas": 11,
-   "fontes": 230,
-   "fontes_ok": 22,
-   "falhou": 63,
-   "sem_lista": 38,
-   "velhas": 3
-  },
   {
    "quando": "30/11/2026 17:15",
    "vagas": 65,
@@ -188,6 +177,18 @@
    "sem_lista": 21,
    "velhas": 8,
    "resgatadas": 0
+  },
+  {
+   "quando": "02/12/2026 11:47",
+   "vagas": 140,
+   "reais": 108,
+   "boas": 17,
+   "fontes": 255,
+   "fontes_ok": 19,
+   "falhou": 20,
+   "sem_lista": 21,
+   "velhas": 8,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -199,7 +200,7 @@
   },
   {
    "fonte": "Jobrapido Brasil",
-   "vagas": 84,
+   "vagas": 83,
    "boas": 2,
    "velhas": 1
   },
@@ -235,15 +236,15 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 27,
-  "Carregou, sem vaga compatível hoje": 23,
-  "Falhou": 21,
+  "OK, com vagas compatíveis": 19,
+  "Carregou, sem vaga compatível hoje": 22,
+  "Falhou": 20,
   "Não achou a lista de vagas (ficou na página inicial)": 21,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 150,
   "Carregou, só vagas fora do RS": 2,
-  "Carregou, vagas descartadas pelos filtros": 10,
+  "Carregou, vagas descartadas pelos filtros": 8,
   "Abriu a página, mas sem nenhuma vaga listada": 3
  },
  "consertar": [
@@ -337,20 +338,6 @@
    "grupo": "Agregador",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Jobrapido Brasil – coordenador financeiro – Rio Grande do Sul",
-   "url": "https://br.jobrapido.com/?w=coordenador+financeiro&l=Rio+Grande+do+Sul",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 429 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Jobrapido Brasil – diretor financeiro – Porto Alegre",
-   "url": "https://br.jobrapido.com/?w=diretor+financeiro&l=Porto+Alegre",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 429 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Jooble Brasil – controller – Porto Alegre",
@@ -465,6 +452,13 @@
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
    "nome": "Talent.com Brasil – controller – Porto Alegre",
    "url": "https://br.talent.com/jobs?k=controller&l=Porto+Alegre%2C+RS",
    "grupo": "Agregador",
@@ -526,11 +520,18 @@
    "grupo": "Agregador",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Talent.com Brasil – gerente financeiro – Porto Alegre",
+   "url": "https://br.talent.com/jobs?k=gerente+financeiro&l=Porto+Alegre%2C+RS",
+   "grupo": "Agregador",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 16,
+   "vagas": 15,
    "boas": 1
   },
   "Coordenador adm-financeiro": {
@@ -558,10 +559,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "30 das 139 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 109 vagas reais hoje.",
+  "32 das 140 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 108 vagas reais hoje.",
   "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "91 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "21 fontes falharam e 21 ficaram na página inicial de 267: é aqui que a busca mais perde vagas."
+  "90 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "20 fontes falharam e 21 ficaram na página inicial de 255: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
   {
