@@ -1,6 +1,18 @@
 {
- "gerado": "02/12/2026 17:59",
+ "gerado": "02/12/2026 18:12",
  "agora": {
+  "quando": "02/12/2026 18:12",
+  "vagas": 141,
+  "reais": 112,
+  "boas": 17,
+  "fontes": 255,
+  "fontes_ok": 16,
+  "falhou": 7,
+  "sem_lista": 9,
+  "velhas": 7,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "02/12/2026 17:59",
   "vagas": 141,
   "reais": 112,
@@ -12,31 +24,7 @@
   "velhas": 8,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "02/12/2026 17:20",
-  "vagas": 142,
-  "reais": 112,
-  "boas": 19,
-  "fontes": 255,
-  "fontes_ok": 17,
-  "falhou": 8,
-  "sem_lista": 9,
-  "velhas": 8,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "01/12/2026 11:50",
-   "vagas": 119,
-   "reais": 77,
-   "boas": 18,
-   "fontes": 267,
-   "fontes_ok": 26,
-   "falhou": 78,
-   "sem_lista": 47,
-   "velhas": 9,
-   "resgatadas": 0
-  },
   {
    "quando": "01/12/2026 14:16",
    "vagas": 107,
@@ -192,14 +180,26 @@
    "sem_lista": 9,
    "velhas": 8,
    "resgatadas": 0
+  },
+  {
+   "quando": "02/12/2026 18:12",
+   "vagas": 141,
+   "reais": 112,
+   "boas": 17,
+   "fontes": 255,
+   "fontes_ok": 16,
+   "falhou": 7,
+   "sem_lista": 9,
+   "velhas": 7,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 19,
-   "boas": 14,
-   "velhas": 7
+   "vagas": 18,
+   "boas": 13,
+   "velhas": 6
   },
   {
    "fonte": "Jobrapido Brasil",
@@ -220,9 +220,15 @@
    "velhas": 0
   },
   {
+   "fonte": "Page Executive",
+   "vagas": 2,
+   "boas": 0,
+   "velhas": 0
+  },
+  {
    "fonte": "Michael Page",
    "vagas": 2,
-   "boas": 1,
+   "boas": 0,
    "velhas": 0
   },
   {
@@ -230,23 +236,17 @@
    "vagas": 1,
    "boas": 0,
    "velhas": 0
-  },
-  {
-   "fonte": "Page Executive",
-   "vagas": 1,
-   "boas": 0,
-   "velhas": 0
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 17,
-  "Carregou, sem vaga compatível hoje": 22,
-  "Falhou": 8,
+  "OK, com vagas compatíveis": 16,
+  "Carregou, sem vaga compatível hoje": 23,
+  "Falhou": 7,
   "Não achou a lista de vagas (ficou na página inicial)": 9,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 176,
-  "Carregou, vagas descartadas pelos filtros": 9,
+  "Carregou, vagas descartadas pelos filtros": 10,
   "Abriu a página, mas sem nenhuma vaga listada": 3,
   "Carregou, só vagas fora do RS": 1
  },
@@ -326,7 +326,7 @@
    "url": "https://www.feevale.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 10 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -362,13 +362,6 @@
    "grupo": "Outra fonte",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -381,8 +374,8 @@
    "boas": 3
   },
   "Controller / Controladoria": {
-   "vagas": 53,
-   "boas": 9
+   "vagas": 52,
+   "boas": 7
   },
   "FP&A / planejamento financeiro": {
    "vagas": 7,
@@ -393,8 +386,8 @@
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 18,
-   "boas": 7
+   "vagas": 17,
+   "boas": 6
   }
  },
  "lacunas": [],
@@ -402,9 +395,9 @@
  "empresas_com_entrevista": [],
  "recomendacoes": [
   "29 das 141 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 112 vagas reais hoje.",
-  "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "92 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "8 fontes falharam e 9 ficaram na página inicial de 255: é aqui que a busca mais perde vagas."
+  "7 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "93 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "7 fontes falharam e 9 ficaram na página inicial de 255: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
   {
@@ -448,12 +441,6 @@
    "empresa": "Grupo DRSUL Concessionárias",
    "url": "https://grupodrsul.gupy.io/job/eyJqb2JJZCI6MTE2NDkwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 140
-  },
-  {
-   "titulo": "Analista de Controladoria",
-   "empresa": "Trabalhe Conosco-Confidencial",
-   "url": "https://trabalheconoscoconf.gupy.io/job/eyJqb2JJZCI6MTIyNzg1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 99
   }
  ]
 }
