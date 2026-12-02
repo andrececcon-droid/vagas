@@ -1,9 +1,5 @@
-PACOTE 02/12 - vaga parada + e-mails lidos
-SUBIR NO GITHUB (raiz do repositório, substituindo): buscar_vagas.py e modelo.html
-NÃO SUBIR NO GITHUB: rotina-gmail.gs (tem a sua chave). Ele vai só no Google Apps Script.
-
-No Google (uma vez só, para o "marcar como lido" funcionar):
-1. script.google.com > seu projeto > apague o código antigo e cole o rotina-gmail.gs novo > Salvar.
-2. Executar > doGet (aceite a nova permissão do Gmail: "ver, editar e organizar e-mails").
-3. Implantar > Gerenciar implantações > lápis > Versão: Nova versão > Implantar.
-O endereço e a chave continuam os mesmos.
+PACOTE 02/12 - Jobrapido excluído + Spam por cargo
+SUBIR NO GITHUB (raiz, substituindo): buscar_vagas.py, modelo.html, fontes.json
+Depois: Actions > Buscar vagas.
+- Jobrapido sai de vez (12 fontes removidas do fontes.json e bloqueado no robô, inclusive se cadastrado em "Minhas fontes").
+- Aba Spam agrupada por cargo: Gerente/Diretor/CFO, Controller, Coordenador/Supervisor, Analista, Outros (melhor nota primeiro em cada grupo).

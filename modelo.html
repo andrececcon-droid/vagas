@@ -277,6 +277,10 @@ function card(v,i){var s=est(v),n=v.nota,lk=LINK[v.link_status]||LINK.nao_testad
  '<div class="acts"><a class="go" href="'+esc(v.url)+'" target="_blank" rel="noopener">Abrir vaga →</a>'+(v.email_url&&v.email_url!==v.url?'<a class="tg" href="'+esc(v.email_url)+'" target="_blank" rel="noopener" style="text-decoration:none">✉ E-mail</a>':'')+
  '<button class="tg c'+(s=="c"?" on":"")+'" data-i="'+i+'" data-t="c">✓ Me candidatei</button><button class="tg n'+(s=="n"?" on":"")+'" data-i="'+i+'" data-t="n">✕ Não aplicável</button>'+
  '<button class="tg" data-cp="'+i+'" title="Copiar a vaga para pedir ajuda ao Claude">📋</button>'+(s==="r"?'<button class="tg" data-rd="'+i+'" title="Esta vaga não é repetida">↩ Não é repetida</button>':'<button class="tg" data-rp="'+i+'" title="É a mesma vaga de outro canal: esconde e ensina o robô">🔁 Vaga repetida</button>')+(sdSite(v)&&!ehSpam(v)?'<button class="tg" data-sp="'+i+'" title="Manda todas as vagas deste site para a aba Spam">🚫 Site é spam</button>':'')+'</div></div>'}
+var CARGOS_SPAM=[["👔 Gerente, diretor e CFO",/gerente|gestor|diretor|head|cfo|superintendente/],["📊 Controller e controladoria",/controller|controladoria/],["🧭 Coordenador e supervisor",/coordenador|supervisor|lider|líder/],["📝 Analista",/analista/],["📌 Outros cargos",/./]];
+function spamPorCargo(){var G2=CARGOS_SPAM.map(function(){return[]});
+ D.vagas.forEach(function(v,i){if(vista(v)!=="z")return;var t=String(v.titulo||"").toLowerCase();for(var k=0;k<CARGOS_SPAM.length;k++)if(CARGOS_SPAM[k][1].test(t)){G2[k].push([v,i]);break}});
+ return G2.map(function(L,k){if(!L.length)return"";L.sort(function(a,b){return notaDe(b[0])-notaDe(a[0])});return'<h3 class="gh" style="margin:14px 0 8px">'+CARGOS_SPAM[k][0]+' · '+L.length+'</h3><div class="grid">'+L.map(function(x){return card(x[0],x[1])}).join("")+"</div>"}).join("")}
 function filtrar(){var t=q.value.toLowerCase(),L=[];
  D.vagas.forEach(function(v,i){if(vista(v)!=fm.value)return;if(fr.value&&(v.regiao||"?")!=fr.value)return;if(t&&(v.titulo+" "+(v.empresa||"")).toLowerCase().indexOf(t)<0)return;L.push([v,i])});
  var o=fo.value;
@@ -296,7 +300,7 @@ function draw(){RG=regras();var c=0,n=0,p=0,oc=0,hi=0,nv=0;
   gs.forEach(function(g){var A=L.filter(function(x){return g[1](x[0])});if(A.length)h+='<div class="grp">'+g[0]+' · '+A.length+'</div><div class="grid">'+A.map(function(x){return card(x[0],x[1])}).join("")+'</div>'})}
  else if(fg.value==="cargo"){CATS.forEach(function(ct){var A=L.filter(function(x){return categoria(x[0])===ct[0]});if(A.length)h+='<div class="grp">'+esc(ct[1])+' · '+A.length+'</div><div class="grid">'+A.map(function(x){return card(x[0],x[1])}).join("")+'</div>'})}
  else h='<div class="grid">'+L.map(function(x){return card(x[0],x[1])}).join("")+'</div>';
- $("lista").innerHTML=h;$("nspam").textContent=sp?"("+sp+")":"";var hs="";D.vagas.forEach(function(v,i){if(vista(v)==="z")hs+=card(v,i)});sdDraw();$("lspam").innerHTML=hs?'<div class="grid">'+hs+"</div>":'<div class="box">Nenhuma vaga de Infojobs, Catho ou Vagas.com.br nesta rodada.</div>';drawRegras()}
+ $("lista").innerHTML=h;$("nspam").textContent=sp?"("+sp+")":"";var hs=spamPorCargo();sdDraw();$("lspam").innerHTML=hs?hs:'<div class="box">Nenhuma vaga de Infojobs, Catho ou Vagas.com.br nesta rodada.</div>';drawRegras()}
 function repToken(t){return tb(t).split(" ").filter(function(w){return w.length>2&&["para","com","dos","das","vaga"].indexOf(w)<0})}
 function repSimil(a,b){var x=repToken(a.titulo),y=repToken(b.titulo);if(!x.length||!y.length)return 0;var n=x.filter(function(w){return y.indexOf(w)>=0}).length;return n/Math.max(x.length,y.length)}
 function repMarcar(v){var s=kSolta(v)||("u:"+nrm(v.url)),o="",melhor=0;

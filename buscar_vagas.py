@@ -1788,8 +1788,8 @@ def montar(parciais, fontes):
             if x["url"] not in fora_vistas and x["url"] not in vagas:
                 fora_vistas.add(x["url"]); fora.append(x)
 
-    for u in [u for u in vagas if "jobsora" in u.lower()]:
-        del vagas[u]          # Jobsora não é usado (pedido do André)
+    for u in [u for u in vagas if "jobsora" in u.lower() or "jobrapido" in u.lower()]:
+        del vagas[u]          # Jobsora e Jobrapido não são usados (pedido do André)
     vagas, encerradas_lista, ausentes_n = acompanhar_ausentes(vagas, resultado_por_nome(por_ordem), dia, fora)
     # a mesma vaga vinda de várias fontes/empresas vira um cartão só (os outros links ficam em "Também em")
     unicos, firmes, soltas, repetidas = {}, {}, {}, 0
@@ -2030,7 +2030,7 @@ def com_extras(fontes):
         u = (x.get("url") or "").strip()
         if not u.startswith("http") or norm(u) in tem:
             continue
-        if any(b in u.lower() for b in ("bne.com", "trabalhabrasil", "jobsora")):
+        if any(b in u.lower() for b in ("bne.com", "trabalhabrasil", "jobsora", "jobrapido")):
             continue
         fontes.append({"nome": (x.get("nome") or urlparse(u).netloc)[:80], "tipo": "pagina", "url": u,
                        "grupo": "Minhas fontes", "minha_lista": True})
@@ -2046,6 +2046,7 @@ def main():
     caminho = opcao(args, "--fontes") or (args[0] if modo == "tudo" and args else str(RAIZ / "fontes.json"))
     fontes = json.loads(Path(caminho).read_text("utf-8"))
     fontes = com_extras(fontes)
+    fontes = [x for x in fontes if "jobrapido" not in (x.get("url", "") + x.get("nome", "")).lower()]  # Jobrapido excluído (pedido do André)
     if modo == "plano":
         lotes = max(1, -(-len(fontes) // int(opcao(args, "--tamanho", "30"))))
         print("lotes=" + json.dumps(list(range(lotes))))
