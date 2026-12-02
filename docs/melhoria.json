@@ -1,6 +1,18 @@
 {
- "gerado": "02/12/2026 16:48",
+ "gerado": "02/12/2026 17:20",
  "agora": {
+  "quando": "02/12/2026 17:20",
+  "vagas": 142,
+  "reais": 112,
+  "boas": 19,
+  "fontes": 255,
+  "fontes_ok": 17,
+  "falhou": 8,
+  "sem_lista": 9,
+  "velhas": 8,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "02/12/2026 16:48",
   "vagas": 142,
   "reais": 112,
@@ -12,31 +24,7 @@
   "velhas": 8,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "02/12/2026 14:05",
-  "vagas": 141,
-  "reais": 111,
-  "boas": 18,
-  "fontes": 255,
-  "fontes_ok": 17,
-  "falhou": 11,
-  "sem_lista": 9,
-  "velhas": 8,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "01/12/2026 09:30",
-   "vagas": 145,
-   "reais": 101,
-   "boas": 15,
-   "fontes": 267,
-   "fontes_ok": 27,
-   "falhou": 79,
-   "sem_lista": 48,
-   "velhas": 9,
-   "resgatadas": 2
-  },
   {
    "quando": "01/12/2026 11:07",
    "vagas": 154,
@@ -192,6 +180,18 @@
    "sem_lista": 9,
    "velhas": 8,
    "resgatadas": 0
+  },
+  {
+   "quando": "02/12/2026 17:20",
+   "vagas": 142,
+   "reais": 112,
+   "boas": 19,
+   "fontes": 255,
+   "fontes_ok": 17,
+   "falhou": 8,
+   "sem_lista": 9,
+   "velhas": 8,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -239,16 +239,16 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 16,
-  "Carregou, sem vaga compatível hoje": 21,
+  "OK, com vagas compatíveis": 17,
+  "Carregou, sem vaga compatível hoje": 22,
   "Falhou": 8,
   "Não achou a lista de vagas (ficou na página inicial)": 9,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 176,
-  "Carregou, só vagas fora do RS": 2,
-  "Carregou, vagas descartadas pelos filtros": 10,
-  "Abriu a página, mas sem nenhuma vaga listada": 3
+  "Carregou, vagas descartadas pelos filtros": 9,
+  "Abriu a página, mas sem nenhuma vaga listada": 3,
+  "Carregou, só vagas fora do RS": 1
  },
  "consertar": [
   {
@@ -326,7 +326,7 @@
    "url": "https://www.feevale.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 10 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -420,12 +420,6 @@
    "dias": 252
   },
   {
-   "titulo": "Analista de Controladoria",
-   "empresa": "Trabalhe Conosco-Confidencial",
-   "url": "https://trabalheconoscoconf.gupy.io/job/eyJqb2JJZCI6MTIyNzg1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 99
-  },
-  {
    "titulo": "Open job preview for: Gerente Administrativo Comercial | Unidade de Santo Ângelo - Santo Ângelo",
    "empresa": "Oral Sin Implantes",
    "url": "https://br.jobrapido.com/jobpreview/225130195181371392?redirectTo=https%253A%252F%252Fapply.jobrapido.jobcopilot.com%252Fe0811df3b2d4425b2d59c3a07ef5e32d%252Fapply%253Futm_source%253Djobrapido_organic%2526utm_term%253Djob_feed%2526utm_content%253DGerente%252BAdministrativo%252BComercial&w=gerente%20administrativo%20financeiro&l=estado%20do%20rio%20grande%20do%20sul&r=60&p=1",
@@ -454,6 +448,12 @@
    "empresa": "Grupo DRSUL Concessionárias",
    "url": "https://grupodrsul.gupy.io/job/eyJqb2JJZCI6MTE2NDkwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 140
+  },
+  {
+   "titulo": "Analista de Controladoria",
+   "empresa": "Trabalhe Conosco-Confidencial",
+   "url": "https://trabalheconoscoconf.gupy.io/job/eyJqb2JJZCI6MTIyNzg1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 99
   }
  ]
 }
