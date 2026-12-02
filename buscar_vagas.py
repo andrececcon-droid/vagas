@@ -800,6 +800,39 @@ ENCERRADA_RE = re.compile(
     r"inscri[cç][oõ]es?\s+(?:j[aá]\s+)?(?:foram\s+|est[aã]o\s+)?encerradas?|"
     r"n[aã]o\s+(?:est[aá]\s+mais\s+)?aceita(?:ndo)?\s+(?:mais\s+)?candidaturas|"
     r"no\s+longer\s+accepting|this\s+job\s+is\s+no\s+longer|oportunidade\s+encerrada|processo\s+seletivo\s+encerrado", re.I)
+EVERGREEN_RE = re.compile(r"banco\s+de\s+(?:talentos|curr[ií]culos)|cadastro\s+reserva|talent\s+pool|oportunidades?\s+futuras?|"
+                          r"cadastre[- ]se\s+(?:no|em)\s+(?:nosso\s+)?banco", re.I)
+
+
+def vaga_parada(v, h, dia):
+    """Risco de a vaga estar parada/fantasma (0-100). Sinais: tempo aberta, repostada com outro endereço, texto de banco de
+    talentos/cadastro reserva, descrição vazia. É ordem para conferir, não prova de que a vaga é falsa."""
+    pontos, sinais = 0, []
+    hoje = dt.date.fromisoformat(dia)
+    idade = 0
+    for d in (v.get("data_iso"), h.get("primeira")):
+        try:
+            idade = max(idade, (hoje - dt.date.fromisoformat(d)).days) if d else idade
+        except ValueError:
+            pass
+    if idade >= 90:
+        pontos += 40; sinais.append(f"aberta há {idade} dias")
+    elif idade >= 60:
+        pontos += 30; sinais.append(f"aberta há {idade} dias")
+    elif idade >= 30:
+        pontos += 15; sinais.append(f"aberta há {idade} dias")
+    if v.get("ja_vista_em"):
+        d = v["ja_vista_em"]
+        pontos += 25; sinais.append(f"a mesma vaga já tinha aparecido em {d[8:10]}/{d[5:7]} com outro endereço")
+    desc = v.get("descricao") or ""
+    if EVERGREEN_RE.search((v.get("titulo") or "") + " " + desc[:2500]):
+        pontos += 35; sinais.append("parece banco de talentos ou cadastro reserva")
+    if desc and len(desc) < 300 and v.get("link_status") != "alerta":
+        pontos += 10; sinais.append("descrição muito curta")
+    nivel = "alto" if pontos >= 60 else "médio" if pontos >= 30 else "baixo"
+    return {"pontos": min(pontos, 100), "nivel": nivel, "sinais": sinais}
+
+
 RITMO_MIN_RODADAS = 12     # rodadas de observação antes de mudar o ritmo de uma fonte (~3 dias)
 RITMO_FRIA_DIAS = 14       # sem trazer nenhuma vaga há tantos dias = fria
 RITMO_MORNA_TAXA = 0.25    # média de vagas por rodada abaixo disso = morna
@@ -1852,13 +1885,14 @@ def montar(parciais, fontes):
             hist["chaves"][chv] = {"primeira": h["primeira"], "url": url}
         v["nova"] = h["primeira"] == dia
         v["primeira"] = h["primeira"]
+        v["parada"] = vaga_parada(v, h, dia)
         if v["nivel"] == "Alta" and not h.get("avisada"):
             if primeira_rodada:
                 h["avisada"] = True       # na 1ª rodada não manda aviso de tudo de uma vez
             else:
                 novas_alta.append(v)
         lista.append(v)
-    lista.sort(key=lambda v: (bool(v.get("ausente")), v["nivel"] != "Alta", -len(v.get("comp", [])), not v["nova"]))
+    lista.sort(key=lambda v: (bool(v.get("ausente")), (v.get("parada") or {}).get("nivel") == "alto", v["nivel"] != "Alta", -len(v.get("comp", [])), not v["nova"]))
     for v in novas_alta[:20]:
         hist["vagas"][v["url"]]["avisada"] = True
     escrever_aviso(novas_alta[:20], len(novas_alta), carimbo)
@@ -1947,6 +1981,8 @@ def montar(parciais, fontes):
         "madrugada": resumo_madrugada(resultado, agora),
         "repetidas": dict(REP_RESUMO),
         "ritmo": resumo_ritmo(resultado),
+        "paradas": {"alto": sum(1 for v in lista if (v.get("parada") or {}).get("nivel") == "alto"),
+                    "medio": sum(1 for v in lista if (v.get("parada") or {}).get("nivel") == "médio")},
         "regras": {"nota_min": NOTA_MIN, "nota_alta": 80, "excluidos": EXCLUIR, "contabil": "contador, analista/coordenador contábil, exige CRC",
                    "local": "só Rio Grande do Sul (e remoto)", "paginas_max": 4, "rolagens_max": 4,
                    "navegador_reserva_max": 40, "abre_link_max": 250}}

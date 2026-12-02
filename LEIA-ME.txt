@@ -1,14 +1,9 @@
-MELHORIA 1 - Ritmo por fonte (inclui tudo da melhoria 3 e das repetidas)
+PACOTE 02/12 - vaga parada + e-mails lidos
+SUBIR NO GITHUB (raiz do repositório, substituindo): buscar_vagas.py e modelo.html
+NÃO SUBIR NO GITHUB: rotina-gmail.gs (tem a sua chave). Ele vai só no Google Apps Script.
 
-Suba os 2 arquivos na RAIZ do repositorio e rode Actions > Buscar vagas.
-
-COMO FUNCIONA
-- Nos primeiros ~3 dias (12 rodadas) o robo so observa: todas as fontes rodam.
-- Depois, cada fonte ganha um ritmo:
-  quente = traz vagas com frequencia -> roda em toda rodada
-  morna  = traz pouco (menos de 1 vaga a cada 4 rodadas) -> roda so na rodada do meio-dia e na madrugada
-  fria   = nunca trouxe vaga, ou nao traz ha 14 dias -> roda so na madrugada (02h03)
-- Fonte fria que voltar a trazer vaga na madrugada sobe sozinha de ritmo.
-- Nunca descansam: suas fontes (Minhas fontes), APIs (Gupy, plataformas) e alertas.
-- As vagas das fontes que descansam continuam na lista (nao viram "sumiu da fonte").
-- Painel: aba Auditoria > bloco "Ritmo por fonte".
+No Google (uma vez só, para o "marcar como lido" funcionar):
+1. script.google.com > seu projeto > apague o código antigo e cole o rotina-gmail.gs novo > Salvar.
+2. Executar > doGet (aceite a nova permissão do Gmail: "ver, editar e organizar e-mails").
+3. Implantar > Gerenciar implantações > lápis > Versão: Nova versão > Implantar.
+O endereço e a chave continuam os mesmos.
