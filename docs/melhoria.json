@@ -1,6 +1,18 @@
 {
- "gerado": "02/12/2026 11:47",
+ "gerado": "02/12/2026 11:54",
  "agora": {
+  "quando": "02/12/2026 11:54",
+  "vagas": 140,
+  "reais": 110,
+  "boas": 18,
+  "fontes": 255,
+  "fontes_ok": 17,
+  "falhou": 20,
+  "sem_lista": 21,
+  "velhas": 8,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "02/12/2026 11:47",
   "vagas": 140,
   "reais": 108,
@@ -12,30 +24,7 @@
   "velhas": 8,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "02/12/2026 11:29",
-  "vagas": 139,
-  "reais": 109,
-  "boas": 17,
-  "fontes": 267,
-  "fontes_ok": 27,
-  "falhou": 21,
-  "sem_lista": 21,
-  "velhas": 8,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "30/11/2026 17:15",
-   "vagas": 65,
-   "reais": 24,
-   "boas": 11,
-   "fontes": 230,
-   "fontes_ok": 23,
-   "falhou": 66,
-   "sem_lista": 38,
-   "velhas": 3
-  },
   {
    "quando": "30/11/2026 18:10",
    "vagas": 97,
@@ -189,18 +178,30 @@
    "sem_lista": 21,
    "velhas": 8,
    "resgatadas": 0
+  },
+  {
+   "quando": "02/12/2026 11:54",
+   "vagas": 140,
+   "reais": 110,
+   "boas": 18,
+   "fontes": 255,
+   "fontes_ok": 17,
+   "falhou": 20,
+   "sem_lista": 21,
+   "velhas": 8,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 17,
-   "boas": 12,
+   "vagas": 18,
+   "boas": 13,
    "velhas": 7
   },
   {
    "fonte": "Jobrapido Brasil",
-   "vagas": 83,
+   "vagas": 84,
    "boas": 2,
    "velhas": 1
   },
@@ -236,7 +237,7 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 19,
+  "OK, com vagas compatíveis": 17,
   "Carregou, sem vaga compatível hoje": 22,
   "Falhou": 20,
   "Não achou a lista de vagas (ficou na página inicial)": 21,
@@ -244,7 +245,7 @@
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 150,
   "Carregou, só vagas fora do RS": 2,
-  "Carregou, vagas descartadas pelos filtros": 8,
+  "Carregou, vagas descartadas pelos filtros": 10,
   "Abriu a página, mas sem nenhuma vaga listada": 3
  },
  "consertar": [
@@ -531,7 +532,7 @@
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 15,
+   "vagas": 16,
    "boas": 1
   },
   "Coordenador adm-financeiro": {
@@ -559,9 +560,9 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "32 das 140 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 108 vagas reais hoje.",
+  "30 das 140 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 110 vagas reais hoje.",
   "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "90 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "91 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "20 fontes falharam e 21 ficaram na página inicial de 255: é aqui que a busca mais perde vagas."
  ],
  "velhas": [
