@@ -800,6 +800,41 @@ ENCERRADA_RE = re.compile(
     r"inscri[cç][oõ]es?\s+(?:j[aá]\s+)?(?:foram\s+|est[aã]o\s+)?encerradas?|"
     r"n[aã]o\s+(?:est[aá]\s+mais\s+)?aceita(?:ndo)?\s+(?:mais\s+)?candidaturas|"
     r"no\s+longer\s+accepting|this\s+job\s+is\s+no\s+longer|oportunidade\s+encerrada|processo\s+seletivo\s+encerrado", re.I)
+RITMO_MIN_RODADAS = 12     # rodadas de observação antes de mudar o ritmo de uma fonte (~3 dias)
+RITMO_FRIA_DIAS = 14       # sem trazer nenhuma vaga há tantos dias = fria
+RITMO_MORNA_TAXA = 0.25    # média de vagas por rodada abaixo disso = morna
+RITMO_RESUMO = {"quente": 0, "morna": 0, "fria": 0, "puladas": 0, "descansando": []}
+
+
+def ritmo_fonte(f, h):
+    """quente = roda em toda rodada; morna = só na rodada do meio-dia e na madrugada; fria = só na madrugada.
+    Só muda depois de RITMO_MIN_RODADAS rodadas de observação. Fontes suas (Minhas fontes), alertas e APIs sempre rodam."""
+    if f.get("tipo") != "pagina" or f.get("minha_lista") or f.get("grupo") in ("Minhas fontes", "Alerta por e-mail"):
+        return "quente"
+    rod, tot = h.get("rodadas", 0), h.get("vagas_total", 0)
+    if rod < RITMO_MIN_RODADAS:
+        return "quente"
+    if tot == 0:
+        return "fria"
+    ult = h.get("ultima_vaga")
+    if ult:
+        try:
+            if (hoje_brt() - dt.date.fromisoformat(ult)).days >= RITMO_FRIA_DIAS:
+                return "fria"
+        except ValueError:
+            pass
+    return "morna" if tot / rod < RITMO_MORNA_TAXA else "quente"
+
+
+def descansar_agora(rit):
+    """A madrugada (PROFUNDO) roda tudo; de dia a fria descansa e a morna só roda por volta do meio-dia (BRT)."""
+    if PROFUNDO or rit == "quente":
+        return False
+    if rit == "morna":
+        return not (11 <= dt.datetime.now(BRT).hour <= 13)
+    return True
+
+
 AUSENCIAS_MAX = 3      # rodadas seguidas sem aparecer na lista da própria fonte (que abriu normalmente) = encerrada
 ENCERRADAS_DIAS = 30   # quanto tempo a vaga encerrada fica visível na lista "Encerradas"
 
@@ -1436,7 +1471,18 @@ def coletar(fontes, indices):
             except Exception as e:  # noqa
                 print("Navegador indisponível:", str(e)[:80])
         for i in indices:
+            rit = ritmo_fonte(fontes[i], hist_fontes.get(fontes[i].get("nome"), {}))
+            RITMO_RESUMO[rit] += 1
+            if descansar_agora(rit):
+                RITMO_RESUMO["puladas"] += 1
+                resultado.append({"nome": fontes[i]["nome"], "url": fontes[i].get("url", ""), "tipo": fontes[i]["tipo"],
+                                  "grupo": fontes[i].get("grupo", ""), "status": "Não rodou (ritmo): descansa de dia",
+                                  "detalhe": ("Fonte fria: não trouxe vaga compatível nas últimas rodadas; roda só na madrugada."
+                                              if rit == "fria" else "Fonte morna: traz poucas vagas; roda só na rodada do meio-dia e na madrugada."),
+                                  "vagas": 0, "ritmo": rit, "ordem": i})
+                continue
             r, achadas = processar_fonte(fontes[i], browser, hist_fontes)
+            r["ritmo"] = rit
             if PROFUNDO and (r.get("status") == "Falhou" or not achadas):
                 # madrugada: tenta de novo as fontes que falharam ou vieram vazias (até 2 vezes, com pausa)
                 for tent in (1, 2):
@@ -1592,6 +1638,20 @@ def resumo_madrugada(resultado, agora):
     except Exception:  # noqa
         return None
 
+
+
+def resumo_ritmo(resultado):
+    """Quantas fontes estão em cada ritmo nesta rodada e quais descansaram."""
+    c = {"quente": 0, "morna": 0, "fria": 0}
+    desc = []
+    for r in resultado:
+        if r.get("ritmo") in c:
+            c[r["ritmo"]] += 1
+        if str(r.get("status", "")).startswith("Não rodou (ritmo)"):
+            desc.append({"nome": r["nome"], "ritmo": r.get("ritmo", "")})
+    c["descansando"] = desc[:60]
+    c["total_descansando"] = len(desc)
+    return c
 
 
 def resultado_por_nome(por_ordem):
@@ -1765,6 +1825,8 @@ def montar(parciais, fontes):
         h["falhas"] = h["falhas"] + 1 if r["status"] == "Falhou" else 0
         h["rodadas"] = h.get("rodadas", 0) + 1
         h["vagas_total"] = h.get("vagas_total", 0) + r["vagas"]
+        if r["vagas"] > 0:
+            h["ultima_vaga"] = dia
 
     ap = RAIZ / "dados" / "aprendizado.json"
     try:
@@ -1804,7 +1866,8 @@ def montar(parciais, fontes):
     contar = lambda *pref: sum(1 for r in resultado if r["status"].startswith(pref))
     saude = {"total": len(resultado), "ok": contar("OK"), "sem_vaga": contar("Carregou, "),
              "sem_leitura": contar("Carregou sem lista", "Não achou", "Abriu a página"), "falhou": contar("Falhou"), "pausadas": contar("Pausada"),
-             "nao_lidas": contar("Não lida", "Não rodou", "Sem link")}
+             "nao_lidas": contar("Não lida", "Não rodou", "Sem link") - contar("Não rodou (ritmo)"),
+             "descansando": contar("Não rodou (ritmo)")}
     # Sugestão de limpeza = só o veredito do aprendizado (mínimo de dias de observação); nada some sozinho.
     limpeza = [{"nome": x["nome"], "url": x["url"], "grupo": x["grupo"], "rodadas": x["rodadas"]}
                for x in aprendizado["lista"] if x["cat"] == "excluir"]
@@ -1883,6 +1946,7 @@ def montar(parciais, fontes):
         "aprendizado": aprendizado,
         "madrugada": resumo_madrugada(resultado, agora),
         "repetidas": dict(REP_RESUMO),
+        "ritmo": resumo_ritmo(resultado),
         "regras": {"nota_min": NOTA_MIN, "nota_alta": 80, "excluidos": EXCLUIR, "contabil": "contador, analista/coordenador contábil, exige CRC",
                    "local": "só Rio Grande do Sul (e remoto)", "paginas_max": 4, "rolagens_max": 4,
                    "navegador_reserva_max": 40, "abre_link_max": 250}}

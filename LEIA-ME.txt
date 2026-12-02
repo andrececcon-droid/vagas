@@ -1,12 +1,14 @@
-MELHORIA 3 - Vaga que sumiu = Encerrada, e vaga velha perde nota
+MELHORIA 1 - Ritmo por fonte (inclui tudo da melhoria 3 e das repetidas)
 
-Suba os 2 arquivos na RAIZ do repositorio (Add file > Upload files) e rode Actions > Buscar vagas.
+Suba os 2 arquivos na RAIZ do repositorio e rode Actions > Buscar vagas.
 
-O QUE MUDA
-- O robo guarda as vagas que ja viu (dados/vagas_vistas.json).
-- Se uma vaga some da lista da propria fonte, mas a fonte abriu normalmente, ela continua na lista com o aviso
-  "sumiu da fonte (1/3)" ou "(2/3)". Na 3a rodada seguida, vai para Encerradas.
-- Fonte que falhou NAO conta como ausencia (nao encerra vaga por erro do site).
-- Se a pagina da vaga diz que foi encerrada ou o prazo venceu, vai direto para Encerradas.
-- Vaga com mais de 30 dias perde nota (de 7 para 3 ate 45 dias; depois 0). Vaga carregada que cair abaixo de 65 vai para Encerradas.
-- No painel, aba Vagas: filtro novo "Encerradas (n)" com o motivo e a data. Ficam 30 dias.
+COMO FUNCIONA
+- Nos primeiros ~3 dias (12 rodadas) o robo so observa: todas as fontes rodam.
+- Depois, cada fonte ganha um ritmo:
+  quente = traz vagas com frequencia -> roda em toda rodada
+  morna  = traz pouco (menos de 1 vaga a cada 4 rodadas) -> roda so na rodada do meio-dia e na madrugada
+  fria   = nunca trouxe vaga, ou nao traz ha 14 dias -> roda so na madrugada (02h03)
+- Fonte fria que voltar a trazer vaga na madrugada sobe sozinha de ritmo.
+- Nunca descansam: suas fontes (Minhas fontes), APIs (Gupy, plataformas) e alertas.
+- As vagas das fontes que descansam continuam na lista (nao viram "sumiu da fonte").
+- Painel: aba Auditoria > bloco "Ritmo por fonte".
