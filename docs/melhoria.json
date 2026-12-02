@@ -1,6 +1,18 @@
 {
- "gerado": "02/12/2026 17:20",
+ "gerado": "02/12/2026 17:59",
  "agora": {
+  "quando": "02/12/2026 17:59",
+  "vagas": 141,
+  "reais": 112,
+  "boas": 19,
+  "fontes": 255,
+  "fontes_ok": 17,
+  "falhou": 8,
+  "sem_lista": 9,
+  "velhas": 8,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "02/12/2026 17:20",
   "vagas": 142,
   "reais": 112,
@@ -12,31 +24,7 @@
   "velhas": 8,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "02/12/2026 16:48",
-  "vagas": 142,
-  "reais": 112,
-  "boas": 19,
-  "fontes": 255,
-  "fontes_ok": 16,
-  "falhou": 8,
-  "sem_lista": 9,
-  "velhas": 8,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "01/12/2026 11:07",
-   "vagas": 154,
-   "reais": 130,
-   "boas": 19,
-   "fontes": 267,
-   "fontes_ok": 30,
-   "falhou": 66,
-   "sem_lista": 44,
-   "velhas": 10,
-   "resgatadas": 0
-  },
   {
    "quando": "01/12/2026 11:50",
    "vagas": 119,
@@ -184,6 +172,18 @@
   {
    "quando": "02/12/2026 17:20",
    "vagas": 142,
+   "reais": 112,
+   "boas": 19,
+   "fontes": 255,
+   "fontes_ok": 17,
+   "falhou": 8,
+   "sem_lista": 9,
+   "velhas": 8,
+   "resgatadas": 0
+  },
+  {
+   "quando": "02/12/2026 17:59",
+   "vagas": 141,
    "reais": 112,
    "boas": 19,
    "fontes": 255,
@@ -401,7 +401,7 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "30 das 142 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 112 vagas reais hoje.",
+  "29 das 141 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 112 vagas reais hoje.",
   "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "92 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "8 fontes falharam e 9 ficaram na página inicial de 255: é aqui que a busca mais perde vagas."
