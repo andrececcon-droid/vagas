@@ -1,10 +1,10 @@
 {
- "gerado": "02/12/2026 16:45",
+ "gerado": "02/12/2026 16:48",
  "modo_corrigir": true,
  "resumo": {
-  "ok": 22,
+  "ok": 21,
   "aviso": 1,
-  "erro": 0,
+  "erro": 1,
   "corrigidos": 0
  },
  "verificacoes": [
@@ -89,7 +89,7 @@
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
-   "detalhe": "painel gerado (1152 KB)",
+   "detalhe": "painel gerado (1153 KB)",
    "corrigido": false
   },
   {
@@ -103,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 3 h (02/12/2026 14:05), 141 vaga(s)",
+   "detalhe": "há 0 h (02/12/2026 16:48), 142 vaga(s)",
    "corrigido": false
   },
   {
@@ -136,9 +136,9 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: rodando agora",
-   "status": "ok",
-   "detalhe": "tem uma rodada em andamento",
+   "titulo": "Buscar vagas: última rodada",
+   "status": "erro",
+   "detalhe": "terminou com “cancelled”",
    "corrigido": false
   },
   {
@@ -171,5 +171,10 @@
   }
  ],
  "correcoes": [],
- "pendencias": []
+ "pendencias": [
+  {
+   "titulo": "Buscar vagas: última rodada",
+   "passo": "Abra https://github.com/andrececcon-droid/vagas/actions/runs/46955310321 , clique no passo vermelho e me mande o texto do erro."
+  }
+ ]
 }
