@@ -326,7 +326,7 @@
   "rodadas": 37,
   "lidas_ok": 3,
   "dias_lista": 1,
-  "candidatos": 6222,
+  "candidatos": 6233,
   "aceitos": 4,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -4843,8 +4843,8 @@
   "rodadas": 38,
   "lidas_ok": 38,
   "dias_lista": 6,
-  "candidatos": 351,
-  "aceitos": 94,
+  "candidatos": 352,
+  "aceitos": 95,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.pageexecutive.com → próxima vez abro direto"
@@ -6701,13 +6701,23 @@
    "2026-12-03"
   ],
   "rodadas": 37,
-  "lidas_ok": 37,
+  "lidas_ok": 36,
   "dias_lista": 6,
-  "candidatos": 3703,
-  "aceitos": 1172,
-  "erros": {},
+  "candidatos": 3651,
+  "aceitos": 1152,
+  "erros": {
+   "HTTP 403 (bloqueio ao robô)": {
+    "n": 5,
+    "ultimo": "2026-12-03"
+   },
+   "Erro de rede: Page.evaluate: TypeError: Cannot read properties o": {
+    "n": 1,
+    "ultimo": "2026-12-03"
+   }
+  },
   "licoes": [
-   "28/11: achei a lista de vagas em https://www.infojobs.com.br/vagas-de-analista-financeiro-em-porto-alegre,-rs.asp → próxima vez abro direto"
+   "28/11: achei a lista de vagas em https://www.infojobs.com.br/vagas-de-analista-financeiro-em-porto-alegre,-rs.asp → próxima vez abro direto",
+   "03/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -6723,7 +6733,9 @@
    "cabecalho",
    "direto",
    "navegador"
-  ]
+  ],
+  "resgate_em": "2026-12-03",
+  "resgate_achou": false
  },
  "Catho POA – Gerente financeiro e controller": {
   "primeiro": "2026-11-28",
@@ -7579,9 +7591,9 @@
    "2026-12-03"
   ],
   "rodadas": 33,
-  "lidas_ok": 6,
-  "dias_lista": 2,
-  "candidatos": 24,
+  "lidas_ok": 7,
+  "dias_lista": 3,
+  "candidatos": 42,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
@@ -7603,7 +7615,8 @@
   ],
   "dias_lista_set": [
    "2026-11-30",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-03"
   ],
   "melhor": "navegador",
   "lista_url": "https://staffrh.selecty.com.br/",
