@@ -1,7 +1,7 @@
 {
- "quando": "02/12/2026 05:19",
- "testadas": 266,
- "abriram": 185,
+ "quando": "03/12/2026 05:19",
+ "testadas": 254,
+ "abriram": 177,
  "resolveram": [
   "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
   "Recrutei – Porto Alegre",
@@ -47,6 +47,8 @@
   "Neo Tempus RH",
   "Staff RH (site)",
   "Avante RH",
+  "SINE Porto Alegre / FGTAS",
+  "Vagas POA",
   "Metta Capital Humano",
   "Grupo Selpe",
   "Ponto Currículo",
@@ -60,9 +62,7 @@
   "Integra RH",
   "Hunt RH",
   "deBernt",
-  "Wide",
-  "Page Personnel",
-  "LHH Brasil"
+  "Wide"
  ],
  "sem_sucesso": [
   {
@@ -114,16 +114,6 @@
    "nome": "AP RH",
    "url": "https://www.aprh.com.br",
    "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "SINE Porto Alegre / FGTAS",
-   "url": "https://www.fgtas.rs.gov.br",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Vagas POA",
-   "url": "https://www.vagaspoa.com.br/",
-   "erro": "HTTP 520 (site com problema)"
   },
   {
    "nome": "Rhizoma RH",
@@ -191,6 +181,11 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
    "nome": "Sebrae RS",
    "url": "https://www.sebrae-rs.com.br/",
    "erro": "Demorou demais (timeout)"
@@ -214,6 +209,11 @@
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "erro": "Endereço não existe (DNS)"
+  },
+  {
+   "nome": "Iguatemi Porto Alegre",
+   "url": "https://www.iguatemi.com.br/portoalegre",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Fesa Group (.com.br)",
@@ -401,11 +401,6 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Jobrapido Brasil – gerente financeiro – Rio Grande do Sul",
-   "url": "https://br.jobrapido.com/?w=gerente+financeiro&l=Rio+Grande+do+Sul",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
    "nome": "Jooble Brasil – gerente administrativo financeiro – Porto Alegre",
    "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Porto-Alegre",
    "erro": "HTTP 403 (bloqueio ao robô)"
@@ -418,11 +413,6 @@
   {
    "nome": "Jooble Brasil – controller – Porto Alegre",
    "url": "https://br.jooble.org/emprego-controller/Porto-Alegre",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "Jobrapido Brasil – controller – Porto Alegre",
-   "url": "https://br.jobrapido.com/?w=controller&l=Porto+Alegre",
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
@@ -441,11 +431,6 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Jobrapido Brasil – coordenador financeiro – Rio Grande do Sul",
-   "url": "https://br.jobrapido.com/?w=coordenador+financeiro&l=Rio+Grande+do+Sul",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
    "nome": "Jooble Brasil – fp&a – Porto Alegre",
    "url": "https://br.jooble.org/emprego-fpa/Porto-Alegre",
    "erro": "HTTP 403 (bloqueio ao robô)"
@@ -461,15 +446,15 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Jobrapido Brasil – diretor financeiro – Porto Alegre",
-   "url": "https://br.jobrapido.com/?w=diretor+financeiro&l=Porto+Alegre",
+   "nome": "Jooble Brasil – diretor financeiro – Rio Grande do Sul",
+   "url": "https://br.jooble.org/emprego-diretor-financeiro/Rio-Grande-do-Sul",
    "erro": "HTTP 403 (bloqueio ao robô)"
   }
  ],
- "resgatadas": 0,
+ "resgatadas": 1,
  "modos": {
-  "cabecalho": 105,
-  "direto": 60,
-  "navegador": 15
+  "direto": 84,
+  "cabecalho": 75,
+  "navegador": 13
  }
 }
