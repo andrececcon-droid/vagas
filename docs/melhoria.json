@@ -1,6 +1,18 @@
 {
- "gerado": "03/12/2026 08:08",
+ "gerado": "03/12/2026 09:03",
  "agora": {
+  "quando": "03/12/2026 09:03",
+  "vagas": 51,
+  "reais": 29,
+  "boas": 18,
+  "fontes": 254,
+  "fontes_ok": 18,
+  "falhou": 8,
+  "sem_lista": 6,
+  "velhas": 6,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "03/12/2026 08:08",
   "vagas": 51,
   "reais": 28,
@@ -12,31 +24,7 @@
   "velhas": 6,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "03/12/2026 05:19",
-  "vagas": 140,
-  "reais": 112,
-  "boas": 18,
-  "fontes": 255,
-  "fontes_ok": 17,
-  "falhou": 77,
-  "sem_lista": 60,
-  "velhas": 7,
-  "resgatadas": 1
- },
  "evolucao": [
-  {
-   "quando": "02/12/2026 05:19",
-   "vagas": 96,
-   "reais": 72,
-   "boas": 16,
-   "fontes": 267,
-   "fontes_ok": 25,
-   "falhou": 81,
-   "sem_lista": 60,
-   "velhas": 8,
-   "resgatadas": 0
-  },
   {
    "quando": "02/12/2026 08:27",
    "vagas": 132,
@@ -192,6 +180,18 @@
    "sem_lista": 8,
    "velhas": 6,
    "resgatadas": 0
+  },
+  {
+   "quando": "03/12/2026 09:03",
+   "vagas": 51,
+   "reais": 29,
+   "boas": 18,
+   "fontes": 254,
+   "fontes_ok": 18,
+   "falhou": 8,
+   "sem_lista": 6,
+   "velhas": 6,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -200,6 +200,12 @@
    "vagas": 18,
    "boas": 13,
    "velhas": 6
+  },
+  {
+   "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
+   "vagas": 2,
+   "boas": 2,
+   "velhas": 0
   },
   {
    "fonte": "Robert Half",
@@ -220,28 +226,29 @@
    "velhas": 0
   },
   {
-   "fonte": "Page Executive",
-   "vagas": 2,
+   "fonte": "Stanton Chase Brasil",
+   "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Stanton Chase Brasil",
+   "fonte": "Page Executive",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 17,
-  "Carregou, sem vaga compatível hoje": 25,
-  "Falhou": 7,
-  "Não achou a lista de vagas (ficou na página inicial)": 8,
-  "Carregou sem lista de vagas (JavaScript ou login)": 4,
+  "OK, com vagas compatíveis": 18,
+  "Carregou, sem vaga compatível hoje": 26,
+  "Falhou": 8,
+  "Carregou sem lista de vagas (JavaScript ou login)": 3,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 175,
+  "Carregou, vagas já listadas por outra fonte": 1,
+  "Não achou a lista de vagas (ficou na página inicial)": 6,
   "Carregou, vagas descartadas pelos filtros": 8,
-  "Abriu a página, mas sem nenhuma vaga listada": 3,
+  "Abriu a página, mas sem nenhuma vaga listada": 2,
   "Carregou, só vagas fora do RS": 1
  },
  "consertar": [
@@ -260,13 +267,6 @@
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Hays",
-   "url": "https://www.hays.com.br/empregos-pesquisar/no-porto-alegre-brasil?q=&location=Porto%20Alegre,%20Brasil&jobSource=HaysGCJ",
-   "grupo": "Favorita",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 5 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
    "nome": "InNova RH",
    "url": "https://www.innovarecursoshumanos.com.br/#oportunidades",
    "grupo": "Favorita",
@@ -279,13 +279,6 @@
    "grupo": "Favorita",
    "status": "Falhou",
    "detalhe": "HTTP 404 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Randstad",
-   "url": "https://myrandstad.randstad.com.br/",
-   "grupo": "Favorita",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Staff RH (Selecty)",
@@ -313,7 +306,7 @@
    "url": "https://www.feevale.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 5 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -349,6 +342,13 @@
    "grupo": "Outra fonte",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -361,8 +361,8 @@
    "boas": 2
   },
   "Controller / Controladoria": {
-   "vagas": 8,
-   "boas": 8
+   "vagas": 9,
+   "boas": 9
   },
   "FP&A / planejamento financeiro": {
    "vagas": 3,
@@ -373,8 +373,8 @@
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 11,
-   "boas": 6
+   "vagas": 12,
+   "boas": 7
   }
  },
  "lacunas": [
@@ -383,10 +383,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "23 das 51 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 28 vagas reais hoje.",
+  "22 das 51 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 29 vagas reais hoje.",
   "6 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "10 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "7 fontes falharam e 8 ficaram na página inicial de 254: é aqui que a busca mais perde vagas.",
+  "9 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "8 fontes falharam e 6 ficaram na página inicial de 254: é aqui que a busca mais perde vagas.",
   "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
  ],
  "velhas": [
