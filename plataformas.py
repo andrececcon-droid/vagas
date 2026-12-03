@@ -23,8 +23,9 @@ RE_ATS = {
     "lever": re.compile(r"jobs\.(eu\.)?lever\.co/([A-Za-z0-9_\-\.]{2,50})"),
     "recruitee": re.compile(r"https?://([a-z0-9\-]{2,40})\.recruitee\.com"),
     "quickin": re.compile(r"api\.quickin\.io/public/([a-f0-9]{24})"),
+    "selecty": re.compile(r"https?://([a-z0-9\-]{2,40})\.selecty\.com\.br", re.I),
 }
-IGNORAR = {"embed", "api", "www", "jobs", "careers", "boards"}
+IGNORAR = {"embed", "api", "www", "jobs", "careers", "boards", "app", "portal"}
 
 
 def _get(url, **kw):
@@ -46,9 +47,9 @@ def descobrir(urls):
     def ler(u):
         try:
             r = requests.get(u, headers={"User-Agent": UA}, timeout=12)
-            return r.text[:600_000] if r.status_code == 200 else ""
+            return (r.text[:600_000] if r.status_code == 200 else "") + " " + u    # o próprio endereço também conta (ex.: staffrh.selecty.com.br)
         except Exception:
-            return ""
+            return " " + u
     with cf.ThreadPoolExecutor(max_workers=16) as ex:
         for html in ex.map(ler, urls):
             for plat, rx in RE_ATS.items():
@@ -125,7 +126,185 @@ def _quickin(tok):
              "data": (j.get("created_at") or "")[:10], "empresa": tok} for j in (lista or [])]
 
 
-LEITORES = {"greenhouse": _gh, "lever": _lever, "recruitee": _recruitee, "quickin": _quickin}
+def _selecty(tok):
+    """Portais Selecty (xxx.selecty.com.br): a lista vem de POST /backend/vacancy (JSON). O site em si só mostra "ative o JavaScript"."""
+    base = f"https://{tok}.selecty.com.br"
+    r = requests.post(base + "/backend/vacancy", json={}, timeout=25,
+                      headers={"User-Agent": UA, "Accept": "application/json", "Origin": base, "Referer": base + "/"})
+    r.raise_for_status()
+    out = []
+    for j in (r.json().get("items") or []):
+        if j.get("published") is False or j.get("unlisted") or j.get("finished_date") or j.get("cancelation_date"):
+            continue
+        titulo = (j.get("occupation") or "").strip()
+        if not titulo or not j.get("id"):
+            continue
+        emp = (j.get("company_name") or "").strip()
+        local = " - ".join(x for x in (j.get("city"), j.get("state")) if x)
+        if (j.get("workplace_type") or "").lower().startswith("remot"):
+            local += " remoto"
+        sal = (j.get("salary") or "").strip()
+        out.append({"titulo": titulo, "url": f"{base}/vaga/{j['id']}/{j.get('slug') or ''}".rstrip("/"), "local": local,
+                    "desc": ((j.get("activities") or "") + " " + (j.get("requirements") or ""))[:3000]
+                            + ("" if sal in ("", "0,01", "R$ 0,01") else f" Salário R$ {sal}"),
+                    "data": (j.get("published_date") or "")[:10], "empresa": tok if emp.lower() in ("", "confidencial") else emp})
+    return out
+
+
+def selecty_fonte(url, h):
+    """Lê uma fonte cujo endereço é um portal Selecty. Devolve (total de vagas lidas, vagas compatíveis, erro)."""
+    m = RE_ATS["selecty"].search(url or "")
+    if not m:
+        return 0, [], "não é um portal Selecty"
+    try:
+        brutos = _selecty(m.group(1))
+    except Exception as e:  # noqa
+        return 0, [], f"API Selecty: {str(e)[:80]}"
+    achadas = {}
+    for raw in brutos:
+        n = h["nivel"](raw["titulo"])
+        if not n:
+            continue
+        loc, reg = h["detectar_local"](raw["local"] + " " + raw["desc"][:300], raw["titulo"])
+        pub = raw.get("data") or None
+        achadas[raw["url"]] = {"titulo": raw["titulo"], "empresa": raw["empresa"], "url": raw["url"], "nivel": n, "data_iso": pub,
+                               "data": (pub[8:10] + "/" + pub[5:7] + "/" + pub[:4]) if pub else None, "local": loc or raw["local"],
+                               "regiao": reg, "verificada": True, "descricao": raw["desc"], "plataforma": "selecty"}
+    return len(brutos), list(achadas.values()), None
+
+
+# ---------------------------------------------------------------- Portal de Talentos Senior (agregador: ~3.000 vagas de todas as empresas que usam o ATS da Senior)
+SENIOR_API = "https://platform.senior.com.br/t/senior.com.br/bridge/1.0/anonymous/rest/hcm/careersmanagercandidate/queries/"
+SENIOR_MODELO = {"REMOTE": " remoto", "HYBRID": " híbrido", "IN_PERSON": ""}
+
+
+def _senior_post(nome, corpo):
+    r = requests.post(SENIOR_API + nome, json=corpo, timeout=30,
+                      headers={"User-Agent": UA, "Accept": "application/json", "Origin": "https://portaldetalentos.senior.com.br"})
+    r.raise_for_status()
+    return r.json()
+
+
+_SENIOR_CACHE = {}
+
+
+def _senior_todas(max_paginas=45):
+    """Pagina a busca pública (size máx. 100) e devolve as vagas de todas as empresas. Aprendido em 03/12 no navegador do André."""
+    if "lista" in _SENIOR_CACHE:
+        return _SENIOR_CACHE["lista"]
+    vistos, out = set(), []
+    for pg in range(max_paginas):
+        j = _senior_post("searchVacancies", {"page": pg, "size": 100})
+        itens = j.get("contents") or []
+        if not itens:
+            break
+        for c in itens:
+            v, e = c.get("vacancy") or {}, c.get("company") or {}
+            if not v.get("id") or v["id"] in vistos or not e.get("tenant"):
+                continue
+            vistos.add(v["id"])
+            loc = v.get("localization") or {}
+            modelo = "".join(SENIOR_MODELO.get(m, "") for m in (v.get("jobModel") or [])[:1])
+            out.append({"titulo": (v.get("title") or "").strip(), "id": v["id"], "tenant": e["tenant"], "empresa": e.get("name") or e["tenant"],
+                        "local": (", ".join(x.strip() for x in (loc.get("city"), loc.get("province")) if x) + modelo).strip(),
+                        "uf": (loc.get("province") or "").strip().upper(), "data": ((v.get("publication") or {}).get("startDate") or "")[:10],
+                        "url": f"https://{e['tenant']}.portaldetalentos.senior.com.br/vacancy/{v['id']}"})
+        if pg + 1 >= (j.get("totalPages") or 0):
+            break
+    _SENIOR_CACHE["lista"] = out
+    return out
+
+
+def senior_detalhe(vid):
+    try:
+        v = _senior_post("findVacancyById", {"id": vid}).get("vacancy") or {}
+    except Exception:  # noqa
+        return ""
+    txt = re.sub(r"<[^>]+>", " ", (v.get("about") or {}).get("description") or "")
+    rq = v.get("requirements")
+    req = re.sub(r"<[^>]+>", " ", (rq.get("description") or "") if isinstance(rq, dict) else "")
+    sal = v.get("salary") or {}
+    return re.sub(r"\s+", " ", txt + " " + req)[:3000] + (f" Salário {sal}" if sal else "")
+
+
+def senior_buscar(h):
+    """Devolve (total lido, vagas compatíveis, erro). Só entra o que é do RS ou remoto e passa no filtro de cargo."""
+    try:
+        todas = _senior_todas()
+    except Exception as e:  # noqa
+        return 0, [], f"API Senior: {str(e)[:80]}"
+    ach = {}
+    for raw in todas:
+        n = h["nivel"](raw["titulo"])
+        if not n:
+            continue
+        loc, reg = h["detectar_local"](raw["local"], raw["titulo"])
+        if reg not in ("poa", "rs", "remoto"):
+            continue
+        pub = raw["data"] or None
+        ach[raw["url"]] = {"titulo": raw["titulo"], "empresa": raw["empresa"], "url": raw["url"], "nivel": n, "data_iso": pub,
+                           "data": (pub[8:10] + "/" + pub[5:7] + "/" + pub[:4]) if pub else None, "local": loc or raw["local"],
+                           "regiao": reg, "verificada": True, "descricao": "", "plataforma": "senior", "_id": raw["id"]}
+    for v in list(ach.values())[:25]:            # descrição completa só das compatíveis (confirma cargo, salário e local)
+        v["descricao"] = senior_detalhe(v.pop("_id"))
+    for v in ach.values():
+        v.pop("_id", None)
+    return len(todas), list(ach.values()), None
+
+
+# ---------------------------------------------------------------- reconhecimento de plataformas (qualquer site: o robô descobre "que sistema é esse")
+ASSINATURAS = [
+    ("selecty", r"\.selecty\.com\.br|portal4/assets", True),
+    ("senior_talentos", r"portaldetalentos\.senior\.com\.br|careersmanagercandidate", True),
+    ("gupy", r"\.gupy\.io|portal\.gupy", True),
+    ("solides", r"vagas\.solides\.com\.br|\.solides\.com\.br", True),
+    ("recrutei", r"recrutei\.com\.br", False),
+    ("kenoby", r"\.kenoby\.com|jobs\.kenoby", False),
+    ("pandape", r"pandape\.com|pandape\.infojobs", False),
+    ("inhire", r"inhire\.app|inhire\.com", False),
+    ("workable", r"apply\.workable\.com|workable\.com/api", False),
+    ("smartrecruiters", r"smartrecruiters\.com", False),
+    ("teamtailor", r"teamtailor\.com", False),
+    ("greenhouse", r"greenhouse\.io", True),
+    ("lever", r"lever\.co", True),
+    ("recruitee", r"recruitee\.com", True),
+    ("quickin", r"quickin\.io", True),
+    ("abler", r"abler\.com\.br|\.abler\.", False),
+    ("vagas_com_ats", r"\.vagas\.com\.br/c/|vagas\.com\.br/ats", False),
+    ("hays_gcj", r"staticanonymous|jobSource=HaysGCJ", False),
+    ("cloudflare_desafio", r"cdn-cgi/challenge-platform", False),
+]
+# frases que o PRÓPRIO SITE usa para dizer “não há vagas” ou “entre para ver” (aprendido: Hays, Randstad, Dinamiza em 03/12)
+RE_LISTA_VAZIA = re.compile(r"n[aã]o foram encontrados resultados|nenhum resultado encontrado|nenhuma vaga (?:encontrada|dispon[ií]vel|aberta|no momento)|"
+                            r"n[aã]o (?:h[aá]|temos|existem) (?:vagas|oportunidades)|sem vagas (?:abertas |dispon[ií]veis )?no momento|"
+                            r"pesquisar 0 vagas|0 vagas? encontradas?|no (?:jobs|results|open positions)|nenhuma oportunidade", re.I)
+RE_LOGIN = re.compile(r"necess[aá]rio (?:ser )?cadastrad|fa[cç]a (?:o )?(?:seu )?login para (?:ver|acessar|visualizar)|"
+                      r"cadastre-se para (?:ver|acessar|visualizar)|entre (?:na sua conta )?para (?:ver|acessar)|acesso restrito a candidatos", re.I)
+RE_SEM_JS = re.compile(r"ative o javascript|enable javascript|you need to enable javascript|requires javascript", re.I)
+
+
+def detectar_plataforma(url="", html=""):
+    """Devolve (nome, tem_leitor) da plataforma reconhecida pela URL ou pelo HTML; (None, False) se não reconhecer."""
+    alvo = (url or "") + " " + (html or "")[:400_000]
+    for nome, rx, leitor in ASSINATURAS:
+        if re.search(rx, alvo, re.I):
+            return nome, leitor
+    return None, False
+
+
+def estado_da_pagina(texto):
+    """Lê o texto visível: 'vazia' (o site diz que não há vagas), 'login' (exige cadastro), 'sem_js' (pede JavaScript) ou ''."""
+    t = re.sub(r"\s+", " ", texto or "")[:60_000]
+    if RE_LISTA_VAZIA.search(t):
+        return "vazia"
+    if RE_LOGIN.search(t) and len(t) < 4000:
+        return "login"
+    if RE_SEM_JS.search(t) and len(t) < 1500:
+        return "sem_js"
+    return ""
+
+
+LEITORES = {"greenhouse": _gh, "lever": _lever, "recruitee": _recruitee, "quickin": _quickin, "selecty": _selecty}
 
 
 # ---------------------------------------------------------------- Solides (MCP público)
@@ -224,6 +403,15 @@ def buscar(h, urls_fontes):
                 falhas += 1
                 erros.append(f"{plat}/{tok}: {str(e)[:40]}")
         resumo.append(f"{plat}: {len(tokens)} empresas ({ok} lidas)")
+    try:
+        ns, vs, es = senior_buscar(h)
+        for v in vs:
+            achadas[v["url"]] = v
+        resumo.append(f"Portal de Talentos Senior: {ns} vagas lidas, {len(vs)} compatíveis" if not es else f"Portal de Talentos Senior: {es}")
+        if es:
+            erros.append(es)
+    except Exception as e:  # noqa
+        erros.append(f"Senior: {str(e)[:60]}")
     try:
         brutos, ferr = solides(h["vagas_do_json"])
         for raw in brutos:

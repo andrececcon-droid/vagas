@@ -19,16 +19,15 @@
  },
  {
   "nome": "Staff RH (Selecty)",
-  "tipo": "alerta",
+  "tipo": "pagina",
   "url": "https://staffrh.selecty.com.br/",
   "grupo": "Favorita",
-  "nota": "O site bloqueia a leitura automática. Confira o link no navegador.",
   "minha_lista": true
  },
  {
   "nome": "Randstad",
   "tipo": "pagina",
-  "url": "https://myrandstad.randstad.com.br/",
+  "url": "https://www.randstad.com.br/vagas/rio-grande-do-sul/porto-alegre/",
   "grupo": "Favorita",
   "minha_lista": true
  },
@@ -58,7 +57,8 @@
   "tipo": "pagina",
   "url": "https://www.metta.com.vc/mural_vagas",
   "grupo": "Favorita",
-  "minha_lista": true
+  "minha_lista": true,
+  "nota": "Mural de estágio por curso (ensino médio/faculdade): quase sem vagas para o seu perfil."
  },
  {
   "nome": "Catho",

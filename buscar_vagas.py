@@ -256,6 +256,51 @@ def html_das_vagas_da_rede(jsons, pagina):
     return '<div id="vagas-via-rede">' + "".join(linhas) + "</div>"
 
 
+# ---------------------------------------------------------------------------
+# RECEITAS APRENDIDAS: quando o navegador do robô vê uma chamada de rede (XHR/fetch) que devolve uma lista de vagas,
+# guarda método, endereço e corpo em dados/receitas.json. Nas rodadas seguintes a chamada é repetida direto, sem
+# navegador, e a lista entra como se fosse a página. Vale para qualquer site, de qualquer plataforma.
+# ---------------------------------------------------------------------------
+RECEITAS = {}          # host -> lista de receitas (carregada de dados/receitas.json)
+RECEITAS_NOVAS = []    # receitas vistas nesta rodada (vão no parcial do lote)
+RUIDO_REDE = re.compile(r"google|facebook|doubleclick|analytics|cookielaw|cloudflare|hotjar|clarity\.ms|sentry|goadopt|onetrust|gtm", re.I)
+
+
+def guardar_receita(pagina, metodo, rurl, corpo, n):
+    if RUIDO_REDE.search(rurl):
+        return
+    r = {"host": urlparse(pagina).netloc, "pagina": pagina.split("#")[0], "metodo": metodo, "url": rurl, "corpo": corpo or "", "vagas": n,
+         "visto_em": dt.datetime.now(BRT).strftime("%Y-%m-%d")}
+    if not any(x["url"] == r["url"] and x["corpo"] == r["corpo"] for x in RECEITAS_NOVAS):
+        RECEITAS_NOVAS.append(r)
+
+
+def repetir_receitas(url):
+    """Repete as receitas aprendidas para o host da página, só com requests. Devolve (html com as vagas, quantas receitas funcionaram)."""
+    host, jsons, ok = urlparse(url).netloc, [], 0
+    for rc in RECEITAS.get(host, [])[:4]:
+        try:
+            hd = {"User-Agent": UA, "Accept": "application/json", "Referer": rc.get("pagina") or url,
+                  "Origin": f"{urlparse(url).scheme}://{host}"}
+            if rc.get("metodo", "GET").upper() == "POST":
+                if (rc.get("corpo") or "").strip()[:1] in ("{", "["):
+                    hd["Content-Type"] = "application/json"
+                rr = requests.post(rc["url"], data=(rc.get("corpo") or "").encode("utf-8"), headers=hd, timeout=25)
+            else:
+                rr = requests.get(rc["url"], headers=hd, timeout=25)
+            if rr.status_code >= 400:
+                continue
+            j = rr.json()
+            tmp = []
+            vagas_do_json(j, tmp)
+            if tmp:
+                jsons.append(j)
+                ok += 1
+        except Exception:  # noqa
+            continue
+    return (html_das_vagas_da_rede(jsons, url) if jsons else ""), ok
+
+
 def baixar(url, browser):
     t0 = time.time()
     if browser:
@@ -268,7 +313,13 @@ def baixar(url, browser):
                         and resp.request.resource_type in ("xhr", "fetch"):
                     corpo = resp.body()
                     if 20 < len(corpo) < 3_000_000:
-                        jsons.append(json.loads(corpo.decode("utf-8", "replace")))
+                        jj = json.loads(corpo.decode("utf-8", "replace"))
+                        jsons.append(jj)
+                        tmp_ = []
+                        vagas_do_json(jj, tmp_)
+                        if len(tmp_) >= 3:        # esta chamada de rede devolve uma lista de vagas: guarda a “receita” para repetir sem navegador
+                            rq = resp.request
+                            guardar_receita(url, rq.method, rq.url, rq.post_data, len(tmp_))
             except Exception:  # noqa
                 pass
         pg.on("response", _resp)
@@ -1364,6 +1415,16 @@ def explorar(f, browser, r):
                 status, html, usada, n_links, achadas, pr = st2, h2, u2, nl2, ach2, pr2
         except Exception:  # noqa
             pass
+    resgate = None
+    if pr["candidatos"] == 0 and RECEITAS.get(urlparse(usada).netloc):
+        hr, okr = repetir_receitas(usada)         # chamada de rede aprendida em rodada anterior: repete direto, sem navegador
+        if hr:
+            nl_, ach_, p2_ = extrair(hr, usada)
+            trilha.append({"passo": f"receita aprendida ({okr} chamada(s) de rede repetida(s))", "url": usada, "status": 200, "links": nl_,
+                           "candidatos": p2_["candidatos"], "aceitos": len(ach_), "titulo": "", "amostra": amostra_links(hr, usada), "ms": 0})
+            if p2_["candidatos"] > 0:
+                status, html, n_links, achadas, pr = 200, hr, nl_, ach_, p2_
+                resgate = "receita aprendida (chamada de rede)"
     if 0 < status < 400 and pr["candidatos"] == 0:
         # 1) links "Vagas / Oportunidades / Trabalhe conosco" da própria página, com até 2 saltos
         fila = [(u, 1) for u in links_de_lista(html, usada)[:3]]
@@ -1401,7 +1462,6 @@ def explorar(f, browser, r):
                     break
             except Exception:  # noqa
                 continue
-    resgate = None
     pular_resgate = False
     if pr["candidatos"] == 0 and not PROFUNDO:
         mm_ = MEM.get(f["nome"], {})
@@ -1452,6 +1512,22 @@ def explorar(f, browser, r):
         achadas += novos
         html, usada = html3, prox
     chegou = any(t["candidatos"] > 0 for t in trilha)
+    estado = ""
+    try:
+        import plataformas
+        plat, _leitor = plataformas.detectar_plataforma(f["url"], base_html)
+        if plat:
+            r["plataforma"] = plat
+        if not achadas and not chegou:
+            for h_ in (html, base_html):
+                estado = plataformas.estado_da_pagina(BeautifulSoup(h_ or "", "html.parser").get_text(" "))
+                if estado:
+                    break
+        if estado == "vazia":
+            chegou = True              # o próprio site disse “nenhum resultado”: a lista foi lida e está vazia (isto NÃO é falha)
+    except Exception:  # noqa
+        pass
+    r["estado_pagina"] = estado
     r["trilha"] = trilha
     r["lista_url"] = lista_ok
     r["prof"] = {"links": sum(t["links"] for t in trilha), "candidatos": sum(t["candidatos"] for t in trilha),
@@ -1471,6 +1547,11 @@ def explorar(f, browser, r):
         r["status"] = "OK, com vagas compatíveis"
     elif chegou:
         r["status"] = "Carregou, sem vaga compatível hoje"
+        if estado == "vazia":
+            r["detalhe"] += " · o próprio site informa que não há vagas abertas agora"
+    elif estado == "login":
+        r["status"] = "Não lida (exige login ou bloqueia robôs)"
+        r["detalhe"] = "O site pede login/cadastro para mostrar as vagas (confirmado pelo texto da página). " + r["detalhe"]
     elif primeiro["links"] < 5 and len(trilha) == 1:
         r["status"] = "Carregou sem lista de vagas (JavaScript ou login)"
     elif not urlparse(usada).path.strip("/") or len(trilha) > 1:
@@ -1824,7 +1905,30 @@ def processar_fonte(f, browser, hist_fontes=None):
         r["pausada"] = True
         return r, achadas
     try:
-        if f["tipo"] == "alerta" and not tentar_mesmo_assim(f):
+        via_api = None
+        if re.search(r"\.selecty\.com\.br", f.get("url", "")) and f["tipo"] in ("alerta", "pagina"):
+            import plataformas        # portal Selecty: o site precisa de JavaScript, mas a lista vem de uma API pública
+            tot, achadas, erro = plataformas.selecty_fonte(f["url"], {"nivel": nivel, "detectar_local": detectar_local})
+            if not erro:
+                via_api = tot
+                r["status"] = "OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje"
+                r["detalhe"] = f"{tot} vagas lidas direto da API do portal Selecty; {len(achadas)} compatível(is) com o seu perfil"
+                r["prof"] = {"links": tot, "candidatos": tot, "paginas": 1, "aceitos": len(achadas), "visitadas": 1, "chegou_lista": True}
+                r["trilha"] = [{"passo": "API Selecty (/backend/vacancy)", "url": f["url"], "status": 200, "links": tot, "candidatos": tot,
+                                "aceitos": len(achadas), "titulo": "", "amostra": [a["titulo"] for a in achadas[:3]], "ms": 0}]
+        elif re.search(r"portaldetalentos\.senior\.com\.br", f.get("url", "")) and f["tipo"] in ("alerta", "pagina"):
+            import plataformas        # Portal de Talentos Senior: lista pública por API (3 mil vagas de todas as empresas do sistema)
+            tot, achadas, erro = plataformas.senior_buscar({"nivel": nivel, "detectar_local": detectar_local})
+            if not erro:
+                via_api = tot
+                r["status"] = "OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje"
+                r["detalhe"] = f"{tot} vagas lidas direto da API do Portal de Talentos Senior (todas as empresas); {len(achadas)} do RS/remoto compatível(is)"
+                r["prof"] = {"links": tot, "candidatos": tot, "paginas": 1, "aceitos": len(achadas), "visitadas": 1, "chegou_lista": True}
+                r["trilha"] = [{"passo": "API Senior (searchVacancies)", "url": f["url"], "status": 200, "links": tot, "candidatos": tot,
+                                "aceitos": len(achadas), "titulo": "", "amostra": [a["titulo"] for a in achadas[:3]], "ms": 0}]
+        if via_api is not None:
+            r["plataforma"] = "selecty" if "selecty" in f.get("url", "") else "senior_talentos"
+        elif f["tipo"] == "alerta" and not tentar_mesmo_assim(f):
             r["status"] = "Não lida (exige login ou bloqueia robôs)"
             r["detalhe"] = f.get("nota") or "Use alerta por e-mail nesse site"
         elif f["tipo"] == "gupy":
@@ -1877,6 +1981,11 @@ def coletar(fontes, indices):
     try:
         lg = RAIZ / "dados" / "investigacao.json"
         LEDGER.update(json.loads(lg.read_text("utf-8")) if lg.exists() else {})
+    except Exception:  # noqa
+        pass
+    try:
+        rp = RAIZ / "dados" / "receitas.json"
+        RECEITAS.update(json.loads(rp.read_text("utf-8")) if rp.exists() else {})
     except Exception:  # noqa
         pass
     with (sync_playwright() if sync_playwright else nullcontext()) as pw:
@@ -2266,6 +2375,33 @@ def montar(parciais, fontes):
     ledger = atualizar_ledger(ledger, resultado, dia)
     lg.write_text(json.dumps(ledger, ensure_ascii=False, indent=1), "utf-8")
     investigacao = resumo_ledger(ledger, resultado)
+    rp = RAIZ / "dados" / "receitas.json"
+    try:
+        rec = json.loads(rp.read_text("utf-8")) if rp.exists() else {}
+    except Exception:  # noqa
+        rec = {}
+    novas_rec = 0
+    for p_ in parciais:
+        for x in p_.get("receitas", []):
+            lst = rec.setdefault(x["host"], [])
+            if not any(y["url"] == x["url"] and y.get("corpo", "") == x.get("corpo", "") for y in lst):
+                lst.append(x)
+                novas_rec += 1
+                del lst[:-6]
+    rp.parent.mkdir(exist_ok=True)
+    rp.write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf-8")
+    plats = {}
+    for r in resultado:
+        if r.get("plataforma"):
+            plats[r["plataforma"]] = plats.get(r["plataforma"], 0) + 1
+    motor = {"plataformas": plats, "receitas_total": sum(len(v) for v in rec.values()), "receitas_hosts": len(rec), "receitas_novas": novas_rec,
+             "receitas_usadas": [r["nome"] for r in resultado if "receita aprendida" in (r.get("resgate") or "")],
+             "site_diz_vazio": [r["nome"] for r in resultado if r.get("estado_pagina") == "vazia"],
+             "site_exige_login": [r["nome"] for r in resultado if r.get("estado_pagina") == "login"],
+             "sem_leitor": sorted({(r["nome"], r["plataforma"]) for r in resultado if r.get("plataforma") in
+                                   ("recrutei", "kenoby", "pandape", "inhire", "workable", "smartrecruiters", "teamtailor", "abler", "cloudflare_desafio")
+                                   and not r["status"].startswith(("OK", "Carregou, sem vaga"))})}
+    motor["sem_leitor"] = [list(x) for x in motor["sem_leitor"]]
 
     lista, novas_alta = [], []
     for url, v in vagas.items():
@@ -2380,6 +2516,7 @@ def montar(parciais, fontes):
         "controle": teste_controle(lista, todos_desc, resultado), "minha_lista": minha,
         "aprendizado": aprendizado,
         "investigacao": investigacao,
+        "motor": motor,
         "madrugada": resumo_madrugada(resultado, agora),
         "repetidas": dict(REP_RESUMO),
         "ritmo": resumo_ritmo(resultado),
@@ -2458,7 +2595,7 @@ def main():
         lote, total = int(opcao(args, "--lote")), int(opcao(args, "--total"))
         res, vagas, fora = coletar(fontes, [i for i in range(len(fontes)) if i % total == lote])
         saida = opcao(args, "--saida", f"parcial-{lote}.json")
-        Path(saida).write_text(json.dumps({"lote": lote, "resultado": res, "vagas": vagas, "fora": fora},
+        Path(saida).write_text(json.dumps({"lote": lote, "resultado": res, "vagas": vagas, "fora": fora, "receitas": RECEITAS_NOVAS},
                                           ensure_ascii=False), "utf-8")
         print(f"lote {lote}/{total}: {len(res)} fontes · {len(vagas)} vagas")
     elif modo == "montar":
