@@ -1,7 +1,7 @@
 {
- "gerado": "03/12/2026 09:03",
+ "gerado": "03/12/2026 09:24",
  "agora": {
-  "quando": "03/12/2026 09:03",
+  "quando": "03/12/2026 09:24",
   "vagas": 51,
   "reais": 29,
   "boas": 18,
@@ -13,30 +13,18 @@
   "resgatadas": 0
  },
  "anterior": {
-  "quando": "03/12/2026 08:08",
+  "quando": "03/12/2026 09:03",
   "vagas": 51,
-  "reais": 28,
-  "boas": 16,
+  "reais": 29,
+  "boas": 18,
   "fontes": 254,
-  "fontes_ok": 17,
-  "falhou": 7,
-  "sem_lista": 8,
+  "fontes_ok": 18,
+  "falhou": 8,
+  "sem_lista": 6,
   "velhas": 6,
   "resgatadas": 0
  },
  "evolucao": [
-  {
-   "quando": "02/12/2026 08:27",
-   "vagas": 132,
-   "reais": 102,
-   "boas": 17,
-   "fontes": 267,
-   "fontes_ok": 26,
-   "falhou": 81,
-   "sem_lista": 61,
-   "velhas": 8,
-   "resgatadas": 0
-  },
   {
    "quando": "02/12/2026 09:24",
    "vagas": 92,
@@ -192,6 +180,18 @@
    "sem_lista": 6,
    "velhas": 6,
    "resgatadas": 0
+  },
+  {
+   "quando": "03/12/2026 09:24",
+   "vagas": 51,
+   "reais": 29,
+   "boas": 18,
+   "fontes": 254,
+   "fontes_ok": 18,
+   "falhou": 8,
+   "sem_lista": 6,
+   "velhas": 6,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -306,7 +306,7 @@
    "url": "https://www.feevale.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 5 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
