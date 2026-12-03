@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Busca diária de vagas: testa cada fonte de fontes.json e gera docs/index.html."""
 import html as html_mod
-import base64, json, os, random, re, sys, time, unicodedata, datetime as dt
+import base64, json, os, random, re, socket, sys, time, unicodedata, datetime as dt
 from contextlib import nullcontext
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
@@ -1485,6 +1485,323 @@ def explorar(f, browser, r):
 SO_ALERTA_HOSTS = ("linkedin.com", "indeed.com", "glassdoor", "infojobs.com", "catho.com", "vagas.com.br")
 
 
+# ---------------------------------------------------------------------------
+# INVESTIGAÇÃO DE FONTES QUE NÃO ABREM (pedido do André, 03/12): antes de sugerir apagar qualquer fonte, o robô
+# a investiga de verdade, de madrugada, em várias noites: testa o endereço e variações, confere se o domínio existe
+# (registro.br / RDAP), se o site já existiu (Wayback) e pergunta a 3 buscadores (DuckDuckGo, Bing, Google).
+# Cada teste conta como 1 tentativa. Só entra na lista “apagar” depois de INV_TENT_MIN tentativas em INV_NOITES_MIN
+# madrugadas, sem nunca ter aberto e sem site achado. Nada é apagado sozinho: a decisão é do André.
+# ---------------------------------------------------------------------------
+INV_TENT_MIN = 60
+INV_NOITES_MIN = 3
+INV_ORCAMENTO_S = 100
+LEDGER = {}                                       # memória carregada de dados/investigacao.json
+TLDS = [".com.br", ".com", ".net", ".org.br", ".net.br", ".org"]
+TOK_FRACOS = {"vagas", "vaga", "carreiras", "trabalhe", "conosco", "grupo", "group", "consultoria", "recursos", "humanos",
+              "empresa", "oficial", "porto", "alegre"}
+
+
+def _nome_limpo(nome):
+    n = re.sub(r"\(.*?\)", " ", str(nome))
+    n = re.sub(r"\s*[–-].*$", "", n)
+    return " ".join(n.split())
+
+
+def _slug_nome(nome):
+    return re.sub(r"[^a-z0-9]", "", sem_acento_min(_nome_limpo(nome)))
+
+
+def _tokens_nome(nome):
+    return [t for t in re.findall(r"[a-z0-9]{3,}", sem_acento_min(_nome_limpo(nome))) if t not in TOK_FRACOS]
+
+
+def _dominio_base(host):
+    p = host.split(".")
+    if len(p) >= 3 and ".".join(p[-2:]) in ("com.br", "org.br", "net.br"):
+        return ".".join(p[-3:])
+    return ".".join(p[-2:])
+
+
+def _hosts_candidatos(f):
+    """Endereços para testar: o cadastrado, com/sem www, outros finais (.com.br/.com/.net...) e o nome da empresa colado."""
+    h = urlparse(f.get("url", "")).netloc.lower().split(":")[0]
+    base = h[4:] if h.startswith("www.") else h
+    out = []
+
+    def add(x):
+        if x and x not in out:
+            out.append(x)
+    add(base)
+    add("www." + base if base else "")
+    raiz = base
+    for t in TLDS:
+        if base.endswith(t):
+            raiz = base[:-len(t)]
+            break
+    else:
+        raiz = base.rsplit(".", 1)[0] if "." in base else base
+    for t in TLDS[:3]:
+        add(raiz + t if raiz else "")
+        add("www." + raiz + t if raiz else "")
+    slug = _slug_nome(f.get("nome", ""))
+    if len(slug) >= 4 and slug != raiz:
+        for t in (".com.br", ".com"):
+            add(slug + t)
+            add("www." + slug + t)
+    return out[:12]
+
+
+def _urls_bing(html):
+    saida = []
+    for m in re.finditer(r'<li class="b_algo".*?<a[^>]+href="([^"]+)"', html, re.S):
+        u = html_mod.unescape(m.group(1))
+        if "bing.com/ck/a" in u:
+            mm = re.search(r"[?&]u=a1([A-Za-z0-9_\-]+)", u)
+            if mm:
+                try:
+                    b = mm.group(1)
+                    u = base64.urlsafe_b64decode(b + "=" * (-len(b) % 4)).decode("utf-8", "ignore")
+                except Exception:  # noqa
+                    continue
+        if u.startswith("http"):
+            saida.append(u)
+    return saida
+
+
+def _resultados_busca(motor, consulta):
+    """Devolve (ok, [endereços]) de um buscador. ok=False quando o buscador bloqueou ou não respondeu."""
+    cab = {"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9"}
+    try:
+        if motor == "ddg":
+            rr = requests.get("https://html.duckduckgo.com/html/", params={"q": consulta}, headers=cab, timeout=15)
+            urls = [unquote(u) for u in re.findall(r"uddg=([^&\"']+)", rr.text)]
+        elif motor == "bing":
+            rr = requests.get("https://www.bing.com/search", params={"q": consulta, "setlang": "pt-BR"}, headers=cab, timeout=15)
+            urls = _urls_bing(rr.text)
+        else:
+            rr = requests.get("https://www.google.com/search", params={"q": consulta, "hl": "pt-BR", "num": 10}, headers=cab, timeout=15)
+            urls = [unquote(u) for u in re.findall(r"/url\?q=(https?://[^&\"]+)", rr.text)]
+        if rr.status_code != 200:
+            return False, []
+        return bool(urls), [u for u in urls if u.startswith("http")]
+    except Exception:  # noqa
+        return False, []
+
+
+def investigar_fonte(f):
+    """Uma bateria de testes sobre uma fonte que não abriu. Devolve o resumo desta madrugada (cada teste = 1 tentativa)."""
+    t0 = time.time()
+    T = []
+    out = {"vivo": False, "bloqueia": False, "url_viva": None, "dns_ok": 0, "hosts": 0, "dominio": None, "wayback": None,
+           "proprios": [], "agreg": 0, "orig_viva": False}
+
+    def reg(tipo, alvo, ok, det=""):
+        T.append({"t": tipo, "a": str(alvo)[:80], "ok": bool(ok), "d": str(det)[:60]})
+
+    def tempo():
+        return time.time() - t0 < INV_ORCAMENTO_S
+    hosts = _hosts_candidatos(f)
+    orig = hosts[0] if hosts else ""
+    out["hosts"] = len(hosts)
+    resolvem = []
+    for h in hosts:
+        if not tempo():
+            break
+        try:
+            socket.getaddrinfo(h, 443)
+            reg("dns", h, True, "existe")
+            resolvem.append(h)
+        except Exception:  # noqa
+            reg("dns", h, False, "não existe")
+    out["dns_ok"] = len(resolvem)
+    live_h = None
+    for h in resolvem[:4]:
+        for modo in ("direto", "cabecalho"):
+            if not tempo():
+                break
+            try:
+                st, html, _ms = baixar_modo(f"https://{h}/", None, modo)
+            except Exception as e:  # noqa
+                reg("http", f"{h} ({modo})", False, tipo_erro(exc=e))
+                continue
+            if 0 < st < 400:
+                reg("http", f"{h} ({modo})", True, f"HTTP {st}")
+                live_h = live_h or h
+                out["vivo"] = True
+                if h == orig or h == "www." + orig:
+                    out["orig_viva"] = True
+                break
+            if st in (401, 403, 429):
+                reg("http", f"{h} ({modo})", True, f"HTTP {st} (bloqueia o robô, mas existe)")
+                out["vivo"] = out["bloqueia"] = True
+                break
+            reg("http", f"{h} ({modo})", False, tipo_erro(status=st))
+    if live_h:
+        for c in CAMINHOS:
+            if not tempo():
+                break
+            u = f"https://{live_h}/{c}"
+            try:
+                st, html, _ms = baixar_modo(u, None, "cabecalho")
+                ok = 0 < st < 400 and len(html) >= 600
+                reg("caminho", u, ok, f"HTTP {st}")
+                if ok and not out["url_viva"]:
+                    out["url_viva"] = u
+            except Exception as e:  # noqa
+                reg("caminho", u, False, tipo_erro(exc=e))
+        if not out["url_viva"]:
+            out["url_viva"] = f"https://{live_h}/"
+        if urlparse(f.get("url", "")).netloc.lower().replace("www.", "") == live_h.replace("www.", "") and out["url_viva"].rstrip("/") == f.get("url", "").rstrip("/"):
+            out["url_viva"] = None
+    if orig and tempo():
+        dom = _dominio_base(orig)
+        try:
+            u = f"https://rdap.registro.br/domain/{dom}" if dom.endswith(".br") else f"https://rdap.org/domain/{dom}"
+            rr = requests.get(u, headers={"User-Agent": UA}, timeout=12)
+            if rr.status_code == 200:
+                out["dominio"] = "registrado"
+            elif rr.status_code == 404:
+                out["dominio"] = "livre"
+            reg("dominio", dom, rr.status_code in (200, 404), {200: "registrado", 404: "NÃO registrado"}.get(rr.status_code, f"HTTP {rr.status_code}"))
+        except Exception as e:  # noqa
+            reg("dominio", dom, False, tipo_erro(exc=e))
+    if orig and tempo():
+        try:
+            jj = requests.get("https://archive.org/wayback/available", params={"url": orig}, timeout=15).json()
+            snap = bool((jj.get("archived_snapshots") or {}).get("closest"))
+            out["wayback"] = snap
+            reg("wayback", orig, True, "já existiu (há cópia antiga)" if snap else "sem cópia antiga")
+        except Exception as e:  # noqa
+            reg("wayback", orig, False, tipo_erro(exc=e))
+    if not out["vivo"]:
+        nome = _nome_limpo(f.get("nome", ""))
+        toks = _tokens_nome(f.get("nome", "")) + [t for t in re.findall(r"[a-z0-9]{4,}", (orig or "").split(".")[0]) if t not in TOK_FRACOS]
+        consultas = [("ddg", f"{nome} vagas"), ("ddg", f"{nome} trabalhe conosco"), ("ddg", f"{nome} Porto Alegre RH"),
+                     ("ddg", f'"{nome}" site oficial'), ("ddg", f"{nome} {orig}" if orig else f"{nome} empresa"),
+                     ("bing", f"{nome} vagas Porto Alegre"), ("bing", f"{nome} trabalhe conosco"), ("bing", f"{nome} {orig}" if orig else f"{nome} site"),
+                     ("google", f"{nome} vagas Porto Alegre"), ("google", f"{nome} trabalhe conosco"),
+                     ("ddg", f"{nome} Porto Alegre"), ("ddg", f"{nome} empresa CNPJ"), ("bing", f"{nome} Porto Alegre RH"),
+                     ("bing", f'"{nome}" site oficial'), ("google", f'"{nome}" site oficial'), ("google", f"{nome} {orig}" if orig else f"{nome} RH")]
+        vistos = set()
+        for motor, q in consultas:
+            if not tempo():
+                break
+            ok, urls = _resultados_busca(motor, q)
+            hit_p, hit_a = 0, 0
+            for u in urls:
+                h = urlparse(u).netloc.lower().replace("www.", "")
+                chave = sem_acento_min(u)
+                if not toks or not any(t in chave for t in toks):
+                    continue
+                if any(x in h for x in HOSTS_NAO) or "ohub.com" in h:
+                    hit_a += 1
+                elif any(t in h for t in toks) and u not in vistos:
+                    vistos.add(u)
+                    hit_p += 1
+                    out["proprios"].append(u)
+            out["agreg"] += hit_a
+            reg(f"busca-{motor}", q, ok, f"{hit_p} site(s) próprio(s), {hit_a} em agregadores" if ok else "buscador bloqueou/sem resposta")
+    out["proprios"] = out["proprios"][:5]
+    out["n"] = len(T)
+    out["tent"] = T[:60]
+    out["segundos"] = int(time.time() - t0)
+    return out
+
+
+def investigar_e_tentar(f, browser, hist_fontes, r, achadas):
+    """Madrugada: fonte que ainda falhou depois das tentativas extras. Investiga e, se achar um endereço vivo diferente, tenta ele."""
+    try:
+        inv = investigar_fonte(f)
+    except Exception as e:  # noqa
+        r["detalhe"] = (r.get("detalhe") or "") + f" · investigação falhou: {str(e)[:50]}"
+        return r, achadas
+    r["invest"] = inv
+    alt = inv.get("url_viva")
+    if alt and alt != f.get("url"):
+        try:
+            r3, ach3 = processar_fonte(dict(f, url=alt), browser, hist_fontes)
+        except Exception:  # noqa
+            return r, achadas
+        if ach3 or r3.get("status") != "Falhou":
+            r3["invest"] = inv
+            r3["url_alternativa"] = alt
+            r3["detalhe"] = (r3.get("detalhe") or "") + f" · madrugada: o endereço cadastrado não abre, mas {alt[:70]} abre (use este)"
+            return r3, ach3
+    return r, achadas
+
+
+def atualizar_ledger(L, resultado, dia):
+    """Soma as tentativas desta madrugada ao livro-razão (dados/investigacao.json)."""
+    d_br = f"{dia[8:10]}/{dia[5:7]}"
+    for r in resultado:
+        nome = r["nome"]
+        inv = r.get("invest")
+        if not inv:
+            if nome in L and r.get("status") and r["status"] != "Falhou" and not r["status"].startswith(("Não rodou", "Pausada", "Não lida", "Sem link")):
+                L[nome]["viva"] = True        # abriu depois: nunca mais é candidata a apagar
+                L[nome]["viva_em"] = dia
+            continue
+        m = L.setdefault(nome, {"primeira": dia, "noites": [], "tentativas": 0, "viva": False, "bloqueia": False, "dns_ok": 0,
+                                "dominio": None, "wayback": None, "agreg": 0, "proprios": [], "provas": [], "url": r.get("url", "")})
+        m["url"] = r.get("url", "") or m.get("url", "")
+        if dia not in m["noites"]:
+            m["noites"] = (m["noites"] + [dia])[-30:]
+        m["tentativas"] += inv.get("n", 0)
+        m["ultima"] = dia
+        m["dns_ok"] = max(m["dns_ok"], inv.get("dns_ok", 0))
+        m["agreg"] += inv.get("agreg", 0)
+        if inv.get("vivo"):
+            m["viva"] = True
+        if inv.get("bloqueia"):
+            m["bloqueia"] = True
+        if inv.get("dominio"):
+            m["dominio"] = inv["dominio"]
+        if inv.get("wayback") is not None:
+            m["wayback"] = inv["wayback"] or m.get("wayback") or False
+        for u in inv.get("proprios", []):
+            if u not in m["proprios"]:
+                m["proprios"] = (m["proprios"] + [u])[-5:]
+        if inv.get("url_viva"):
+            m["url_viva"] = inv["url_viva"]
+        busca_ok = sum(1 for x in inv.get("tent", []) if x["t"].startswith("busca") and x["ok"])
+        m["provas"] = (m["provas"] + [f"{d_br}: {inv.get('n', 0)} tentativas · endereços que existem {inv.get('dns_ok', 0)}/{inv.get('hosts', 0)} · "
+                                       f"domínio {inv.get('dominio') or 'sem resposta'} · cópia antiga {'sim' if inv.get('wayback') else 'não'} · "
+                                       f"{busca_ok} buscas responderam, {len(inv.get('proprios', []))} site(s) próprio(s), {inv.get('agreg', 0)} em agregadores"])[-6:]
+    return L
+
+
+def veredito_inv(m):
+    n, nn = m["tentativas"], len(m["noites"])
+    if m.get("viva") and not m.get("bloqueia"):
+        return "viva", "Já abriu: não apagar"
+    if m.get("bloqueia"):
+        return "bloqueada", "O site existe mas bloqueia o robô: manter descansando e cobrir por alerta de e-mail ou API"
+    if n < INV_TENT_MIN or nn < INV_NOITES_MIN:
+        return "investigando", f"Investigando: {min(n, INV_TENT_MIN)}/{INV_TENT_MIN} tentativas · {min(nn, INV_NOITES_MIN)}/{INV_NOITES_MIN} madrugadas"
+    if m.get("proprios"):
+        return "trocar", "O endereço cadastrado está morto, mas achei site próprio na web: troque o endereço"
+    if m.get("agreg", 0) > 0:
+        return "apagar", "Sem site próprio: a empresa só aparece em agregadores (que já cobrimos): sugiro apagar a fonte"
+    return "apagar", "Sem site, sem presença na web e sem vagas: sugiro apagar"
+
+
+def resumo_ledger(L, resultado):
+    nomes = {r["nome"]: r for r in resultado}
+    lista, cont = [], {"investigando": 0, "apagar": 0, "trocar": 0, "bloqueada": 0, "viva": 0}
+    for nome, m in L.items():
+        if nome not in nomes:
+            continue                    # fonte já removida do fontes.json
+        cat, txt = veredito_inv(m)
+        cont[cat] += 1
+        lista.append({"nome": nome, "url": m.get("url", ""), "cat": cat, "veredito": txt, "tentativas": m["tentativas"],
+                      "noites": len(m["noites"]), "dominio": m.get("dominio"), "wayback": m.get("wayback"), "dns_ok": m.get("dns_ok", 0),
+                      "agreg": m.get("agreg", 0), "proprios": m.get("proprios", [])[:3], "provas": m.get("provas", [])[-4:],
+                      "primeira": m.get("primeira"), "ultima": m.get("ultima")})
+    ordem = {"apagar": 0, "trocar": 1, "investigando": 2, "bloqueada": 3, "viva": 4}
+    lista.sort(key=lambda x: (ordem[x["cat"]], -x["tentativas"], x["nome"]))
+    return {"resumo": cont, "lista": lista, "tent_min": INV_TENT_MIN, "noites_min": INV_NOITES_MIN}
+
+
 def tentar_mesmo_assim(f):
     u = (f.get("url") or "").lower()
     if not u or f.get("grupo") == "Alerta por e-mail":
@@ -1557,6 +1874,11 @@ def coletar(fontes, indices):
         MEM.update(json.loads(ap.read_text("utf-8")) if ap.exists() else {})
     except Exception:  # noqa
         pass
+    try:
+        lg = RAIZ / "dados" / "investigacao.json"
+        LEDGER.update(json.loads(lg.read_text("utf-8")) if lg.exists() else {})
+    except Exception:  # noqa
+        pass
     with (sync_playwright() if sync_playwright else nullcontext()) as pw:
         browser = None
         if pw:
@@ -1591,6 +1913,8 @@ def coletar(fontes, indices):
                         break
                 else:
                     r["detalhe"] = (r.get("detalhe") or "") + " · madrugada: 2 tentativas extras sem sucesso"
+            if PROFUNDO and r.get("status") == "Falhou" and not achadas and fontes[i].get("tipo") in ("pagina", "alerta") and fontes[i].get("url"):
+                r, achadas = investigar_e_tentar(fontes[i], browser, hist_fontes, r, achadas)
             r["ordem"] = i
             for v in achadas:
                 v["ordem"] = i
@@ -1768,6 +2092,9 @@ def acompanhar_ausentes(vagas, status_fonte, dia, fora=()):
     except (ValueError, OSError):
         est = {}
     vistas, enc = est.get("vistas", {}), est.get("encerradas", {})
+    for _d in (vistas, enc):      # Jobsora/Jobrapido excluídos: some também da memória das vagas já vistas
+        for _u in [u for u in _d if "jobsora" in u.lower() or "jobrapido" in u.lower()]:
+            del _d[_u]
     atuais = dict(vagas)
     for x in fora:     # vaga que você já tinha visto e que agora a página diz estar encerrada
         u = x.get("url")
@@ -1931,6 +2258,14 @@ def montar(parciais, fontes):
     ap.parent.mkdir(exist_ok=True)
     ap.write_text(json.dumps(mem, ensure_ascii=False, indent=1), "utf-8")
     aprendizado = resumo_aprendizado(mem, resultado)
+    lg = RAIZ / "dados" / "investigacao.json"
+    try:
+        ledger = json.loads(lg.read_text("utf-8")) if lg.exists() else {}
+    except Exception:  # noqa
+        ledger = {}
+    ledger = atualizar_ledger(ledger, resultado, dia)
+    lg.write_text(json.dumps(ledger, ensure_ascii=False, indent=1), "utf-8")
+    investigacao = resumo_ledger(ledger, resultado)
 
     lista, novas_alta = [], []
     for url, v in vagas.items():
@@ -2044,6 +2379,7 @@ def montar(parciais, fontes):
                      "aberta": bool(v.get("verificada"))} for v in amostra],
         "controle": teste_controle(lista, todos_desc, resultado), "minha_lista": minha,
         "aprendizado": aprendizado,
+        "investigacao": investigacao,
         "madrugada": resumo_madrugada(resultado, agora),
         "repetidas": dict(REP_RESUMO),
         "ritmo": resumo_ritmo(resultado),
