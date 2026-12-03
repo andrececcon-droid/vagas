@@ -1,6 +1,18 @@
 {
- "gerado": "03/12/2026 09:27",
+ "gerado": "03/12/2026 14:05",
  "agora": {
+  "quando": "03/12/2026 14:05",
+  "vagas": 53,
+  "reais": 30,
+  "boas": 18,
+  "fontes": 254,
+  "fontes_ok": 18,
+  "falhou": 8,
+  "sem_lista": 6,
+  "velhas": 6,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "03/12/2026 09:27",
   "vagas": 52,
   "reais": 30,
@@ -12,31 +24,7 @@
   "velhas": 6,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "03/12/2026 09:24",
-  "vagas": 51,
-  "reais": 29,
-  "boas": 18,
-  "fontes": 254,
-  "fontes_ok": 18,
-  "falhou": 8,
-  "sem_lista": 6,
-  "velhas": 6,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "02/12/2026 11:12",
-   "vagas": 135,
-   "reais": 105,
-   "boas": 17,
-   "fontes": 267,
-   "fontes_ok": 28,
-   "falhou": 20,
-   "sem_lista": 21,
-   "velhas": 8,
-   "resgatadas": 0
-  },
   {
    "quando": "02/12/2026 11:29",
    "vagas": 139,
@@ -192,6 +180,18 @@
    "sem_lista": 6,
    "velhas": 6,
    "resgatadas": 0
+  },
+  {
+   "quando": "03/12/2026 14:05",
+   "vagas": 53,
+   "reais": 30,
+   "boas": 18,
+   "fontes": 254,
+   "fontes_ok": 18,
+   "falhou": 8,
+   "sem_lista": 6,
+   "velhas": 6,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -239,12 +239,12 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 17,
-  "Carregou, sem vaga compatível hoje": 27,
+  "OK, com vagas compatíveis": 18,
+  "Carregou, sem vaga compatível hoje": 26,
+  "Falhou": 8,
   "Carregou sem lista de vagas (JavaScript ou login)": 3,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 175,
-  "Falhou": 8,
   "Carregou, vagas já listadas por outra fonte": 1,
   "Não achou a lista de vagas (ficou na página inicial)": 6,
   "Carregou, vagas descartadas pelos filtros": 8,
@@ -281,6 +281,13 @@
    "detalhe": "HTTP 404 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "grupo": "Favorita",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
    "nome": "Viver RH",
    "url": "https://www.rhviver.com/candidato/",
    "grupo": "Favorita",
@@ -299,7 +306,7 @@
    "url": "https://www.feevale.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 8 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -307,13 +314,6 @@
    "grupo": "Agregador",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Infojobs POA – Analista financeiro",
-   "url": "https://www.infojobs.com.br/vagas-de-analista-financeiro-em-porto-alegre,-rs.aspx",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "META Assessoria Empresarial (Solides)",
@@ -383,7 +383,7 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "22 das 52 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 30 vagas reais hoje.",
+  "23 das 53 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 30 vagas reais hoje.",
   "6 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "10 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "8 fontes falharam e 6 ficaram na página inicial de 254: é aqui que a busca mais perde vagas.",
