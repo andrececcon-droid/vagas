@@ -1,0 +1,13 @@
+{
+ "drhrs.com.br": [
+  {
+   "host": "drhrs.com.br",
+   "pagina": "https://drhrs.com.br/vagas",
+   "metodo": "POST",
+   "url": "https://api.drhrs.com.br/site/vagas",
+   "corpo": "{\"cargos\":[],\"cidades\":[],\"salario\":{\"de\":null,\"ate\":null},\"horario_de_trabalho\":null,\"page\":1,\"perPage\":9}",
+   "vagas": 6,
+   "visto_em": "2026-12-03"
+  }
+ ]
+}
