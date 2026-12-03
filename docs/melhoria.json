@@ -1,6 +1,18 @@
 {
- "gerado": "03/12/2026 14:05",
+ "gerado": "03/12/2026 16:15",
  "agora": {
+  "quando": "03/12/2026 16:15",
+  "vagas": 54,
+  "reais": 31,
+  "boas": 19,
+  "fontes": 254,
+  "fontes_ok": 18,
+  "falhou": 7,
+  "sem_lista": 6,
+  "velhas": 7,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "03/12/2026 14:05",
   "vagas": 53,
   "reais": 30,
@@ -12,31 +24,7 @@
   "velhas": 6,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "03/12/2026 09:27",
-  "vagas": 52,
-  "reais": 30,
-  "boas": 18,
-  "fontes": 254,
-  "fontes_ok": 17,
-  "falhou": 8,
-  "sem_lista": 6,
-  "velhas": 6,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "02/12/2026 11:29",
-   "vagas": 139,
-   "reais": 109,
-   "boas": 17,
-   "fontes": 267,
-   "fontes_ok": 27,
-   "falhou": 21,
-   "sem_lista": 21,
-   "velhas": 8,
-   "resgatadas": 0
-  },
   {
    "quando": "02/12/2026 11:47",
    "vagas": 140,
@@ -192,14 +180,26 @@
    "sem_lista": 6,
    "velhas": 6,
    "resgatadas": 0
+  },
+  {
+   "quando": "03/12/2026 16:15",
+   "vagas": 54,
+   "reais": 31,
+   "boas": 19,
+   "fontes": 254,
+   "fontes_ok": 18,
+   "falhou": 7,
+   "sem_lista": 6,
+   "velhas": 7,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 18,
-   "boas": 13,
-   "velhas": 6
+   "vagas": 19,
+   "boas": 14,
+   "velhas": 7
   },
   {
    "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
@@ -240,8 +240,8 @@
  ],
  "status_fontes": {
   "OK, com vagas compatíveis": 18,
-  "Carregou, sem vaga compatível hoje": 26,
-  "Falhou": 8,
+  "Carregou, sem vaga compatível hoje": 27,
+  "Falhou": 7,
   "Carregou sem lista de vagas (JavaScript ou login)": 3,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 175,
@@ -306,7 +306,7 @@
    "url": "https://www.feevale.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 9 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -342,13 +342,6 @@
    "grupo": "Outra fonte",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -361,8 +354,8 @@
    "boas": 2
   },
   "Controller / Controladoria": {
-   "vagas": 9,
-   "boas": 9
+   "vagas": 10,
+   "boas": 10
   },
   "FP&A / planejamento financeiro": {
    "vagas": 3,
@@ -373,8 +366,8 @@
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 12,
-   "boas": 7
+   "vagas": 13,
+   "boas": 8
   }
  },
  "lacunas": [
@@ -383,10 +376,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "23 das 53 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 30 vagas reais hoje.",
-  "6 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "23 das 54 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 31 vagas reais hoje.",
+  "7 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "10 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "8 fontes falharam e 6 ficaram na página inicial de 254: é aqui que a busca mais perde vagas.",
+  "7 fontes falharam e 6 ficaram na página inicial de 254: é aqui que a busca mais perde vagas.",
   "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
  ],
  "velhas": [
@@ -401,6 +394,12 @@
    "empresa": "HT Micron",
    "url": "https://htmicron.gupy.io/job/eyJqb2JJZCI6MTEwNDM1NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 253
+  },
+  {
+   "titulo": "Analista de Controladoria Pl - Segmento Tecnologia ",
+   "empresa": "DB",
+   "url": "https://db.gupy.io/job/eyJqb2JJZCI6MTI2MjgyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 65
   },
   {
    "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
