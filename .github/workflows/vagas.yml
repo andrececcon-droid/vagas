@@ -34,6 +34,10 @@ jobs:
     timeout-minutes: ${{ github.event.schedule == '3 5 * * *' && 170 || 60 }}
     env:
       PROFUNDO: ${{ github.event.schedule == '3 5 * * *' && '1' || '0' }}
+      ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+      ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+      JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+      CAREERJET_KEY: ${{ secrets.CAREERJET_KEY }}
     strategy:
       fail-fast: false
       matrix:
