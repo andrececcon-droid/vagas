@@ -1,6 +1,18 @@
 {
- "gerado": "04/12/2026 13:12",
+ "gerado": "04/12/2026 17:19",
  "agora": {
+  "quando": "04/12/2026 17:19",
+  "vagas": 57,
+  "reais": 32,
+  "boas": 20,
+  "fontes": 255,
+  "fontes_ok": 18,
+  "falhou": 7,
+  "sem_lista": 4,
+  "velhas": 6,
+  "resgatadas": 2
+ },
+ "anterior": {
   "quando": "04/12/2026 13:12",
   "vagas": 56,
   "reais": 32,
@@ -12,31 +24,7 @@
   "velhas": 6,
   "resgatadas": 2
  },
- "anterior": {
-  "quando": "04/12/2026 08:17",
-  "vagas": 53,
-  "reais": 30,
-  "boas": 20,
-  "fontes": 255,
-  "fontes_ok": 17,
-  "falhou": 6,
-  "sem_lista": 3,
-  "velhas": 6,
-  "resgatadas": 2
- },
  "evolucao": [
-  {
-   "quando": "02/12/2026 18:12",
-   "vagas": 141,
-   "reais": 112,
-   "boas": 17,
-   "fontes": 255,
-   "fontes_ok": 16,
-   "falhou": 7,
-   "sem_lista": 9,
-   "velhas": 7,
-   "resgatadas": 0
-  },
   {
    "quando": "03/12/2026 05:19",
    "vagas": 140,
@@ -192,6 +180,18 @@
    "sem_lista": 4,
    "velhas": 6,
    "resgatadas": 2
+  },
+  {
+   "quando": "04/12/2026 17:19",
+   "vagas": 57,
+   "reais": 32,
+   "boas": 20,
+   "fontes": 255,
+   "fontes_ok": 18,
+   "falhou": 7,
+   "sem_lista": 4,
+   "velhas": 6,
+   "resgatadas": 2
   }
  ],
  "placar_fontes": [
@@ -239,17 +239,18 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 19,
+  "OK, com vagas compatíveis": 18,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 29,
+  "Carregou, sem vaga compatível hoje": 27,
   "Falhou": 7,
   "Carregou sem lista de vagas (JavaScript ou login)": 3,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 173,
+  "Não rodou (ritmo): descansa de dia": 175,
   "Carregou, vagas já listadas por outra fonte": 1,
   "Não achou a lista de vagas (ficou na página inicial)": 4,
   "Carregou, vagas descartadas pelos filtros": 10,
-  "Abriu a página, mas sem nenhuma vaga listada": 2
+  "Abriu a página, mas sem nenhuma vaga listada": 2,
+  "Carregou, só vagas fora do RS": 1
  },
  "consertar": [
   {
@@ -285,7 +286,7 @@
    "url": "https://www.vipdh.com.br/",
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada"
+   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Viver RH",
@@ -313,7 +314,7 @@
    "url": "https://www.melnick.com.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 3 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Panvel",
@@ -327,7 +328,7 @@
    "url": "https://www.fiergs.org.br/",
    "grupo": "Empresa",
    "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: http://fiergs.org.br/"
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -344,16 +345,16 @@
    "boas": 11
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 3,
-   "boas": 3
+   "vagas": 2,
+   "boas": 2
   },
   "CFO / Diretor financeiro": {
    "vagas": 3,
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 14,
-   "boas": 9
+   "vagas": 15,
+   "boas": 10
   }
  },
  "lacunas": [
@@ -362,7 +363,7 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "24 das 56 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 32 vagas reais hoje.",
+  "25 das 57 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 32 vagas reais hoje.",
   "6 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "11 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "7 fontes falharam e 4 ficaram na página inicial de 255: é aqui que a busca mais perde vagas.",
