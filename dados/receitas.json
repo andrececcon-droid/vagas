@@ -9,5 +9,261 @@
    "vagas": 6,
    "visto_em": "2026-12-03"
   }
+ ],
+ "metassessoriaempresarial.vagas.solides.com.br": [
+  {
+   "host": "metassessoriaempresarial.vagas.solides.com.br",
+   "pagina": "https://metassessoriaempresarial.vagas.solides.com.br/",
+   "metodo": "GET",
+   "url": "https://apigw.solides.com.br/jobs/v3/companies/metassessoriaempresarial/vacancies?take=12&title=&locations=&page=1",
+   "corpo": "",
+   "vagas": 11,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "metarh.com.br": [
+  {
+   "host": "metarh.com.br",
+   "pagina": "https://metarh.com.br/vagas-metarh/",
+   "metodo": "GET",
+   "url": "https://metarh-vagas.vercel.app/api-selecty/jobfeed/index?portal=metarh&per_page=100&page=1",
+   "corpo": "",
+   "vagas": 16,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "sistema.neotempus.com.br": [
+  {
+   "host": "sistema.neotempus.com.br",
+   "pagina": "https://sistema.neotempus.com.br/vagas",
+   "metodo": "GET",
+   "url": "https://sistema.neotempus.com.br/public/jobs",
+   "corpo": "",
+   "vagas": 101,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "talenses.com": [
+  {
+   "host": "talenses.com",
+   "pagina": "https://talenses.com/jobs",
+   "metodo": "GET",
+   "url": "https://api.talensesgroup.com.br/v1/jobs?page=1&search=*&order=%7B%22created_at%22:%22desc%22%7D&filter=%7B%7D",
+   "corpo": "",
+   "vagas": 13,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "holdenrh.com.br": [
+  {
+   "host": "holdenrh.com.br",
+   "pagina": "https://holdenrh.com.br/",
+   "metodo": "GET",
+   "url": "https://holdenrh.com.br/api/vagas?status=Ativa",
+   "corpo": "",
+   "vagas": 3,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "l.luandre.com.br": [
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":null}",
+   "vagas": 14,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262871}",
+   "vagas": 15,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262001}",
+   "vagas": 15,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":260346}",
+   "vagas": 11,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":259375}",
+   "vagas": 13,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "vagas.solides.com.br": [
+  {
+   "host": "vagas.solides.com.br",
+   "pagina": "https://vagas.solides.com.br/vagas/todas/porto-alegre-rs",
+   "metodo": "GET",
+   "url": "https://vagas.solides.com.br/api/vacancies?page=1&take=14&locations=Porto+Alegre+-+RS",
+   "corpo": "",
+   "vagas": 20,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "vagas.solides.com.br",
+   "pagina": "https://vagas.solides.com.br/vagas/todas",
+   "metodo": "GET",
+   "url": "https://vagas.solides.com.br/api/vacancies?page=1&take=14&locations=",
+   "corpo": "",
+   "vagas": 10,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "vagas.solides.com.br",
+   "pagina": "https://vagas.solides.com.br/vagas/area/recursos-humanos/todas",
+   "metodo": "GET",
+   "url": "https://vagas.solides.com.br/api/vacancies?page=1&take=14&occupationAreas=recursos-humanos&locations=",
+   "corpo": "",
+   "vagas": 23,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "vagas.solides.com.br",
+   "pagina": "https://vagas.solides.com.br/vagas/todas/AC",
+   "metodo": "GET",
+   "url": "https://vagas.solides.com.br/api/vacancies?page=1&take=14&locations=Acre+%28estado%29",
+   "corpo": "",
+   "vagas": 16,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "candidatos.abler.com.br": [
+  {
+   "host": "candidatos.abler.com.br",
+   "pagina": "https://candidatos.abler.com.br/vagas",
+   "metodo": "GET",
+   "url": "https://candidatos.abler.com.br/api/shared/v1/collections/companies",
+   "corpo": "",
+   "vagas": 3,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "candidatos.abler.com.br",
+   "pagina": "https://candidatos.abler.com.br/vagas",
+   "metodo": "GET",
+   "url": "https://candidatos.abler.com.br/api/shared/v1/collections/area_of_interests",
+   "corpo": "",
+   "vagas": 5,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "candidatos.abler.com.br",
+   "pagina": "https://candidatos.abler.com.br/vagas",
+   "metodo": "GET",
+   "url": "https://candidatos.abler.com.br/api/shared/v1/collections/level_of_interests",
+   "corpo": "",
+   "vagas": 7,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "candidatos.abler.com.br",
+   "pagina": "https://candidatos.abler.com.br/vagas",
+   "metodo": "GET",
+   "url": "https://candidatos.abler.com.br/api/candidate/v2/vacancies?page=1&per_page=12&provider=",
+   "corpo": "",
+   "vagas": 8,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "remotar.com.br": [
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-04T06:07:57.145Z",
+   "corpo": "",
+   "vagas": 22,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-04T06:07:57.866Z",
+   "corpo": "",
+   "vagas": 21,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-04T06:07:58.349Z",
+   "corpo": "",
+   "vagas": 27,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-04T06:07:58.965Z",
+   "corpo": "",
+   "vagas": 20,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-04T06:07:59.457Z",
+   "corpo": "",
+   "vagas": 10,
+   "visto_em": "2026-12-04"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=7&firstFetchTs=2026-12-04T06:07:59.955Z",
+   "corpo": "",
+   "vagas": 26,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "www.avanterh.com.br": [
+  {
+   "host": "www.avanterh.com.br",
+   "pagina": "https://www.avanterh.com.br",
+   "metodo": "GET",
+   "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%2214bcded7-0066-7c35-14d7-466cb3f09103%22%3A%221335%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.TextInputAutoFillFix%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.customImageDomain%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.isClassNameToRootEnabledNext%2C.splitSlotSelectors%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useWowImageInFastGallery%2CmenuDropdownHugContent%2CtpaBrandFonts&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5711.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.avanterh.net&fileId=b65bdb73.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=true&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=true&language=pt&locale=pt-br&metaSiteId=31ff26ed-97cc-449c-bc7c-83bbcc803298&module=thunderbolt-platform&originalLanguage=pt&pageId=d54b3e_9ced102758966c886bf2a991a48ff2a1_10627.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15705.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15705.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=6dfe740b-f7af-4f4f-b128-78fe56e4cb80&siteRevision=10627&staticHTMLComponentUrl=https%3A%2F%2Fwww-avanterh-net.filesusr.com%2F&viewMode=desktop",
+   "corpo": "",
+   "vagas": 14,
+   "visto_em": "2026-12-04"
+  }
+ ],
+ "safehire.doc9hub.com": [
+  {
+   "host": "safehire.doc9hub.com",
+   "pagina": "https://safehire.doc9hub.com/vagas",
+   "metodo": "GET",
+   "url": "https://kcmsbvpyxnsbnhvwsghk.supabase.co/rest/v1/vagas?select=id%2Ctitulo%2Carea%2Cnivel%2Cmodalidade%2Clocalizacao%2Cdescricao%2Ccriado_em&status=eq.aberta&order=area.asc%2Ccriado_em.desc",
+   "corpo": "",
+   "vagas": 6,
+   "visto_em": "2026-12-04"
+  }
  ]
 }

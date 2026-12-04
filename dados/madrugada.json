@@ -1,9 +1,8 @@
 {
- "quando": "03/12/2026 05:19",
- "testadas": 254,
- "abriram": 177,
+ "quando": "04/12/2026 04:09",
+ "testadas": 251,
+ "abriram": 193,
  "resolveram": [
-  "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
   "Recrutei – Porto Alegre",
   "Randstad",
   "Hays",
@@ -11,7 +10,6 @@
   "Catho",
   "Peopleware RH",
   "Efetivar",
-  "Portal de Talentos Senior",
   "Engenha",
   "BM Vagas",
   "Corsan / Aegea (Gupy)",
@@ -48,7 +46,6 @@
   "Staff RH (site)",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
-  "Vagas POA",
   "Metta Capital Humano",
   "Grupo Selpe",
   "Ponto Currículo",
@@ -62,7 +59,10 @@
   "Integra RH",
   "Hunt RH",
   "deBernt",
-  "Wide"
+  "Wide",
+  "Page Personnel",
+  "LHH Brasil",
+  "Talenses Group"
  ],
  "sem_sucesso": [
   {
@@ -74,26 +74,6 @@
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "Viver RH",
-   "url": "https://www.rhviver.com/candidato/",
-   "erro": "HTTP 500 · 3 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentat"
-  },
-  {
-   "nome": "Gelre",
-   "url": "https://www.gelre.com.br/",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Grupo Foco",
-   "url": "https://www.grupofoco.com.br/",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Funcional RH",
-   "url": "https://www.funcionalrh.com.br",
-   "erro": "Endereço não existe (DNS)"
   },
   {
    "nome": "Cursor RH",
@@ -108,11 +88,6 @@
   {
    "nome": "Quartz RH",
    "url": "https://www.quartzrh.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "AP RH",
-   "url": "https://www.aprh.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
@@ -131,11 +106,6 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Talentos do Sul",
-   "url": "https://www.talentossosul.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
    "nome": "Gruphet RH",
    "url": "https://www.gruphet.com.br",
    "erro": "Endereço não existe (DNS)"
@@ -151,18 +121,8 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Base RH",
-   "url": "https://www.baserh.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
    "nome": "Lopes RH",
    "url": "https://www.lopesrh.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Desenvolver RH",
-   "url": "https://www.desenvolverrh.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
@@ -176,14 +136,9 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Talenses Group",
-   "url": "https://www.talenses.com.br/",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
+   "nome": "Hospital Ernesto Dornelles",
+   "url": "https://www.hed.com.br/",
+   "erro": "Erro de rede: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
   },
   {
    "nome": "Sebrae RS",
@@ -211,23 +166,8 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Iguatemi Porto Alegre",
-   "url": "https://www.iguatemi.com.br/portoalegre",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
    "nome": "Fesa Group (.com.br)",
    "url": "https://www.fesagroup.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Asset Recruitment",
-   "url": "https://www.assetrecruitment.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Fortus Group RH",
-   "url": "https://www.fortus.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
@@ -241,38 +181,13 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Incentiva Recursos Humanos",
-   "url": "https://www.incentivarh.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
    "nome": "RHF Talentos Porto Alegre",
    "url": "https://www.rhftalentos.com.br",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Cabalheiro Consultores",
-   "url": "https://www.cabalheiro.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Resilience Assessoria",
-   "url": "https://www.resiliencerh.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
    "nome": "Lippia RH",
    "url": "https://www.lippiarh.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Ser Recursos Humanos",
-   "url": "https://www.serrh.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "RH Estratégico RS",
-   "url": "https://www.rhestrategico.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
@@ -283,11 +198,6 @@
   {
    "nome": "Profit RH",
    "url": "https://www.profitrh.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Premium RH",
-   "url": "https://www.premiumrh.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
@@ -386,11 +296,6 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Place RH",
-   "url": "https://www.placerh.com.br/LoginHandler.ashx",
-   "erro": "HTTP 404 (endereço mudou)"
-  },
-  {
    "nome": "Jooble Brasil – gerente financeiro – Porto Alegre",
    "url": "https://br.jooble.org/emprego-gerente-financeiro/Porto-Alegre",
    "erro": "HTTP 403 (bloqueio ao robô)"
@@ -451,10 +356,10 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   }
  ],
- "resgatadas": 1,
+ "resgatadas": 0,
  "modos": {
-  "direto": 84,
-  "cabecalho": 75,
-  "navegador": 13
+  "cabecalho": 91,
+  "direto": 80,
+  "navegador": 12
  }
 }
