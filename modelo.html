@@ -528,6 +528,7 @@ function marcarLidosGmail(ids,versao){
  if(!G.url||!G.key)return;
  var add=function(t){G.msg=(G.msg||"")+" · "+t;salvar();gst()};
  if(versao==null){add("⚠ A rotina do Google está na versão antiga e não marca e-mails como lidos. Cole o código novo (rotina-gmail.gs) e use Implantar > Gerenciar implantações > Editar > Nova versão.");return}
+ if(versao<4)add("Dica: a versão 4 da rotina limpa a caixa sozinha, de hora em hora, sem precisar abrir o painel (rotina-gmail.gs novo + instalarGatilho).");
  if(!ids||!ids.length){add("Nenhum alerta novo para marcar como lido.");return}
  fetch(G.url+(G.url.indexOf("?")>=0?"&":"?")+"key="+encodeURIComponent(G.key)+"&acao=lido&ids="+encodeURIComponent(ids.join(","))).then(function(r){return r.json()}).then(function(m){
   if(m&&m.erro){add("Não marquei como lidos: "+m.erro);return}
