@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02 11:40",
+ "gerado": "2026-12-04 10:53",
  "aviso": "Contatos publicados pelas próprias consultorias em seus sites. Use só para apresentação profissional e respeite pedidos de descadastro.",
  "busca": {
   "consultas": 23,
@@ -9,7 +9,7 @@
  "sites_visitados": 80,
  "contatos": [
   {
-   "empresa": "Desde 2006 conectando Empresas & Profissionais em todo o Brasil.",
+   "empresa": "Desde 2006, assessorando empresas em Headhunting e Outplacement em todo o Brasil.",
    "site": "https://www.orientha.com.br/",
    "regiao_confirmada": false,
    "pagina_contato": "https://www.orientha.com.br/",
@@ -21,7 +21,7 @@
    "whatsapp": []
   },
   {
-   "empresa": "Desde 2006 conectando Empresas & Profissionais em todo o Brasil.",
+   "empresa": "Desde 2006, assessorando empresas em Headhunting e Outplacement em todo o Brasil.",
    "site": "https://www.orientha.com.br/",
    "regiao_confirmada": false,
    "pagina_contato": "https://www.orientha.com.br/",
@@ -163,6 +163,32 @@
    "emails": [
     "contato@proposito.com.br",
     "relacionamento@proposito.com.br"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Randstad",
+   "site": "https://www.randstad.com.br/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.randstad.com.br/contate-nos/contato-candidato/",
+   "tipo": "pessoa",
+   "nome": "Randstad Enterprise",
+   "cargo": "Soluções para gestão do ciclo de vida dos talentos.",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Randstad",
+   "site": "https://www.randstad.com.br/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.randstad.com.br/contate-nos/contato-candidato/",
+   "tipo": "empresa",
+   "nome": "",
+   "cargo": "Contato geral / currículos",
+   "emails": [
+    "candidato@randstad.com.br"
    ],
    "telefones": [],
    "whatsapp": []
@@ -653,6 +679,20 @@
    "whatsapp": []
   },
   {
+   "empresa": "Vagas POA",
+   "site": "https://www.vagaspoa.com.br/",
+   "regiao_confirmada": true,
+   "pagina_contato": "https://www.vagaspoa.com.br/",
+   "tipo": "empresa",
+   "nome": "",
+   "cargo": "Contato geral / currículos",
+   "emails": [
+    "risorserh@gmail.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
    "empresa": "Metta Capital Humano",
    "site": "https://www.mettacapitalhumano.com.br/",
    "regiao_confirmada": true,
@@ -681,30 +721,34 @@
    ]
   },
   {
-   "empresa": "Randstad Brasil",
-   "site": "https://www.randstad.com.br/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.randstad.com.br/contate-nos/contato-candidato/",
+   "empresa": "CIEE-RS",
+   "site": "https://www.cieers.org.br/",
+   "regiao_confirmada": true,
+   "pagina_contato": "https://www.cieers.org.br/portal/fale-conosco",
    "tipo": "pessoa",
-   "nome": "Randstad Enterprise",
-   "cargo": "Soluções para gestão do ciclo de vida dos talentos.",
+   "nome": "Instituição de Ensino",
+   "cargo": "Projetos Sociais",
    "emails": [],
    "telefones": [],
    "whatsapp": []
   },
   {
-   "empresa": "Randstad Brasil",
-   "site": "https://www.randstad.com.br/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.randstad.com.br/contate-nos/contato-candidato/",
+   "empresa": "CIEE-RS",
+   "site": "https://www.cieers.org.br/",
+   "regiao_confirmada": true,
+   "pagina_contato": "https://www.cieers.org.br/portal/fale-conosco",
    "tipo": "empresa",
    "nome": "",
    "cargo": "Contato geral / currículos",
    "emails": [
-    "candidato@randstad.com.br"
+    "relacionamento@cieers.org.br"
    ],
-   "telefones": [],
-   "whatsapp": []
+   "telefones": [
+    "(51) 3363-1000"
+   ],
+   "whatsapp": [
+    "(51) 99992-9255"
+   ]
   },
   {
    "empresa": "Luandre RH",
@@ -945,6 +989,22 @@
    "whatsapp": []
   },
   {
+   "empresa": "Talenses Group",
+   "site": "https://talenses.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://talenses.com/",
+   "tipo": "empresa",
+   "nome": "",
+   "cargo": "Contato geral / currículos",
+   "emails": [
+    "contato@landtech.net.br",
+    "contato@talenses.com",
+    "contato@talensesgroup.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
    "empresa": "Exec",
    "site": "https://www.exec.com.br/",
    "regiao_confirmada": false,
@@ -1107,7 +1167,7 @@
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
    "nome": "Save Job",
-   "cargo": "Diretor Comercial Brasil",
+   "cargo": "Senior Associate, Private Wealth, product speci...",
    "emails": [],
    "telefones": [],
    "whatsapp": []
@@ -1118,93 +1178,38 @@
    "regiao_confirmada": false,
    "pagina_contato": "https://www.pageexecutive.com/",
    "tipo": "pessoa",
-   "nome": "Loïc Latournerie",
-   "cargo": "Senior Research Associate",
-   "emails": [],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Stanley Lobo",
-   "cargo": "Senior Research Associate",
-   "emails": [
-    "stanleylobo@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Sam Gregory",
-   "cargo": "Research Associate",
-   "emails": [
-    "samgregory@pageexecutive.com",
-    "samthomason@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Darin Chen",
-   "cargo": "Senior Research Associate",
-   "emails": [
-    "darinchen@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Fulvia Marona",
-   "cargo": "Senior Research Associate",
-   "emails": [
-    "fulvia.marona@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Trang Huynh",
-   "cargo": "Research Associate",
-   "emails": [
-    "tranghuynh@pageexecutive.com"
-   ],
-   "telefones": [],
-   "whatsapp": []
-  },
-  {
-   "empresa": "Page Executive",
-   "site": "https://www.pageexecutive.com/",
-   "regiao_confirmada": false,
-   "pagina_contato": "https://www.pageexecutive.com/",
-   "tipo": "pessoa",
-   "nome": "Yasemin Durbak",
+   "nome": "Saad Tariq",
    "cargo": "Associate Partner",
    "emails": [
-    "yasemindurbak@pageexecutive.com"
+    "saadtariq@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Tania Garstang",
+   "cargo": "Associate Partner",
+   "emails": [
+    "taniagarstang@pageexecutive.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Page Executive",
+   "site": "https://www.pageexecutive.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.pageexecutive.com/",
+   "tipo": "pessoa",
+   "nome": "Rory Mitchell",
+   "cargo": "Associate Partner",
+   "emails": [
+    "rorymitchell@pageexecutive.com.vn"
    ],
    "telefones": [],
    "whatsapp": []
@@ -1218,9 +1223,63 @@
    "nome": "",
    "cargo": "Contato geral / currículos",
    "emails": [
-    "jaimedominguez@pageexecutive.com",
-    "loiclatournerie@pageexecutive.com"
+    "catherineosaigbovo@pageexecutive.com",
+    "frederickdhauw@pageexecutive.com",
+    "marleneribeiro@pageexecutive.com",
+    "sabrinazhang@pageexecutive.com",
+    "stephaniemorris@pageexecutive.com"
    ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Boyden Executive Search",
+   "site": "https://www.boyden.com.br/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.boyden.com.br/",
+   "tipo": "pessoa",
+   "nome": "Professional Services",
+   "cargo": "Education & Social Impact",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Boyden Executive Search",
+   "site": "https://www.boyden.com.br/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.boyden.com.br/",
+   "tipo": "empresa",
+   "nome": "",
+   "cargo": "Contato geral / currículos",
+   "emails": [
+    "boydenbrazil@boyden.com",
+    "cswee@boyden.com"
+   ],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Korn Ferry Brasil",
+   "site": "https://www.kornferry.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.kornferry.com/",
+   "tipo": "pessoa",
+   "nome": "Organizational Transformation",
+   "cargo": "Talent Recruitment",
+   "emails": [],
+   "telefones": [],
+   "whatsapp": []
+  },
+  {
+   "empresa": "Korn Ferry Brasil",
+   "site": "https://www.kornferry.com/",
+   "regiao_confirmada": false,
+   "pagina_contato": "https://www.kornferry.com/",
+   "tipo": "pessoa",
+   "nome": "Total Rewards",
+   "cargo": "Talent Suite",
+   "emails": [],
    "telefones": [],
    "whatsapp": []
   }
@@ -1254,12 +1313,12 @@
    "telefones": 0
   },
   {
-   "site": "https://myrandstad.randstad.com.br/",
-   "dominio": "myrandstad.randstad.com.br",
+   "site": "https://www.randstad.com.br/",
+   "dominio": "randstad.com.br",
    "empresa": "Randstad",
-   "status": "ok · sem contato público encontrado",
-   "paginas": 4,
-   "emails": 0,
+   "status": "ok",
+   "paginas": 6,
+   "emails": 1,
    "telefones": 0
   },
   {
@@ -1423,15 +1482,6 @@
    "paginas": 3,
    "emails": 1,
    "telefones": 1
-  },
-  {
-   "site": "https://www.gelre.com.br/",
-   "dominio": "gelre.com.br",
-   "empresa": "Gelre",
-   "status": "erro: ConnectionError · sem contato público encontrado",
-   "paginas": 0,
-   "emails": 0,
-   "telefones": 0
   },
   {
    "site": "https://www.grupofoco.com.br/",
@@ -1635,9 +1685,9 @@
    "site": "https://www.vagaspoa.com.br/",
    "dominio": "vagaspoa.com.br",
    "empresa": "Vagas POA",
-   "status": "HTTP 520 · sem contato público encontrado",
-   "paginas": 0,
-   "emails": 0,
+   "status": "ok",
+   "paginas": 6,
+   "emails": 1,
    "telefones": 0
   },
   {
@@ -1716,26 +1766,17 @@
    "site": "https://www.cieers.org.br/",
    "dominio": "cieers.org.br",
    "empresa": "CIEE-RS",
-   "status": "erro: ReadTimeout · sem contato público encontrado",
-   "paginas": 0,
-   "emails": 0,
-   "telefones": 0
-  },
-  {
-   "site": "https://www.randstad.com.br/",
-   "dominio": "randstad.com.br",
-   "empresa": "Randstad Brasil",
    "status": "ok",
    "paginas": 6,
    "emails": 1,
-   "telefones": 0
+   "telefones": 2
   },
   {
    "site": "https://www.gigroup.com.br/",
    "dominio": "gigroup.com.br",
    "empresa": "Gi Group Brasil",
    "status": "ok · sem contato público encontrado",
-   "paginas": 4,
+   "paginas": 5,
    "emails": 0,
    "telefones": 0
   },
@@ -1893,12 +1934,12 @@
    "telefones": 0
   },
   {
-   "site": "https://www.talenses.com.br/",
-   "dominio": "talenses.com.br",
+   "site": "https://talenses.com/",
+   "dominio": "talenses.com",
    "empresa": "Talenses Group",
-   "status": "erro: ConnectionError · sem contato público encontrado",
-   "paginas": 0,
-   "emails": 0,
+   "status": "ok",
+   "paginas": 6,
+   "emails": 3,
    "telefones": 0
   },
   {
@@ -1943,7 +1984,25 @@
    "empresa": "Page Executive",
    "status": "ok",
    "paginas": 2,
-   "emails": 9,
+   "emails": 8,
+   "telefones": 0
+  },
+  {
+   "site": "https://www.boyden.com.br/",
+   "dominio": "boyden.com.br",
+   "empresa": "Boyden Executive Search",
+   "status": "ok",
+   "paginas": 4,
+   "emails": 2,
+   "telefones": 0
+  },
+  {
+   "site": "https://www.kornferry.com/",
+   "dominio": "kornferry.com",
+   "empresa": "Korn Ferry Brasil",
+   "status": "ok",
+   "paginas": 3,
+   "emails": 0,
    "telefones": 0
   }
  ]
