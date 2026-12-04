@@ -1,6 +1,18 @@
 {
- "gerado": "04/12/2026 07:39",
+ "gerado": "04/12/2026 08:04",
  "agora": {
+  "quando": "04/12/2026 08:04",
+  "vagas": 52,
+  "reais": 29,
+  "boas": 20,
+  "fontes": 255,
+  "fontes_ok": 18,
+  "falhou": 6,
+  "sem_lista": 3,
+  "velhas": 6,
+  "resgatadas": 2
+ },
+ "anterior": {
   "quando": "04/12/2026 07:39",
   "vagas": 53,
   "reais": 29,
@@ -12,31 +24,7 @@
   "velhas": 7,
   "resgatadas": 2
  },
- "anterior": {
-  "quando": "04/12/2026 04:09",
-  "vagas": 54,
-  "reais": 30,
-  "boas": 19,
-  "fontes": 254,
-  "fontes_ok": 19,
-  "falhou": 58,
-  "sem_lista": 70,
-  "velhas": 7,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "02/12/2026 16:48",
-   "vagas": 142,
-   "reais": 112,
-   "boas": 19,
-   "fontes": 255,
-   "fontes_ok": 16,
-   "falhou": 8,
-   "sem_lista": 9,
-   "velhas": 8,
-   "resgatadas": 0
-  },
   {
    "quando": "02/12/2026 17:20",
    "vagas": 142,
@@ -192,14 +180,26 @@
    "sem_lista": 3,
    "velhas": 7,
    "resgatadas": 2
+  },
+  {
+   "quando": "04/12/2026 08:04",
+   "vagas": 52,
+   "reais": 29,
+   "boas": 20,
+   "fontes": 255,
+   "fontes_ok": 18,
+   "falhou": 6,
+   "sem_lista": 3,
+   "velhas": 6,
+   "resgatadas": 2
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
    "vagas": 19,
-   "boas": 14,
-   "velhas": 7
+   "boas": 15,
+   "velhas": 6
   },
   {
    "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
@@ -220,6 +220,12 @@
    "velhas": 0
   },
   {
+   "fonte": "Michael Page",
+   "vagas": 1,
+   "boas": 1,
+   "velhas": 0
+  },
+  {
    "fonte": "Stanton Chase Brasil",
    "vagas": 1,
    "boas": 0,
@@ -230,19 +236,13 @@
    "vagas": 1,
    "boas": 0,
    "velhas": 0
-  },
-  {
-   "fonte": "Michael Page",
-   "vagas": 1,
-   "boas": 0,
-   "velhas": 0
   }
  ],
  "status_fontes": {
   "OK, com vagas compatíveis": 18,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 28,
-  "Falhou": 7,
+  "Carregou, sem vaga compatível hoje": 29,
+  "Falhou": 6,
   "Carregou sem lista de vagas (JavaScript ou login)": 3,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 175,
@@ -314,13 +314,6 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: http://www.fiergs.org.br/"
   }
  ],
  "cobertura_cargos": {
@@ -333,8 +326,8 @@
    "boas": 2
   },
   "Controller / Controladoria": {
-   "vagas": 10,
-   "boas": 9
+   "vagas": 11,
+   "boas": 11
   },
   "FP&A / planejamento financeiro": {
    "vagas": 3,
@@ -346,7 +339,7 @@
   },
   "Analista pleno/sênior": {
    "vagas": 13,
-   "boas": 8
+   "boas": 9
   }
  },
  "lacunas": [
@@ -355,10 +348,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "24 das 53 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 29 vagas reais hoje.",
-  "7 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "23 das 52 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 29 vagas reais hoje.",
+  "6 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "8 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "7 fontes falharam e 3 ficaram na página inicial de 255: é aqui que a busca mais perde vagas.",
+  "6 fontes falharam e 3 ficaram na página inicial de 255: é aqui que a busca mais perde vagas.",
   "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas).",
   "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
  ],
@@ -398,12 +391,6 @@
    "empresa": "Grupo DRSUL Concessionárias",
    "url": "https://grupodrsul.gupy.io/job/eyJqb2JJZCI6MTE2NDkwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 142
-  },
-  {
-   "titulo": "Analista Financeiro de Grupos e Comissões Pleno - Rands | Consórcios",
-   "empresa": "Randoncorp",
-   "url": "https://randoncorp.gupy.io/job/eyJqb2JJZCI6MTIzOTU4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 64
   }
  ]
 }
