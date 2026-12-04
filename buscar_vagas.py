@@ -1518,6 +1518,7 @@ def explorar(f, browser, r):
         plat, _leitor = plataformas.detectar_plataforma(f["url"], base_html)
         if plat:
             r["plataforma"] = plat
+            r["leitor"] = bool(_leitor)
         if not achadas and not chegou:
             for h_ in (html, base_html):
                 estado = plataformas.estado_da_pagina(BeautifulSoup(h_ or "", "html.parser").get_text(" "))
@@ -1669,6 +1670,20 @@ def _resultados_busca(motor, consulta):
         return False, []
 
 
+def _site_plausivel(u):
+    """Evita “site próprio” falso (ex.: Capta RH -> capta.org, uma associação de pais nos EUA): só vale .br ou página que fala de RH/vagas em português."""
+    h = urlparse(u).netloc.lower()
+    if h.endswith(".br"):
+        return True
+    try:
+        import descoberta
+        st, html, _f = descoberta._abrir(u, 8)
+    except Exception:  # noqa
+        return False
+    t = sem_acento_min(re.sub(r"<[^>]+>", " ", html or "")[:40_000])
+    return st == 200 and bool(re.search(r"recursos humanos|recrutamento|selecao de pessoal|curriculo|trabalhe conosco|vagas de emprego", t)) and " porto alegre" in t
+
+
 def investigar_fonte(f):
     """Uma bateria de testes sobre uma fonte que não abriu. Devolve o resumo desta madrugada (cada teste = 1 tentativa)."""
     t0 = time.time()
@@ -1776,7 +1791,7 @@ def investigar_fonte(f):
                     continue
                 if any(x in h for x in HOSTS_NAO) or "ohub.com" in h:
                     hit_a += 1
-                elif any(t in h for t in toks) and u not in vistos:
+                elif any(t in h for t in toks) and u not in vistos and _site_plausivel(u):
                     vistos.add(u)
                     hit_p += 1
                     out["proprios"].append(u)
@@ -1808,6 +1823,32 @@ def investigar_e_tentar(f, browser, hist_fontes, r, achadas):
             r3["url_alternativa"] = alt
             r3["detalhe"] = (r3.get("detalhe") or "") + f" · madrugada: o endereço cadastrado não abre, mas {alt[:70]} abre (use este)"
             return r3, ach3
+    return r, achadas
+
+
+def cacar_lista(f, browser, hist_fontes, r, achadas):
+    """Madrugada: a página abre mas não mostra lista de vagas. O agente procura onde ficam (caminhos, subdomínios, sistemas de recrutamento)."""
+    try:
+        import agente
+        h = agente.cacar(f, plataformas_det(), nivel)
+    except Exception as e:  # noqa
+        r["detalhe"] = (r.get("detalhe") or "") + f" · caça à lista falhou: {str(e)[:50]}"
+        return r, achadas
+    r["caca"] = {"tent": h["tent"], "banco": h["banco"], "email_rh": h["email_rh"], "ats": h["ats"], "segundos": h["segundos"],
+                 "achou": [{"url": a["url"], "plataforma": a["plataforma"], "como": a.get("como", ""), "cargos": a.get("cargos_exemplo", [])} for a in h["achou"]]}
+    for alt in h["achou"]:
+        try:
+            r3, ach3 = processar_fonte(dict(f, url=alt["url"]), browser, hist_fontes)
+        except Exception:  # noqa
+            continue
+        if ach3 or r3.get("status", "").startswith(("OK", "Carregou, sem vaga", "Carregou, vagas")):
+            r3["caca"] = r["caca"]
+            r3["url_alternativa"] = alt["url"]
+            r3["detalhe"] = (r3.get("detalhe") or "") + f" · madrugada: achei onde ficam as vagas ({alt.get('como', '')}): {alt['url'][:70]} (use este endereço)"
+            return r3, ach3
+    if h["achou"]:
+        r["url_alternativa"] = h["achou"][0]["url"]
+    r["detalhe"] = (r.get("detalhe") or "") + f" · madrugada: {h['tent']} endereços testados"
     return r, achadas
 
 
@@ -1896,6 +1937,8 @@ def processar_fonte(f, browser, hist_fontes=None):
         f = dict(f, tipo="pagina")       # antes ficava só em “alerta” sem nunca ser aberto; agora é tentado e aprende
     r = {"nome": f["nome"], "url": f.get("url", ""), "tipo": f["tipo"], "grupo": f.get("grupo", ""),
          "status": "", "detalhe": ""}
+    if f.get("editada"):
+        r["editada"] = True
     achadas = []
     CTX.update({"nome": f["nome"], "eventos": [], "melhor": None, "modos_ok": None})
     pz = pausada(f, hist_fontes or {}, dt.datetime.now(BRT).date())
@@ -1935,6 +1978,18 @@ def processar_fonte(f, browser, hist_fontes=None):
             n, achadas, erro, info = gupy()
             r["status"] = "Falhou" if erro and not n else ("OK, com vagas compatíveis" if n else "Carregou, sem vaga compatível hoje")
             r["detalhe"] = erro or f"{n} vagas via {info}"
+        elif f["tipo"] == "agregadores":
+            import agregadores        # APIs oficiais (Adzuna, Jooble, Careerjet): só rodam com a chave cadastrada nos segredos do GitHub
+            tot, achadas, erro, info, est = agregadores.buscar({"nivel": nivel, "detectar_local": detectar_local})
+            r["api_estado"] = est
+            if not est:
+                r["status"] = "Não rodou: falta cadastrar a chave da API"
+                r["detalhe"] = "Cadastre ADZUNA_APP_ID/ADZUNA_APP_KEY, JOOBLE_KEY ou CAREERJET_KEY em Settings > Secrets > Actions (e no vagas.yml)"
+            else:
+                r["status"] = "Falhou" if erro else ("OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje")
+                r["detalhe"] = erro or f"{tot} vagas lidas pelas APIs oficiais ({info}); {len(achadas)} compatível(is) do RS/remoto"
+                r["plataforma"] = "api_agregadores"
+                r["leitor"] = True
         elif f["tipo"] == "plataformas":
             import plataformas
             urls = list(TODAS_URLS)
@@ -2024,6 +2079,9 @@ def coletar(fontes, indices):
                     r["detalhe"] = (r.get("detalhe") or "") + " · madrugada: 2 tentativas extras sem sucesso"
             if PROFUNDO and r.get("status") == "Falhou" and not achadas and fontes[i].get("tipo") in ("pagina", "alerta") and fontes[i].get("url"):
                 r, achadas = investigar_e_tentar(fontes[i], browser, hist_fontes, r, achadas)
+            if PROFUNDO and not achadas and fontes[i].get("tipo") in ("pagina", "alerta") and fontes[i].get("url") and \
+                    r.get("status", "").startswith(("Não achou a lista", "Carregou sem lista", "Abriu a página, mas sem")) and r.get("estado_pagina") != "vazia":
+                r, achadas = cacar_lista(fontes[i], browser, hist_fontes, r, achadas)
             r["ordem"] = i
             for v in achadas:
                 v["ordem"] = i
@@ -2143,7 +2201,8 @@ def resumo_madrugada(resultado, agora):
     arq = RAIZ / "dados" / "madrugada.json"
     fez = [r for r in resultado if "madrugada:" in (r.get("detalhe") or "") or (r.get("obs") or {}).get("modos_ok") is not None]
     if fez:
-        resolveu = [r["nome"] for r in fez if "deu certo na tentativa extra" in (r.get("detalhe") or "")]
+        resolveu = [r["nome"] for r in fez if "deu certo na tentativa extra" in (r.get("detalhe") or "")
+                    and r.get("status", "").startswith(("OK", "Carregou, sem vaga", "Carregou, vagas", "Carregou, só"))]
         sem = [{"nome": r["nome"], "url": r.get("url", ""), "erro": ((r.get("obs") or {}).get("eventos") or [{}])[-1].get("erro") or r.get("detalhe", "")[:80]}
                for r in fez if "2 tentativas extras sem sucesso" in (r.get("detalhe") or "")]
         modos = {}
@@ -2153,6 +2212,9 @@ def resumo_madrugada(resultado, agora):
                 modos[m] = modos.get(m, 0) + 1
         out = {"quando": agora.strftime("%d/%m/%Y %H:%M"), "testadas": len(fez), "abriram": sum(1 for r in fez if r.get("status") != "Falhou"),
                "resolveram": resolveu[:60], "sem_sucesso": sem[:80], "resgatadas": sum(1 for r in fez if r.get("resgate")),
+               "abriram_sem_lista": sum(1 for r in fez if r.get("status", "").startswith(("Não achou a lista", "Carregou sem lista"))),
+               "caca_tentativas": sum((r.get("caca") or {}).get("tent", 0) for r in fez),
+               "caca_achou": [r["nome"] for r in fez if r.get("url_alternativa")][:40],
                "modos": modos}
         try:
             arq.parent.mkdir(exist_ok=True)
@@ -2363,6 +2425,12 @@ def montar(parciais, fontes):
         mem = json.loads(ap.read_text("utf-8")) if ap.exists() else {}
     except Exception:  # noqa
         mem = {}
+    for _n in EXCLUIDAS:
+        mem.pop(_n, None)
+    for _n, _u in EDITADAS.items():       # editada por você: começa o aprendizado do zero com o endereço novo (uma vez só)
+        if (mem.get(_n) or {}).get("editada_para") != _u:
+            mem[_n] = {"primeiro": dia, "dias": [], "rodadas": 0, "lidas_ok": 0, "dias_lista": 0, "candidatos": 0, "aceitos": 0,
+                       "erros": {}, "licoes": [], "dias_lista_set": [], "editada_para": _u}
     mem = atualizar_aprendizado(mem, resultado, dia)
     ap.parent.mkdir(exist_ok=True)
     ap.write_text(json.dumps(mem, ensure_ascii=False, indent=1), "utf-8")
@@ -2372,9 +2440,46 @@ def montar(parciais, fontes):
         ledger = json.loads(lg.read_text("utf-8")) if lg.exists() else {}
     except Exception:  # noqa
         ledger = {}
+    for _n in list(EXCLUIDAS) + [n for n, u in EDITADAS.items() if (ledger.get(n) or {}).get("url") not in ("", None, u)]:
+        ledger.pop(_n, None)           # excluída sai de vez; editada começa a investigação do zero com o endereço novo
     ledger = atualizar_ledger(ledger, resultado, dia)
     lg.write_text(json.dumps(ledger, ensure_ascii=False, indent=1), "utf-8")
     investigacao = resumo_ledger(ledger, resultado)
+    ag_p = RAIZ / "dados" / "agente.json"
+    try:
+        ag_L = json.loads(ag_p.read_text("utf-8")) if ag_p.exists() else {}
+    except Exception:  # noqa
+        ag_L = {}
+    for _n in EXCLUIDAS:
+        ag_L.pop(_n, None)
+    for _n, _u in EDITADAS.items():
+        if (ag_L.get(_n) or {}).get("editada_para") != _u:
+            ag_L[_n] = {"primeira": dia, "tentativas": 0, "noites": [], "banco": 0, "banco_dias": [], "ats": [], "achou": None, "rodadas": 0,
+                        "email_rh": [], "editada_para": _u}
+    try:
+        import agente
+        ag_L = agente.atualizar(ag_L, resultado, dia, PROFUNDO)
+        ag_p.write_text(json.dumps(ag_L, ensure_ascii=False, indent=1), "utf-8")
+        api_ok = any(r.get("plataforma") == "api_agregadores" and r.get("status", "").startswith(("OK", "Carregou")) for r in resultado)
+        agente_audit = agente.resumo(resultado, ag_L, investigacao["lista"], api_ok)
+    except Exception as e:  # noqa
+        agente_audit = {"lista": [], "contagem": {}, "tentativas_total": 0, "fontes": 0, "erro": str(e)[:120]}
+    sug_audit = {"lista": [], "resumo": None}
+    try:
+        import descoberta
+        sp = RAIZ / "dados" / "sugestoes.json"
+        if PROFUNDO or os.environ.get("DESCOBRIR") == "1":
+            resumo_d, lista_d = descoberta.descobrir(fontes, empresas_para_descoberta([v_ for p_ in parciais for v_ in p_.get("vagas", [])]), DECISOES["sugestoes_tratadas"], sp,
+                                                     plataformas_det(), nivel, busca_na_web, hoje=dia)
+            sug_audit = {"lista": lista_d[-30:], "resumo": resumo_d, "rodou_em": dia}
+        elif sp.exists():
+            _e = json.loads(sp.read_text("utf-8"))
+            _t = {x["url"].lower().rstrip("/") for x in DECISOES["sugestoes_tratadas"] if x.get("url")}
+            sug_audit = {"lista": [x for x in _e.get("lista", []) if x["url"].lower().rstrip("/") not in _t][-30:], "resumo": None}
+    except Exception as e:  # noqa
+        sug_audit = {"lista": [], "resumo": None, "erro": str(e)[:120]}
+    decisoes_audit = {"raw": DECISOES, "excluidas": [{"nome": n, "url": u} for n, u in EXCLUIDAS.items()],
+                      "editadas": [{"nome": n, "url": u} for n, u in EDITADAS.items()]}
     rp = RAIZ / "dados" / "receitas.json"
     try:
         rec = json.loads(rp.read_text("utf-8")) if rp.exists() else {}
@@ -2516,7 +2621,10 @@ def montar(parciais, fontes):
         "controle": teste_controle(lista, todos_desc, resultado), "minha_lista": minha,
         "aprendizado": aprendizado,
         "investigacao": investigacao,
+        "agente": agente_audit,
         "motor": motor,
+        "sugestoes": sug_audit,
+        "decisoes": decisoes_audit,
         "madrugada": resumo_madrugada(resultado, agora),
         "repetidas": dict(REP_RESUMO),
         "ritmo": resumo_ritmo(resultado),
@@ -2578,6 +2686,71 @@ def com_extras(fontes):
     return fontes
 
 
+# ---------------------------------------------------------------------------
+# DECISÕES DO ANDRÉ sobre as fontes (decisoes_fontes.json, gravado pelo painel):
+#   excluir  -> a fonte SAI de verdade da busca (nunca mais é aberta nem sugerida);
+#   editar   -> troca o endereço e o robô REANALISA do zero (zera o contador da investigação);
+#   sugestoes_tratadas -> sugestões de novos sites que ele já adicionou ou recusou.
+# ---------------------------------------------------------------------------
+DECISOES = {"excluir": [], "editar": [], "sugestoes_tratadas": []}
+EDITADAS = {}      # nome -> endereço novo
+EXCLUIDAS = {}     # nome -> endereço
+
+
+def plataformas_det():
+    import plataformas
+    return plataformas.detectar_plataforma
+
+
+def aplicar_decisoes(fontes):
+    p = RAIZ / "decisoes_fontes.json"
+    try:
+        d = json.loads(p.read_text("utf-8")) if p.exists() else {}
+    except Exception:  # noqa
+        d = {}
+    for k in DECISOES:
+        DECISOES[k] = d.get(k, []) if isinstance(d.get(k, []), list) else []
+    norm = lambda u: re.sub(r"^https?://(www\.)?", "", str(u or "").strip().lower()).rstrip("/")
+    ex_u = {norm(x.get("url")) for x in DECISOES["excluir"] if x.get("url")}
+    ex_n = {x.get("nome") for x in DECISOES["excluir"] if x.get("nome")}
+    ed = DECISOES["editar"]
+    out = []
+    for f in fontes:
+        if norm(f.get("url")) in ex_u or f.get("nome") in ex_n:
+            EXCLUIDAS[f["nome"]] = f.get("url", "")
+            continue
+        e = next((x for x in ed if (x.get("url_antiga") and norm(x["url_antiga"]) == norm(f.get("url"))) or x.get("nome") == f.get("nome")), None)
+        if e and str(e.get("url_nova", "")).startswith("http"):
+            f = dict(f, url=e["url_nova"].strip(), tipo="pagina", editada=True)
+            f.pop("nota", None)
+            EDITADAS[f["nome"]] = f["url"]
+        out.append(f)
+    return out
+
+
+def empresas_para_descoberta(lista):
+    """Nomes de empresas vistas nas vagas (painel, vagas já vistas e Portal Senior no RS), sem repetir."""
+    nomes = {}
+    for v in lista:
+        if v.get("empresa"):
+            nomes.setdefault(sem_acento_min(v["empresa"]), v["empresa"])
+    try:
+        est = json.loads((RAIZ / "dados" / "vagas_vistas.json").read_text("utf-8"))
+        for v in list((est.get("vistas") or {}).values()) + list((est.get("encerradas") or {}).values()):
+            if isinstance(v, dict) and v.get("empresa"):
+                nomes.setdefault(sem_acento_min(v["empresa"]), v["empresa"])
+    except Exception:  # noqa
+        pass
+    try:
+        import plataformas
+        for v in plataformas._senior_todas():
+            if v.get("uf") == "RS" and v.get("empresa"):
+                nomes.setdefault(sem_acento_min(v["empresa"]), v["empresa"])
+    except Exception:  # noqa
+        pass
+    return list(nomes.values())
+
+
 def main():
     """Modos: plano | coletar | montar (usados pelo GitHub) ou, sem modo, tudo de uma vez."""
     args = sys.argv[1:]
@@ -2586,6 +2759,7 @@ def main():
     caminho = opcao(args, "--fontes") or (args[0] if modo == "tudo" and args else str(RAIZ / "fontes.json"))
     fontes = json.loads(Path(caminho).read_text("utf-8"))
     fontes = com_extras(fontes)
+    fontes = aplicar_decisoes(fontes)
     fontes = [x for x in fontes if "jobrapido" not in (x.get("url", "") + x.get("nome", "")).lower()]  # Jobrapido excluído (pedido do André)
     if modo == "plano":
         lotes = max(1, -(-len(fontes) // int(opcao(args, "--tamanho", "30"))))

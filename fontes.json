@@ -11,6 +11,13 @@
   "grupo": "Agregador"
  },
  {
+  "nome": "APIs oficiais de agregadores (Adzuna, Jooble, Careerjet)",
+  "tipo": "agregadores",
+  "url": "",
+  "grupo": "Agregador",
+  "nota": "Roda só com chave cadastrada nos segredos do GitHub"
+ },
+ {
   "nome": "Recrutei – Porto Alegre",
   "tipo": "pagina",
   "url": "https://empregos.recrutei.com.br/vagas/em/porto-alegre-rs?regime=2",
