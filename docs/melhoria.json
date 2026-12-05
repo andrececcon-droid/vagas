@@ -1,6 +1,18 @@
 {
- "gerado": "05/12/2026 08:35",
+ "gerado": "05/12/2026 12:52",
  "agora": {
+  "quando": "05/12/2026 12:52",
+  "vagas": 59,
+  "reais": 34,
+  "boas": 21,
+  "fontes": 255,
+  "fontes_ok": 21,
+  "falhou": 7,
+  "sem_lista": 3,
+  "velhas": 6,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "05/12/2026 08:35",
   "vagas": 60,
   "reais": 34,
@@ -12,31 +24,7 @@
   "velhas": 6,
   "resgatadas": 2
  },
- "anterior": {
-  "quando": "05/12/2026 07:59",
-  "vagas": 60,
-  "reais": 34,
-  "boas": 21,
-  "fontes": 255,
-  "fontes_ok": 19,
-  "falhou": 6,
-  "sem_lista": 3,
-  "velhas": 6,
-  "resgatadas": 2
- },
  "evolucao": [
-  {
-   "quando": "03/12/2026 09:24",
-   "vagas": 51,
-   "reais": 29,
-   "boas": 18,
-   "fontes": 254,
-   "fontes_ok": 18,
-   "falhou": 8,
-   "sem_lista": 6,
-   "velhas": 6,
-   "resgatadas": 0
-  },
   {
    "quando": "03/12/2026 09:27",
    "vagas": 52,
@@ -192,6 +180,18 @@
    "sem_lista": 3,
    "velhas": 6,
    "resgatadas": 2
+  },
+  {
+   "quando": "05/12/2026 12:52",
+   "vagas": 59,
+   "reais": 34,
+   "boas": 21,
+   "fontes": 255,
+   "fontes_ok": 21,
+   "falhou": 7,
+   "sem_lista": 3,
+   "velhas": 6,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
@@ -245,13 +245,13 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 19,
+  "OK, com vagas compatíveis": 21,
   "Não rodou: falta cadastrar a chave da API": 1,
   "Carregou, sem vaga compatível hoje": 29,
-  "Falhou": 6,
+  "Falhou": 7,
   "Carregou sem lista de vagas (JavaScript ou login)": 3,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 175,
+  "Não rodou (ritmo): descansa de dia": 172,
   "Carregou, vagas já listadas por outra fonte": 1,
   "Não achou a lista de vagas (ficou na página inicial)": 3,
   "Carregou, vagas descartadas pelos filtros": 11,
@@ -320,6 +320,13 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -354,11 +361,11 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "26 das 60 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 34 vagas reais hoje.",
+  "25 das 59 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 34 vagas reais hoje.",
   "6 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "12 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "6 fontes falharam e 3 ficaram na página inicial de 255: é aqui que a busca mais perde vagas.",
-  "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas).",
+  "7 fontes falharam e 3 ficaram na página inicial de 255: é aqui que a busca mais perde vagas.",
+  "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group.",
   "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
  ],
  "velhas": [
