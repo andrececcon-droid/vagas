@@ -1,6 +1,18 @@
 {
- "gerado": "05/12/2026 04:13",
+ "gerado": "05/12/2026 07:59",
  "agora": {
+  "quando": "05/12/2026 07:59",
+  "vagas": 60,
+  "reais": 34,
+  "boas": 21,
+  "fontes": 255,
+  "fontes_ok": 19,
+  "falhou": 6,
+  "sem_lista": 3,
+  "velhas": 6,
+  "resgatadas": 2
+ },
+ "anterior": {
   "quando": "05/12/2026 04:13",
   "vagas": 60,
   "reais": 34,
@@ -12,31 +24,7 @@
   "velhas": 6,
   "resgatadas": 5
  },
- "anterior": {
-  "quando": "04/12/2026 17:19",
-  "vagas": 57,
-  "reais": 32,
-  "boas": 20,
-  "fontes": 255,
-  "fontes_ok": 18,
-  "falhou": 7,
-  "sem_lista": 4,
-  "velhas": 6,
-  "resgatadas": 2
- },
  "evolucao": [
-  {
-   "quando": "03/12/2026 08:08",
-   "vagas": 51,
-   "reais": 28,
-   "boas": 16,
-   "fontes": 254,
-   "fontes_ok": 17,
-   "falhou": 7,
-   "sem_lista": 8,
-   "velhas": 6,
-   "resgatadas": 0
-  },
   {
    "quando": "03/12/2026 09:03",
    "vagas": 51,
@@ -192,6 +180,18 @@
    "sem_lista": 54,
    "velhas": 6,
    "resgatadas": 5
+  },
+  {
+   "quando": "05/12/2026 07:59",
+   "vagas": 60,
+   "reais": 34,
+   "boas": 21,
+   "fontes": 255,
+   "fontes_ok": 19,
+   "falhou": 6,
+   "sem_lista": 3,
+   "velhas": 6,
+   "resgatadas": 2
   }
  ],
  "placar_fontes": [
@@ -245,17 +245,17 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 20,
-  "Não rodou nesta rodada": 29,
-  "Carregou, sem vaga compatível hoje": 73,
-  "Falhou": 50,
-  "Carregou sem lista de vagas (JavaScript ou login)": 6,
+  "OK, com vagas compatíveis": 19,
+  "Não rodou: falta cadastrar a chave da API": 1,
+  "Carregou, sem vaga compatível hoje": 29,
+  "Falhou": 6,
+  "Carregou sem lista de vagas (JavaScript ou login)": 3,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Carregou, vagas já listadas por outra fonte": 3,
-  "Não achou a lista de vagas (ficou na página inicial)": 54,
-  "Carregou, vagas descartadas pelos filtros": 12,
-  "Abriu a página, mas sem nenhuma vaga listada": 1,
-  "Carregou, só vagas fora do RS": 1
+  "Não rodou (ritmo): descansa de dia": 175,
+  "Carregou, vagas já listadas por outra fonte": 1,
+  "Não achou a lista de vagas (ficou na página inicial)": 3,
+  "Carregou, vagas descartadas pelos filtros": 11,
+  "Abriu a página, mas sem nenhuma vaga listada": 1
  },
  "consertar": [
   {
@@ -263,280 +263,63 @@
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "grupo": "Favorita",
    "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Grupo Foco",
-   "url": "https://grupofoco.com/",
-   "grupo": "Favorita",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · madrugada: o endereço cadastrado não abre, mas https://grupofoco.com/ abre (use este) · madrugada: "
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "InNova RH",
    "url": "https://www.innovarecursoshumanos.com.br/#oportunidades",
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Staff RH (Selecty)",
    "url": "https://staffrh.selecty.com.br/",
    "grupo": "Favorita",
    "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "VIP Desenvolvimento Humano",
    "url": "https://www.vipdh.com.br/",
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
+   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Viver RH",
-   "url": "https://rhviver.com/",
+   "url": "https://www.rhviver.com/candidato/",
    "grupo": "Favorita",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 3 página(s) visitada(s) · lista: não encontrada · madrugada: o endereço cadastrado não abre, mas https://rhviver.com/ abre (use este) · madrugada: 33"
-  },
-  {
-   "nome": "AP RH",
-   "url": "https://aprh.com/",
-   "grupo": "Outra fonte",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · madrugada: o endereço cadastrado não abre, mas https://aprh.com/ abre (use este) · madrugada: 33 en"
-  },
-  {
-   "nome": "Abler",
-   "url": "https://abler.com.br/",
-   "grupo": "Outra fonte",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 10 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 35 endereços testados"
-  },
-  {
-   "nome": "Adzuna POA – Analista financeiro",
-   "url": "https://www.adzuna.com.br/porto-alegre/analista-financeiro",
-   "grupo": "Agregador",
    "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Adzuna POA – Controller",
-   "url": "https://www.adzuna.com.br/porto-alegre/controller",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Adzuna POA – Coord. adm-financeiro",
-   "url": "https://www.adzuna.com.br/porto-alegre/coordenador-administrativo-financeiro",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Adzuna POA – Coordenador financeiro",
-   "url": "https://www.adzuna.com.br/porto-alegre/coordenador-financeiro",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Adzuna POA – FP&A",
-   "url": "https://www.adzuna.com.br/porto-alegre/fp-a",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Adzuna POA – Gerente financeiro",
-   "url": "https://www.adzuna.com.br/porto-alegre/gerente-financeiro",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Adzuna RS – Controller",
-   "url": "https://www.adzuna.com.br/rio-grande-do-sul/controller",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Asset Recruitment",
-   "url": "https://assetrecruitment.com/",
-   "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · madrugada: o endereço cadastrado não abre, mas https://assetrecruitment.com/ abre (use este) · madr"
-  },
-  {
-   "nome": "Badesul",
-   "url": "https://www.badesul.com.br/",
-   "grupo": "Empresa",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Banrisul",
-   "url": "https://www.banrisul.com.br/",
-   "grupo": "Empresa",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Boyden Executive Search",
-   "url": "https://www.boyden.com.br",
-   "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 13 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
+   "detalhe": "HTTP 500 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "grupo": "Empresa",
    "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
-  },
-  {
-   "nome": "Camilla Terra Consultoria",
-   "url": "https://www.camillaterra.com.br",
-   "grupo": "Outra fonte",
-   "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://camillaterra.com.br/ · madrugada: 2 tentativas "
-  },
-  {
-   "nome": "Capta RH",
-   "url": "https://www.captarh.com.br",
-   "grupo": "Outra fonte",
-   "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://captarh.com.br/ · madrugada: 2 tentativas extra"
-  },
-  {
-   "nome": "Conexão RH Porto Alegre",
-   "url": "https://www.conexaorh.com.br",
-   "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Desenvolver Talentos RS",
-   "url": "https://www.desenvolvertalentos.com.br",
-   "grupo": "Recrutamento",
-   "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://desenvolvertalentos.com.br/ · madrugada: 2 tent"
-  },
-  {
-   "nome": "Exclusiva RH",
-   "url": "https://www.exclusivarh.com.br",
-   "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Exec",
-   "url": "https://www.exec.com.br/",
-   "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 13 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Experis Brasil",
-   "url": "https://www.experis.com.br",
-   "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Flow Executive Finders",
-   "url": "https://www.flowef.com.br",
-   "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 4 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Foco em Pessoas RH",
-   "url": "https://www.focoempessoas.com.br",
-   "grupo": "Recrutamento",
-   "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://focoempessoas.com.br/ · madrugada: 2 tentativas"
-  },
-  {
-   "nome": "Funcional RH",
-   "url": "https://funcionalrh.com/",
-   "grupo": "Outra fonte",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · madrugada: o endereço cadastrado não abre, mas https://funcionalrh.com/ abre (use este) · madrugada"
-  },
-  {
-   "nome": "Glassdoor POA – Controller",
-   "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-controller-vagas-SRCH_IL.0,12_IC2417359_KO13,23.htm",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
    "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-gerente-administrativo-financeiro-vagas-SRCH_IL.0,12_IC2417359_KO13,46.htm",
    "grupo": "Agregador",
    "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Gruphet RH",
-   "url": "https://www.gruphet.com.br",
-   "grupo": "Outra fonte",
-   "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gruphet.com.br/ · madrugada: 2 tentativas extra"
-  },
-  {
-   "nome": "Grupo Razão RH",
-   "url": "https://www.razaorh.com.br",
-   "grupo": "Recrutamento",
-   "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://razaorh.com.br/ · madrugada: 2 tentativas extra"
-  },
-  {
-   "nome": "Grupo Zaffari",
-   "url": "https://www.zaffari.com.br/",
+   "nome": "Melnick",
+   "url": "https://www.melnick.com.br/",
    "grupo": "Empresa",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
+   "detalhe": "HTTP 200 · 6 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Grêmio",
-   "url": "https://www.gremio.net/",
+   "nome": "Panvel",
+   "url": "https://www.panvel.com/",
    "grupo": "Empresa",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 4 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Guma Gestão Estratégica",
-   "url": "https://www.gumagestao.com.br",
-   "grupo": "Recrutamento",
    "status": "Falhou",
-   "detalhe": "HTTP 0 · 1 página(s) visitada(s) · lista: não encontrada · erro: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gumagestao.com.br/ · madrugada: 2 tentativas ex"
-  },
-  {
-   "nome": "Hospital Ernesto Dornelles",
-   "url": "https://www.hed.com.br/",
-   "grupo": "Empresa",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · madrugada: deu certo na tentativa extra 1 · madrugada: 33 endereços testados"
-  },
-  {
-   "nome": "Iguatemi Porto Alegre",
-   "url": "https://iguatemiportoalegre.com.br/oportunidades",
-   "grupo": "Empresa",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · madrugada: o endereço cadastrado não abre, mas https://iguatemiportoalegre.com.br/oportunidades abr"
-  },
-  {
-   "nome": "Indeed POA – Coordenador financeiro",
-   "url": "https://br.indeed.com/q-coordenador-financeiro-l-porto-alegre,-rs-vagas.html",
-   "grupo": "Agregador",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · madrugada: 2 tentativas extras sem sucesso"
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -574,8 +357,8 @@
   "26 das 60 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 34 vagas reais hoje.",
   "6 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "12 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "50 fontes falharam e 54 ficaram na página inicial de 255: é aqui que a busca mais perde vagas.",
-  "5 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Sólides Vagas (portal), Remotar (vagas remotas).",
+  "6 fontes falharam e 3 ficaram na página inicial de 255: é aqui que a busca mais perde vagas.",
+  "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas).",
   "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
  ],
  "velhas": [
