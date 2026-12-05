@@ -1,0 +1,52 @@
+name: Decisão do painel
+# Recebe do painel (botões Excluir de vez / Editar endereço / Adotar / Sugestões) a decisão e grava decisoes_fontes.json.
+# Serve para quando o token do painel só tem permissão de "Actions" (o GitHub recusa gravar arquivo direto).
+on:
+  workflow_dispatch:
+    inputs:
+      decisoes:
+        description: "JSON com as decisões (enviado pelo painel)"
+        required: true
+      mensagem:
+        description: "Resumo da decisão"
+        required: false
+        default: "decisão do painel"
+permissions:
+  contents: write
+concurrency:
+  group: decisao
+  cancel-in-progress: false
+
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gravar decisoes_fontes.json
+        env:
+          DEC: ${{ github.event.inputs.decisoes }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          novo = json.loads(os.environ["DEC"])
+          chaves = ("excluir", "editar", "sugestoes_tratadas")
+          out = {k: novo.get(k, []) if isinstance(novo.get(k, []), list) else [] for k in chaves}
+          open("decisoes_fontes.json", "w", encoding="utf-8").write(json.dumps(out, ensure_ascii=False, indent=1))
+          print({k: len(v) for k, v in out.items()})
+          PY
+      - name: Guardar no GitHub
+        env:
+          MSG: ${{ github.event.inputs.mensagem }}
+        run: |
+          git config user.name "painel-decisao"
+          git config user.email "painel@users.noreply.github.com"
+          git add decisoes_fontes.json
+          if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+          git commit -m "Decisão do painel: ${MSG}"
+          for i in 1 2 3 4; do
+            if git push; then exit 0; fi
+            git pull --rebase -X theirs || true
+            sleep $((i*5))
+          done
+          exit 1
