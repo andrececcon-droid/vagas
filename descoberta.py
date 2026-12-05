@@ -53,11 +53,51 @@ def _abrir(u, t=8):
         return 0, "", u
 
 
+# Plataformas que respondem "200" para QUALQUER subdomínio (ex.: banrisul.vagas.solides.com.br abre uma página
+# genérica mesmo sem a empresa existir lá). Antes de aceitar um endereço nelas, comparamos com um nome inventado.
+CURINGA = ("vagas.solides.com.br", "gupy.io", "kenoby.com", "pandape.infojobs.com.br", "recrutei.com.br",
+           "selecty.com.br", "abler.com.br", "inhire.app", "quickin.io", "breezy.hr", "recruitee.com")
+_BASE = {}
+
+
+def eh_curinga(u):
+    h = urlparse(u or "").netloc.lower().split(":")[0]
+    return any(h.endswith("." + d) for d in CURINGA)
+
+
+def _texto_sem(html, slug):
+    t = re.sub(r"<(script|style)[\s\S]*?</\1>", " ", html, flags=re.I)
+    t = re.sub(r"<[^>]+>", " ", t)
+    if slug:
+        t = re.sub(re.escape(slug), "#", t, flags=re.I)
+    return re.sub(r"\s+", " ", t).strip()[:6000]
+
+
+def _parece_generica(final, html):
+    """True se a página é igual à de um subdomínio inventado na mesma plataforma (empresa não existe lá)."""
+    h = urlparse(final).netloc.lower().split(":")[0]
+    dom = next((d for d in CURINGA if h.endswith("." + d)), None)
+    if not dom:
+        return False
+    slug = h[: -len(dom) - 1].split(".")[-1]
+    if dom not in _BASE:
+        st, hb, fb = _abrir(f"https://zzqx-naoexiste-7391.{dom}/")
+        _BASE[dom] = _texto_sem(hb, "zzqx-naoexiste-7391") if st == 200 and len(hb) >= 800 else None
+    base = _BASE[dom]
+    if base is None:
+        return False
+    import difflib
+    a = _texto_sem(html, slug)
+    return difflib.SequenceMatcher(None, a[:4000], base[:4000]).ratio() > 0.9
+
+
 def verificar(u, detectar, nivel):
     """Abre o endereço e confere se é mesmo uma página de vagas. Devolve dict da sugestão ou None."""
     st, html, final = _abrir(u)
     if st != 200 or len(html) < 800:
         return None
+    if eh_curinga(final) and _parece_generica(final, html):
+        return None   # página genérica da plataforma: a empresa não tem portal lá
     titulo = re.sub(r"\s+", " ", (re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I) or [None, ""])[1]).strip()[:120]
     texto = re.sub(r"\s+", " ", re.sub(r"<(script|style)[\s\S]*?</\1>", " ", html))
     texto = re.sub(r"<[^>]+>", " ", texto)
@@ -71,7 +111,7 @@ def verificar(u, detectar, nivel):
             cargos.append(t)
         if len(cargos) >= 3:
             break
-    return {"url": final.split("#")[0], "titulo_pagina": titulo, "plataforma": plat or "site próprio", "cargos_exemplo": cargos}
+    return {"url": final.split("#")[0], "titulo_pagina": titulo, "plataforma": plat or "site próprio", "cargos_exemplo": cargos, "conferida_v2": True}
 
 
 def _candidatos(slug):
@@ -112,7 +152,8 @@ def descobrir(fontes, empresas, tratadas, estado_path, detectar, nivel, busca_we
         h = _host(u)
         return h and h not in hosts_busca and u.lower().rstrip("/") not in trat and u.lower().rstrip("/") not in ja
 
-    lista = [x for x in lista if x["url"].lower().rstrip("/") not in trat and _host(x["url"]) not in hosts_busca]
+    lista = [x for x in lista if x["url"].lower().rstrip("/") not in trat and _host(x["url"]) not in hosts_busca
+             and not (eh_curinga(x["url"]) and not x.get("conferida_v2"))]
     novas, cand = [], []
     # 1) empresas vistas nas vagas
     for emp in empresas:

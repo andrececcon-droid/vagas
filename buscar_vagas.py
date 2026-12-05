@@ -2475,7 +2475,8 @@ def montar(parciais, fontes):
         elif sp.exists():
             _e = json.loads(sp.read_text("utf-8"))
             _t = {x["url"].lower().rstrip("/") for x in DECISOES["sugestoes_tratadas"] if x.get("url")}
-            sug_audit = {"lista": [x for x in _e.get("lista", []) if x["url"].lower().rstrip("/") not in _t][-30:], "resumo": None}
+            sug_audit = {"lista": [x for x in _e.get("lista", []) if x["url"].lower().rstrip("/") not in _t
+                                   and not (descoberta.eh_curinga(x["url"]) and not x.get("conferida_v2"))][-30:], "resumo": None}
     except Exception as e:  # noqa
         sug_audit = {"lista": [], "resumo": None, "erro": str(e)[:120]}
     decisoes_audit = {"raw": DECISOES, "excluidas": [{"nome": n, "url": u} for n, u in EXCLUIDAS.items()],

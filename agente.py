@@ -139,6 +139,10 @@ ORDEM = ["apagar", "sem_lista", "trocar", "precisa_pc", "sem_leitor", "so_banco"
 
 def atualizar(L, resultado, dia, profundo):
     """Soma as tentativas de hoje por fonte (dados/agente.json). Cada abertura/modo/endereço testado conta 1."""
+    import descoberta
+    for m in L.values():   # endereços "achados" antes de 05/12 em plataformas curinga eram falsos: limpa e confere de novo
+        if isinstance(m, dict) and m.get("achou") and not m.get("achou_v2") and descoberta.eh_curinga(m["achou"]):
+            m["achou"] = None
     for r in resultado:
         st = r.get("status", "")
         if st.startswith(("Não rodou", "Pausada")):
@@ -161,8 +165,10 @@ def atualizar(L, resultado, dia, profundo):
                     m["email_rh"] = (m["email_rh"] + [e])[-2:]
             if c.get("achou"):
                 m["achou"] = c["achou"][0]["url"]
+                m["achou_v2"] = True
         if r.get("url_alternativa"):
             m["achou"] = r["url_alternativa"]
+            m["achou_v2"] = True
         if profundo and dia not in m["noites"]:
             m["noites"] = (m["noites"] + [dia])[-30:]
         m["ultimo"] = dia
