@@ -1,5 +1,5 @@
 {
- "gerado": "06/12/2026 10:59",
+ "gerado": "06/12/2026 15:44",
  "modo_corrigir": true,
  "resumo": {
   "ok": 21,
@@ -82,14 +82,14 @@
    "grupo": "Arquivos fora do lugar",
    "titulo": "Outros arquivos na raiz",
    "status": "aviso",
-   "detalhe": "não reconheço: agente.py, agregadores.py, busca_aberta.py, descoberta.py, melhorador.py, plataformas.exemplo.json, plataformas.py. Não mexi.",
+   "detalhe": "não reconheço: agente.py, agregadores.py, busca_aberta.py, decisoes_fontes.json, descoberta.py, melhorador.py, plataformas.exemplo.json, plataformas.py. Não mexi.",
    "corrigido": false
   },
   {
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
-   "detalhe": "painel gerado (1149 KB)",
+   "detalhe": "painel gerado (1141 KB)",
    "corrigido": false
   },
   {
@@ -103,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 0 h (06/12/2026 10:59), 62 vaga(s)",
+   "detalhe": "há 0 h (06/12/2026 15:43), 60 vaga(s)",
    "corrigido": false
   },
   {
