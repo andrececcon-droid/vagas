@@ -71,33 +71,6 @@
    "pagina": "https://l.luandre.com.br/logistica",
    "metodo": "POST",
    "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":null}",
-   "vagas": 14,
-   "visto_em": "2026-12-04"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262871}",
-   "vagas": 15,
-   "visto_em": "2026-12-04"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262001}",
-   "vagas": 15,
-   "visto_em": "2026-12-04"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
    "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":260346}",
    "vagas": 11,
    "visto_em": "2026-12-04"
@@ -110,6 +83,42 @@
    "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":259375}",
    "vagas": 13,
    "visto_em": "2026-12-04"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262858}",
+   "vagas": 15,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":261901}",
+   "vagas": 13,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":260192}",
+   "vagas": 11,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":259107}",
+   "vagas": 15,
+   "visto_em": "2026-12-06"
   }
  ],
  "vagas.solides.com.br": [
@@ -202,55 +211,55 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-05T06:12:43.785Z",
-   "corpo": "",
-   "vagas": 28,
-   "visto_em": "2026-12-05"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-05T06:12:46.368Z",
-   "corpo": "",
-   "vagas": 26,
-   "visto_em": "2026-12-05"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-05T06:12:47.496Z",
-   "corpo": "",
-   "vagas": 13,
-   "visto_em": "2026-12-05"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-05T06:12:48.183Z",
-   "corpo": "",
-   "vagas": 22,
-   "visto_em": "2026-12-05"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-05T06:12:49.024Z",
+   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-06T06:11:01.839Z",
    "corpo": "",
    "vagas": 24,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-05T06:12:49.618Z",
+   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-06T06:11:02.644Z",
+   "corpo": "",
+   "vagas": 25,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-06T06:11:03.280Z",
+   "corpo": "",
+   "vagas": 12,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-06T06:11:04.077Z",
+   "corpo": "",
+   "vagas": 24,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-06T06:11:04.692Z",
+   "corpo": "",
+   "vagas": 27,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=7&firstFetchTs=2026-12-06T06:11:05.491Z",
    "corpo": "",
    "vagas": 23,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   }
  ],
  "www.avanterh.com.br": [
@@ -294,7 +303,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/talent/vacancies?per_page=10&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 8,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "host": "ats.abler.com.br",
@@ -303,7 +312,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/lyx/vacancies?highlight=true&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 5,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "host": "ats.abler.com.br",
@@ -312,7 +321,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/lyx/vacancies?per_page=5&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 7,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "host": "ats.abler.com.br",
@@ -321,7 +330,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/wit/vacancies?per_page=9&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 9,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "host": "ats.abler.com.br",
@@ -330,7 +339,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/5251/vacancies?per_page=10&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 3,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   },
   {
    "host": "ats.abler.com.br",
@@ -339,7 +348,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/5252/vacancies?per_page=10&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 5,
-   "visto_em": "2026-12-05"
+   "visto_em": "2026-12-06"
   }
  ],
  "vagas.manpowergroup.com.br": [

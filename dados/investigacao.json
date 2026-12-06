@@ -3,9 +3,10 @@
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 36,
+  "tentativas": 54,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 7,
@@ -15,19 +16,21 @@
   "proprios": [],
   "provas": [
    "04/12: 18 tentativas · endereços que existem 7/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 18 tentativas · endereços que existem 7/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 18 tentativas · endereços que existem 7/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 18 tentativas · endereços que existem 7/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://staffrh.selecty.com.br/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "viva_em": "2026-12-05"
  },
  "Dinamiza RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 20,
+  "tentativas": 30,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 2,
@@ -37,18 +40,20 @@
   "proprios": [],
   "provas": [
    "04/12: 10 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 10 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 10 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 10 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.dinamizarh.com.br/oportunidades",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Viver RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
@@ -58,19 +63,21 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://rhviver.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://rhviver.com/"
  },
  "Grupo Foco": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 36,
+  "tentativas": 54,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 4,
@@ -80,19 +87,21 @@
   "proprios": [],
   "provas": [
    "04/12: 18 tentativas · endereços que existem 4/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 18 tentativas · endereços que existem 4/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 18 tentativas · endereços que existem 4/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 18 tentativas · endereços que existem 4/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://grupofoco.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://grupofoco.com/"
  },
  "Funcional RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
@@ -102,24 +111,26 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://funcionalrh.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://funcionalrh.com/"
  },
  "Cursor RH": {
   "primeira": "2026-12-04",
   "noites": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-06"
   ],
-  "tentativas": 24,
+  "tentativas": 48,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
   "dominio": "livre",
   "wayback": false,
-  "agreg": 5,
+  "agreg": 10,
   "proprios": [
    "https://cursor.com/",
    "https://cursor.com/download",
@@ -128,18 +139,20 @@
    "https://www.cursor.cc/"
   ],
   "provas": [
-   "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 5 site(s) próprio(s), 5 em agregadores"
+   "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 5 site(s) próprio(s), 5 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores"
   ],
   "url": "https://www.cursorrh.com.br",
-  "ultima": "2026-12-04"
+  "ultima": "2026-12-06"
  },
  "Camilla Terra Consultoria": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 56,
+  "tentativas": 84,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -154,42 +167,46 @@
   ],
   "provas": [
    "04/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga não · 5 buscas responderam, 4 site(s) próprio(s), 10 em agregadores",
-   "05/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 10 em agregadores"
+   "05/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 10 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.camillaterra.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Quartz RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 48,
+  "tentativas": 72,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
   "dominio": "livre",
   "wayback": false,
-  "agreg": 13,
+  "agreg": 18,
   "proprios": [
    "https://quartzbenefits.com/",
    "https://quartzbenefits.com/login/"
   ],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 2 site(s) próprio(s), 5 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 4 buscas responderam, 0 site(s) próprio(s), 8 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 4 buscas responderam, 0 site(s) próprio(s), 8 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores"
   ],
   "url": "https://www.quartzrh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "AP RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 36,
+  "tentativas": 54,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 4,
@@ -199,18 +216,20 @@
   "proprios": [],
   "provas": [
    "04/12: 18 tentativas · endereços que existem 4/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 18 tentativas · endereços que existem 4/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 18 tentativas · endereços que existem 4/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 18 tentativas · endereços que existem 4/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://aprh.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://aprh.com/"
  },
  "Vagas POA": {
   "primeira": "2026-12-04",
   "noites": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-06"
   ],
-  "tentativas": 20,
+  "tentativas": 40,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 6,
@@ -219,10 +238,11 @@
   "agreg": 0,
   "proprios": [],
   "provas": [
-   "04/12: 20 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "04/12: 20 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://vagaspoa.com/",
-  "ultima": "2026-12-04",
+  "ultima": "2026-12-06",
   "url_viva": "https://vagaspoa.com/",
   "viva_em": "2026-12-05"
  },
@@ -230,9 +250,10 @@
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 48,
+  "tentativas": 72,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -244,18 +265,20 @@
   ],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 1 site(s) próprio(s), 5 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.rhizomarh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Serh Consultoria": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 48,
+  "tentativas": 72,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -269,24 +292,26 @@
   ],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 3 site(s) próprio(s), 0 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 10 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 10 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.serhconsultoria.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "RPO Talentos": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 48,
+  "tentativas": 72,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
   "dominio": "livre",
   "wayback": false,
-  "agreg": 10,
+  "agreg": 15,
   "proprios": [
    "https://rpo.alterapayroll.com/Employee/Login/Login.aspx",
    "https://rpo.org/",
@@ -295,18 +320,20 @@
   ],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 4 site(s) próprio(s), 5 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores"
   ],
   "url": "https://www.rpotalentos.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Talentos do Sul": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
@@ -316,19 +343,21 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://talentosdosul.com.br/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://talentosdosul.com.br/"
  },
  "Gruphet RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 56,
+  "tentativas": 84,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -338,18 +367,20 @@
   "proprios": [],
   "provas": [
    "04/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.gruphet.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "RH Desenvolvimento": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 48,
+  "tentativas": 72,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -359,18 +390,20 @@
   "proprios": [],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.rhdesenvolvimento.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Capta RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 56,
+  "tentativas": 84,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 2,
@@ -383,17 +416,19 @@
   ],
   "provas": [
    "04/12: 28 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 5 buscas responderam, 2 site(s) próprio(s), 0 em agregadores",
-   "05/12: 28 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 28 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.captarh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Base RH": {
   "primeira": "2026-12-04",
   "noites": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-06"
   ],
-  "tentativas": 18,
+  "tentativas": 36,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 4,
@@ -402,19 +437,21 @@
   "agreg": 0,
   "proprios": [],
   "provas": [
-   "04/12: 18 tentativas · endereços que existem 4/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "04/12: 18 tentativas · endereços que existem 4/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 18 tentativas · endereços que existem 4/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://baserh.com/",
-  "ultima": "2026-12-04",
+  "ultima": "2026-12-06",
   "url_viva": "https://baserh.com/"
  },
  "Lopes RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 44,
+  "tentativas": 68,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -424,18 +461,20 @@
   "proprios": [],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 2 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.lopesrh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Desenvolver RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
@@ -445,46 +484,52 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 2/6 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://desenvolverrh.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://desenvolverrh.com/"
  },
  "Solução RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 64,
+  "tentativas": 96,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 2,
   "dominio": "registrado",
   "wayback": true,
-  "agreg": 0,
-  "proprios": [],
+  "agreg": 5,
+  "proprios": [
+   "https://www.editorasolucao.com.br/"
+  ],
   "provas": [
    "04/12: 32 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 32 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 32 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 32 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 1 site(s) próprio(s), 5 em agregadores"
   ],
   "url": "https://www.solucaorh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Rede Sul RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 48,
+  "tentativas": 72,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
   "dominio": "livre",
   "wayback": false,
-  "agreg": 15,
+  "agreg": 25,
   "proprios": [
    "https://rede-ag.com/",
    "https://www.rede-partners.com/",
@@ -494,10 +539,11 @@
   ],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 4 site(s) próprio(s), 5 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 3 site(s) próprio(s), 10 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 3 site(s) próprio(s), 10 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 3 site(s) próprio(s), 10 em agregadores"
   ],
   "url": "https://www.redesulrh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Hospital Ernesto Dornelles": {
   "primeira": "2026-12-04",
@@ -519,14 +565,15 @@
   ],
   "url": "https://www.hed.com.br/",
   "ultima": "2026-12-04",
-  "viva_em": "2026-12-05"
+  "viva_em": "2026-12-06"
  },
  "Sistema FIERGS (Senai e Sesi)": {
   "primeira": "2026-12-04",
   "noites": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-06"
   ],
-  "tentativas": 24,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -535,10 +582,11 @@
   "agreg": 0,
   "proprios": [],
   "provas": [
-   "04/12: 24 tentativas · endereços que existem 4/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "04/12: 24 tentativas · endereços que existem 4/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 4/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://fiergs.com/",
-  "ultima": "2026-12-04",
+  "ultima": "2026-12-06",
   "url_viva": "https://fiergs.com/",
   "viva_em": "2026-12-05"
  },
@@ -546,9 +594,10 @@
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 24,
+  "tentativas": 36,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 3,
@@ -558,18 +607,20 @@
   "proprios": [],
   "provas": [
    "04/12: 12 tentativas · endereços que existem 3/10 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 12 tentativas · endereços que existem 3/10 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 12 tentativas · endereços que existem 3/10 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 12 tentativas · endereços que existem 3/10 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.sebrae-rs.com.br/",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Panvel": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 24,
+  "tentativas": 36,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 6,
@@ -579,17 +630,19 @@
   "proprios": [],
   "provas": [
    "04/12: 12 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 12 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 12 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 12 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.panvel.com/",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Gerdau": {
   "primeira": "2026-12-04",
   "noites": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-06"
   ],
-  "tentativas": 18,
+  "tentativas": 36,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 6,
@@ -598,19 +651,21 @@
   "agreg": 0,
   "proprios": [],
   "provas": [
-   "04/12: 18 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "04/12: 18 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 18 tentativas · endereços que existem 6/6 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.gerdau.com/br/pt",
-  "ultima": "2026-12-04",
+  "ultima": "2026-12-06",
   "url_viva": "https://gerdau.com/vagas"
  },
  "Sulgás": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 76,
+  "tentativas": 114,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 4,
@@ -620,18 +675,20 @@
   "proprios": [],
   "provas": [
    "04/12: 38 tentativas · endereços que existem 4/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 38 tentativas · endereços que existem 4/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 38 tentativas · endereços que existem 4/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 38 tentativas · endereços que existem 4/12 · domínio registrado · cópia antiga sim · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.sulgas.rs.gov.br/",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "CEEE Equatorial": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 26,
+  "tentativas": 39,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 1,
@@ -641,18 +698,20 @@
   "proprios": [],
   "provas": [
    "04/12: 13 tentativas · endereços que existem 1/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 13 tentativas · endereços que existem 1/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 13 tentativas · endereços que existem 1/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 13 tentativas · endereços que existem 1/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://rs.equatorialenergia.com.br/",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Iguatemi Porto Alegre": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 44,
+  "tentativas": 66,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -662,19 +721,21 @@
   "proprios": [],
   "provas": [
    "04/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://iguatemiportoalegre.com.br/oportunidades",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://iguatemiportoalegre.com.br/oportunidades"
  },
  "Fesa Group (.com.br)": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 45,
+  "tentativas": 62,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
@@ -690,19 +751,21 @@
   ],
   "provas": [
    "04/12: 28 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga não · 5 buscas responderam, 5 site(s) próprio(s), 5 em agregadores",
-   "05/12: 17 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 17 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 17 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://fesagroup.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://fesagroup.com/"
  },
  "Asset Recruitment": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
@@ -712,19 +775,21 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://assetrecruitment.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://assetrecruitment.com/"
  },
  "Fortus Group RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 44,
+  "tentativas": 66,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -734,19 +799,21 @@
   "proprios": [],
   "provas": [
    "04/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://fortus.net/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://fortus.net/"
  },
  "Scheffel RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 44,
+  "tentativas": 68,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -756,18 +823,20 @@
   "proprios": [],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.scheffelrh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Guma Gestão Estratégica": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 56,
+  "tentativas": 84,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -777,148 +846,17 @@
   "proprios": [],
   "provas": [
    "04/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 20 em agregadores"
+   "05/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 20 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.gumagestao.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Incentiva Recursos Humanos": {
   "primeira": "2026-12-04",
   "noites": [
-   "2026-12-04"
-  ],
-  "tentativas": 20,
-  "viva": true,
-  "bloqueia": false,
-  "dns_ok": 2,
-  "dominio": "registrado",
-  "wayback": true,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "04/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://incentivarh.com/",
-  "ultima": "2026-12-04",
-  "url_viva": "https://incentivarh.com/"
- },
- "RHF Talentos Porto Alegre": {
-  "primeira": "2026-12-04",
-  "noites": [
    "2026-12-04",
-   "2026-12-05"
-  ],
-  "tentativas": 56,
-  "viva": false,
-  "bloqueia": false,
-  "dns_ok": 0,
-  "dominio": "registrado",
-  "wayback": true,
-  "agreg": 10,
-  "proprios": [
-   "https://rhf.org/",
-   "https://rhf.org/communities/",
-   "https://rhf.org/employment/",
-   "https://rhf.org/locations/",
-   "https://rhf.org/affordable-housing-for-older-adults/"
-  ],
-  "provas": [
-   "04/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 5 site(s) próprio(s), 5 em agregadores",
-   "05/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores"
-  ],
-  "url": "https://www.rhftalentos.com.br",
-  "ultima": "2026-12-05"
- },
- "Cabalheiro Consultores": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "tentativas": 40,
-  "viva": true,
-  "bloqueia": false,
-  "dns_ok": 2,
-  "dominio": "livre",
-  "wayback": false,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "04/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://cabalheiroconsultores.com/vagas",
-  "ultima": "2026-12-05",
-  "url_viva": "https://cabalheiroconsultores.com/vagas"
- },
- "Resilience Assessoria": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "tentativas": 40,
-  "viva": true,
-  "bloqueia": false,
-  "dns_ok": 2,
-  "dominio": "registrado",
-  "wayback": false,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "04/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://resiliencerh.com/",
-  "ultima": "2026-12-05",
-  "url_viva": "https://resiliencerh.com/"
- },
- "Lippia RH": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04"
-  ],
-  "tentativas": 24,
-  "viva": false,
-  "bloqueia": false,
-  "dns_ok": 0,
-  "dominio": "livre",
-  "wayback": false,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://www.lippiarh.com.br",
-  "ultima": "2026-12-04"
- },
- "Ser Recursos Humanos": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "tentativas": 40,
-  "viva": true,
-  "bloqueia": false,
-  "dns_ok": 2,
-  "dominio": "livre",
-  "wayback": true,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "04/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://serrh.com/vagas",
-  "ultima": "2026-12-05",
-  "url_viva": "https://serrh.com/vagas"
- },
- "RH Estratégico RS": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04",
-   "2026-12-05"
+   "2026-12-06"
   ],
   "tentativas": 40,
   "viva": true,
@@ -930,19 +868,166 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "06/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+  ],
+  "url": "https://incentivarh.com/",
+  "ultima": "2026-12-06",
+  "url_viva": "https://incentivarh.com/"
+ },
+ "RHF Talentos Porto Alegre": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "tentativas": 84,
+  "viva": false,
+  "bloqueia": false,
+  "dns_ok": 0,
+  "dominio": "registrado",
+  "wayback": true,
+  "agreg": 20,
+  "proprios": [
+   "https://rhf.org/",
+   "https://rhf.org/communities/",
+   "https://rhf.org/employment/",
+   "https://rhf.org/locations/",
+   "https://rhf.org/affordable-housing-for-older-adults/"
+  ],
+  "provas": [
+   "04/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 5 site(s) próprio(s), 5 em agregadores",
+   "05/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 10 em agregadores"
+  ],
+  "url": "https://www.rhftalentos.com.br",
+  "ultima": "2026-12-06"
+ },
+ "Cabalheiro Consultores": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "tentativas": 60,
+  "viva": true,
+  "bloqueia": false,
+  "dns_ok": 2,
+  "dominio": "livre",
+  "wayback": false,
+  "agreg": 0,
+  "proprios": [],
+  "provas": [
+   "04/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "05/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+  ],
+  "url": "https://cabalheiroconsultores.com/vagas",
+  "ultima": "2026-12-06",
+  "url_viva": "https://cabalheiroconsultores.com/vagas"
+ },
+ "Resilience Assessoria": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "tentativas": 60,
+  "viva": true,
+  "bloqueia": false,
+  "dns_ok": 2,
+  "dominio": "registrado",
+  "wayback": false,
+  "agreg": 0,
+  "proprios": [],
+  "provas": [
+   "04/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "05/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+  ],
+  "url": "https://resiliencerh.com/",
+  "ultima": "2026-12-06",
+  "url_viva": "https://resiliencerh.com/"
+ },
+ "Lippia RH": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-06"
+  ],
+  "tentativas": 48,
+  "viva": false,
+  "bloqueia": false,
+  "dns_ok": 0,
+  "dominio": "livre",
+  "wayback": false,
+  "agreg": 0,
+  "proprios": [],
+  "provas": [
+   "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+  ],
+  "url": "https://www.lippiarh.com.br",
+  "ultima": "2026-12-06"
+ },
+ "Ser Recursos Humanos": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "tentativas": 60,
+  "viva": true,
+  "bloqueia": false,
+  "dns_ok": 2,
+  "dominio": "livre",
+  "wayback": true,
+  "agreg": 0,
+  "proprios": [],
+  "provas": [
+   "04/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "05/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 2/10 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+  ],
+  "url": "https://serrh.com/vagas",
+  "ultima": "2026-12-06",
+  "url_viva": "https://serrh.com/vagas"
+ },
+ "RH Estratégico RS": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "tentativas": 60,
+  "viva": true,
+  "bloqueia": false,
+  "dns_ok": 2,
+  "dominio": "registrado",
+  "wayback": true,
+  "agreg": 0,
+  "proprios": [],
+  "provas": [
+   "04/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "05/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 2/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://rhestrategico.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://rhestrategico.com/"
  },
  "Grupo Razão RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 52,
+  "tentativas": 80,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -952,41 +1037,45 @@
   "proprios": [],
   "provas": [
    "04/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.razaorh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Profit RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 44,
+  "tentativas": 68,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
   "dominio": "livre",
   "wayback": false,
-  "agreg": 16,
+  "agreg": 21,
   "proprios": [
    "https://profit.com/"
   ],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 1 site(s) próprio(s), 10 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 3 buscas responderam, 0 site(s) próprio(s), 6 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 3 buscas responderam, 0 site(s) próprio(s), 6 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga não · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores"
   ],
   "url": "https://www.profitrh.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Premium RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
@@ -996,25 +1085,27 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 2/6 · domínio livre · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://premiumrh.com/",
-  "ultima": "2026-12-05",
+  "ultima": "2026-12-06",
   "url_viva": "https://premiumrh.com/"
  },
  "Foco em Pessoas RH": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 52,
+  "tentativas": 80,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
   "dominio": "registrado",
   "wayback": true,
-  "agreg": 8,
+  "agreg": 13,
   "proprios": [
    "https://www.foco.com/",
    "https://www.foco.com/pages/mlb",
@@ -1024,62 +1115,68 @@
   ],
   "provas": [
    "04/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 5 site(s) próprio(s), 5 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 3 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 3 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores"
   ],
   "url": "https://www.focoempessoas.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Talentos & Carreiras RS": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 51,
+  "tentativas": 79,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
   "dominio": "registrado",
   "wayback": true,
-  "agreg": 0,
+  "agreg": 5,
   "proprios": [],
   "provas": [
    "04/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 23 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 23 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 5 buscas responderam, 0 site(s) próprio(s), 5 em agregadores"
   ],
   "url": "https://www.talentosecarreiras.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Sul Empregos": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
   "dominio": "livre",
   "wayback": true,
-  "agreg": 15,
+  "agreg": 24,
   "proprios": [
    "https://www.sulthestudio.com/"
   ],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 3 buscas responderam, 1 site(s) próprio(s), 9 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 6 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 6 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 0/6 · domínio livre · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 9 em agregadores"
   ],
   "url": "https://www.sulempregos.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Desenvolver Talentos RS": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 48,
+  "tentativas": 72,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -1089,18 +1186,20 @@
   "proprios": [],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 1 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 24 tentativas · endereços que existem 0/10 · domínio registrado · cópia antiga sim · 3 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.desenvolvertalentos.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Seleção Humana RS": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 48,
+  "tentativas": 76,
   "viva": false,
   "bloqueia": false,
   "dns_ok": 0,
@@ -1110,16 +1209,40 @@
   "proprios": [],
   "provas": [
    "04/12: 24 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 24 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 24 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 28 tentativas · endereços que existem 0/10 · domínio livre · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.selecaohumana.com.br",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Adzuna POA – Gerente financeiro": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "tentativas": 48,
+  "viva": true,
+  "bloqueia": true,
+  "dns_ok": 4,
+  "dominio": "registrado",
+  "wayback": true,
+  "agreg": 0,
+  "proprios": [],
+  "provas": [
+   "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+  ],
+  "url": "https://www.adzuna.com.br/porto-alegre/gerente-financeiro",
+  "ultima": "2026-12-06"
+ },
+ "Adzuna POA – Gerente adm-financeiro": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-06"
   ],
   "tentativas": 32,
   "viva": true,
@@ -1131,37 +1254,19 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://www.adzuna.com.br/porto-alegre/gerente-financeiro",
-  "ultima": "2026-12-05"
- },
- "Adzuna POA – Gerente adm-financeiro": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04"
-  ],
-  "tentativas": 16,
-  "viva": true,
-  "bloqueia": true,
-  "dns_ok": 4,
-  "dominio": "registrado",
-  "wayback": true,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "06/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.adzuna.com.br/porto-alegre/gerente-administrativo-financeiro",
-  "ultima": "2026-12-04"
+  "ultima": "2026-12-06"
  },
  "Adzuna POA – Coordenador financeiro": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -1171,18 +1276,20 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.adzuna.com.br/porto-alegre/coordenador-financeiro",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Adzuna POA – Coord. adm-financeiro": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -1192,18 +1299,20 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.adzuna.com.br/porto-alegre/coordenador-administrativo-financeiro",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Adzuna POA – Controller": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -1213,18 +1322,20 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.adzuna.com.br/porto-alegre/controller",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Adzuna POA – Analista financeiro": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -1234,18 +1345,20 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.adzuna.com.br/porto-alegre/analista-financeiro",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Adzuna POA – FP&A": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -1255,18 +1368,20 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.adzuna.com.br/porto-alegre/fp-a",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Adzuna RS – Controller": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 4,
@@ -1276,18 +1391,20 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.adzuna.com.br/rio-grande-do-sul/controller",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Indeed POA – Gerente financeiro": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 3,
@@ -1297,16 +1414,40 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.indeed.com/q-gerente-financeiro-l-porto-alegre,-rs-vagas.html",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Indeed POA – Gerente adm-financeiro": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "tentativas": 48,
+  "viva": true,
+  "bloqueia": true,
+  "dns_ok": 3,
+  "dominio": "registrado",
+  "wayback": true,
+  "agreg": 0,
+  "proprios": [],
+  "provas": [
+   "04/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "05/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+  ],
+  "url": "https://br.indeed.com/q-gerente-administrativo-financeiro-l-porto-alegre,-rs-vagas.html",
+  "ultima": "2026-12-06"
+ },
+ "Indeed POA – Controller": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-06"
   ],
   "tentativas": 32,
   "viva": true,
@@ -1318,37 +1459,19 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://br.indeed.com/q-gerente-administrativo-financeiro-l-porto-alegre,-rs-vagas.html",
-  "ultima": "2026-12-05"
- },
- "Indeed POA – Controller": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04"
-  ],
-  "tentativas": 16,
-  "viva": true,
-  "bloqueia": true,
-  "dns_ok": 3,
-  "dominio": "registrado",
-  "wayback": true,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "04/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "06/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.indeed.com/q-controller-l-porto-alegre,-rs-vagas.html",
-  "ultima": "2026-12-04"
+  "ultima": "2026-12-06"
  },
  "Indeed POA – Coordenador financeiro": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 3,
@@ -1358,18 +1481,20 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 3/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.indeed.com/q-coordenador-financeiro-l-porto-alegre,-rs-vagas.html",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Glassdoor POA – Gerente adm-financeiro": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 6,
@@ -1379,18 +1504,20 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 6/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 6/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 6/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 6/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-gerente-administrativo-financeiro-vagas-SRCH_IL.0,12_IC2417359_KO13,46.htm",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Glassdoor POA – Controller": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 32,
+  "tentativas": 48,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 6,
@@ -1400,10 +1527,11 @@
   "proprios": [],
   "provas": [
    "04/12: 16 tentativas · endereços que existem 6/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 16 tentativas · endereços que existem 6/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 16 tentativas · endereços que existem 6/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 16 tentativas · endereços que existem 6/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-controller-vagas-SRCH_IL.0,12_IC2417359_KO13,23.htm",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Place RH": {
   "primeira": "2026-12-04",
@@ -1424,15 +1552,16 @@
   "url": "https://placerh.com.br/oportunidades",
   "ultima": "2026-12-04",
   "url_viva": "https://placerh.com.br/oportunidades",
-  "viva_em": "2026-12-05"
+  "viva_em": "2026-12-06"
  },
  "Jooble Brasil – gerente financeiro – Porto Alegre": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1442,18 +1571,20 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-gerente-financeiro/Porto-Alegre",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – gerente financeiro – Rio Grande do Sul": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1463,16 +1594,40 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-gerente-financeiro/Rio-Grande-do-Sul",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – gerente administrativo financeiro – Porto Alegre": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "tentativas": 60,
+  "viva": true,
+  "bloqueia": true,
+  "dns_ok": 5,
+  "dominio": "registrado",
+  "wayback": true,
+  "agreg": 0,
+  "proprios": [],
+  "provas": [
+   "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+  ],
+  "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Porto-Alegre",
+  "ultima": "2026-12-06"
+ },
+ "Jooble Brasil – gerente administrativo financeiro – Rio Grande do Sul": {
+  "primeira": "2026-12-04",
+  "noites": [
+   "2026-12-04",
+   "2026-12-06"
   ],
   "tentativas": 40,
   "viva": true,
@@ -1484,37 +1639,19 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Porto-Alegre",
-  "ultima": "2026-12-05"
- },
- "Jooble Brasil – gerente administrativo financeiro – Rio Grande do Sul": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04"
-  ],
-  "tentativas": 20,
-  "viva": true,
-  "bloqueia": true,
-  "dns_ok": 5,
-  "dominio": "registrado",
-  "wayback": true,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Rio-Grande-do-Sul",
-  "ultima": "2026-12-04"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – controller – Porto Alegre": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1524,18 +1661,20 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-controller/Porto-Alegre",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – controller – Rio Grande do Sul": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1545,18 +1684,20 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-controller/Rio-Grande-do-Sul",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – coordenador financeiro – Porto Alegre": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1566,18 +1707,20 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-coordenador-financeiro/Porto-Alegre",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – coordenador financeiro – Rio Grande do Sul": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1587,18 +1730,20 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-coordenador-financeiro/Rio-Grande-do-Sul",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – fp&a – Porto Alegre": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1608,18 +1753,20 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-fpa/Porto-Alegre",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – fp&a – Rio Grande do Sul": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1629,18 +1776,20 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-fpa/Rio-Grande-do-Sul",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – diretor financeiro – Porto Alegre": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1650,18 +1799,20 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-diretor-financeiro/Porto-Alegre",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "Jooble Brasil – diretor financeiro – Rio Grande do Sul": {
   "primeira": "2026-12-04",
   "noites": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
-  "tentativas": 40,
+  "tentativas": 60,
   "viva": true,
   "bloqueia": true,
   "dns_ok": 5,
@@ -1671,9 +1822,10 @@
   "proprios": [],
   "provas": [
    "04/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
+   "05/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
+   "06/12: 20 tentativas · endereços que existem 5/12 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
   ],
   "url": "https://br.jooble.org/emprego-diretor-financeiro/Rio-Grande-do-Sul",
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  }
 }

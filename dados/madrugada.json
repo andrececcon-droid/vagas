@@ -1,7 +1,7 @@
 {
- "quando": "05/12/2026 04:13",
- "testadas": 223,
- "abriram": 173,
+ "quando": "06/12/2026 04:02",
+ "testadas": 252,
+ "abriram": 196,
  "resolveram": [
   "Recrutei – Porto Alegre",
   "Randstad",
@@ -10,6 +10,8 @@
   "Engenha",
   "BM Vagas",
   "Corsan / Aegea (Gupy)",
+  "Acessa RH",
+  "DNA Human Resources (Solides)",
   "Recrutei – busca Porto Alegre",
   "DRH RS",
   "Conecta Talentos",
@@ -20,12 +22,16 @@
   "META Assessoria Empresarial (Solides)",
   "Vagas.com – controladoria POA",
   "99jobs",
+  "Resch RH",
   "INTRA",
   "Adecco Brasil",
   "ManpowerGroup Brasil",
   "Sólides Vagas (portal)",
   "Remotar (vagas remotas)",
+  "Interlig RH",
+  "Staff RH (site)",
   "Avante RH",
+  "SINE Porto Alegre / FGTAS",
   "Grupo Selpe",
   "CIEE-RS",
   "Randstad Brasil (POA)",
@@ -34,35 +40,29 @@
   "Humanos RH",
   "Hunt RH",
   "deBernt",
+  "Wide",
   "Page Personnel",
   "Hospital Moinhos de Vento",
   "Hospital Mãe de Deus",
   "Hospital de Clínicas de Porto Alegre",
+  "Santa Casa de Porto Alegre",
+  "Hospital Ernesto Dornelles",
   "Instituto de Cardiologia (ICFUC)",
   "Unimed Porto Alegre",
   "Unisinos",
-  "Sistema FIERGS (Senai e Sesi)",
+  "Feevale",
+  "ULBRA",
+  "UniRitter",
   "Senac RS",
   "Sesc RS",
   "Fecomércio-RS",
   "CREA-RS",
+  "Sicredi",
   "BRDE",
   "Cresol",
   "Agibank",
   "Lojas Renner",
-  "Grupo RBS",
-  "CMPC (Guaíba)",
-  "Braskem",
-  "Evermonte Executive Search",
-  "Agnis Executive Search",
-  "Korn Ferry Brasil",
-  "HUNT IT",
-  "Mercer Brasil",
-  "Proativa RH",
-  "Vagas.com.br – Porto Alegre",
-  "Talent.com Brasil – controller – Rio Grande do Sul",
-  "Santannaagenciadeempregos",
-  "Agenciapublicoalvo"
+  "Grupo RBS"
  ],
  "sem_sucesso": [
   {
@@ -74,6 +74,11 @@
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
+   "nome": "Cursor RH",
+   "url": "https://www.cursorrh.com.br",
+   "erro": "Endereço não existe (DNS)"
   },
   {
    "nome": "Camilla Terra Consultoria",
@@ -141,6 +146,11 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
+   "nome": "Gerdau",
+   "url": "https://www.gerdau.com/br/pt",
+   "erro": "HTTP 404 (endereço mudou)"
+  },
+  {
    "nome": "Sulgás",
    "url": "https://www.sulgas.rs.gov.br/",
    "erro": "Erro de rede: Page.goto: net::ERR_CERT_DATE_INVALID at http://su"
@@ -163,6 +173,11 @@
   {
    "nome": "RHF Talentos Porto Alegre",
    "url": "https://www.rhftalentos.com.br",
+   "erro": "Endereço não existe (DNS)"
+  },
+  {
+   "nome": "Lippia RH",
+   "url": "https://www.lippiarh.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
@@ -206,6 +221,11 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
+   "nome": "Adzuna POA – Gerente adm-financeiro",
+   "url": "https://www.adzuna.com.br/porto-alegre/gerente-administrativo-financeiro",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
    "nome": "Adzuna POA – Coordenador financeiro",
    "url": "https://www.adzuna.com.br/porto-alegre/coordenador-financeiro",
    "erro": "HTTP 403 (bloqueio ao robô)"
@@ -246,6 +266,11 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
+   "nome": "Indeed POA – Controller",
+   "url": "https://br.indeed.com/q-controller-l-porto-alegre,-rs-vagas.html",
+   "erro": "Endereço não existe (DNS)"
+  },
+  {
    "nome": "Indeed POA – Coordenador financeiro",
    "url": "https://br.indeed.com/q-coordenador-financeiro-l-porto-alegre,-rs-vagas.html",
    "erro": "Endereço não existe (DNS)"
@@ -273,6 +298,11 @@
   {
    "nome": "Jooble Brasil – gerente administrativo financeiro – Porto Alegre",
    "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Porto-Alegre",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
+   "nome": "Jooble Brasil – gerente administrativo financeiro – Rio Grande do Sul",
+   "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Rio-Grande-do-Sul",
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
@@ -316,54 +346,54 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   }
  ],
- "resgatadas": 5,
- "abriram_sem_lista": 60,
- "caca_tentativas": 2252,
+ "resgatadas": 4,
+ "abriram_sem_lista": 69,
+ "caca_tentativas": 2345,
  "caca_achou": [
-  "Metta",
-  "InNova RH",
-  "DNA Human Resources (Solides)",
   "Viver RH",
-  "Morbach RH",
-  "VIP Desenvolvimento Humano",
   "Grupo Foco",
   "Abler",
   "Yellow.rec",
   "Grupo Cia de Talentos",
   "Funcional RH",
-  "Peopleware RH (site)",
-  "Personal RH",
-  "Interlig RH",
-  "Neo Tempus RH",
-  "Staff RH (site)",
   "AP RH",
-  "Metta Capital Humano",
+  "Vagas POA",
   "Ponto Currículo",
   "Talentos do Sul",
   "Luandre RH",
+  "Base RH",
   "Desenvolver RH",
-  "Integra RH",
-  "LHH Brasil",
-  "Exec",
-  "Mindsearch",
-  "Hospital Ernesto Dornelles",
-  "Feevale",
-  "ULBRA",
-  "Rede Marista",
-  "Rede La Salle",
-  "Banrisul",
-  "Badesul",
+  "Sistema FIERGS (Senai e Sesi)",
   "Grupo Zaffari",
   "Melnick",
-  "Goldsztein",
-  "Dell Technologies (Eldorado do Sul)",
+  "Ritter Hotéis",
   "Iguatemi Porto Alegre",
-  "SC Internacional",
-  "Grêmio"
+  "Fesa Group (.com.br)",
+  "Flow Executive Finders",
+  "Asset Recruitment",
+  "Fortus Group RH",
+  "Incentiva Recursos Humanos",
+  "Cabalheiro Consultores",
+  "Resilience Assessoria",
+  "Meta Recursos Humanos",
+  "Ser Recursos Humanos",
+  "RH Estratégico RS",
+  "Experis Brasil",
+  "Premium RH",
+  "Talent.com Brasil – gerente financeiro – Porto Alegre",
+  "Talent.com Brasil – gerente financeiro – Rio Grande do Sul",
+  "Talent.com Brasil – gerente administrativo financeiro – Porto Alegre",
+  "Talent.com Brasil – gerente administrativo financeiro – Rio Grande do Sul",
+  "Talent.com Brasil – controller – Porto Alegre",
+  "Talent.com Brasil – coordenador financeiro – Porto Alegre",
+  "Talent.com Brasil – coordenador financeiro – Rio Grande do Sul",
+  "Talent.com Brasil – fp&a – Porto Alegre",
+  "Talent.com Brasil – fp&a – Rio Grande do Sul",
+  "Talent.com Brasil – diretor financeiro – Porto Alegre"
  ],
  "modos": {
-  "direto": 80,
-  "cabecalho": 72,
-  "navegador": 11
+  "cabecalho": 83,
+  "direto": 90,
+  "navegador": 12
  }
 }
