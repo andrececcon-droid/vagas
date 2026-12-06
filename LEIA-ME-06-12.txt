@@ -1,0 +1,4 @@
+PACOTE CORRIGIDO DE 06/12 (substitui o zip anterior "pacote-correcao-06-12": aquele foi feito sobre uma base mais antiga)
+Esta versão foi montada em cima do que está HOJE no GitHub (inclui as correções de 05/12 e o decisao.yml).
+Suba os 4 arquivos na RAIZ do repositório: buscar_vagas.py, agente.py, descoberta.py, modelo.html, e rode "Buscar vagas".
+Se você já subiu o zip anterior, suba este por cima: ele restaura as correções de 05/12 e mantém as de 06/12.

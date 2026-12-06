@@ -108,7 +108,7 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 <h3 style="margin-top:0">⚙️ Configurações</h3>
 <h3>📧 Rotina automática de e-mails (Google)</h3>
 <div class="sub">Cole aqui o endereço e a chave que o Google mostrou ao instalar a rotina (passo a passo no LEIA-ME). Depois disso, os alertas de LinkedIn, Indeed, Catho etc. entram sozinhos toda vez que você abre o painel.</div>
-<div class="row" style="margin-top:6px"><input type="text" id="gurl" placeholder="Endereço do Google (termina em /exec)" style="flex:2;min-width:200px"><input type="password" id="gkey" placeholder="Chave secreta" style="flex:1;min-width:120px"><button class="ghost" id="gsv">Salvar</button><button class="ghost" id="gnow">Ler e-mails agora</button></div>
+<div class="row" style="margin-top:6px"><input type="text" id="gurl" placeholder="Endereço do Google (termina em /exec)" style="flex:2;min-width:200px"><input type="password" autocomplete="new-password" id="gkey" placeholder="Chave secreta" style="flex:1;min-width:120px"><button class="ghost" id="gsv">Salvar</button><button class="ghost" id="gnow">Ler e-mails agora</button></div>
 <div class="sub" id="gst"></div>
 <div class="row" style="margin-top:6px"><label class="ghost" style="cursor:pointer">📥 Importar vagas do LinkedIn (arquivo do meu computador) <input type="file" id="lkfile" accept=".json" hidden></label></div><div class="sub" id="lkmsg"></div>
 <h3>📄 Meu currículo (o texto fica só neste aparelho)</h3>
@@ -539,7 +539,7 @@ function marcarLidosGmail(ids,versao){
 function lerEmails(manual){if(!G.url||!G.key){if(manual)toast("Preencha o endereço e a chave primeiro.");return}
  $("gst").textContent="Lendo e-mails…";
  fetch(G.url+(G.url.indexOf("?")>=0?"&":"?")+"key="+encodeURIComponent(G.key)+"&dias=14").then(function(r){return r.json()}).then(function(j){
-  if(j.erro){G.msg="O Google respondeu: "+j.erro;salvar();gst();return}
+  if(j.erro){G.msg="O Google respondeu: "+j.erro+(/chave/i.test(j.erro)?" · A chave do painel não é a mesma do script: apague o campo da chave, cole de novo a que está na linha var CHAVE do script (sem espaços) e clique em Salvar.":"");salvar();gst();return}
   G.ult=Date.now();G.msg=importarObj(j);salvar();gst();if(manual)toast("E-mails lidos.");marcarLidosGmail(j.ids_importados,j.versao)
  }).catch(function(){G.msg="Não consegui falar com o Google. Confira o endereço (deve terminar em /exec) e se a implantação está como “Qualquer pessoa”.";gst()})}
 $("gsv").addEventListener("click",function(){G.url=$("gurl").value.trim();G.key=$("gkey").value.trim();salvar();gst();toast("Salvo.")});

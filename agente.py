@@ -88,6 +88,30 @@ def candidatos(url, nome, ats_na_pagina=()):
     return out
 
 
+GENERICAS = {"brasil", "grupo", "talent", "talents", "talentos", "recursos", "humanos", "consultoria", "gestao", "empresa", "vagas", "carreiras",
+             "recrutamento", "selecao", "assessoria", "desenvolvimento", "pessoas", "executive", "finders", "porto", "alegre"}
+RAIZES_FORNECEDOR = {"abler.com.br", "gupy.io", "kenoby.com", "recrutei.com.br", "solides.com.br", "inhire.app", "lever.co", "greenhouse.io", "talent.com"}
+
+
+def _tokens(nome):
+    t = descoberta.sa(nome)
+    return [w for w in re.findall(r"[a-z0-9]{4,}", t) if w not in GENERICAS]
+
+
+def _mesma_empresa(v, nome, por):
+    """Um endereço de sistema de recrutamento achado só pelo nome (ex.: x.gupy.io) só vale se a página citar a empresa: evita pegar a vaga de outra."""
+    if "pelo nome da empresa" not in por and "subdomínio" not in por:
+        return True
+    host = _base(v.get("url", ""))
+    if host in RAIZES_FORNECEDOR:                       # página inicial do fornecedor, não da empresa
+        return False
+    tk = _tokens(nome)
+    if not tk:
+        return False
+    alvo = descoberta.sa((v.get("titulo_pagina") or "") + " " + host)
+    return any(w in alvo for w in tk)
+
+
 def cacar(f, detectar, nivel, orcamento_s=75, max_tent=34, paralelo=6):
     """Procura onde ficam as vagas de uma fonte que abre sem mostrar lista. Devolve {tent, achou:[...], banco, email_rh, ats}."""
     t0 = time.time()
@@ -112,7 +136,7 @@ def cacar(f, detectar, nivel, orcamento_s=75, max_tent=34, paralelo=6):
                 continue
             feitas += 1
             u, por, v = res
-            if v:
+            if v and _mesma_empresa(v, f.get("nome", ""), por) and _base(v.get("url", "")) not in RAIZES_FORNECEDOR:
                 v["como"] = por
                 achou.append(v)
     achou.sort(key=lambda v: (-len(v.get("cargos_exemplo", [])), 0 if v.get("plataforma") != "site próprio" else 1))
@@ -199,8 +223,10 @@ def parecer(r, m, inv, api_ok):
     if inv and st == "Falhou":
         cat = inv.get("cat")
         ti, ni = inv.get("tentativas", tent), inv.get("noites", noites)
-        if cat in ("apagar", "trocar"):
+        if cat == "apagar":
             return cat, inv.get("veredito", ""), None, ti, ni
+        if cat == "trocar":
+            return cat, inv.get("veredito", ""), (inv.get("proprios") or [None])[0], ti, ni
         if cat == "bloqueada":
             return "precisa_pc", "O site existe mas bloqueia o robô: só o seu PC ou um alerta por e-mail cobre", None, ti, ni
         if cat == "investigando":

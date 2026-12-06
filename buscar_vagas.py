@@ -1671,17 +1671,18 @@ def _resultados_busca(motor, consulta):
 
 
 def _site_plausivel(u):
-    """Evita “site próprio” falso (ex.: Capta RH -> capta.org, uma associação de pais nos EUA): só vale .br ou página que fala de RH/vagas em português."""
+    """Evita “site próprio” falso (Capta RH -> capta.org; Solução RH -> uma editora): a página precisa falar de RH/vagas em português."""
     h = urlparse(u).netloc.lower()
-    if h.endswith(".br"):
-        return True
     try:
         import descoberta
         st, html, _f = descoberta._abrir(u, 8)
     except Exception:  # noqa
         return False
     t = sem_acento_min(re.sub(r"<[^>]+>", " ", html or "")[:40_000])
-    return st == 200 and bool(re.search(r"recursos humanos|recrutamento|selecao de pessoal|curriculo|trabalhe conosco|vagas de emprego", t)) and " porto alegre" in t
+    rh = bool(re.search(r"recursos humanos|recrutamento|selecao de pessoal|selecao e recrutamento|curriculo|trabalhe conosco|vagas de emprego|banco de talentos|consultoria em rh", t))
+    if st != 200 or not rh:
+        return False
+    return h.endswith(".br") or " porto alegre" in t or " rio grande do sul" in t
 
 
 def investigar_fonte(f):
@@ -2079,7 +2080,7 @@ def coletar(fontes, indices):
                     r["detalhe"] = (r.get("detalhe") or "") + " · madrugada: 2 tentativas extras sem sucesso"
             if PROFUNDO and r.get("status") == "Falhou" and not achadas and fontes[i].get("tipo") in ("pagina", "alerta") and fontes[i].get("url"):
                 r, achadas = investigar_e_tentar(fontes[i], browser, hist_fontes, r, achadas)
-            if PROFUNDO and not achadas and fontes[i].get("tipo") in ("pagina", "alerta") and fontes[i].get("url") and \
+            if PROFUNDO and not achadas and fontes[i].get("tipo") in ("pagina", "alerta") and fontes[i].get("url") and fontes[i].get("grupo") != "Agregador" and \
                     r.get("status", "").startswith(("Não achou a lista", "Carregou sem lista", "Abriu a página, mas sem")) and r.get("estado_pagina") != "vazia":
                 r, achadas = cacar_lista(fontes[i], browser, hist_fontes, r, achadas)
             r["ordem"] = i
