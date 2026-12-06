@@ -1991,6 +1991,20 @@ def processar_fonte(f, browser, hist_fontes=None):
                 r["detalhe"] = erro or f"{tot} vagas lidas pelas APIs oficiais ({info}); {len(achadas)} compatível(is) do RS/remoto"
                 r["plataforma"] = "api_agregadores"
                 r["leitor"] = True
+        elif f["tipo"] == "busca_aberta":
+            import busca_aberta        # procura vagas no DuckDuckGo/Bing/Google por cargo e competência, sem lista de sites
+            def _abrir_ba(u):
+                import descoberta
+                return descoberta._abrir(u, 9)
+            tot, achadas, erro, info, resumo = busca_aberta.buscar(
+                {"nivel": nivel, "detectar_local": detectar_local, "resultados_busca": _resultados_busca, "abrir": _abrir_ba,
+                 "info_estruturada": info_estruturada, "encerrada": ENCERRADA_RE, "hosts_nao": HOSTS_NAO, "spam": spam_dominios()},
+                PERFIL, RAIZ / "dados" / "busca_aberta.json", profundo=PROFUNDO, hoje=hoje_brt().isoformat())
+            r["busca_aberta"] = resumo
+            r["status"] = "Falhou" if erro else ("OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje")
+            r["detalhe"] = erro or info
+            r["plataforma"] = "busca_aberta"
+            r["leitor"] = True
         elif f["tipo"] == "plataformas":
             import plataformas
             urls = list(TODAS_URLS)

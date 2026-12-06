@@ -1,0 +1,240 @@
+"""BUSCA ABERTA NA WEB: procura vagas no DuckDuckGo, Bing e Google (sem chave), na região do André, a partir do perfil.json.
+Diferente do resto do robô, aqui NÃO existe lista de sites: a vaga pode estar em qualquer lugar da internet.
+- Consultas montadas com CARGOS do currículo × cidades da Grande POA, e com COMPETÊNCIAS (fluxo de caixa, conciliação, FP&A...) × cargo.
+- Cada consulta tem placar (dados/busca_aberta.json): as que trazem vagas boas sobem, as que só dão ruído são trocadas por variações novas.
+- Só aceita página que seja UM anúncio de vaga (dado estruturado JobPosting, ou título de cargo do perfil + botão/texto de candidatura),
+  do RS ou remoto, não encerrada, fora dos sites bloqueados/spam. Nada de LinkedIn/Indeed/Infojobs/Catho aqui.
+- Se o buscador bloquear o IP do GitHub, isso fica registrado como "bloqueado" (nunca como "sem vagas")."""
+import json
+import re
+import time
+import random
+import hashlib
+from pathlib import Path
+from urllib.parse import urlparse
+
+CIDADES = ["Porto Alegre", "Canoas", "Gravataí", "Cachoeirinha", "São Leopoldo", "Novo Hamburgo", "Viamão", "Alvorada", "Guaíba",
+           "Esteio", "Sapucaia do Sul", "Sapiranga", "Eldorado do Sul", "Rio Grande do Sul"]
+MODELOS_CARGO = ["vaga {c} {l}", "{c} {l} processo seletivo", "estamos contratando {c} {l}", "{c} {l} candidatar-se"]
+MODELOS_COMP = ["vaga {c} {k} {l}", "{c} experiência em {k} {l}", "contratando {c} {k} {l}"]
+CARGOS_BASE_COMP = ["analista financeiro", "coordenador financeiro", "gerente financeiro", "analista de controladoria", "analista fp&a"]
+MOTORES = ["ddg", "bing", "google"]
+SEM_RESULTADO = re.compile(r"captcha|unusual traffic|are you a human|verifica[cç][aã]o|robot|blocked|access denied", re.I)
+CANDIDATURA = re.compile(r"candidat|inscre|enviar (?:seu )?curr[ií]culo|aplicar|apply|envie (?:seu )?curr[ií]culo|cadastre.se|trabalhe conosco", re.I)
+MAX_PAGINAS_URL_VISTAS = 900
+REVISITA_DIAS = 14
+
+
+def _sem_acento(s):
+    import unicodedata
+    return unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode().lower()
+
+
+def _limpa_comp(c):
+    c = re.sub(r"\(.*?\)", "", c or "")
+    c = c.split("/")[0]
+    return re.sub(r"\s+", " ", c).strip().lower()
+
+
+def montar_consultas(perfil, cidades=None):
+    """Todas as consultas possíveis, como lista de dicts {id, q, tipo}. A escolha de quais rodar fica com escolher()."""
+    cidades = cidades or CIDADES
+    cargos = [c.strip().lower() for c in (perfil.get("cargos") or []) if c.strip()]
+    comps = [x for x in (_limpa_comp(c) for c in (perfil.get("competencias") or [])) if len(x) > 3]
+    out = {}
+    for c in cargos:
+        for l in cidades:
+            for m in MODELOS_CARGO:
+                q = m.format(c=c, l=l)
+                out[q] = {"q": q, "tipo": "cargo"}
+    for k in comps:
+        for c in CARGOS_BASE_COMP:
+            for l in cidades[:4]:
+                for m in MODELOS_COMP:
+                    q = m.format(c=c, k=k, l=l)
+                    out[q] = {"q": q, "tipo": "competência"}
+    for q, d in out.items():
+        d["id"] = hashlib.md5(q.encode()).hexdigest()[:10]
+    return list(out.values())
+
+
+def escolher(consultas, placar, quantas, semente):
+    """Mistura o que já deu certo (placar alto) com consultas nunca testadas e algumas ao acaso. Descarta as que só deram ruído."""
+    rnd = random.Random(semente)
+    boas, novas, fracas = [], [], []
+    for c in consultas:
+        p = placar.get(c["id"])
+        if not p:
+            novas.append(c)
+        elif p.get("testes", 0) >= 4 and p.get("hits", 0) == 0:
+            fracas.append(c)
+        else:
+            boas.append((p.get("hits", 0) / max(1, p.get("testes", 1)), c))
+    boas.sort(key=lambda x: -x[0])
+    rnd.shuffle(novas)
+    rnd.shuffle(fracas)
+    n_boas = min(len(boas), quantas // 3)
+    n_novas = min(len(novas), quantas - n_boas - (1 if fracas else 0))
+    esc = [c for _, c in boas[:n_boas]] + novas[:n_novas]
+    faltam = quantas - len(esc)
+    if faltam > 0:          # nada novo sobrando: revisita as boas e, por último, as fracas (a cada tanto o resultado muda)
+        esc += [c for _, c in boas[n_boas:n_boas + faltam]]
+        faltam = quantas - len(esc)
+    if faltam > 0:
+        esc += fracas[:faltam]
+    return esc[:quantas]
+
+
+def _titulo_pagina(html):
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.I | re.S)
+    t = re.sub(r"<[^>]+>", " ", m.group(1)) if m else ""
+    if not t.strip():
+        m = re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
+        t = re.sub(r"<[^>]+>", " ", m.group(1)) if m else ""
+    import html as _h
+    t = re.sub(r"\s+", " ", _h.unescape(t)).strip()
+    return re.split(r"\s+[|–—]\s+|\s+-\s+(?=[A-ZÀ-Ú])", t)[0].strip()[:140]
+
+
+def avaliar_pagina(url, html, h):
+    """Decide se a página é UM anúncio compatível. Devolve (vaga|None, motivo)."""
+    if not html:
+        return None, "página não abriu"
+    ctx = re.sub(r"<script.*?</script>|<style.*?</style>", " ", html, flags=re.S | re.I)
+    texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", ctx))
+    if h["encerrada"].search(texto[:60000]):
+        return None, "vaga encerrada"
+    info = h["info_estruturada"](html)
+    titulo = (info or {}).get("titulo") or _titulo_pagina(html)
+    n = h["nivel"](titulo)
+    if not n:
+        return None, "título não é cargo do perfil"
+    if not info and not CANDIDATURA.search(texto[:30000]):
+        return None, "sem sinal de candidatura (parece lista ou artigo)"
+    if not info and len(re.findall(r"(?i)\bvagas?\b", texto[:6000])) > 25:
+        return None, "parece página de lista de vagas"
+    v = {"titulo": titulo, "empresa": (info or {}).get("empresa", ""), "url": url, "nivel": n,
+         "data_iso": (info or {}).get("data_iso"), "data": None, "verificada": True,
+         "descricao": ((info or {}).get("descricao") or texto)[:1500], "plataforma": "busca_aberta"}
+    if info and info.get("remoto"):
+        loc, reg = "Remoto", "remoto"
+    else:
+        loc, reg = h["detectar_local"]((((info or {}).get("cidade") or "") + " " + ((info or {}).get("uf") or "") + " " + texto[:3500]), titulo)
+        if reg == "?" and info and info.get("uf", "").upper() in ("RS", "RIO GRANDE DO SUL"):
+            loc, reg = (info.get("cidade") or "RS"), "rs"
+    if reg not in ("poa", "rs", "remoto"):
+        return None, "fora do RS ou local não informado"
+    v["local"], v["regiao"] = loc, reg
+    if v["data_iso"]:
+        d = v["data_iso"]
+        v["data"] = d[8:10] + "/" + d[5:7] + "/" + d[:4]
+    return v, "ok"
+
+
+def carregar_estado(p):
+    try:
+        e = json.loads(Path(p).read_text("utf-8"))
+    except Exception:  # noqa
+        e = {}
+    e.setdefault("placar", {})
+    e.setdefault("motores", {})
+    e.setdefault("urls", {})
+    e.setdefault("historico", [])
+    return e
+
+
+def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas=20):
+    """h: nivel, detectar_local, resultados_busca(motor, q)->(ok, urls), abrir(url)->(status, html, url_final), info_estruturada,
+    encerrada (regex), hosts_nao (tuple), spam (lista de domínios).
+    Devolve (lidas, vagas, erro, info, resumo) como o módulo de agregadores."""
+    est = carregar_estado(estado_path)
+    consultas = montar_consultas(perfil)
+    if not consultas:
+        return 0, [], "o perfil.json está sem cargos: gere o perfil no painel", "", {}
+    quantas = 36 if profundo else 8
+    max_pag = 90 if profundo else 28
+    esc = escolher(consultas, est["placar"], quantas, semente=f"{hoje}-{int(profundo)}")
+    # em dia normal alterna o buscador de partida para não sobrecarregar um só
+    ordem = MOTORES[(int(hashlib.md5(hoje.encode()).hexdigest(), 16)) % 3:] + MOTORES[:(int(hashlib.md5(hoje.encode()).hexdigest(), 16)) % 3]
+    resumo = {"consultas": 0, "respondeu": 0, "bloqueado": 0, "urls": 0, "paginas": 0, "aceitas": 0, "rejeitadas": {}, "motores": {}}
+    candidatos = {}     # url -> (consulta, motor)
+    for c in esc:
+        resumo["consultas"] += 1
+        hits_motor = None
+        for motor in ordem:
+            ms = est["motores"].setdefault(motor, {"ok": 0, "bloq": 0})
+            ok, urls = h["resultados_busca"](motor, c["q"])
+            time.sleep(pausa)
+            if not ok:
+                ms["bloq"] += 1
+                resumo["bloqueado"] += 1
+                resumo["motores"].setdefault(motor, {"ok": 0, "bloq": 0})["bloq"] += 1
+                continue
+            ms["ok"] += 1
+            resumo["respondeu"] += 1
+            resumo["motores"].setdefault(motor, {"ok": 0, "bloq": 0})["ok"] += 1
+            for u in urls:
+                candidatos.setdefault(u.split("#")[0], (c, motor))
+            hits_motor = motor
+            if not profundo:     # dia normal: um buscador que respondeu basta
+                break
+        p = est["placar"].setdefault(c["id"], {"q": c["q"], "tipo": c["tipo"], "testes": 0, "hits": 0, "urls": 0})
+        p["testes"] += 1
+    vagas, rej_motivo = {}, resumo["rejeitadas"]
+    hn = tuple(h["hosts_nao"])
+    spam = set(h.get("spam") or [])
+    corte = hoje
+    urls_vistas = est["urls"]
+    for u, (c, motor) in candidatos.items():
+        host = urlparse(u).netloc.lower().replace("www.", "")
+        if not u.startswith("http") or any(x in host for x in hn) or any(host == s or host.endswith("." + s) for s in spam):
+            continue
+        resumo["urls"] += 1
+        anterior = urls_vistas.get(u)
+        if anterior and anterior.get("r") != "ok" and hoje and anterior.get("d", "") >= _dias_atras(hoje, REVISITA_DIAS):
+            continue        # já avaliada e recusada há pouco: não gasta tentativa de novo
+        if resumo["paginas"] >= max_pag:
+            break
+        resumo["paginas"] += 1
+        st, html, final = h["abrir"](u)
+        v, motivo = avaliar_pagina(final or u, html if st == 200 else "", h) if st == 200 else (None, f"HTTP {st}")
+        placar = est["placar"].get(c["id"])
+        if placar is not None:
+            placar["urls"] += 1
+        urls_vistas[u] = {"d": hoje, "r": "ok" if v else motivo}
+        if v:
+            v["via"] = {"ddg": "DuckDuckGo", "bing": "Bing", "google": "Google"}.get(motor, motor)
+            v["consulta"] = c["q"]
+            if v["url"] not in vagas:
+                vagas[v["url"]] = v
+                resumo["aceitas"] += 1
+                if placar is not None:
+                    placar["hits"] += 1
+        else:
+            rej_motivo[motivo] = rej_motivo.get(motivo, 0) + 1
+        time.sleep(0.3)
+    if len(urls_vistas) > MAX_PAGINAS_URL_VISTAS:
+        for k in sorted(urls_vistas, key=lambda k: urls_vistas[k].get("d", ""))[:len(urls_vistas) - MAX_PAGINAS_URL_VISTAS]:
+            urls_vistas.pop(k, None)
+    lista = sorted(vagas.values(), key=lambda v: (v["nivel"] != "Alta", -int((v.get("data_iso") or "0000-00-00").replace("-", ""))))[:max_vagas]
+    est["historico"] = (est["historico"] + [{"d": hoje, "profundo": profundo, **{k: resumo[k] for k in ("consultas", "respondeu", "bloqueado", "urls", "paginas", "aceitas")}}])[-30:]
+    est["ultimo"] = {"d": hoje, "resumo": resumo}
+    try:
+        Path(estado_path).parent.mkdir(exist_ok=True)
+        Path(estado_path).write_text(json.dumps(est, ensure_ascii=False, indent=1), "utf-8")
+    except Exception:  # noqa
+        pass
+    erro = None
+    if resumo["consultas"] and not resumo["respondeu"]:
+        erro = "os 3 buscadores bloquearam o robô nesta rodada (nenhuma consulta respondeu)"
+    info = (f"{resumo['consultas']} consultas · buscadores responderam {resumo['respondeu']}× e bloquearam {resumo['bloqueado']}× · "
+            f"{resumo['paginas']} páginas abertas · {resumo['aceitas']} vaga(s) compatível(is)")
+    return resumo["paginas"], lista, erro, info, resumo
+
+
+def _dias_atras(hoje, n):
+    import datetime
+    try:
+        return (datetime.date.fromisoformat(hoje) - datetime.timedelta(days=n)).isoformat()
+    except Exception:  # noqa
+        return ""

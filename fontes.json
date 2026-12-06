@@ -18,6 +18,13 @@
   "nota": "Roda só com chave cadastrada nos segredos do GitHub"
  },
  {
+  "nome": "Busca aberta na web (DuckDuckGo, Bing, Google) por cargo e competência",
+  "tipo": "busca_aberta",
+  "url": "",
+  "grupo": "Agregador",
+  "nota": "Sem lista de sites: procura anúncios de vaga na internet, na Grande POA e RS"
+ },
+ {
   "nome": "Recrutei – Porto Alegre",
   "tipo": "pagina",
   "url": "https://empregos.recrutei.com.br/vagas/em/porto-alegre-rs?regime=2",
