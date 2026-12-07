@@ -1,6 +1,18 @@
 {
- "gerado": "06/12/2026 15:43",
+ "gerado": "06/12/2026 22:11",
  "agora": {
+  "quando": "06/12/2026 22:11",
+  "vagas": 60,
+  "reais": 35,
+  "boas": 21,
+  "fontes": 256,
+  "fontes_ok": 19,
+  "falhou": 5,
+  "sem_lista": 3,
+  "velhas": 8,
+  "resgatadas": 2
+ },
+ "anterior": {
   "quando": "06/12/2026 15:43",
   "vagas": 60,
   "reais": 35,
@@ -12,31 +24,7 @@
   "velhas": 7,
   "resgatadas": 2
  },
- "anterior": {
-  "quando": "06/12/2026 10:59",
-  "vagas": 62,
-  "reais": 36,
-  "boas": 22,
-  "fontes": 256,
-  "fontes_ok": 19,
-  "falhou": 6,
-  "sem_lista": 3,
-  "velhas": 7,
-  "resgatadas": 2
- },
  "evolucao": [
-  {
-   "quando": "04/12/2026 07:39",
-   "vagas": 53,
-   "reais": 29,
-   "boas": 18,
-   "fontes": 255,
-   "fontes_ok": 18,
-   "falhou": 7,
-   "sem_lista": 3,
-   "velhas": 7,
-   "resgatadas": 2
-  },
   {
    "quando": "04/12/2026 08:04",
    "vagas": 52,
@@ -192,6 +180,18 @@
    "sem_lista": 3,
    "velhas": 7,
    "resgatadas": 2
+  },
+  {
+   "quando": "06/12/2026 22:11",
+   "vagas": 60,
+   "reais": 35,
+   "boas": 21,
+   "fontes": 256,
+   "fontes_ok": 19,
+   "falhou": 5,
+   "sem_lista": 3,
+   "velhas": 8,
+   "resgatadas": 2
   }
  ],
  "placar_fontes": [
@@ -199,7 +199,7 @@
    "fonte": "Gupy (API pública, Porto Alegre)",
    "vagas": 20,
    "boas": 16,
-   "velhas": 7
+   "velhas": 8
   },
   {
    "fonte": "Robert Half",
@@ -234,7 +234,7 @@
   {
    "fonte": "Page Executive",
    "vagas": 2,
-   "boas": 1,
+   "boas": 0,
    "velhas": 0
   },
   {
@@ -247,8 +247,8 @@
  "status_fontes": {
   "OK, com vagas compatíveis": 19,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 30,
-  "Falhou": 6,
+  "Carregou, sem vaga compatível hoje": 31,
+  "Falhou": 5,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 175,
@@ -291,7 +291,7 @@
    "url": "https://rhviver.com/",
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 200 · 3 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "CEEE Equatorial",
@@ -313,13 +313,6 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -340,8 +333,8 @@
    "boas": 3
   },
   "CFO / Diretor financeiro": {
-   "vagas": 3,
-   "boas": 1
+   "vagas": 2,
+   "boas": 0
   },
   "Analista pleno/sênior": {
    "vagas": 16,
@@ -355,9 +348,9 @@
  "empresas_com_entrevista": [],
  "recomendacoes": [
   "25 das 60 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 35 vagas reais hoje.",
-  "7 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "13 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "6 fontes falharam e 3 ficaram na página inicial de 256: é aqui que a busca mais perde vagas.",
+  "5 fontes falharam e 3 ficaram na página inicial de 256: é aqui que a busca mais perde vagas.",
   "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas).",
   "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
  ],
@@ -366,43 +359,49 @@
    "titulo": "Analista de Controladoria (CÓPIA)",
    "empresa": "INSPIRARH",
    "url": "https://inspirarh.gupy.io/job/eyJqb2JJZCI6MzYwMTgwNywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-   "dias": 1466
+   "dias": 1467
   },
   {
    "titulo": "Analista de Planejamento e Orçamento PL (FP&A) ",
    "empresa": "SLC Agrícola",
    "url": "https://slcagricola.gupy.io/job/eyJqb2JJZCI6MTI3MzYwNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 46
+   "dias": 47
   },
   {
    "titulo": "Analista Financeiro Pleno (Presencial)",
    "empresa": "HT Micron",
    "url": "https://htmicron.gupy.io/job/eyJqb2JJZCI6MTEwNDM1NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 256
+   "dias": 257
   },
   {
    "titulo": "Analista de Controladoria Pl - Segmento Tecnologia ",
    "empresa": "DB",
    "url": "https://db.gupy.io/job/eyJqb2JJZCI6MTI2MjgyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 68
+   "dias": 69
   },
   {
    "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
    "empresa": "GABRIEL MALHEIROS ADVOGADOS",
    "url": "https://gabrielmalheirosadvogados.gupy.io/job/eyJqb2JJZCI6MTI3Mzk5MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 51
+   "dias": 52
   },
   {
    "titulo": "Analista de Logística II (Financeiro) - Porto Alegre",
    "empresa": "Lojas Renner S.A.",
    "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI3MTY0MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 54
+   "dias": 55
   },
   {
    "titulo": "Analista Financeiro - DRSUL Caxias do Sul",
    "empresa": "Grupo DRSUL Concessionárias",
    "url": "https://grupodrsul.gupy.io/job/eyJqb2JJZCI6MTE2NDkwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 144
+   "dias": 145
+  },
+  {
+   "titulo": "Analista de Tesouraria",
+   "empresa": "Deltasul Utilidades Ltda",
+   "url": "https://deltasul.gupy.io/job/eyJqb2JJZCI6MTI3NjUzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 46
   }
  ]
 }
