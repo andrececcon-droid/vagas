@@ -1,8 +1,9 @@
 {
- "quando": "06/12/2026 04:02",
- "testadas": 252,
- "abriram": 196,
+ "quando": "07/12/2026 14:52",
+ "testadas": 253,
+ "abriram": 198,
  "resolveram": [
+  "Busca aberta na web (DuckDuckGo, Bing, Google) por cargo e competência",
   "Recrutei – Porto Alegre",
   "Randstad",
   "Hays",
@@ -21,6 +22,7 @@
   "Peopleware RH",
   "META Assessoria Empresarial (Solides)",
   "Vagas.com – controladoria POA",
+  "Vagas.com – Adecco",
   "99jobs",
   "Resch RH",
   "INTRA",
@@ -32,8 +34,8 @@
   "Staff RH (site)",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
+  "Vagas POA",
   "Grupo Selpe",
-  "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
   "Employer RH",
@@ -51,8 +53,8 @@
   "Unimed Porto Alegre",
   "Unisinos",
   "Feevale",
-  "ULBRA",
   "UniRitter",
+  "Sistema FIERGS (Senai e Sesi)",
   "Senac RS",
   "Sesc RS",
   "Fecomércio-RS",
@@ -60,9 +62,7 @@
   "Sicredi",
   "BRDE",
   "Cresol",
-  "Agibank",
-  "Lojas Renner",
-  "Grupo RBS"
+  "Agibank"
  ],
  "sem_sucesso": [
   {
@@ -106,6 +106,11 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
+   "nome": "CIEE-RS",
+   "url": "https://www.cieers.org.br",
+   "erro": "Demorou demais (timeout)"
+  },
+  {
    "nome": "Gruphet RH",
    "url": "https://www.gruphet.com.br",
    "erro": "Endereço não existe (DNS)"
@@ -144,11 +149,6 @@
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
    "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "Gerdau",
-   "url": "https://www.gerdau.com/br/pt",
-   "erro": "HTTP 404 (endereço mudou)"
   },
   {
    "nome": "Sulgás",
@@ -203,11 +203,6 @@
   {
    "nome": "Sul Empregos",
    "url": "https://www.sulempregos.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Desenvolver Talentos RS",
-   "url": "https://www.desenvolvertalentos.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
@@ -347,27 +342,21 @@
   }
  ],
  "resgatadas": 4,
- "abriram_sem_lista": 69,
- "caca_tentativas": 2345,
+ "abriram_sem_lista": 68,
+ "caca_tentativas": 1982,
  "caca_achou": [
-  "Viver RH",
   "Grupo Foco",
   "Abler",
   "Yellow.rec",
-  "Grupo Cia de Talentos",
   "Funcional RH",
   "AP RH",
-  "Vagas POA",
   "Ponto Currículo",
   "Talentos do Sul",
   "Luandre RH",
   "Base RH",
   "Desenvolver RH",
-  "Sistema FIERGS (Senai e Sesi)",
+  "ULBRA",
   "Grupo Zaffari",
-  "Melnick",
-  "Ritter Hotéis",
-  "Iguatemi Porto Alegre",
   "Fesa Group (.com.br)",
   "Flow Executive Finders",
   "Asset Recruitment",
@@ -378,21 +367,10 @@
   "Meta Recursos Humanos",
   "Ser Recursos Humanos",
   "RH Estratégico RS",
-  "Experis Brasil",
-  "Premium RH",
-  "Talent.com Brasil – gerente financeiro – Porto Alegre",
-  "Talent.com Brasil – gerente financeiro – Rio Grande do Sul",
-  "Talent.com Brasil – gerente administrativo financeiro – Porto Alegre",
-  "Talent.com Brasil – gerente administrativo financeiro – Rio Grande do Sul",
-  "Talent.com Brasil – controller – Porto Alegre",
-  "Talent.com Brasil – coordenador financeiro – Porto Alegre",
-  "Talent.com Brasil – coordenador financeiro – Rio Grande do Sul",
-  "Talent.com Brasil – fp&a – Porto Alegre",
-  "Talent.com Brasil – fp&a – Rio Grande do Sul",
-  "Talent.com Brasil – diretor financeiro – Porto Alegre"
+  "Premium RH"
  ],
  "modos": {
-  "cabecalho": 83,
+  "cabecalho": 84,
   "direto": 90,
   "navegador": 12
  }
