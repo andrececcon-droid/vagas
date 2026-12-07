@@ -1,6 +1,18 @@
 {
- "gerado": "07/12/2026 09:26",
+ "gerado": "07/12/2026 11:20",
  "agora": {
+  "quando": "07/12/2026 11:20",
+  "vagas": 63,
+  "reais": 38,
+  "boas": 21,
+  "fontes": 256,
+  "fontes_ok": 21,
+  "falhou": 5,
+  "sem_lista": 3,
+  "velhas": 8,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "07/12/2026 09:26",
   "vagas": 61,
   "reais": 36,
@@ -12,31 +24,7 @@
   "velhas": 8,
   "resgatadas": 2
  },
- "anterior": {
-  "quando": "06/12/2026 22:11",
-  "vagas": 60,
-  "reais": 35,
-  "boas": 21,
-  "fontes": 256,
-  "fontes_ok": 19,
-  "falhou": 5,
-  "sem_lista": 3,
-  "velhas": 8,
-  "resgatadas": 2
- },
  "evolucao": [
-  {
-   "quando": "04/12/2026 08:17",
-   "vagas": 53,
-   "reais": 30,
-   "boas": 20,
-   "fontes": 255,
-   "fontes_ok": 17,
-   "falhou": 6,
-   "sem_lista": 3,
-   "velhas": 6,
-   "resgatadas": 2
-  },
   {
    "quando": "04/12/2026 13:12",
    "vagas": 56,
@@ -192,13 +180,25 @@
    "sem_lista": 3,
    "velhas": 8,
    "resgatadas": 2
+  },
+  {
+   "quando": "07/12/2026 11:20",
+   "vagas": 63,
+   "reais": 38,
+   "boas": 21,
+   "fontes": 256,
+   "fontes_ok": 21,
+   "falhou": 5,
+   "sem_lista": 3,
+   "velhas": 8,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 20,
-   "boas": 15,
+   "vagas": 21,
+   "boas": 16,
    "velhas": 8
   },
   {
@@ -226,19 +226,19 @@
    "velhas": 0
   },
   {
-   "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
-   "vagas": 2,
+   "fonte": "Portal de Talentos Senior",
+   "vagas": 1,
    "boas": 1,
    "velhas": 0
   },
   {
    "fonte": "Page Executive",
-   "vagas": 2,
+   "vagas": 3,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Engenha",
+   "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
@@ -248,20 +248,26 @@
    "vagas": 1,
    "boas": 0,
    "velhas": 0
+  },
+  {
+   "fonte": "Engenha",
+   "vagas": 1,
+   "boas": 0,
+   "velhas": 0
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 19,
+  "OK, com vagas compatíveis": 21,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 30,
+  "Carregou, sem vaga compatível hoje": 31,
   "Falhou": 5,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 175,
-  "Carregou, vagas já listadas por outra fonte": 1,
+  "Não rodou (ritmo): descansa de dia": 172,
   "Não achou a lista de vagas (ficou na página inicial)": 3,
   "Carregou, vagas descartadas pelos filtros": 11,
-  "Abriu a página, mas sem nenhuma vaga listada": 1
+  "Abriu a página, mas sem nenhuma vaga listada": 1,
+  "Carregou, só vagas fora do RS": 1
  },
  "consertar": [
   {
@@ -335,8 +341,8 @@
    "boas": 12
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 3,
-   "boas": 3
+   "vagas": 4,
+   "boas": 4
   },
   "CFO / Diretor financeiro": {
    "vagas": 2,
@@ -353,11 +359,11 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "25 das 61 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 36 vagas reais hoje.",
+  "25 das 63 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 38 vagas reais hoje.",
   "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "13 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "14 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "5 fontes falharam e 3 ficaram na página inicial de 256: é aqui que a busca mais perde vagas.",
-  "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas).",
+  "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group.",
   "Cargos que você quer e que não apareceram hoje: Gerente adm-financeiro."
  ],
  "velhas": [
