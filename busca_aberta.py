@@ -154,14 +154,22 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
     quantas = 36 if profundo else 8
     max_pag = 90 if profundo else 28
     esc = escolher(consultas, est["placar"], quantas, semente=f"{hoje}-{int(profundo)}")
-    # em dia normal alterna o buscador de partida para não sobrecarregar um só
-    ordem = MOTORES[(int(hashlib.md5(hoje.encode()).hexdigest(), 16)) % 3:] + MOTORES[:(int(hashlib.md5(hoje.encode()).hexdigest(), 16)) % 3]
-    resumo = {"consultas": 0, "respondeu": 0, "bloqueado": 0, "urls": 0, "paginas": 0, "aceitas": 0, "rejeitadas": {}, "motores": {}}
+    # ordem dos buscadores: o que mais respondeu até hoje vai primeiro; o que nunca respondeu só é tentado de vez em quando
+    def _taxa(m):
+        ms = est["motores"].get(m, {"ok": 0, "bloq": 0})
+        return (ms["ok"] + 1) / (ms["ok"] + ms["bloq"] + 2)
+    ordem = sorted(MOTORES, key=lambda m: -_taxa(m))
+    def _pular(m, i):
+        ms = est["motores"].get(m, {"ok": 0, "bloq": 0})
+        return (not profundo) and ms["ok"] == 0 and ms["bloq"] >= 12 and i % 5 != 0     # sempre bloqueado: 1 tentativa a cada 5 consultas
+    resumo = {"consultas": 0, "respondeu": 0, "bloqueado": 0, "urls": 0, "paginas": 0, "aceitas": 0, "rejeitadas": {}, "motores": {}, "amostra": []}
     candidatos = {}     # url -> (consulta, motor)
-    for c in esc:
+    for i_c, c in enumerate(esc):
         resumo["consultas"] += 1
         hits_motor = None
         for motor in ordem:
+            if _pular(motor, i_c):
+                continue
             ms = est["motores"].setdefault(motor, {"ok": 0, "bloq": 0})
             ok, urls = h["resultados_busca"](motor, c["q"])
             time.sleep(pausa)
@@ -212,6 +220,8 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
                     placar["hits"] += 1
         else:
             rej_motivo[motivo] = rej_motivo.get(motivo, 0) + 1
+            if len(resumo["amostra"]) < 14 and st == 200:
+                resumo["amostra"].append({"url": u[:140], "titulo": _titulo_pagina(html)[:90], "motivo": motivo})
         time.sleep(0.3)
     if len(urls_vistas) > MAX_PAGINAS_URL_VISTAS:
         for k in sorted(urls_vistas, key=lambda k: urls_vistas[k].get("d", ""))[:len(urls_vistas) - MAX_PAGINAS_URL_VISTAS]:
