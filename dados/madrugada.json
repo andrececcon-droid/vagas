@@ -1,10 +1,11 @@
 {
- "quando": "07/12/2026 14:52",
+ "quando": "08/12/2026 14:32",
  "testadas": 253,
- "abriram": 198,
+ "abriram": 200,
  "resolveram": [
   "Busca aberta na web (DuckDuckGo, Bing, Google) por cargo e competência",
   "Recrutei – Porto Alegre",
+  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
   "Efetivar",
@@ -22,7 +23,6 @@
   "Peopleware RH",
   "META Assessoria Empresarial (Solides)",
   "Vagas.com – controladoria POA",
-  "Vagas.com – Adecco",
   "99jobs",
   "Resch RH",
   "INTRA",
@@ -34,8 +34,8 @@
   "Staff RH (site)",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
-  "Vagas POA",
   "Grupo Selpe",
+  "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
   "Employer RH",
@@ -49,10 +49,8 @@
   "Hospital de Clínicas de Porto Alegre",
   "Santa Casa de Porto Alegre",
   "Hospital Ernesto Dornelles",
-  "Instituto de Cardiologia (ICFUC)",
   "Unimed Porto Alegre",
   "Unisinos",
-  "Feevale",
   "UniRitter",
   "Sistema FIERGS (Senai e Sesi)",
   "Senac RS",
@@ -62,14 +60,11 @@
   "Sicredi",
   "BRDE",
   "Cresol",
-  "Agibank"
+  "Agibank",
+  "Lojas Renner",
+  "Grupo RBS"
  ],
  "sem_sucesso": [
-  {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
   {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
@@ -104,11 +99,6 @@
    "nome": "RPO Talentos",
    "url": "https://www.rpotalentos.com.br",
    "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "CIEE-RS",
-   "url": "https://www.cieers.org.br",
-   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Gruphet RH",
@@ -149,6 +139,11 @@
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
    "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
+   "nome": "Gerdau",
+   "url": "https://www.gerdau.com/br/pt",
+   "erro": "HTTP 404 (endereço mudou)"
   },
   {
    "nome": "Sulgás",
@@ -271,11 +266,6 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Glassdoor POA – Gerente adm-financeiro",
-   "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-gerente-administrativo-financeiro-vagas-SRCH_IL.0,12_IC2417359_KO13,46.htm",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
    "nome": "Glassdoor POA – Controller",
    "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-controller-vagas-SRCH_IL.0,12_IC2417359_KO13,23.htm",
    "erro": "HTTP 403 (bloqueio ao robô)"
@@ -342,21 +332,25 @@
   }
  ],
  "resgatadas": 4,
- "abriram_sem_lista": 68,
- "caca_tentativas": 1982,
+ "abriram_sem_lista": 69,
+ "caca_tentativas": 2048,
  "caca_achou": [
   "Grupo Foco",
   "Abler",
   "Yellow.rec",
   "Funcional RH",
   "AP RH",
+  "Vagas POA",
   "Ponto Currículo",
   "Talentos do Sul",
   "Luandre RH",
   "Base RH",
   "Desenvolver RH",
+  "Instituto de Cardiologia (ICFUC)",
+  "Feevale",
   "ULBRA",
   "Grupo Zaffari",
+  "Ritter Hotéis",
   "Fesa Group (.com.br)",
   "Flow Executive Finders",
   "Asset Recruitment",
@@ -370,8 +364,8 @@
   "Premium RH"
  ],
  "modos": {
-  "cabecalho": 84,
-  "direto": 90,
+  "direto": 86,
+  "cabecalho": 89,
   "navegador": 12
  }
 }
