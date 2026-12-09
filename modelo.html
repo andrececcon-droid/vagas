@@ -224,7 +224,7 @@ function ks(v){var k=[nrm(v.url),"t:"+sem(v.titulo)+"|"+sem(v.empresa||v.fonte)+
 var REPK="vagas_rep_v1",REPL=ler(REPK,[]),REPM={};
 function repIndex(){REPM={};REPL.forEach(function(r){if(r&&r.s)REPM[r.s]=r})}repIndex();
 function repSave(){try{localStorage.setItem(REPK,JSON.stringify(REPL))}catch(x){}repIndex()}
-function est(v){var k=ks(v);for(var i=0;i<k.length;i++)if(E[k[i]])return E[k[i]];var s=kSolta(v),r=s&&REPM[s];if(r&&nrm(v.url)!==r.o&&CF[kFirme(v)]!=="c")return "r";return CF[kFirme(v)]||""}
+function est(v){var k=ks(v);for(var i=0;i<k.length;i++)if(E[k[i]])return E[k[i]];var s=kSolta(v),r=s&&REPM[s];if(r&&nrm(v.url)!==r.o&&(r.e||"")===(eb(v.empresa)||"")&&CF[kFirme(v)]!=="c")return "r";return CF[kFirme(v)]||""}
 /* candidaturas já feitas: reconhecidas também pela mesma vaga publicada por outra fonte */
 var CF={},CS={};
 function indexarCand(){CF={};CS={};Object.keys(C).forEach(function(k){var c=C[k],f=kFirme(c),s=kSolta(c);if(f)CF[f]="c";if(s)CS[s]=c})}
@@ -301,8 +301,9 @@ function auditoriaTexto(){var A=D.auditoria||{},L=[],S=D.saude||{},B=A.busca_abe
  ln("");ln("1) VAGAS NO PAINEL: "+D.vagas.length+" ("+Object.keys(cnt).map(function(k){return (NM[k]||k)+" "+cnt[k]}).join(" · ")+")");
  var q=A.qualidade||{};ln("   Links: "+(q.link_ok||0)+" ok · "+(q.link_incerto||0)+" incertos · "+(q.link_nao_abre||0)+" não abrem · lidas por completo "+(q.lida||q.lidas||0));
  var f=A.funil||{};if(f.fontes)ln("   Funil: "+f.fontes+" fontes → "+f.candidatos+" candidatos → "+f.aceitos+" aceitos → "+f.no_painel+" no painel · descartes "+(A.total_descartes||0));
- var nn=D.vagas.filter(function(v){return vista(v)==="n"&&(v.nota||0)>=80}).sort(function(a,b){return b.nota-a.nota});
- if(nn.length){ln("");ln("2) MARCADAS 'NÃO APLICÁVEL' COM NOTA 80+ ("+nn.length+") — conferir se foi intencional:");nn.slice(0,15).forEach(function(v){ln("   "+v.nota+" · "+v.titulo+" · "+(v.empresa||v.fonte)+" · "+(v.local||""))})}
+ ln("   Vagas repetidas guardadas no aparelho: "+REPL.length+" (sem empresa informada: "+REPL.filter(function(r){return !r.e}).length+")");
+ [["n","NÃO APLICÁVEL"],["r","REPETIDA"]].forEach(function(p){var nn=D.vagas.filter(function(v){return vista(v)===p[0]&&(v.nota||0)>=80}).sort(function(a,b){return b.nota-a.nota});
+  if(nn.length){ln("");ln("2) MARCADAS '"+p[1]+"' COM NOTA 80+ ("+nn.length+") — conferir se foi intencional:");nn.slice(0,12).forEach(function(v){ln("   "+v.nota+" · "+v.titulo+" · "+(v.empresa||v.fonte)+" · "+(v.local||""))})}});
  var pv=D.vagas.filter(function(v){return vista(v)===""}).sort(function(a,b){return (b.nota||0)-(a.nota||0)});
  ln("");ln("3) PARA VER AGORA ("+pv.length+")"+(pv.length?":":""));pv.slice(0,10).forEach(function(v){ln("   "+(v.nota!=null?v.nota:"?")+" · "+v.titulo+" · "+(v.empresa||v.fonte)+" · "+(v.local||"")+" · "+(v.salario_max?"até R$ "+v.salario_max:"sem salário"))});
  ln("");ln("4) FONTES: "+(S.total||0)+" no total · "+(S.ok||0)+" ok · "+(S.sem_vaga||0)+" sem vaga · "+(S.sem_leitura||0)+" sem leitura · "+(S.falhou||0)+" falharam · "+(S.pausadas||0)+" pausadas");
