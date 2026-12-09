@@ -102,7 +102,7 @@ details.rx{margin:6px 0}details.rx summary{cursor:pointer;font-weight:600}.mono{
 .mp-tile.mp-vv,.mp-tile.mp-vl,.mp-tile.mp-am,.mp-tile.mp-ve,.mp-tile.mp-cz{background:none;border:0;color:var(--tx)}
 .mp-tile.sel{outline:2px solid var(--ac);outline-offset:0;background:var(--acb)}.mp-tile.dim{opacity:.25}
 </style></head><body><main>
-<header><h1>Minhas vagas</h1><button class="btn" id="up">🔄 Buscar agora</button><button class="ghost" id="bcfg" title="Configurações">⚙️</button></header>
+<header><h1>Minhas vagas</h1><button class="btn" id="up">🔄 Buscar agora</button><button class="ghost" id="bau" title="Copia o resumo da auditoria de hoje para você colar no chat do Claude">📋 Copiar auditoria</button><button class="ghost" id="bcfg" title="Configurações">⚙️</button></header>
 <div class="sub" id="ger"></div><div class="sub" id="ust"></div>
 
 <section id="cfg" class="box" hidden>
@@ -294,6 +294,34 @@ var al="",tx=((v.titulo||"")+" "+(v.descricao||"")).toLowerCase();
  if(/(taxa|pagamento|pix|dep[óo]sito|kit|uniforme|curso)[^.]{0,50}(inscri|admiss|contrata|treinamento|material|come[çc]ar)/.test(tx)||/baix(e|ar) (o )?(arquivo|aplicativo|app|programa)|execut(e|ar) (o )?(c[óo]digo|script)|somente (por )?whatsapp/.test(tx))al='<span class="md" title="Recrutador de verdade não cobra para contratar">⚠️ possível golpe: pede pagamento, arquivo ou só WhatsApp</span>';
  else if(/confidencial/i.test(v.empresa||""))al='<span class="sm">🕵️ empresa confidencial: pesquise antes de enviar documentos</span>';
  return '<div class="dst">'+sal+cp+al+'</div>'}
+function auditoriaTexto(){var A=D.auditoria||{},L=[],S=D.saude||{},B=A.busca_aberta||{},NM={"":"para ver",c:"me candidatei",n:"não aplicável",r:"repetida",z:"spam",o:"oculta por regra"},cnt={},i;
+ function ln(t){L.push(t)}
+ for(i=0;i<D.vagas.length;i++){var k=vista(D.vagas[i]);cnt[k]=(cnt[k]||0)+1}
+ ln("AUDITORIA DO PAINEL DE VAGAS · rodada "+D.gerado+" · copiada em "+new Date().toLocaleString("pt-BR"));
+ ln("");ln("1) VAGAS NO PAINEL: "+D.vagas.length+" ("+Object.keys(cnt).map(function(k){return (NM[k]||k)+" "+cnt[k]}).join(" · ")+")");
+ var q=A.qualidade||{};ln("   Links: "+(q.link_ok||0)+" ok · "+(q.link_incerto||0)+" incertos · "+(q.link_nao_abre||0)+" não abrem · lidas por completo "+(q.lida||q.lidas||0));
+ var f=A.funil||{};if(f.fontes)ln("   Funil: "+f.fontes+" fontes → "+f.candidatos+" candidatos → "+f.aceitos+" aceitos → "+f.no_painel+" no painel · descartes "+(A.total_descartes||0));
+ var nn=D.vagas.filter(function(v){return vista(v)==="n"&&(v.nota||0)>=80}).sort(function(a,b){return b.nota-a.nota});
+ if(nn.length){ln("");ln("2) MARCADAS 'NÃO APLICÁVEL' COM NOTA 80+ ("+nn.length+") — conferir se foi intencional:");nn.slice(0,15).forEach(function(v){ln("   "+v.nota+" · "+v.titulo+" · "+(v.empresa||v.fonte)+" · "+(v.local||""))})}
+ var pv=D.vagas.filter(function(v){return vista(v)===""}).sort(function(a,b){return (b.nota||0)-(a.nota||0)});
+ ln("");ln("3) PARA VER AGORA ("+pv.length+")"+(pv.length?":":""));pv.slice(0,10).forEach(function(v){ln("   "+(v.nota!=null?v.nota:"?")+" · "+v.titulo+" · "+(v.empresa||v.fonte)+" · "+(v.local||"")+" · "+(v.salario_max?"até R$ "+v.salario_max:"sem salário"))});
+ ln("");ln("4) FONTES: "+(S.total||0)+" no total · "+(S.ok||0)+" ok · "+(S.sem_vaga||0)+" sem vaga · "+(S.sem_leitura||0)+" sem leitura · "+(S.falhou||0)+" falharam · "+(S.pausadas||0)+" pausadas");
+ var ex=(D.execucoes||[]).slice(-4).map(function(e){return e.quando+" ("+e.vagas+" vagas, "+e.fontes_ok+" fontes ok)"});if(ex.length)ln("   Últimas rodadas: "+ex.join(" | "));
+ if(A.madrugada)ln("   Madrugada: "+A.madrugada.quando+" · testou "+A.madrugada.testadas+" · abriram "+A.madrugada.abriram);
+ (A.suspeitas||[]).slice(0,6).forEach(function(t){ln("   ⚠ "+t)});
+ ln("");ln("5) BUSCA ABERTA NA WEB: dia "+(B.dia||"—")+" · "+(B.consultas||0)+" consultas · responderam "+(B.respondeu||0)+" · bloquearam "+(B.bloqueado||0)+" · páginas abertas "+(B.paginas||0)+" · vagas aceitas "+(B.aceitas||0));
+ var mo=B.motores||{};ln("   Buscadores: "+Object.keys(mo).map(function(k){return k+" "+mo[k].ok+"ok/"+mo[k].bloq+"bloq"}).join(" · "));
+ var at=B.ats||{};ln("   Sistemas de recrutamento: "+(Object.keys(at).length?Object.keys(at).map(function(k){return k+" "+at[k].aceitas+" vaga(s)/"+at[k].paginas+" pág."}).join(" · "):"nenhum aberto ainda")+" · páginas de carreira abertas na rodada: "+(B.listas_abertas||0));
+ var rj=B.rejeitadas||{};ln("   Recusas: "+(Object.keys(rj).map(function(k){return k+" "+rj[k]}).join(" · ")||"—"));
+ if((B.melhores||[]).length)ln("   Melhores consultas: "+B.melhores.map(function(x){return x.q+" ("+x.hits+"/"+x.testes+")"}).join(" | "));
+ if((B.sugestoes_fonte||[]).length)ln("   Sites descobertos aguardando decisão: "+B.sugestoes_fonte.map(function(x){return x.host}).join(", "));
+ var ag=((A.agente||{}).lista||[]).length,inv=A.investigacao&&A.investigacao.resumo;
+ ln("");ln("6) DECISÕES PENDENTES COM VOCÊ: sugestões do agente "+ag+(inv?" · investigação: apagar "+inv.apagar+", bloqueadas "+inv.bloqueada:"")+" · sites para spam "+(D.spam_dominios||[]).length);
+ ((A.agente||{}).lista||[]).slice(0,8).forEach(function(x){ln("   - "+x.nome+": "+x.texto)});
+ var ct=A.controle;if(ct)ln("");if(ct)ln("7) TESTE DE CONTROLE: "+ct.vistas+" de "+ct.total+" vagas conhecidas foram vistas pelo robô ("+ct.no_painel+" no painel)");
+ if(ct)(ct.itens||[]).filter(function(x){return x.estado==="Não vista"}).slice(0,6).forEach(function(x){ln("   não vista: "+x.cargo+" · "+x.empresa+" · existe em "+x.onde_existe)});
+ ln("");ln("Claude: analise esta auditoria, aponte o que está errado ou perdendo vagas, e proponha a próxima melhoria (uma parte pequena por vez).");
+ return L.join("\n")}
 function card(v,i){var s=est(v),n=v.nota,lk=LINK[v.link_status]||LINK.nao_testado;if(v.link_status==="alerta")lk=/mail\.google\.com/.test(v.url||"")?["📧 Só o e-mail (vaga não extraída)","md"]:["📧 E-mail · link direto da vaga",""];var cvx=cvDe(v),mo=(s===""&&!R.liberadas[ks(v)[0]])?motivoOculta(v,RG):"";
  var ring=(n!=null&&!v.prov)?'<div class="ring '+(n>=80?"hi":"md")+'" style="--p:'+n+'" title="Nota de compatibilidade"><b>'+n+'</b></div>':'<div class="ring al" title="Vaga de e-mail: nota provisória só pelo título"><b>📧</b></div>';
  var loc=v.local?"📍 "+esc(v.local)+(RN[v.regiao]?" · "+RN[v.regiao]:""):"📍 Local não informado — confira antes";
@@ -854,6 +882,7 @@ function aba(n){if(n==="rh"&&typeof rhDraw==="function")rhDraw();["hoje","vagas"
 document.querySelector(".tabs").addEventListener("click",function(e){var n=e.target.getAttribute("data-t");if(n){aba(n);try{history.replaceState(null,"","#"+n)}catch(x){}}});
 var h0=location.hash.slice(1);if(["hoje","vagas","mapa","candidaturas","auditoria","spam","hh","rh","fx"].indexOf(h0)>=0)aba(h0);else aba("hoje");drawHoje();drawMapa();
 $("bcfg").addEventListener("click",function(){$("cfg").hidden=!$("cfg").hidden});
+$("bau").addEventListener("click",function(){var t;try{t=auditoriaTexto()}catch(e){t="Erro ao montar a auditoria: "+e.message}copiar(t,function(){toast("Auditoria copiada ("+t.length+" caracteres). Cole no chat do Claude.")})});
 var dp=null;window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;$("binst").hidden=false});
 $("binst").addEventListener("click",function(){if(dp){dp.prompt();dp=null;$("binst").hidden=true}});
 if("serviceWorker" in navigator&&location.protocol.indexOf("http")==0)navigator.serviceWorker.register("sw.js").catch(function(){});
