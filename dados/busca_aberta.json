@@ -458,9 +458,9 @@
   "d7ae5534dd": {
    "q": "coordenador de planejamento estratégico e financeiro Porto Alegre candidatar-se",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 0
+   "urls": 14
   },
   "4c3196b836": {
    "q": "contratando analista de controladoria contratos e convênios Gravataí",
@@ -696,7 +696,7 @@
   "68a2f23795": {
    "q": "site:gupy.io contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 8
   },
@@ -717,7 +717,7 @@
   "412e90ed2d": {
    "q": "vaga gestor administrativo e financeiro Sapiranga",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 7
   },
@@ -797,6 +797,41 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "59baee843b": {
+   "q": "\"Sirtec Sistemas Elétricos\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "876bb8af3d": {
+   "q": "\"Build Way\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 9
+  },
+  "317634b2b8": {
+   "q": "\"FACE DOCTOR SERVICOS DE FRANCHISING LTDA\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 5
+  },
+  "d742c93672": {
+   "q": "vaga analista planejamento financeiro contratos e convênios Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "07841100ca": {
+   "q": "contratando gerente financeiro fornecedores e compras Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -805,8 +840,8 @@
    "bloq": 17
   },
   "bing": {
-   "ok": 55,
-   "bloq": 41
+   "ok": 61,
+   "bloq": 43
   },
   "google": {
    "ok": 0,
@@ -1345,6 +1380,118 @@
   "https://neovia.com.br/contratos/": {
    "d": "2026-12-09",
    "r": "HTTP 0"
+  },
+  "https://www.build.com/account?msockid=03c18a6b3031622621dd924131f663cd": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.crazygames.com/game/buildnow-gg": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.merriam-webster.com/dictionary/build": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://builditapp.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://builditapp.com/browse-builds/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.buildcores.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://wbuilds.app/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://news.microsoft.com/build-2026/?msockid=03c18a6b3031622621dd924131f663cd": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://buildpaste.net/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.merriam-webster.com/dictionary/face": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.collinsdictionary.com/dictionary/english/face": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://m.me/r.php?locale=en_US": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/us/dictionary/english/face": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://face-online.org/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/candidates/jobs/12732769/apply?jobBoardSource=linkedin": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/5385978?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12834614?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12676158": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12966795": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12850400": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12903704": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12842401": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12471276?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12929230?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12903704?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12966795?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12618828?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -1467,26 +1614,111 @@
    "urls": 10,
    "paginas": 0,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 41,
+   "paginas": 28,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 9,
+   "ignoradas_portais": 11,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 5,
-   "urls": 10,
-   "paginas": 0,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 41,
+   "paginas": 28,
    "aceitas": 0,
-   "rejeitadas": {},
+   "rejeitadas": {
+    "HTTP 403": 4,
+    "título não é cargo do perfil": 24
+   },
    "motores": {
     "bing": {
-     "ok": 3,
-     "bloq": 5
+     "ok": 6,
+     "bloq": 2
     }
    },
-   "amostra": []
+   "amostra": [
+    {
+     "url": "https://www.crazygames.com/game/buildnow-gg",
+     "titulo": "BuildNow GG",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://builditapp.com/",
+     "titulo": "Build It",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://builditapp.com/browse-builds/",
+     "titulo": "Browse Builds",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.buildcores.com/",
+     "titulo": "3D PC Builder and Part Picker",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://wbuilds.app/",
+     "titulo": "Minecraft builds and blueprints, made simple.",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://news.microsoft.com/build-2026/?msockid=03c18a6b3031622621dd924131f663cd",
+     "titulo": "Microsoft Build 2026",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://buildpaste.net/",
+     "titulo": "The easiest way to get instant structures into your Minecraft world",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://m.me/r.php?locale=en_US",
+     "titulo": "Facebook",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://dictionary.cambridge.org/us/dictionary/english/face",
+     "titulo": "Meaning of face in English",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://face-online.org/",
+     "titulo": "Florida Association of Code Enforcement",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://claranet.gupy.io/candidates/jobs/12732769/apply?jobBoardSource=linkedin",
+     "titulo": "Gupy",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://claranet.gupy.io/",
+     "titulo": "Claranet Technology S.A.",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://claranet.gupy.io/jobs/5385978?jobBoardSource=gupy_public_page",
+     "titulo": "Gupy",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://claranet.gupy.io/jobs/12834614?jobBoardSource=gupy_public_page",
+     "titulo": "Analista/Administrador de Salesforce (Pleno ou Sênior)",
+     "motivo": "título não é cargo do perfil"
+    }
+   ],
+   "listas_abertas": 1
   }
  },
  "dominios": {
@@ -1518,10 +1750,10 @@
    "ult": "2026-12-09"
   },
   "collinsdictionary.com": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 1
+    "HTTP 403": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1572,10 +1804,10 @@
    "ult": "2026-12-09"
   },
   "dictionary.cambridge.org": {
-   "vistas": 3,
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 4
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1824,10 +2056,10 @@
    "ult": "2026-12-09"
   },
   "merriam-webster.com": {
-   "vistas": 2,
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 2
+    "HTTP 403": 4
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -2308,6 +2540,96 @@
    },
    "exemplo": "",
    "ult": "2026-12-09"
+  },
+  "build.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "crazygames.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "builditapp.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "buildcores.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "wbuilds.app": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "news.microsoft.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "buildpaste.net": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "m.me": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "face-online.org": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "claranet.gupy.io": {
+   "vistas": 14,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 14
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
   }
  },
  "titulos": {},
@@ -2337,5 +2659,12 @@
   }
  },
  "sugestoes_regra": [],
- "ats": {}
+ "ats": {
+  "Gupy": {
+   "paginas": 14,
+   "aceitas": 0,
+   "listas": 1,
+   "ult": "2026-12-09"
+  }
+ }
 }
