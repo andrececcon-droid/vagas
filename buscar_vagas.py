@@ -2002,7 +2002,8 @@ def processar_fonte(f, browser, hist_fontes=None):
             tot, achadas, erro, info, resumo = busca_aberta.buscar(
                 {"nivel": nivel, "detectar_local": detectar_local, "resultados_busca": _resultados_busca, "abrir": _abrir_ba,
                  "info_estruturada": info_estruturada, "encerrada": ENCERRADA_RE, "hosts_nao": HOSTS_NAO, "spam": spam_dominios(),
-                 "hosts_conhecidos": [urlparse(x).netloc.lower() for x in TODAS_URLS if x]},
+                 "hosts_conhecidos": [urlparse(x).netloc.lower() for x in TODAS_URLS if x],
+                 "empresas_portais": empresas_de_portais()},
                 PERFIL, RAIZ / "dados" / "busca_aberta.json", profundo=PROFUNDO, hoje=hoje_brt().isoformat())
             r["busca_aberta"] = resumo       # inclui resumo["estado"]: o montar() grava em dados/busca_aberta.json (cada lote roda numa máquina separada)
             r["status"] = "Falhou" if erro else ("OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje")
@@ -2693,6 +2694,29 @@ def opcao(args, nome, padrao=None):
     return args[args.index(nome) + 1] if nome in args else padrao
 
 
+def empresas_de_portais(limite=40):
+    """PARTE A: empresas de vagas vistas em portais que o robô não lê direito (spam, bloqueados, Glassdoor/Infojobs/Catho etc.).
+    Viram CONSULTA "<empresa> carreiras" na busca aberta: descobre pelo portal, lê pela página da própria empresa."""
+    try:
+        vv = json.loads((RAIZ / "dados" / "vagas_vistas.json").read_text("utf-8")).get("vistas") or {}
+    except Exception:  # noqa
+        return []
+    spam = set(spam_dominios())
+    nomes = []
+    for url, d in vv.items():
+        v = (d or {}).get("v") or {}
+        emp = (v.get("empresa") or "").strip()
+        host = urlparse(url).netloc.lower().replace("www.", "")
+        if not emp or "confidencial" in emp.lower() or "gupy.io" in host:
+            continue
+        if re.search(r"(?i)\brh\b|recursos humanos|people|talentos|recrutamento|consultoria|selec[aã]o|staffing|\bhr\b", emp):
+            continue            # intermediária de RH: não tem página de carreira própria com as vagas
+        if any(x in host for x in HOSTS_NAO) or host in spam or any(k in host for k in ("glassdoor", "infojobs", "catho", "vagas.com", "indeed", "linkedin")):
+            if emp not in nomes:
+                nomes.append(emp)
+    return nomes[:limite]
+
+
 def resumo_busca_aberta():
     """Resumo compacto de dados/busca_aberta.json para o painel (aba Auditoria): nada de abrir arquivo no GitHub."""
     try:
@@ -2711,6 +2735,7 @@ def resumo_busca_aberta():
         pass
     return {"dia": ult.get("d", ""), "consultas": rs.get("consultas", 0), "respondeu": rs.get("respondeu", 0), "bloqueado": rs.get("bloqueado", 0),
             "paginas": rs.get("paginas", 0), "aceitas": rs.get("aceitas", 0), "ignoradas": rs.get("ignoradas_portais", 0),
+            "ats": e.get("ats") or {}, "listas_abertas": rs.get("listas_abertas", 0),
             "rejeitadas": rs.get("rejeitadas") or {}, "motores": e.get("motores") or {}, "tendencia": e.get("tendencia") or {},
             "testadas_total": len(e.get("placar") or {}), "fracas": fracas,
             "melhores": [{"q": p["q"], "hits": p["hits"], "testes": p["testes"], "tipo": p.get("tipo", "")} for p in melhores],

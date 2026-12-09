@@ -19,6 +19,15 @@ MODELOS_CARGO = ["vaga {c} {l}", "{c} {l} processo seletivo", "estamos contratan
 MODELOS_COMP = ["vaga {c} {k} {l}", "{c} experiência em {k} {l}", "contratando {c} {k} {l}"]
 CARGOS_BASE_COMP = ["analista financeiro", "coordenador financeiro", "gerente financeiro", "analista de controladoria", "analista fp&a"]
 MOTORES = ["ddg", "bing", "google"]
+# PARTE A: sistemas de recrutamento onde as empresas hospedam a página de carreira. Procurar AQUI (e não nos portais) acha a vaga real.
+ATS = {"Gupy": "gupy.io", "Solides": "vagas.solides.com.br", "Kenoby": "kenoby.com", "Inhire": "inhire.app", "Abler": "abler.com.br",
+       "Recrutei": "recrutei.com.br", "Pandapé": "pandape.com.br", "Workday": "myworkdayjobs.com", "Greenhouse": "greenhouse.io",
+       "Lever": "lever.co", "Teamtailor": "teamtailor.com", "Workable": "workable.com", "TOTVS RH": "totvs.app"}
+LOCAIS_ATS = ["Porto Alegre", "Rio Grande do Sul"]
+# empresas reais vistas no teste de controle de 09/12 (só viram CONSULTA "<empresa> carreiras", não entram na lista de fontes)
+EMPRESAS_SEMENTE = ["Lojas Renner", "Santa Casa de Porto Alegre", "Rede La Salle", "Edenred", "Instituto Caldeira", "Intercity Hotéis",
+                    "Oleoplan", "Webcontinental", "Officium", "ABF Developments"]
+PADRAO_LINK_VAGA = re.compile(r"/(?:jobs?|vagas?|vacancy|vacancies|opportunit(?:y|ies)|careers?/\w+|positions?|job-?openings?)/[^/?#]{3,}", re.I)
 # Os 3 buscadores devolvem quase só os grandes portais (Indeed, LinkedIn, Glassdoor, Infojobs, Vagas.com, Catho), que o robô já cobre ou não lê.
 # Pedimos ao buscador para tirá-los, assim sobram anúncios de empresas, consultorias e páginas "trabalhe conosco".
 EXCLUIR_SITES = " -site:linkedin.com -site:indeed.com -site:br.indeed.com -site:glassdoor.com.br -site:infojobs.com.br -site:catho.com.br -site:vagas.com.br -site:jooble.org -site:br.jooble.org -site:jobrapido.com -site:bne.com.br"
@@ -56,9 +65,66 @@ def montar_consultas(perfil, cidades=None):
                 for m in MODELOS_COMP:
                     q = m.format(c=c, k=k, l=l)
                     out[q] = {"q": q, "tipo": "competência"}
+    for nome, host in ATS.items():                      # PARTE A: cargo × sistema de recrutamento × local
+        for c in cargos:
+            for l in LOCAIS_ATS:
+                q = f'site:{host} "{c}" "{l}"'
+                out[q] = {"q": q, "tipo": "ats", "ats": nome}
+        q = f'site:{host} (financeiro OR controladoria OR "fp&a" OR contabilidade) "Porto Alegre"'
+        out[q] = {"q": q, "tipo": "ats", "ats": nome}
     for q, d in out.items():
         d["id"] = hashlib.md5(q.encode()).hexdigest()[:10]
     return list(out.values())
+
+
+def consultas_empresas(est, extras=(), limite=30):
+    """PARTE A: "descobrir pelo portal, ler pela empresa". Para cada empresa vista em portais que o robô não lê (ou semente), procura a
+    página de carreira dela. A empresa vira CONSULTA, nunca fonte da lista: a lista só muda com a sua aprovação."""
+    nomes, vistos = [], set()
+    for n in list(extras) + EMPRESAS_SEMENTE + list((est.get("empresas") or {})):
+        n = re.sub(r"\s+", " ", (n or "")).strip()
+        k = _sem_acento(n)
+        if len(n) < 3 or "confidencial" in k or k in vistos:
+            continue
+        vistos.add(k)
+        nomes.append(n)
+    out = []
+    for n in nomes[:limite]:
+        for q in (f'"{n}" carreiras vagas financeiro "Porto Alegre"', f'"{n}" trabalhe conosco coordenador OR analista OR gerente financeiro'):
+            out.append({"q": q, "tipo": "empresa", "empresa": n, "id": hashlib.md5(q.encode()).hexdigest()[:10]})
+    return out
+
+
+def links_de_vagas(url, html, limite=8):
+    """Página de carreira/lista de uma empresa: devolve os links de anúncios individuais do mesmo site (para abrir um a um)."""
+    base = urlparse(url)
+    out = []
+    for m in re.finditer(r'href=["\']([^"\'#>\s]+)["\']', html or "", re.I):
+        href = m.group(1)
+        if href.startswith("//"):
+            href = base.scheme + ":" + href
+        elif href.startswith("/"):
+            href = f"{base.scheme}://{base.netloc}{href}"
+        elif not href.startswith("http"):
+            continue
+        u = urlparse(href)
+        if u.netloc.lower() != base.netloc.lower() or not PADRAO_LINK_VAGA.search(u.path) or u.path.rstrip("/") == base.path.rstrip("/"):
+            continue
+        if re.search(r"\.(?:png|jpe?g|svg|css|js|pdf)$", u.path, re.I):
+            continue
+        if href not in out:
+            out.append(href)
+        if len(out) >= limite:
+            break
+    return out
+
+
+def ats_do_host(host):
+    h_ = (host or "").lower()
+    for nome, d in ATS.items():
+        if h_ == d or h_.endswith("." + d):
+            return nome
+    return ""
 
 
 def variacoes(est, perfil, cidades=None, limite=60):
@@ -226,6 +292,7 @@ def carregar_estado(p):
     e.setdefault("titulos", {})      # cargos EXATOS dos anúncios aceitos (viram consultas novas)
     e.setdefault("rigor", {})        # teste de rigor: páginas recusadas que uma regra mais frouxa teria aceitado
     e.setdefault("empresas", {})     # empresas que já anunciaram (viram "trabalhe conosco")
+    e.setdefault("ats", {})          # por sistema de recrutamento: consultas, páginas abertas, vagas aceitas
     return e
 
 
@@ -236,11 +303,16 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
     est = carregar_estado(estado_path)
     consultas = montar_consultas(perfil)
     consultas += [c for c in variacoes(est, perfil) if c["id"] not in {x["id"] for x in consultas}]
+    consultas += [c for c in consultas_empresas(est, h.get("empresas_portais") or []) if c["id"] not in {x["id"] for x in consultas}]
     if not consultas:
         return 0, [], "o perfil.json está sem cargos: gere o perfil no painel", "", {}
     quantas = 36 if profundo else 8
     max_pag = 90 if profundo else 28
-    esc = escolher(consultas, est["placar"], quantas, semente=f"{hoje}-{int(profundo)}")
+    # PARTE A: metade da rodada vai para sistemas de recrutamento e páginas de empresas; o resto segue como antes
+    especiais = [c for c in consultas if c["tipo"] in ("ats", "empresa")]
+    comuns = [c for c in consultas if c["tipo"] not in ("ats", "empresa")]
+    n_esp = min(len(especiais), max(3, quantas // 2))
+    esc = escolher(especiais, est["placar"], n_esp, semente=f"{hoje}-{int(profundo)}-a") + escolher(comuns, est["placar"], quantas - n_esp, semente=f"{hoje}-{int(profundo)}")
     # ordem dos buscadores: o que mais respondeu até hoje vai primeiro; o que nunca respondeu só é tentado de vez em quando
     def _taxa(m):
         ms = est["motores"].get(m, {"ok": 0, "bloq": 0})
@@ -280,7 +352,12 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
     spam = set(h.get("spam") or [])
     corte = hoje
     urls_vistas = est["urls"]
-    for u, (c, motor) in candidatos.items():
+    fila = list(candidatos.items())
+    abertas_lista = 0
+    i_f = 0
+    while i_f < len(fila):
+        u, (c, motor) = fila[i_f]
+        i_f += 1
         host = urlparse(u).netloc.lower().replace("www.", "")
         if not u.startswith("http") or any(x in host for x in hn) or any(host == s or host.endswith("." + s) for s in spam):
             resumo["ignoradas_portais"] += 1
@@ -294,6 +371,21 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
         resumo["paginas"] += 1
         st, html, final = h["abrir"](u)
         v, motivo = avaliar_pagina(final or u, html if st == 200 else "", h) if st == 200 else (None, f"HTTP {st}")
+        a_nome = ats_do_host(host)
+        if a_nome:
+            sa = est["ats"].setdefault(a_nome, {"paginas": 0, "aceitas": 0, "listas": 0, "ult": ""})
+            sa["paginas"] += 1
+            sa["ult"] = hoje
+        if not v and st == 200 and html and (motivo in ("parece página de lista de vagas", "sem sinal de candidatura (parece lista ou artigo)") or (motivo == "título não é cargo do perfil" and not PADRAO_LINK_VAGA.search(urlparse(u).path))) and abertas_lista < 12:
+            novos = [x for x in links_de_vagas(final or u, html) if x not in candidatos and x not in urls_vistas]
+            if novos:                       # página de carreira de empresa: abre os anúncios individuais dela
+                abertas_lista += 1
+                if a_nome:
+                    est["ats"][a_nome]["listas"] += 1
+                resumo["listas_abertas"] = resumo.get("listas_abertas", 0) + 1
+                for x in novos:
+                    candidatos[x] = (c, motor)
+                    fila.append((x, (c, motor)))
         placar = est["placar"].get(c["id"])
         if placar is not None:
             placar["urls"] += 1
@@ -303,6 +395,9 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
         dm["ult"] = hoje
         if v:
             dm["aceitas"] += 1
+            if a_nome:
+                est["ats"][a_nome]["aceitas"] += 1
+                resumo.setdefault("ats", {})[a_nome] = resumo.get("ats", {}).get(a_nome, 0) + 1
             dm["exemplo"] = v["url"][:140]
             if v.get("titulo"):
                 est["titulos"][v["titulo"][:80]] = hoje

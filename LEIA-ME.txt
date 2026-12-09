@@ -1,6 +1,3 @@
-PACOTE 02/12 - TERMÔMETRO (vaga e site)  [já inclui o pacote Jobrapido + Spam por cargo]
-SUBIR NO GITHUB (raiz, substituindo): buscar_vagas.py, modelo.html, fontes.json
-Depois: Actions > Buscar vagas e abrir o painel.
-- Cada cartão ganha o medidor 🌡️ (quente / morna / fria) com a razão ao passar o mouse ou tocar.
-- Auditoria > "Termômetro dos sites": nota de 0 a 100 por site.
-- O chip 👻 foi absorvido pelo medidor da vaga (os sinais de vaga parada continuam contando).
+PACOTE PARTE A (09/12) - busca por sistema de recrutamento
+Suba os 3 arquivos na RAIZ do repositório (substituir): busca_aberta.py, buscar_vagas.py, modelo.html.
+Depois rode "Buscar vagas" e, na manhã seguinte, olhe Auditoria > "Busca aberta na web" > quadro "Sistemas de recrutamento".
