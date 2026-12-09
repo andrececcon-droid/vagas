@@ -184,6 +184,35 @@ def avaliar_pagina(url, html, h):
     return v, "ok"
 
 
+PALAVRAS_AREA = re.compile(r"financ|contab|controlad|fiscal|tribut|administrativ|faturament|cobran[cç]a|tesour|fp&a|credito|crédito|auditor|compras|contas a (?:pagar|receber)|backoffice|back office", re.I)
+
+
+def teste_de_rigor(url, titulo, html, motivo, h):
+    """MADRUGADA: reavalia uma página que o rigor normal RECUSOU, com regra mais frouxa, para medir quantas vagas boas podemos estar perdendo.
+    Só mede e sugere: nenhuma regra muda sozinha. Devolve a regra frouxa que a salvaria (ou None)."""
+    texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", " ", html or "", flags=re.S | re.I)))
+    if h["encerrada"].search(texto[:60000]):
+        return None
+    if motivo == "título não é cargo do perfil":
+        # área certa, mas o nome do cargo não está no perfil -> candidato a cargo novo no perfil
+        if PALAVRAS_AREA.search(titulo or "") and CANDIDATURA.search(texto[:30000]):
+            return "cargo_fora_do_perfil"
+    elif motivo == "sem sinal de candidatura (parece lista ou artigo)":
+        return "sem_botao_de_candidatura"       # título é cargo do perfil; faltou só o texto/botão de candidatura
+    elif motivo == "fora do RS ou local não informado":
+        loc, reg = h["detectar_local"](texto[:3500], titulo)
+        if reg == "?":
+            return "local_nao_informado"        # nem disse que é fora do RS: pode ser vaga da região sem cidade no texto
+    return None
+
+
+SUGESTAO_REGRA = {
+    "cargo_fora_do_perfil": "Há anúncios da sua área com nomes de cargo que o perfil não tem. Veja os exemplos e, se fizer sentido, acrescente esses cargos ao perfil.",
+    "sem_botao_de_candidatura": "Páginas com cargo do perfil foram recusadas só por não ter botão/texto de candidatura. Pode valer afrouxar essa exigência.",
+    "local_nao_informado": "Páginas com cargo do perfil não dizem a cidade. Pode valer aceitá-las como 'local a confirmar'.",
+}
+
+
 def carregar_estado(p):
     try:
         e = json.loads(Path(p).read_text("utf-8"))
@@ -195,6 +224,7 @@ def carregar_estado(p):
     e.setdefault("historico", [])
     e.setdefault("dominios", {})     # por site: quantas páginas abriu, aceitou e por que recusou (base das sugestões de fonte)
     e.setdefault("titulos", {})      # cargos EXATOS dos anúncios aceitos (viram consultas novas)
+    e.setdefault("rigor", {})        # teste de rigor: páginas recusadas que uma regra mais frouxa teria aceitado
     e.setdefault("empresas", {})     # empresas que já anunciaram (viram "trabalhe conosco")
     return e
 
@@ -291,6 +321,18 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
                 if placar is not None:
                     placar["hits"] += 1
         else:
+            if st == 200 and html:
+                try:
+                    fr = teste_de_rigor(u, _titulo_pagina(html), html, motivo, h)
+                except Exception:  # noqa
+                    fr = None
+                if fr:
+                    rg = est["rigor"].setdefault(fr, {"n": 0, "amostra": []})
+                    rg["n"] += 1
+                    resumo.setdefault("rigor", {}).setdefault(fr, 0)
+                    resumo["rigor"][fr] += 1
+                    if len(rg["amostra"]) < 10 and not any(a["url"] == u[:140] for a in rg["amostra"]):
+                        rg["amostra"].append({"url": u[:140], "titulo": _titulo_pagina(html)[:90], "d": hoje})
             rej_motivo[motivo] = rej_motivo.get(motivo, 0) + 1
             if len(resumo["amostra"]) < 14 and st == 200:
                 resumo["amostra"].append({"url": u[:140], "titulo": _titulo_pagina(html)[:90], "motivo": motivo})
@@ -307,6 +349,7 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
             est["dominios"].pop(x, None)
     lista = sorted(vagas.values(), key=lambda v: (v["nivel"] != "Alta", -int((v.get("data_iso") or "0000-00-00").replace("-", ""))))[:max_vagas]
     est["historico"] = (est["historico"] + [{"d": hoje, "profundo": profundo, **{k: resumo[k] for k in ("consultas", "respondeu", "bloqueado", "urls", "paginas", "aceitas")}}])[-30:]
+    est["sugestoes_regra"] = [{"regra": k, "n": v["n"], "texto": SUGESTAO_REGRA[k]} for k, v in est["rigor"].items() if v["n"] >= 5 and k in SUGESTAO_REGRA]
     est["sugestoes_fonte"] = sugerir_fontes(est, h.get("hosts_conhecidos") or ())
     est["tendencia"] = tendencia(est["historico"])
     est["ultimo"] = {"d": hoje, "resumo": {k: v for k, v in resumo.items() if k != "estado"}}

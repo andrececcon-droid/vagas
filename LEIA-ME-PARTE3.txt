@@ -1,0 +1,10 @@
+PARTE 3: QUADRO "BUSCA ABERTA NA WEB" NO PAINEL (09/12). Este pacote JÁ INCLUI as partes 2A e 2B.
+Suba na raiz do repositório (Add file > Upload files), sobrescrevendo: busca_aberta.py, buscar_vagas.py, modelo.html. Depois clique em Run workflow.
+
+No painel: aba Auditoria > "🔎 Busca aberta na web" mostra, sem abrir arquivo nenhum:
+- última rodada (consultas, páginas abertas, vagas compatíveis, portais ignorados);
+- saúde de cada buscador (Bing/Google/DuckDuckGo) e MINI-RELATÓRIO quando algum bloqueia ou nenhum responde;
+- tendência de acertos (sobe/desce) e consultas que mais trouxeram vagas;
+- o que ela aprendeu (cargos exatos e empresas);
+- SITES DESCOBERTOS com botões "Adicionar à busca" / "Não quero" (mesmos botões das outras sugestões);
+- TESTE DE RIGOR (o que o filtro pode estar recusando), e por que páginas foram recusadas.

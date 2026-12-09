@@ -2654,6 +2654,7 @@ def montar(parciais, fontes):
         "sugestoes": sug_audit,
         "decisoes": decisoes_audit,
         "madrugada": resumo_madrugada(resultado, agora),
+        "busca_aberta": resumo_busca_aberta(),
         "repetidas": dict(REP_RESUMO),
         "ritmo": resumo_ritmo(resultado),
         "termometro_sites": termo_sites,
@@ -2678,6 +2679,34 @@ def montar(parciais, fontes):
 
 def opcao(args, nome, padrao=None):
     return args[args.index(nome) + 1] if nome in args else padrao
+
+
+def resumo_busca_aberta():
+    """Resumo compacto de dados/busca_aberta.json para o painel (aba Auditoria): nada de abrir arquivo no GitHub."""
+    try:
+        e = json.loads((RAIZ / "dados" / "busca_aberta.json").read_text("utf-8"))
+    except Exception:  # noqa
+        return None
+    ult = e.get("ultimo") or {}
+    rs = ult.get("resumo") or {}
+    melhores = sorted((p for p in (e.get("placar") or {}).values() if p.get("hits")), key=lambda p: (-p["hits"], p["testes"]))[:6]
+    fracas = sum(1 for p in (e.get("placar") or {}).values() if p.get("testes", 0) >= 4 and not p.get("hits"))
+    dec = set()
+    try:
+        d_ = json.loads((RAIZ / "decisoes_fontes.json").read_text("utf-8"))
+        dec = {x.get("url", "") for x in (d_.get("sugestoes_tratadas") or [])}
+    except Exception:  # noqa
+        pass
+    return {"dia": ult.get("d", ""), "consultas": rs.get("consultas", 0), "respondeu": rs.get("respondeu", 0), "bloqueado": rs.get("bloqueado", 0),
+            "paginas": rs.get("paginas", 0), "aceitas": rs.get("aceitas", 0), "ignoradas": rs.get("ignoradas_portais", 0),
+            "rejeitadas": rs.get("rejeitadas") or {}, "motores": e.get("motores") or {}, "tendencia": e.get("tendencia") or {},
+            "testadas_total": len(e.get("placar") or {}), "fracas": fracas,
+            "melhores": [{"q": p["q"], "hits": p["hits"], "testes": p["testes"], "tipo": p.get("tipo", "")} for p in melhores],
+            "titulos": list((e.get("titulos") or {}))[-8:], "empresas": list((e.get("empresas") or {}))[-8:],
+            "sugestoes_fonte": [x for x in (e.get("sugestoes_fonte") or []) if x.get("exemplo") not in dec and ("https://" + x["host"]) not in dec][:10],
+            "sugestoes_regra": e.get("sugestoes_regra") or [],
+            "rigor": {k: {"n": v.get("n", 0), "amostra": (v.get("amostra") or [])[:4]} for k, v in (e.get("rigor") or {}).items()},
+            "amostra_recusadas": (rs.get("amostra") or [])[:6]}
 
 
 def spam_dominios():
