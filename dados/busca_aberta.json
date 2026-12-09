@@ -73,7 +73,7 @@
   "9cd48164b6": {
    "q": "gestor administrativo e financeiro Gravataí candidatar-se",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 11
   },
@@ -115,7 +115,7 @@
   "0031628967": {
    "q": "vaga gestor administrativo e financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 2
   },
@@ -451,7 +451,7 @@
   "a5b9fbd5a4": {
    "q": "estamos contratando gestor administrativo e financeiro Canoas",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -510,20 +510,55 @@
    "testes": 1,
    "hits": 0,
    "urls": 2
+  },
+  "a7fd32ac3f": {
+   "q": "vaga coordenador financeiro contratos e convênios Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 2
+  },
+  "711554b99c": {
+   "q": "analista fp&a experiência em fornecedores e compras Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "43a28293e4": {
+   "q": "analista financeiro experiência em compliance fiscal e trabalhista Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "afd3081228": {
+   "q": "analista fp&a experiência em fluxo de caixa Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "87019c0a3e": {
+   "q": "analista financeiro experiência em compliance fiscal e trabalhista Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 14
+   "bloq": 15
   },
   "bing": {
-   "ok": 17,
-   "bloq": 15
+   "ok": 21,
+   "bloq": 19
   },
   "google": {
    "ok": 0,
-   "bloq": 13
+   "bloq": 14
   }
  },
  "urls": {
@@ -694,6 +729,14 @@
   "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?start=80&msockid=25dcc8e81cbf6ffa148cd0c21d0e6e91": {
    "d": "2026-12-09",
    "r": "HTTP 403"
+  },
+  "https://en.m.wiktionary.org/wiki/vaga": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.vaga.com/contact-us/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -736,51 +779,54 @@
    "urls": 20,
    "paginas": 9,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 4,
+   "bloqueado": 6,
+   "urls": 25,
+   "paginas": 2,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 2,
+   "ignoradas_portais": 4,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 10,
-   "urls": 20,
-   "paginas": 9,
+   "respondeu": 4,
+   "bloqueado": 6,
+   "urls": 25,
+   "paginas": 2,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 3,
-    "HTTP 403": 5,
-    "HTTP 0": 1
+    "título não é cargo do perfil": 2
    },
    "motores": {
     "bing": {
-     "ok": 3,
-     "bloq": 5
+     "ok": 4,
+     "bloq": 4
     },
     "google": {
      "ok": 0,
-     "bloq": 3
+     "bloq": 1
     },
     "ddg": {
      "ok": 0,
-     "bloq": 2
+     "bloq": 1
     }
    },
    "amostra": [
     {
-     "url": "https://app.gestorot.com/",
-     "titulo": "Gestor",
+     "url": "https://en.m.wiktionary.org/wiki/vaga",
+     "titulo": "vaga",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://definicion.de/gestor/",
-     "titulo": "Gestor",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://vagarestaurant.com/menus/dinner-menu/",
-     "titulo": "Dinner Menu",
+     "url": "https://www.vaga.com/contact-us/",
+     "titulo": "Contact Us",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -914,10 +960,10 @@
    "ult": "2026-12-09"
   },
   "en.m.wiktionary.org": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -972,6 +1018,15 @@
    "aceitas": 0,
    "rej": {
     "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "vaga.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
    },
    "exemplo": "",
    "ult": "2026-12-09"
