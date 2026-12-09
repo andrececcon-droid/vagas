@@ -1,3 +1,5 @@
-PACOTE PARTE A (09/12) - busca por sistema de recrutamento
-Suba os 3 arquivos na RAIZ do repositório (substituir): busca_aberta.py, buscar_vagas.py, modelo.html.
-Depois rode "Buscar vagas" e, na manhã seguinte, olhe Auditoria > "Busca aberta na web" > quadro "Sistemas de recrutamento".
+FASE 1 · PARTE 1 (09/12): o robô passa a receber as vagas lidas no PC do André.
+Suba os 4 arquivos na RAIZ do repositório (substituir; coletor_local.py é novo):
+  coletor_local.py, buscar_vagas.py, fontes.json, modelo.html
+modelo.html inclui a correção da "Vaga repetida".
+Depois do próximo "Buscar vagas", a fonte "Coletor do meu PC" aparece em Minhas fontes com "o coletor do PC ainda não enviou nada" (normal até a parte 2).

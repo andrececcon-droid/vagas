@@ -25,6 +25,13 @@
   "nota": "Sem lista de sites: procura anúncios de vaga na internet, na Grande POA e RS"
  },
  {
+  "nome": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
+  "tipo": "coletor_local",
+  "url": "",
+  "grupo": "Agregador",
+  "nota": "Vagas lidas no navegador do PC e enviadas ao repositório; passam pelas mesmas regras"
+ },
+ {
   "nome": "Recrutei – Porto Alegre",
   "tipo": "pagina",
   "url": "https://empregos.recrutei.com.br/vagas/em/porto-alegre-rs?regime=2",

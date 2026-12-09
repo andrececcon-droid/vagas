@@ -316,6 +316,7 @@ function auditoriaTexto(){var A=D.auditoria||{},L=[],S=D.saude||{},B=A.busca_abe
  var rj=B.rejeitadas||{};ln("   Recusas: "+(Object.keys(rj).map(function(k){return k+" "+rj[k]}).join(" · ")||"—"));
  if((B.melhores||[]).length)ln("   Melhores consultas: "+B.melhores.map(function(x){return x.q+" ("+x.hits+"/"+x.testes+")"}).join(" | "));
  if((B.sugestoes_fonte||[]).length)ln("   Sites descobertos aguardando decisão: "+B.sugestoes_fonte.map(function(x){return x.host}).join(", "));
+ var CL=A.coletor_local;ln("   Coletor do PC: "+(CL&&CL.existe?("último envio "+(CL.coletado_em||"?")+" · "+CL.recebidas+" enviadas · "+CL.aceitas+" aceitas · "+(Object.keys(CL.rejeitadas||{}).map(function(k){return k+" "+CL.rejeitadas[k]}).join(" · ")||"sem recusas")):"ainda não enviou nada"));
  var ag=((A.agente||{}).lista||[]).length,inv=A.investigacao&&A.investigacao.resumo;
  ln("");ln("6) DECISÕES PENDENTES COM VOCÊ: sugestões do agente "+ag+(inv?" · investigação: apagar "+inv.apagar+", bloqueadas "+inv.bloqueada:"")+" · sites para spam "+(D.spam_dominios||[]).length);
  ((A.agente||{}).lista||[]).slice(0,8).forEach(function(x){ln("   - "+x.nome+": "+x.texto)});

@@ -2010,6 +2010,16 @@ def processar_fonte(f, browser, hist_fontes=None):
             r["detalhe"] = erro or info
             r["plataforma"] = "busca_aberta"
             r["leitor"] = True
+        elif f["tipo"] == "coletor_local":
+            import coletor_local       # vagas lidas no navegador do PC do André (sites que bloqueiam o GitHub); ver coletor_local.py
+            tot, achadas, erro, info, resumo_cl = coletor_local.buscar(
+                {"nivel": nivel, "detectar_local": detectar_local, "encerrada": ENCERRADA_RE},
+                RAIZ / "dados" / "coletor_local.json", hoje_brt().isoformat())
+            r["coletor_local"] = resumo_cl
+            r["status"] = "Falhou" if erro else ("OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje")
+            r["detalhe"] = erro or info
+            r["plataforma"] = "coletor_local"
+            r["leitor"] = True
         elif f["tipo"] == "plataformas":
             import plataformas
             urls = list(TODAS_URLS)
@@ -2377,6 +2387,10 @@ def montar(parciais, fontes):
                 (RAIZ / "dados" / "busca_aberta.json").write_text(json.dumps(ba_.pop("estado"), ensure_ascii=False, indent=1), "utf-8")
             except Exception:  # noqa
                 ba_.pop("estado", None)
+    resumo_coletor = None
+    for r_ in por_ordem.values():
+        if isinstance(r_.get("coletor_local"), dict):
+            resumo_coletor = r_["coletor_local"]
     vagas, fora_vistas, fora = {}, set(), []
     for p in sorted(parciais, key=lambda p: p["lote"]):
         for v in p["vagas"]:
@@ -2668,6 +2682,7 @@ def montar(parciais, fontes):
         "decisoes": decisoes_audit,
         "madrugada": resumo_madrugada(resultado, agora),
         "busca_aberta": resumo_busca_aberta(),
+        "coletor_local": resumo_coletor,
         "repetidas": dict(REP_RESUMO),
         "ritmo": resumo_ritmo(resultado),
         "termometro_sites": termo_sites,
