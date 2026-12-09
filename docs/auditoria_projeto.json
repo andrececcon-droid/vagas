@@ -1,5 +1,5 @@
 {
- "gerado": "09/12/2026 08:07",
+ "gerado": "09/12/2026 08:12",
  "modo_corrigir": true,
  "resumo": {
   "ok": 21,
@@ -136,9 +136,9 @@
   },
   {
    "grupo": "Execução no GitHub Actions",
-   "titulo": "Buscar vagas: última rodada",
+   "titulo": "Buscar vagas: rodando agora",
    "status": "ok",
-   "detalhe": "deu certo; 3 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "tem uma rodada em andamento",
    "corrigido": false
   },
   {
