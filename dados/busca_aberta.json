@@ -458,9 +458,9 @@
   "d7ae5534dd": {
    "q": "coordenador de planejamento estratégico e financeiro Porto Alegre candidatar-se",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 14
+   "urls": 16
   },
   "4c3196b836": {
    "q": "contratando analista de controladoria contratos e convênios Gravataí",
@@ -500,7 +500,7 @@
   "04d55b566b": {
    "q": "coordenador de planejamento estratégico e financeiro Gravataí processo seletivo",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -703,9 +703,9 @@
   "35a2537e38": {
    "q": "site:vagas.solides.com.br controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 9
+   "urls": 12
   },
   "83a5411cfc": {
    "q": "site:kenoby.com financeiro \"Rio Grande do Sul\"",
@@ -738,7 +738,7 @@
   "dda16d94c0": {
    "q": "site:gupy.io financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -832,20 +832,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "5908179980": {
+   "q": "site:kenoby.com financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "4b7e752174": {
+   "q": "\"MR Comércio Importação e Exportação Ltda\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "d38d6642ea": {
+   "q": "contratando coordenador financeiro contratos e convênios Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "7de5d89446": {
+   "q": "analista planejamento financeiro experiência em fornecedores e compras Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 17
+   "bloq": 18
   },
   "bing": {
-   "ok": 61,
-   "bloq": 43
+   "ok": 66,
+   "bloq": 46
   },
   "google": {
    "ok": 0,
-   "bloq": 16
+   "bloq": 17
   }
  },
  "urls": {
@@ -1492,6 +1520,94 @@
   "https://claranet.gupy.io/jobs/12618828?jobBoardSource=gupy_public_page": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.dictionary.com/articles/mr-mrs": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.merriam-webster.com/dictionary/Mr.": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://dictionary.cambridge.org/dictionary/english/mr": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://vocaberry.com/vocabulary/personal-titles-mr-mrs-ms-miss/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/us/dictionary/english/mr": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.dictionary.com/browse/mr": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://grammarist.com/usage/mr-mrs-ms-and-miss/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://educacao-executiva.fgv.br/produto/controladoria-01tV200000LHR9lIAH": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://concursos.estrategia.com/portal/o-que-e-controladoria-confira/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://educapes.capes.gov.br/bitstream/capes/430204/2/eBook_Introdu%C3%A7%C3%A3o_%C3%A0_Controladoria_UFBA.pdf": {
+   "d": "2026-12-09",
+   "r": "HTTP 0"
+  },
+  "https://claranet.gupy.io/jobs/12674876?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://claranet.gupy.io/jobs/12435157?jobBoardSource=gupy_public_page": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/estamos%20contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-997504954c9bf552f692b42d04c4d3d391831faf.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishenglish.com/spanish-verbs/contratar/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.definitions.net/definition/Contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.reverso.net/portuguese-english/contratando": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://en.wiktionary.org/wiki/contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.buscapalabra.com/definiciones.html?palabra=contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dle.rae.es/contratar": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.ingles.com/ejemplos/contratando%22?lang=es": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
   }
  },
  "historico": [
@@ -1624,109 +1740,130 @@
    "urls": 41,
    "paginas": 28,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 36,
+   "paginas": 22,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 11,
+   "ignoradas_portais": 4,
    "consultas": 8,
-   "respondeu": 6,
-   "bloqueado": 2,
-   "urls": 41,
-   "paginas": 28,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 36,
+   "paginas": 22,
    "aceitas": 0,
    "rejeitadas": {
-    "HTTP 403": 4,
-    "título não é cargo do perfil": 24
+    "título não é cargo do perfil": 18,
+    "HTTP 403": 3,
+    "HTTP 0": 1
    },
    "motores": {
     "bing": {
-     "ok": 6,
-     "bloq": 2
+     "ok": 5,
+     "bloq": 3
+    },
+    "google": {
+     "ok": 0,
+     "bloq": 1
+    },
+    "ddg": {
+     "ok": 0,
+     "bloq": 1
     }
    },
    "amostra": [
     {
-     "url": "https://www.crazygames.com/game/buildnow-gg",
-     "titulo": "BuildNow GG",
+     "url": "https://www.dictionary.com/articles/mr-mrs",
+     "titulo": "Mr., Mrs., Miss, and Ms.: What They Mean And How To Use Them",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://builditapp.com/",
-     "titulo": "Build It",
+     "url": "https://dictionary.cambridge.org/dictionary/english/mr",
+     "titulo": "Meaning of Mr in English",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://builditapp.com/browse-builds/",
-     "titulo": "Browse Builds",
+     "url": "https://vocaberry.com/vocabulary/personal-titles-mr-mrs-ms-miss/",
+     "titulo": "Personal Titles: Mr., Mrs., Ms., and Miss",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.buildcores.com/",
-     "titulo": "3D PC Builder and Part Picker",
+     "url": "https://dictionary.cambridge.org/us/dictionary/english/mr",
+     "titulo": "Meaning of Mr in English",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://wbuilds.app/",
-     "titulo": "Minecraft builds and blueprints, made simple.",
+     "url": "https://www.dictionary.com/browse/mr",
+     "titulo": "MR",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://news.microsoft.com/build-2026/?msockid=03c18a6b3031622621dd924131f663cd",
-     "titulo": "Microsoft Build 2026",
+     "url": "https://grammarist.com/usage/mr-mrs-ms-and-miss/",
+     "titulo": "Mr., Mrs., Ms. and Miss",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://buildpaste.net/",
-     "titulo": "The easiest way to get instant structures into your Minecraft world",
+     "url": "https://educacao-executiva.fgv.br/produto/controladoria-01tV200000LHR9lIAH",
+     "titulo": "",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://m.me/r.php?locale=en_US",
-     "titulo": "Facebook",
+     "url": "https://concursos.estrategia.com/portal/o-que-e-controladoria-confira/",
+     "titulo": "O que é controladoria? confira as atribuições!",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dictionary.cambridge.org/us/dictionary/english/face",
-     "titulo": "Meaning of face in English",
+     "url": "https://claranet.gupy.io/jobs/12674876?jobBoardSource=gupy_public_page",
+     "titulo": "Analista de Backoffice Jr",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://face-online.org/",
-     "titulo": "Florida Association of Code Enforcement",
+     "url": "https://claranet.gupy.io/jobs/12435157?jobBoardSource=gupy_public_page",
+     "titulo": "Analista de Service Desk PL",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://claranet.gupy.io/candidates/jobs/12732769/apply?jobBoardSource=linkedin",
-     "titulo": "Gupy",
+     "url": "https://www.spanishdict.com/translate/contratando",
+     "titulo": "contratar",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://claranet.gupy.io/",
-     "titulo": "Claranet Technology S.A.",
+     "url": "https://www.spanishdict.com/translate/estamos%20contratando",
+     "titulo": "estamos contratando",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://claranet.gupy.io/jobs/5385978?jobBoardSource=gupy_public_page",
-     "titulo": "Gupy",
+     "url": "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-997504954c9bf552f692b42d04c4d3d391831faf.html",
+     "titulo": "What does contratando mean in Spanish?",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://claranet.gupy.io/jobs/12834614?jobBoardSource=gupy_public_page",
-     "titulo": "Analista/Administrador de Salesforce (Pleno ou Sênior)",
+     "url": "https://www.spanishenglish.com/spanish-verbs/contratar/",
+     "titulo": "Contratar Conjugation: to hire, to take on",
      "motivo": "título não é cargo do perfil"
     }
    ],
-   "listas_abertas": 1
+   "rigor": {
+    "cargo_fora_do_perfil": 1
+   }
   }
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 7,
+   "vistas": 9,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 7
+    "título não é cargo do perfil": 9
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1741,10 +1878,10 @@
    "ult": "2026-12-09"
   },
   "en.wiktionary.org": {
-   "vistas": 3,
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 4
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1786,28 +1923,28 @@
    "ult": "2026-12-09"
   },
   "definitions.net": {
-   "vistas": 3,
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 4
    },
    "exemplo": "",
    "ult": "2026-12-09"
   },
   "dle.rae.es": {
-   "vistas": 4,
+   "vistas": 5,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 4
+    "título não é cargo do perfil": 5
    },
    "exemplo": "",
    "ult": "2026-12-09"
   },
   "dictionary.cambridge.org": {
-   "vistas": 4,
+   "vistas": 6,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 4
+    "título não é cargo do perfil": 6
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1840,10 +1977,10 @@
    "ult": "2026-12-09"
   },
   "wordhippo.com": {
-   "vistas": 2,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 2
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -2056,10 +2193,10 @@
    "ult": "2026-12-09"
   },
   "merriam-webster.com": {
-   "vistas": 4,
+   "vistas": 5,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 4
+    "HTTP 403": 5
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -2623,10 +2760,100 @@
    "ult": "2026-12-09"
   },
   "claranet.gupy.io": {
-   "vistas": 14,
+   "vistas": 16,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 14
+    "título não é cargo do perfil": 16
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "dictionary.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "vocaberry.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "grammarist.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "educacao-executiva.fgv.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "concursos.estrategia.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "educapes.capes.gov.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 0": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "spanishenglish.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "dictionary.reverso.net": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "buscapalabra.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "ingles.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -2643,7 +2870,7 @@
  },
  "rigor": {
   "cargo_fora_do_perfil": {
-   "n": 2,
+   "n": 3,
    "amostra": [
     {
      "url": "https://www.saintpaul.com.br/blog/gestao-negocios/o-que-e-controladoria-funcoes-e-diferenca-para-a-contabilidade",
@@ -2654,6 +2881,11 @@
      "url": "https://financeone.com.br/",
      "titulo": "Mercado Financeiro, Cotações de moedas, finanças",
      "d": "2026-12-09"
+    },
+    {
+     "url": "https://claranet.gupy.io/jobs/12674876?jobBoardSource=gupy_public_page",
+     "titulo": "Analista de Backoffice Jr",
+     "d": "2026-12-09"
     }
    ]
   }
@@ -2661,7 +2893,7 @@
  "sugestoes_regra": [],
  "ats": {
   "Gupy": {
-   "paginas": 14,
+   "paginas": 16,
    "aceitas": 0,
    "listas": 1,
    "ult": "2026-12-09"
