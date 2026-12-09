@@ -1,5 +1,5 @@
 {
- "gerado": "09/12/2026 10:01",
+ "gerado": "09/12/2026 10:13",
  "modo_corrigir": true,
  "resumo": {
   "ok": 21,
@@ -89,7 +89,7 @@
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
-   "detalhe": "painel gerado (1192 KB)",
+   "detalhe": "painel gerado (1202 KB)",
    "corrigido": false
   },
   {
@@ -103,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 0 h (09/12/2026 10:01), 78 vaga(s)",
+   "detalhe": "há 0 h (09/12/2026 10:13), 81 vaga(s)",
    "corrigido": false
   },
   {
@@ -138,7 +138,7 @@
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar vagas: última rodada",
    "status": "ok",
-   "detalhe": "deu certo; 7 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "deu certo; 8 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
