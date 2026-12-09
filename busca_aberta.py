@@ -48,11 +48,20 @@ def _limpa_comp(c):
     return re.sub(r"\s+", " ", c).strip().lower()
 
 
+def _fala_buscador(t):
+    """O Bing joga fora o "&": a consulta "analista fp&a" virava "analista fp" e trazia Foreign Policy e FP Canada.
+    Troca por palavras que o anúncio realmente usa."""
+    return re.sub(r"fp\s*&\s*a", "planejamento financeiro", t or "", flags=re.I)
+
+
+TERMOS_ATS = ["financeiro", "controladoria", "planejamento financeiro", "administrativo financeiro", "contas a pagar"]
+
+
 def montar_consultas(perfil, cidades=None):
     """Todas as consultas possíveis, como lista de dicts {id, q, tipo}. A escolha de quais rodar fica com escolher()."""
     cidades = cidades or CIDADES
-    cargos = [c.strip().lower() for c in (perfil.get("cargos") or []) if c.strip()]
-    comps = [x for x in (_limpa_comp(c) for c in (perfil.get("competencias") or [])) if len(x) > 3]
+    cargos = [_fala_buscador(c.strip().lower()) for c in (perfil.get("cargos") or []) if c.strip()]
+    comps = [_fala_buscador(x) for x in (_limpa_comp(c) for c in (perfil.get("competencias") or [])) if len(x) > 3]
     out = {}
     for c in cargos:
         for l in cidades:
@@ -60,17 +69,16 @@ def montar_consultas(perfil, cidades=None):
                 q = m.format(c=c, l=l)
                 out[q] = {"q": q, "tipo": "cargo"}
     for k in comps:
-        for c in CARGOS_BASE_COMP:
+        for c in [_fala_buscador(x) for x in CARGOS_BASE_COMP]:
             for l in cidades[:4]:
                 for m in MODELOS_COMP:
                     q = m.format(c=c, k=k, l=l)
                     out[q] = {"q": q, "tipo": "competência"}
-    for nome, host in ATS.items():                      # PARTE A: cargo × sistema de recrutamento × local
-        for c in cargos:
-            for l in LOCAIS_ATS:
-                q = f'site:{host} "{c}" "{l}"'
-                out[q] = {"q": q, "tipo": "ats", "ats": nome}
-        q = f'site:{host} (financeiro OR controladoria OR "fp&a" OR contabilidade) "Porto Alegre"'
+    for nome, host in ATS.items():                      # PARTE A: termo curto × sistema de recrutamento (cargo inteiro entre aspas não achava nada)
+        for t in TERMOS_ATS:
+            q = f'site:{host} {t} "Porto Alegre"'
+            out[q] = {"q": q, "tipo": "ats", "ats": nome}
+        q = f'site:{host} financeiro "Rio Grande do Sul"'
         out[q] = {"q": q, "tipo": "ats", "ats": nome}
     for q, d in out.items():
         d["id"] = hashlib.md5(q.encode()).hexdigest()[:10]
