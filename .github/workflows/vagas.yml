@@ -2,7 +2,9 @@ name: Buscar vagas
 on:
   schedule:
     - cron: "7 10,15,19 * * *"   # 07h07, 12h07 e 16h07 no horário de Brasília
+    - cron: "37 11,13,17,21,23 * * *"   # RESERVA (08h37, 10h37, 14h37, 18h37, 20h37): o GitHub perde/atrasa horários agendados; a conferência abaixo evita rodada repetida
     - cron: "3 5 * * *"          # 02h03 no horário de Brasília: rodada profunda da madrugada (até ~05h)
+    - cron: "33 6 * * *"         # RESERVA da madrugada (03h33): só vira profunda se a das 02h03 não tiver rodado hoje
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,6 +20,8 @@ jobs:
     outputs:
       lotes: ${{ steps.p.outputs.lotes }}
       total: ${{ steps.p.outputs.total }}
+      rodar: ${{ steps.dec.outputs.rodar }}
+      profundo: ${{ steps.dec.outputs.profundo }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,14 +30,50 @@ jobs:
       - run: pip install requests beautifulsoup4
       - id: p
         run: python buscar_vagas.py plano --tamanho 30 >> "$GITHUB_OUTPUT"
+      - id: dec
+        name: Decidir se roda e se é profunda (evita rodada repetida e cobre horários perdidos)
+        env:
+          EV: ${{ github.event_name }}
+          SCH: ${{ github.event.schedule }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, datetime as dt
+          agora = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(hours=3)          # horário de Brasília
+          def lido(p):
+              try:
+                  return json.load(open(p, encoding="utf-8"))
+              except Exception:
+                  return {}
+          def quando(txt):
+              try:
+                  return dt.datetime.strptime(txt, "%d/%m/%Y %H:%M")
+              except Exception:
+                  return None
+          ex = (lido("dados/historico.json").get("execucoes") or [{}])[-1]
+          ultima = quando(ex.get("quando", ""))
+          prof = quando(lido("dados/madrugada.json").get("quando", ""))
+          ev, sch = os.environ.get("EV", ""), os.environ.get("SCH", "")
+          recente = bool(ultima and (agora - ultima) < dt.timedelta(minutes=80))
+          if ev != "schedule":                       # clique manual: sempre roda, rodada normal
+              rodar, profundo = True, False
+          elif sch in ("3 5 * * *", "33 6 * * *"):
+              ja = bool(prof and prof.date() == agora.date())
+              profundo = not ja                       # a reserva só vira profunda se a de hoje ainda não rodou
+              rodar = profundo or not recente
+          else:
+              rodar, profundo = (not recente), False
+          print("rodar=" + ("true" if rodar else "false"))
+          print("profundo=" + ("1" if profundo else "0"))
+          PY
 
   # 2) Roda todos os lotes ao mesmo tempo
   coletar:
     needs: plano
+    if: ${{ needs.plano.outputs.rodar == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: ${{ github.event.schedule == '3 5 * * *' && 170 || 60 }}
+    timeout-minutes: ${{ needs.plano.outputs.profundo == '1' && 170 || 60 }}
     env:
-      PROFUNDO: ${{ github.event.schedule == '3 5 * * *' && '1' || '0' }}
+      PROFUNDO: ${{ needs.plano.outputs.profundo }}
       ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
       ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
       JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
@@ -67,7 +107,7 @@ jobs:
   # 3) Junta os lotes, atualiza o histórico e publica o painel
   montar:
     needs: [plano, coletar]
-    if: ${{ !cancelled() && needs.plano.result == 'success' }}
+    if: ${{ !cancelled() && needs.plano.result == 'success' && needs.plano.outputs.rodar == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
