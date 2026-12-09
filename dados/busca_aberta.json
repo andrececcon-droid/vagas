@@ -1,0 +1,240 @@
+{
+ "placar": {
+  "0399b72900": {
+   "q": "vaga analista fp&a fp&a Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 6
+  },
+  "1b0fe047c3": {
+   "q": "vaga coordenador financeiro faturamento e cobrança Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c861ba21b9": {
+   "q": "vaga gestor administrativo e financeiro Rio Grande do Sul",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "968ae4011c": {
+   "q": "analista financeiro experiência em contratos e convênios Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "fe9f109bd5": {
+   "q": "contratando analista de controladoria fornecedores e compras Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "58a7104483": {
+   "q": "coordenador financeiro experiência em fp&a Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "64e6065055": {
+   "q": "estamos contratando gestor administrativo e financeiro Gravataí",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 9
+  },
+  "a19360cc84": {
+   "q": "contratando analista financeiro orçamento Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  }
+ },
+ "motores": {
+  "ddg": {
+   "ok": 0,
+   "bloq": 8
+  },
+  "bing": {
+   "ok": 4,
+   "bloq": 4
+  },
+  "google": {
+   "ok": 0,
+   "bloq": 4
+  }
+ },
+ "urls": {
+  "https://www.vaga.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://vagarestaurant.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.teamvaga.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/vaga": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.vagaservisu.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.vaga.us/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/Estamos": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/conjugate/estamos": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://conjugador.reverso.net/conjugacion-espanol-verbo-estamos.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://spanishstep.com/archives/452": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.comodicequedijo.com/lleva-tilde/estamos-estamos/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.buscapalabra.com/como-se-escribe.html?palabra=est%C3%A1mos": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.linguee.com/spanish-english/translation/estamos.html": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://eltiempoen.com/estados-unidos/california/riverside": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.ingles.com/verbos/estamos": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  }
+ },
+ "historico": [
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 4,
+   "bloqueado": 16,
+   "urls": 15,
+   "paginas": 15,
+   "aceitas": 0
+  }
+ ],
+ "ultimo": {
+  "d": "2026-12-09",
+  "resumo": {
+   "ignoradas_portais": 2,
+   "consultas": 8,
+   "respondeu": 4,
+   "bloqueado": 16,
+   "urls": 15,
+   "paginas": 15,
+   "aceitas": 0,
+   "rejeitadas": {
+    "título não é cargo do perfil": 12,
+    "HTTP 403": 3
+   },
+   "motores": {
+    "ddg": {
+     "ok": 0,
+     "bloq": 8
+    },
+    "bing": {
+     "ok": 4,
+     "bloq": 4
+    },
+    "google": {
+     "ok": 0,
+     "bloq": 4
+    }
+   },
+   "amostra": [
+    {
+     "url": "https://www.vaga.com/",
+     "titulo": "Photochemical etching for complex metal components",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://vagarestaurant.com/",
+     "titulo": "VAGA",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.teamvaga.com/",
+     "titulo": "Team VÅGA®",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.spanishdict.com/translate/vaga",
+     "titulo": "vago",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.vagaservisu.com/",
+     "titulo": "Vaga Servisu TL",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.vaga.us/",
+     "titulo": "The Veterans Advocacy Group of America (“VAGA”) has been helping veterans and their famili",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.spanishdict.com/translate/Estamos",
+     "titulo": "estar",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.spanishdict.com/conjugate/estamos",
+     "titulo": "estar",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://conjugador.reverso.net/conjugacion-espanol-verbo-estamos.html",
+     "titulo": "Conjugación verbo estamos",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://spanishstep.com/archives/452",
+     "titulo": "“estamos” in Spanish: Meaning, Usage, Examples, and Pronunciation",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.comodicequedijo.com/lleva-tilde/estamos-estamos/",
+     "titulo": "¿Lleva tilde? estamos - éstamos",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.buscapalabra.com/como-se-escribe.html?palabra=est%C3%A1mos",
+     "titulo": "¿Cómo se escribe estámos?",
+     "motivo": "título não é cargo do perfil"
+    }
+   ]
+  }
+ }
+}
