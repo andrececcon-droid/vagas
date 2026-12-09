@@ -353,7 +353,7 @@
   "fa5f36abba": {
    "q": "coordenador de planejamento estratégico e financeiro Porto Alegre processo seletivo",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -696,9 +696,9 @@
   "68a2f23795": {
    "q": "site:gupy.io contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 3
+   "urls": 8
   },
   "35a2537e38": {
    "q": "site:vagas.solides.com.br controladoria \"Porto Alegre\"",
@@ -717,13 +717,48 @@
   "412e90ed2d": {
    "q": "vaga gestor administrativo e financeiro Sapiranga",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 0
+   "urls": 7
   },
   "fe7c5101e3": {
    "q": "vaga especialista de informações gerenciais Eldorado do Sul",
    "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5b36a52dd7": {
+   "q": "site:teamtailor.com contas a pagar \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "dda16d94c0": {
+   "q": "site:gupy.io financeiro \"Rio Grande do Sul\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "36c8d4a004": {
+   "q": "\"Intercity Hotéis\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 8
+  },
+  "b196cf30d4": {
+   "q": "vaga gerente financeiro contas a pagar e receber Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "8ea9393343": {
+   "q": "vaga analista planejamento financeiro compliance fiscal e trabalhista Canoas",
+   "tipo": "competência",
    "testes": 1,
    "hits": 0,
    "urls": 0
@@ -735,8 +770,8 @@
    "bloq": 17
   },
   "bing": {
-   "ok": 46,
-   "bloq": 34
+   "ok": 52,
+   "bloq": 36
   },
   "google": {
    "ok": 0,
@@ -1195,6 +1230,86 @@
   "https://financeone.com.br/": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
+  },
+  "https://account.microsoft.com/account": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/dictionary/portuguese-english/contas": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://accounts.intuit.com/index.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/cont%C3%A1s": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/us/dictionary/portuguese-english/contas": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.intercity.pl/pl/": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.intercity.co.nz/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.intrcity.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://intercitylines.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.trenitalia.com/en/connections/intercity.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://ebilet.intercity.pl/": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.intercity.co.nz/north-island-buses": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://asm.transitdocs.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://neovia.com.br/": {
+   "d": "2026-12-09",
+   "r": "HTTP 0"
+  },
+  "https://neovia.com.br/wp-content/uploads/2025/03/NV-Contrato-de-Locacao-de-Equipamentos-registrado-Microfilme-2.111.311.pdf": {
+   "d": "2026-12-09",
+   "r": "HTTP 0"
+  },
+  "https://captive-portal.neovia.com.br/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://captive-portal.neovia.com.br/password.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://captive-admin.neovia.com.br/docs/vouchers.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://captive-admin.neovia.com.br/docs/usuarios.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://neovia.com.br/contratos/": {
+   "d": "2026-12-09",
+   "r": "HTTP 0"
   }
  },
  "historico": [
@@ -1297,111 +1412,119 @@
    "urls": 29,
    "paginas": 28,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 20,
+   "paginas": 20,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 9,
+   "ignoradas_portais": 7,
    "consultas": 8,
-   "respondeu": 8,
-   "bloqueado": 0,
-   "urls": 29,
-   "paginas": 28,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 20,
+   "paginas": 20,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 27,
-    "HTTP 403": 1
+    "título não é cargo do perfil": 15,
+    "HTTP 403": 2,
+    "HTTP 0": 3
    },
    "motores": {
     "bing": {
-     "ok": 8,
-     "bloq": 0
+     "ok": 6,
+     "bloq": 2
     }
    },
    "amostra": [
     {
-     "url": "https://gestaodesegurancaprivada.com.br/planejamento-o-que-e-conceitos-tipos/",
-     "titulo": "Planejamento: O que é, conceitos, importância, tipos, como fazer",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "http://planejamento.sp.gov.br/",
-     "titulo": "Secretaria de Orçamento e Gestão",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://humanidades.com/br/planejamento/",
-     "titulo": "Planejamento",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.gov.br/planejamento/pt-br/assuntos/planejamento",
-     "titulo": "Planejamento",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://conceito.de/planejamento",
-     "titulo": "Planejamento",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.napratica.org.br/noticias/planejamento",
-     "titulo": "Planejamento: 7 passos para se organizar e alcançar objetivos",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://esesp.es.gov.br/Media/esesp/Apostilas/2025/Planejamento_e_Projetos/Apostila%20-%20Planejamento%20Estrat%C3%A9gico.pdf",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.significados.com.br/planejamento/",
-     "titulo": "Significado de Planejamento",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dicio.com.br/planejamento/",
-     "titulo": "planejamento",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://account.microsoft.com/account/Account?mkt=pt-BR",
+     "url": "https://account.microsoft.com/account",
      "titulo": "Microsoft account",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://contas.acesso.gov.br/",
-     "titulo": "gov.br",
+     "url": "https://dictionary.cambridge.org/dictionary/portuguese-english/contas",
+     "titulo": "Translation of contas",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://app.contasonline.com.br/login",
-     "titulo": "Acesse sua conta",
+     "url": "https://accounts.intuit.com/index.html",
+     "titulo": "Intuit Accounts",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://fia.com.br/blog/controladoria/",
-     "titulo": "Controladoria: o que é, tipos e qual a função?",
+     "url": "https://www.spanishdict.com/translate/cont%C3%A1s",
+     "titulo": "contar",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.empiricus.com.br/explica/controladoria/",
-     "titulo": "Controladoria: O que é, para que serve e quais são os tipos e funções",
+     "url": "https://dictionary.cambridge.org/us/dictionary/portuguese-english/contas",
+     "titulo": "Translation of contas",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.intercity.co.nz/",
+     "titulo": "Day Tours",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.intrcity.com/",
+     "titulo": "Book Bus Tickets Online with IntrCity SmartBus",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://intercitylines.com/",
+     "titulo": "INTERCITY LINES NATIONWIDE ENCLOSED AUTO TRANSPORT",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.trenitalia.com/en/connections/intercity.html",
+     "titulo": "Intercity",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.intercity.co.nz/north-island-buses",
+     "titulo": "North Island Buses",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://asm.transitdocs.com/",
+     "titulo": "Intercity Rail Map",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://captive-portal.neovia.com.br/",
+     "titulo": "Neovia",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://captive-portal.neovia.com.br/password.html",
+     "titulo": "Definir nova senha",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://captive-admin.neovia.com.br/docs/vouchers.html",
+     "titulo": "Vouchers Â¶",
      "motivo": "título não é cargo do perfil"
     }
-   ],
-   "rigor": {
-    "cargo_fora_do_perfil": 2
-   }
+   ]
   }
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 6,
+   "vistas": 7,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 6
+    "título não é cargo do perfil": 7
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1479,10 +1602,10 @@
    "ult": "2026-12-09"
   },
   "dictionary.cambridge.org": {
-   "vistas": 1,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1956,10 +2079,10 @@
    "ult": "2026-12-09"
   },
   "account.microsoft.com": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -2113,6 +2236,105 @@
    "aceitas": 0,
    "rej": {
     "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "accounts.intuit.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "intercity.pl": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "intercity.co.nz": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "intrcity.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "intercitylines.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "trenitalia.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "ebilet.intercity.pl": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "asm.transitdocs.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "neovia.com.br": {
+   "vistas": 3,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 0": 3
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "captive-portal.neovia.com.br": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "captive-admin.neovia.com.br": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
