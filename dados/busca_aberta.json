@@ -73,9 +73,9 @@
   "9cd48164b6": {
    "q": "gestor administrativo e financeiro Gravataí candidatar-se",
    "tipo": "cargo",
-   "testes": 4,
+   "testes": 3,
    "hits": 0,
-   "urls": 9
+   "urls": 11
   },
   "8ee572cbde": {
    "q": "vaga analista de controladoria fechamento contábil Gravataí",
@@ -468,20 +468,62 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "2a701eb8ed": {
+   "q": "contratando analista fp&a relatórios gerenciais e indicadores Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d9a8083018": {
+   "q": "vaga gerente financeiro relatórios gerenciais e indicadores Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 5
+  },
+  "991b6e7301": {
+   "q": "analista de controladoria experiência em contas a pagar e receber Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "94bf23eedb": {
+   "q": "contratando analista financeiro orçamento Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "04d55b566b": {
+   "q": "coordenador de planejamento estratégico e financeiro Gravataí processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d7e8860754": {
+   "q": "vaga analista fp&a contratos e convênios Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 2
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 84
+   "bloq": 14
   },
   "bing": {
-   "ok": 65,
-   "bloq": 31
+   "ok": 17,
+   "bloq": 15
   },
   "google": {
    "ok": 0,
-   "bloq": 82
+   "bloq": 13
   }
  },
  "urls": {
@@ -617,51 +659,39 @@
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
   },
-  "https://en.m.wiktionary.org/wiki/vaga": {
+  "https://app.gestorot.com/": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
   },
-  "https://www.vaga.com/contact-us/": {
+  "https://definicion.de/gestor/": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
   },
-  "https://www.spanishdict.com/translate/contratando": {
-   "d": "2026-12-09",
-   "r": "título não é cargo do perfil"
-  },
-  "https://www.spanishdict.com/translate/estamos%20contratando": {
-   "d": "2026-12-09",
-   "r": "título não é cargo do perfil"
-  },
-  "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-997504954c9bf552f692b42d04c4d3d391831faf.html": {
-   "d": "2026-12-09",
-   "r": "título não é cargo do perfil"
-  },
-  "https://www.spanishenglish.com/spanish-verbs/contratar/": {
-   "d": "2026-12-09",
-   "r": "título não é cargo do perfil"
-  },
-  "https://www.definitions.net/definition/Contratando": {
-   "d": "2026-12-09",
-   "r": "título não é cargo do perfil"
-  },
-  "https://dictionary.reverso.net/portuguese-english/contratando": {
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=14130e982cec6ca9039616b22df06d5f": {
    "d": "2026-12-09",
    "r": "HTTP 403"
   },
-  "https://en.wiktionary.org/wiki/contratando": {
+  "https://www.opentable.com/r/vaga-restaurant-and-bar-encinitas": {
+   "d": "2026-12-09",
+   "r": "HTTP 0"
+  },
+  "https://vagarestaurant.com/menus/dinner-menu/": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
   },
-  "https://www.buscapalabra.com/definiciones.html?palabra=contratando": {
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?start=80&msockid=14130e982cec6ca9039616b22df06d5f": {
    "d": "2026-12-09",
-   "r": "título não é cargo do perfil"
+   "r": "HTTP 403"
   },
-  "https://dle.rae.es/contratar": {
+  "https://www.tripadvisor.com/Restaurant_Review-g32355-d23355348-Reviews-VAGA_Restaurant_Bar-Encinitas_California.html": {
    "d": "2026-12-09",
-   "r": "título não é cargo do perfil"
+   "r": "HTTP 403"
   },
-  "https://www.ingles.com/ejemplos/contratando%22?lang=es": {
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=25dcc8e81cbf6ffa148cd0c21d0e6e91": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?start=80&msockid=25dcc8e81cbf6ffa148cd0c21d0e6e91": {
    "d": "2026-12-09",
    "r": "HTTP 403"
   }
@@ -699,51 +729,61 @@
   },
   {
    "d": "2026-12-09",
-   "profundo": true,
-   "consultas": 36,
-   "respondeu": 26,
-   "bloqueado": 82,
-   "urls": 44,
-   "paginas": 12,
-   "aceitas": 0
-  },
-  {
-   "d": "2026-12-09",
-   "profundo": true,
-   "consultas": 36,
-   "respondeu": 25,
-   "bloqueado": 83,
-   "urls": 44,
-   "paginas": 0,
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 10,
+   "urls": 20,
+   "paginas": 9,
    "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 5,
-   "consultas": 36,
-   "respondeu": 25,
-   "bloqueado": 83,
-   "urls": 44,
-   "paginas": 0,
+   "ignoradas_portais": 2,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 10,
+   "urls": 20,
+   "paginas": 9,
    "aceitas": 0,
-   "rejeitadas": {},
+   "rejeitadas": {
+    "título não é cargo do perfil": 3,
+    "HTTP 403": 5,
+    "HTTP 0": 1
+   },
    "motores": {
     "bing": {
-     "ok": 25,
-     "bloq": 11
+     "ok": 3,
+     "bloq": 5
     },
     "google": {
      "ok": 0,
-     "bloq": 36
+     "bloq": 3
     },
     "ddg": {
      "ok": 0,
-     "bloq": 36
+     "bloq": 2
     }
    },
-   "amostra": []
+   "amostra": [
+    {
+     "url": "https://app.gestorot.com/",
+     "titulo": "Gestor",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://definicion.de/gestor/",
+     "titulo": "Gestor",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://vagarestaurant.com/menus/dinner-menu/",
+     "titulo": "Dinner Menu",
+     "motivo": "título não é cargo do perfil"
+    }
+   ]
   }
  },
  "dominios": {
@@ -882,7 +922,7 @@
    "exemplo": "",
    "ult": "2026-12-09"
   },
-  "vaga.com": {
+  "app.gestorot.com": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {
@@ -891,7 +931,7 @@
    "exemplo": "",
    "ult": "2026-12-09"
   },
-  "spanishenglish.com": {
+  "definicion.de": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {
@@ -900,16 +940,25 @@
    "exemplo": "",
    "ult": "2026-12-09"
   },
-  "dictionary.reverso.net": {
-   "vistas": 1,
+  "yelp.com": {
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 1
+    "HTTP 403": 4
    },
    "exemplo": "",
    "ult": "2026-12-09"
   },
-  "buscapalabra.com": {
+  "opentable.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 0": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "vagarestaurant.com": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {
@@ -918,7 +967,7 @@
    "exemplo": "",
    "ult": "2026-12-09"
   },
-  "ingles.com": {
+  "tripadvisor.com": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {

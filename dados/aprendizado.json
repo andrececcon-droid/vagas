@@ -280,11 +280,11 @@
    "2026-12-08",
    "2026-12-09"
   ],
-  "rodadas": 100,
-  "lidas_ok": 100,
+  "rodadas": 99,
+  "lidas_ok": 99,
   "dias_lista": 12,
-  "candidatos": 668,
-  "aceitos": 9,
+  "candidatos": 661,
+  "aceitos": 8,
   "erros": {
    "Demorou demais (timeout)": {
     "n": 1,
@@ -387,7 +387,7 @@
   "rodadas": 67,
   "lidas_ok": 67,
   "dias_lista": 12,
-  "candidatos": 1732,
+  "candidatos": 1731,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -434,7 +434,7 @@
   "rodadas": 66,
   "lidas_ok": 32,
   "dias_lista": 7,
-  "candidatos": 101711,
+  "candidatos": 101712,
   "aceitos": 61,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -482,7 +482,7 @@
   "rodadas": 132,
   "lidas_ok": 132,
   "dias_lista": 12,
-  "candidatos": 3061,
+  "candidatos": 3060,
   "aceitos": 131,
   "erros": {},
   "licoes": [
@@ -1090,11 +1090,11 @@
    "2026-12-08",
    "2026-12-09"
   ],
-  "rodadas": 96,
-  "lidas_ok": 55,
+  "rodadas": 95,
+  "lidas_ok": 54,
   "dias_lista": 6,
-  "candidatos": 620,
-  "aceitos": 124,
+  "candidatos": 600,
+  "aceitos": 120,
   "erros": {
    "HTTP 404 (endereço mudou)": {
     "n": 462,
@@ -2168,7 +2168,7 @@
   "rodadas": 67,
   "lidas_ok": 67,
   "dias_lista": 10,
-  "candidatos": 5257,
+  "candidatos": 5258,
   "aceitos": 27,
   "erros": {},
   "licoes": [
@@ -6213,8 +6213,8 @@
   "rodadas": 67,
   "lidas_ok": 67,
   "dias_lista": 12,
-  "candidatos": 623,
-  "aceitos": 167,
+  "candidatos": 622,
+  "aceitos": 166,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.pageexecutive.com → próxima vez abro direto"
@@ -8341,14 +8341,9 @@
   "rodadas": 67,
   "lidas_ok": 67,
   "dias_lista": 12,
-  "candidatos": 4406,
-  "aceitos": 595,
-  "erros": {
-   "HTTP 403 (bloqueio ao robô)": {
-    "n": 6,
-    "ultimo": "2026-12-09"
-   }
-  },
+  "candidatos": 4454,
+  "aceitos": 602,
+  "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.infojobs.com.br/vagas-de-gerente-financeiro-em-porto-alegre,-rs.aspx → próxima vez abro direto",
    "09/12: HTTP 403 (bloqueio ao robô); outra forma de abrir resolveu"
@@ -8953,13 +8948,13 @@
    "2026-12-09"
   ],
   "rodadas": 67,
-  "lidas_ok": 6,
+  "lidas_ok": 7,
   "dias_lista": 5,
-  "candidatos": 315,
-  "aceitos": 162,
+  "candidatos": 366,
+  "aceitos": 189,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 695,
+    "n": 686,
     "ultimo": "2026-12-09"
    }
   },
@@ -9088,8 +9083,8 @@
   "rodadas": 67,
   "lidas_ok": 67,
   "dias_lista": 12,
-  "candidatos": 291,
-  "aceitos": 178,
+  "candidatos": 290,
+  "aceitos": 177,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.roberthalf.com/br/pt/vagas/porto-alegre/gerente-financeiro → próxima vez abro direto"
@@ -9135,8 +9130,8 @@
   "rodadas": 67,
   "lidas_ok": 67,
   "dias_lista": 12,
-  "candidatos": 1591,
-  "aceitos": 453,
+  "candidatos": 1590,
+  "aceitos": 452,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.roberthalf.com/br/pt/vagas/porto-alegre/financas → próxima vez abro direto"
@@ -9749,9 +9744,9 @@
    "2026-12-09"
   ],
   "rodadas": 62,
-  "lidas_ok": 12,
+  "lidas_ok": 13,
   "dias_lista": 8,
-  "candidatos": 132,
+  "candidatos": 150,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
@@ -9842,13 +9837,13 @@
    "2026-12-09"
   ],
   "rodadas": 61,
-  "lidas_ok": 33,
+  "lidas_ok": 32,
   "dias_lista": 12,
   "candidatos": 70,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 401,
+    "n": 406,
     "ultimo": "2026-12-09"
    }
   },
@@ -9858,7 +9853,7 @@
    "09/12: achei a lista de vagas em https://www.fiergs.org.br/ → próxima vez abro direto",
    "09/12: HTTP 403 (bloqueio ao robô); outra forma de abrir resolveu",
    "09/12: achei a lista de vagas em http://www.fiergs.org.br/ → próxima vez abro direto",
-   "09/12: achei a lista de vagas em http://fiergs.org.br/ → próxima vez abro direto"
+   "09/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 10 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
