@@ -129,7 +129,7 @@
   "d19460fcc6": {
    "q": "estamos contratando coordenador administrativo e financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -269,7 +269,7 @@
   "0def5a5894": {
    "q": "vaga coordenador administrativo e financeiro Esteio",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -598,7 +598,7 @@
   "7acb2cddd2": {
    "q": "\"PROVINCIA DA CERVEJA\" carreiras vagas financeiro \"Porto Alegre\"",
    "tipo": "empresa",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -622,6 +622,41 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "1c9bb183a2": {
+   "q": "site:vagas.solides.com.br planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "a8a8c1f2d3": {
+   "q": "site:workable.com administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "e380dd6617": {
+   "q": "\"Moreleh Ind e Com Ltda\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c81c5d4a94": {
+   "q": "vaga analista de controladoria contratos e convênios Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 3
+  },
+  "e1b1d72dc0": {
+   "q": "contratando coordenador financeiro orçamento Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -630,8 +665,8 @@
    "bloq": 15
   },
   "bing": {
-   "ok": 31,
-   "bloq": 25
+   "ok": 34,
+   "bloq": 30
   },
   "google": {
    "ok": 0,
@@ -966,6 +1001,18 @@
   "https://santaai.site/en/santa-tracker": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.mbservicos.com/index.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.mbservicos.com/scripts/form-u506.php": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.mbservicos.com/empresa.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -1038,97 +1085,51 @@
    "urls": 36,
    "paginas": 18,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 5,
+   "urls": 10,
+   "paginas": 3,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 13,
+   "ignoradas_portais": 3,
    "consultas": 8,
-   "respondeu": 7,
-   "bloqueado": 1,
-   "urls": 36,
-   "paginas": 18,
+   "respondeu": 3,
+   "bloqueado": 5,
+   "urls": 10,
+   "paginas": 3,
    "aceitas": 0,
    "rejeitadas": {
-    "HTTP 403": 4,
-    "título não é cargo do perfil": 14
+    "título não é cargo do perfil": 3
    },
    "motores": {
     "bing": {
-     "ok": 7,
-     "bloq": 1
+     "ok": 3,
+     "bloq": 5
     }
    },
    "amostra": [
     {
-     "url": "https://provincia.io/",
-     "titulo": "Ready for CMMC Certification?",
+     "url": "https://www.mbservicos.com/index.html",
+     "titulo": "MB ServiÃ§os",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.definitions.net/definition/Provincia",
-     "titulo": "Definitions for Provincia provin·ci·a",
+     "url": "https://www.mbservicos.com/scripts/form-u506.php",
+     "titulo": "",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.userede.com.br/",
-     "titulo": "Maquininhas de Cartão e mais",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://meu.userede.com.br/",
-     "titulo": "Rede",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.rede-partners.com/",
-     "titulo": "Rede Partners",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://wiccaacademy.com/the-wiccan-rede/",
-     "titulo": "The Wiccan Rede: Meaning, Full Poem and How to Live It",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://rede-ag.com/",
-     "titulo": "Red E",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.noradsanta.org/",
-     "titulo": "Official NORAD Tracks Santa",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://truesantatracker.com/",
-     "titulo": "Santa Tracker 2026: Where is Santa right now?",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.emailsanta.com/",
-     "titulo": "email Santa .com",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://bookasantacall.com/santa-tracker",
-     "titulo": "Santa Tracker: Where is Santa right now?",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.history.com/articles/santa-claus",
-     "titulo": "Santa Claus",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.northpoletimes.com/",
-     "titulo": "Will Waldo Save Mikee?",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://santaai.site/en/santa-tracker",
-     "titulo": "Santa Claus Tracker",
+     "url": "https://www.mbservicos.com/empresa.html",
+     "titulo": "MB ServiÃ§os",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -1611,6 +1612,15 @@
    },
    "exemplo": "",
    "ult": "2026-12-09"
+  },
+  "mbservicos.com": {
+   "vistas": 3,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 3
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
   }
  },
  "titulos": {},
@@ -1618,7 +1628,7 @@
  "sugestoes_fonte": [],
  "tendencia": {
   "agora": 0.0,
-  "antes": null,
+  "antes": 0.0,
   "sobe": false,
   "desce": false
  },
