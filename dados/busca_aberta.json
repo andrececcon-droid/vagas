@@ -290,7 +290,7 @@
   "33da379075": {
    "q": "coordenador administrativo e financeiro Canoas candidatar-se",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -451,7 +451,7 @@
   "a5b9fbd5a4": {
    "q": "estamos contratando gestor administrativo e financeiro Canoas",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -545,6 +545,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "bdfe9232a8": {
+   "q": "site:greenhouse.io \"fp&a\" \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "c57b731275": {
+   "q": "site:pandape.com.br \"coordenador de planejamento estratégico e financeiro\" \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "27bdbe6af8": {
+   "q": "site:myworkdayjobs.com \"especialista de informações gerenciais\" \"Rio Grande do Sul\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "bcfc4eb90a": {
+   "q": "\"PROVINCIA DA CERVEJA\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 5
+  },
+  "5388183176": {
+   "q": "gerente administrativo Eldorado do Sul candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 5
+  },
+  "394ecd5d27": {
+   "q": "analista fp&a experiência em excel Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -553,8 +595,8 @@
    "bloq": 15
   },
   "bing": {
-   "ok": 21,
-   "bloq": 19
+   "ok": 24,
+   "bloq": 24
   },
   "google": {
    "ok": 0,
@@ -737,6 +779,86 @@
   "https://www.vaga.com/contact-us/": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
+  },
+  "https://foreignpolicy.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.fpcanada.ca/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.fp-usa.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.thefp.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.myfp-portal.com/us/login": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.fptrading.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.freepeople.com/fpmovement/?msockid=141dce2fc8ef6e4f0a9cd605c98f6faa": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.fp-usa.com/customer-login": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.freepeople.com/?msockid=141dce2fc8ef6e4f0a9cd605c98f6faa": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://fp.infosysapps.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.bancoprovincia.com.ar/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/provincia": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dle.rae.es/provincia": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.laprovincia.es/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://en.wiktionary.org/wiki/provincia": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.britannica.com/biography/Emmerson-Mnangagwa": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://planetrulers.com/zimbabwe-president/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.aljazeera.com/news/2023/9/4/zimbabwe-emmerson-mnangagwa-sworn-in-as-president-for-second-term": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://qazinform.com/news/zimbabwes-president-secures-two-year-extension-of-presidential-rule-890484": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.cnn.com/2023/09/04/africa/zimbabwe-president-mnangagwa-sworn-in-intl": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -789,44 +911,107 @@
    "urls": 25,
    "paginas": 2,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 5,
+   "urls": 20,
+   "paginas": 20,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 4,
+   "ignoradas_portais": 10,
    "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 6,
-   "urls": 25,
-   "paginas": 2,
+   "respondeu": 3,
+   "bloqueado": 5,
+   "urls": 20,
+   "paginas": 20,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 2
+    "título não é cargo do perfil": 17,
+    "HTTP 403": 3
    },
    "motores": {
     "bing": {
-     "ok": 4,
-     "bloq": 4
-    },
-    "google": {
-     "ok": 0,
-     "bloq": 1
-    },
-    "ddg": {
-     "ok": 0,
-     "bloq": 1
+     "ok": 3,
+     "bloq": 5
     }
    },
    "amostra": [
     {
-     "url": "https://en.m.wiktionary.org/wiki/vaga",
-     "titulo": "vaga",
+     "url": "https://foreignpolicy.com/",
+     "titulo": "Foreign Policy",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.vaga.com/contact-us/",
-     "titulo": "Contact Us",
+     "url": "https://www.fpcanada.ca/",
+     "titulo": "FP Canada™ CE Store open to explore.",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.fp-usa.com/",
+     "titulo": "FP Mailing Solutions",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.thefp.com/",
+     "titulo": "The Free Press: Honest. Independent. Fearless.",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.myfp-portal.com/us/login",
+     "titulo": "Login",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.fptrading.com/",
+     "titulo": "Trade forex, gold and 1,000+ instruments with a regulated broker",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.fp-usa.com/customer-login",
+     "titulo": "/customer-login",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://fp.infosysapps.com/",
+     "titulo": "FP Portal",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.bancoprovincia.com.ar/",
+     "titulo": "Banco Provincia de Buenos Aires",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.spanishdict.com/translate/provincia",
+     "titulo": "provincia",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://dle.rae.es/provincia",
+     "titulo": "provincia",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.laprovincia.es/",
+     "titulo": "La Provincia",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://en.wiktionary.org/wiki/provincia",
+     "titulo": "provincia",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://planetrulers.com/zimbabwe-president/",
+     "titulo": "President of Zimbabwe",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -834,10 +1019,10 @@
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 5,
+   "vistas": 6,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 5
+    "título não é cargo do perfil": 6
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -852,10 +1037,10 @@
    "ult": "2026-12-09"
   },
   "en.wiktionary.org": {
-   "vistas": 2,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 2
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -906,10 +1091,10 @@
    "ult": "2026-12-09"
   },
   "dle.rae.es": {
-   "vistas": 3,
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 4
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1030,6 +1215,141 @@
    },
    "exemplo": "",
    "ult": "2026-12-09"
+  },
+  "foreignpolicy.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "fpcanada.ca": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "fp-usa.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "thefp.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "myfp-portal.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "fptrading.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "freepeople.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "fp.infosysapps.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "bancoprovincia.com.ar": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "laprovincia.es": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "britannica.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "planetrulers.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "aljazeera.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "qazinform.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "cnn.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
   }
  },
  "titulos": {},
@@ -1042,5 +1362,6 @@
   "desce": false
  },
  "rigor": {},
- "sugestoes_regra": []
+ "sugestoes_regra": [],
+ "ats": {}
 }
