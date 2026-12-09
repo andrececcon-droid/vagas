@@ -45,7 +45,7 @@
   "64e6065055": {
    "q": "estamos contratando gestor administrativo e financeiro Gravataí",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 9
   },
@@ -73,7 +73,7 @@
   "9cd48164b6": {
    "q": "gestor administrativo e financeiro Gravataí candidatar-se",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 9
   },
@@ -97,6 +97,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "408924beb9": {
+   "q": "vaga gerente administrativo Viamão",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "081e5a5951": {
+   "q": "especialista de informações gerenciais Sapiranga candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "0031628967": {
+   "q": "vaga gestor administrativo e financeiro Cachoeirinha",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5492a6cf04": {
+   "q": "gerente administrativo Canoas candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 9
+  },
+  "d19460fcc6": {
+   "q": "estamos contratando coordenador administrativo e financeiro Cachoeirinha",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "a70077a5b0": {
+   "q": "especialista de informações gerenciais Novo Hamburgo processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -105,12 +147,12 @@
    "bloq": 12
   },
   "bing": {
-   "ok": 8,
-   "bloq": 8
+   "ok": 14,
+   "bloq": 10
   },
   "google": {
    "ok": 0,
-   "bloq": 8
+   "bloq": 10
   }
  },
  "urls": {
@@ -209,6 +251,42 @@
   "https://dle.rae.es/gestor": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/gerente": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/dictionary/spanish-english/gerente": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://spanishstep.com/archives/4294": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://economipedia.com/definiciones/gerente.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordreference.com/esen/el%20gerente": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://humanidades.com/gerente/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-gerente.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dle.rae.es/gerente": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/phrases/gerente": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -231,75 +309,85 @@
    "urls": 24,
    "paginas": 9,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 6,
+   "bloqueado": 4,
+   "urls": 33,
+   "paginas": 9,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 3,
+   "ignoradas_portais": 4,
    "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 12,
-   "urls": 24,
+   "respondeu": 6,
+   "bloqueado": 4,
+   "urls": 33,
    "paginas": 9,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 8,
-    "HTTP 403": 1
+    "título não é cargo do perfil": 9
    },
    "motores": {
     "bing": {
-     "ok": 4,
-     "bloq": 4
+     "ok": 6,
+     "bloq": 2
     },
     "google": {
      "ok": 0,
-     "bloq": 4
-    },
-    "ddg": {
-     "ok": 0,
-     "bloq": 4
+     "bloq": 2
     }
    },
    "amostra": [
     {
-     "url": "https://www.spanishdict.com/translate/gestor",
-     "titulo": "gestor",
+     "url": "https://www.spanishdict.com/translate/gerente",
+     "titulo": "gerente",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://gestorpr.com/",
-     "titulo": "Conectamos ciudadanos con gestores profesionales en Puerto Rico.",
+     "url": "https://dictionary.cambridge.org/dictionary/spanish-english/gerente",
+     "titulo": "Translation of gerente",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://en.wiktionary.org/wiki/gestor",
-     "titulo": "gestor",
+     "url": "https://spanishstep.com/archives/4294",
+     "titulo": "gerente in Spanish: Meaning, Usage and Examples",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://gestorindia.com/",
-     "titulo": "Gestor",
+     "url": "https://economipedia.com/definiciones/gerente.html",
+     "titulo": "Gerente: Qué es, funciones, objetivos y cualidades",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://myspainvisa.com/what-is-a-gestor-in-spain/",
-     "titulo": "What Is a Gestor in Spain? What a Gestor Can and Cannot Do for You",
+     "url": "https://www.wordreference.com/esen/el%20gerente",
+     "titulo": "gerente",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.wordreference.com/esen/gestor",
-     "titulo": "gestor",
+     "url": "https://humanidades.com/gerente/",
+     "titulo": "Gerente",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.definitions.net/definition/Gestor",
-     "titulo": "Definitions for Gestor gestor",
+     "url": "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-gerente.html",
+     "titulo": "What does gerente mean in Spanish?",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dle.rae.es/gestor",
-     "titulo": "gestor, gestora",
+     "url": "https://dle.rae.es/gerente",
+     "titulo": "gerente, gerenta",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.spanishdict.com/phrases/gerente",
+     "titulo": "gerente",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -307,10 +395,10 @@
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 1,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -361,10 +449,10 @@
    "ult": "2026-12-09"
   },
   "wordreference.com": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -379,6 +467,51 @@
    "ult": "2026-12-09"
   },
   "dle.rae.es": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "dictionary.cambridge.org": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "spanishstep.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "economipedia.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "humanidades.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "wordhippo.com": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {
@@ -396,5 +529,7 @@
   "antes": null,
   "sobe": false,
   "desce": false
- }
+ },
+ "rigor": {},
+ "sugestoes_regra": []
 }
