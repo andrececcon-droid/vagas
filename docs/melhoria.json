@@ -1,6 +1,18 @@
 {
- "gerado": "09/12/2026 07:59",
+ "gerado": "09/12/2026 08:15",
  "agora": {
+  "quando": "09/12/2026 08:15",
+  "vagas": 77,
+  "reais": 52,
+  "boas": 21,
+  "fontes": 256,
+  "fontes_ok": 20,
+  "falhou": 5,
+  "sem_lista": 3,
+  "velhas": 7,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "09/12/2026 07:59",
   "vagas": 77,
   "reais": 53,
@@ -12,31 +24,7 @@
   "velhas": 8,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "08/12/2026 18:58",
-  "vagas": 76,
-  "reais": 52,
-  "boas": 21,
-  "fontes": 256,
-  "fontes_ok": 19,
-  "falhou": 6,
-  "sem_lista": 3,
-  "velhas": 8,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "05/12/2026 12:52",
-   "vagas": 59,
-   "reais": 34,
-   "boas": 21,
-   "fontes": 255,
-   "fontes_ok": 21,
-   "falhou": 7,
-   "sem_lista": 3,
-   "velhas": 6,
-   "resgatadas": 3
-  },
   {
    "quando": "05/12/2026 21:58",
    "vagas": 59,
@@ -192,14 +180,26 @@
    "sem_lista": 3,
    "velhas": 8,
    "resgatadas": 3
+  },
+  {
+   "quando": "09/12/2026 08:15",
+   "vagas": 77,
+   "reais": 52,
+   "boas": 21,
+   "fontes": 256,
+   "fontes_ok": 20,
+   "falhou": 5,
+   "sem_lista": 3,
+   "velhas": 7,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 21,
+   "vagas": 20,
    "boas": 16,
-   "velhas": 8
+   "velhas": 7
   },
   {
    "fonte": "Robert Half",
@@ -257,13 +257,13 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 21,
+  "OK, com vagas compatíveis": 20,
   "Não rodou: falta cadastrar a chave da API": 1,
   "Carregou, sem vaga compatível hoje": 30,
+  "Falhou": 5,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 174,
-  "Falhou": 4,
   "Carregou, vagas já listadas por outra fonte": 2,
   "Não achou a lista de vagas (ficou na página inicial)": 3,
   "Carregou, vagas descartadas pelos filtros": 9,
@@ -284,6 +284,13 @@
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "grupo": "Favorita",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "VIP Desenvolvimento Humano",
@@ -307,18 +314,18 @@
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
+   "nome": "Glassdoor POA – Gerente adm-financeiro",
+   "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-gerente-administrativo-financeiro-vagas-SRCH_IL.0,12_IC2417359_KO13,46.htm",
+   "grupo": "Agregador",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -351,10 +358,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "24 das 77 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 53 vagas reais hoje.",
-  "8 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "25 das 77 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 52 vagas reais hoje.",
+  "7 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "30 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "4 fontes falharam e 3 ficaram na página inicial de 256: é aqui que a busca mais perde vagas.",
+  "5 fontes falharam e 3 ficaram na página inicial de 256: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": [
@@ -399,12 +406,6 @@
    "empresa": "Deltasul Utilidades Ltda",
    "url": "https://deltasul.gupy.io/job/eyJqb2JJZCI6MTI3NjUzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 48
-  },
-  {
-   "titulo": "Analista de Logística II (Financeiro) - Porto Alegre",
-   "empresa": "Lojas Renner S.A.",
-   "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI3MTY0MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 57
   }
  ]
 }
