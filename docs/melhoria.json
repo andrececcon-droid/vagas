@@ -1,6 +1,18 @@
 {
- "gerado": "09/12/2026 08:15",
+ "gerado": "09/12/2026 08:25",
  "agora": {
+  "quando": "09/12/2026 08:25",
+  "vagas": 79,
+  "reais": 53,
+  "boas": 21,
+  "fontes": 256,
+  "fontes_ok": 20,
+  "falhou": 5,
+  "sem_lista": 3,
+  "velhas": 7,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "09/12/2026 08:15",
   "vagas": 77,
   "reais": 52,
@@ -12,31 +24,7 @@
   "velhas": 7,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "09/12/2026 07:59",
-  "vagas": 77,
-  "reais": 53,
-  "boas": 21,
-  "fontes": 256,
-  "fontes_ok": 21,
-  "falhou": 4,
-  "sem_lista": 3,
-  "velhas": 8,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "05/12/2026 21:58",
-   "vagas": 59,
-   "reais": 34,
-   "boas": 21,
-   "fontes": 255,
-   "fontes_ok": 19,
-   "falhou": 6,
-   "sem_lista": 3,
-   "velhas": 7,
-   "resgatadas": 2
-  },
   {
    "quando": "06/12/2026 04:02",
    "vagas": 60,
@@ -192,6 +180,18 @@
    "sem_lista": 3,
    "velhas": 7,
    "resgatadas": 3
+  },
+  {
+   "quando": "09/12/2026 08:25",
+   "vagas": 79,
+   "reais": 53,
+   "boas": 21,
+   "fontes": 256,
+   "fontes_ok": 20,
+   "falhou": 5,
+   "sem_lista": 3,
+   "velhas": 7,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
@@ -202,15 +202,9 @@
    "velhas": 7
   },
   {
-   "fonte": "Robert Half",
-   "vagas": 4,
-   "boas": 1,
-   "velhas": 0
-  },
-  {
    "fonte": "Robert Half POA",
-   "vagas": 2,
-   "boas": 1,
+   "vagas": 3,
+   "boas": 2,
    "velhas": 0
   },
   {
@@ -238,8 +232,14 @@
    "velhas": 0
   },
   {
+   "fonte": "Robert Half",
+   "vagas": 3,
+   "boas": 0,
+   "velhas": 0
+  },
+  {
    "fonte": "Page Executive",
-   "vagas": 2,
+   "vagas": 3,
    "boas": 0,
    "velhas": 0
   },
@@ -346,7 +346,7 @@
    "boas": 4
   },
   "CFO / Diretor financeiro": {
-   "vagas": 2,
+   "vagas": 3,
    "boas": 0
   },
   "Analista pleno/sênior": {
@@ -358,9 +358,9 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "25 das 77 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 52 vagas reais hoje.",
+  "26 das 79 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 53 vagas reais hoje.",
   "7 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "30 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "31 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "5 fontes falharam e 3 ficaram na página inicial de 256: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
