@@ -6,6 +6,10 @@ on:
     - cron: "3 5 * * *"          # 02h03 no horário de Brasília: rodada profunda da madrugada (até ~05h)
     - cron: "33 6 * * *"         # RESERVA da madrugada (03h33): só vira profunda se a das 02h03 não tiver rodado hoje
   workflow_dispatch:
+    inputs:
+      modo:
+        description: "manual = roda sempre (rodada normal); normal = pula se rodou há menos de 80 min; profunda = rodada da madrugada, só se a de hoje ainda não rodou"
+        default: "manual"
 permissions:
   contents: write
   issues: write
@@ -35,6 +39,7 @@ jobs:
         env:
           EV: ${{ github.event_name }}
           SCH: ${{ github.event.schedule }}
+          MODO: ${{ github.event.inputs.modo }}
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os, datetime as dt
@@ -53,6 +58,9 @@ jobs:
           ultima = quando(ex.get("quando", ""))
           prof = quando(lido("dados/madrugada.json").get("quando", ""))
           ev, sch = os.environ.get("EV", ""), os.environ.get("SCH", "")
+          modo = (os.environ.get("MODO", "") or "manual").strip().lower()
+          if ev == "workflow_dispatch" and modo in ("normal", "profunda"):     # disparo externo (cron-job.org): age como o agendamento
+              ev, sch = "schedule", ("3 5 * * *" if modo == "profunda" else "externo-normal")
           recente = bool(ultima and (agora - ultima) < dt.timedelta(minutes=80))
           if ev != "schedule":                       # clique manual: sempre roda, rodada normal
               rodar, profundo = True, False
