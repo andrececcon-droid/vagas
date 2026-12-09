@@ -353,7 +353,7 @@
   "fa5f36abba": {
    "q": "coordenador de planejamento estratégico e financeiro Porto Alegre processo seletivo",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -696,7 +696,7 @@
   "68a2f23795": {
    "q": "site:gupy.io contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 8
   },
@@ -717,7 +717,7 @@
   "412e90ed2d": {
    "q": "vaga gestor administrativo e financeiro Sapiranga",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 7
   },
@@ -762,6 +762,41 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "5e0b499258": {
+   "q": "site:lever.co financeiro \"Rio Grande do Sul\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "85360ce92a": {
+   "q": "site:workable.com financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d3c1461a3b": {
+   "q": "site:teamtailor.com financeiro \"Rio Grande do Sul\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "ed9b1811f1": {
+   "q": "vaga gerente financeiro fornecedores e compras Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d6dad86293": {
+   "q": "analista financeiro experiência em tesouraria e crédito Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -770,8 +805,8 @@
    "bloq": 17
   },
   "bing": {
-   "ok": 52,
-   "bloq": 36
+   "ok": 55,
+   "bloq": 41
   },
   "google": {
    "ok": 0,
@@ -1422,101 +1457,36 @@
    "urls": 20,
    "paginas": 20,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 5,
+   "urls": 10,
+   "paginas": 0,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 7,
+   "ignoradas_portais": 9,
    "consultas": 8,
-   "respondeu": 6,
-   "bloqueado": 2,
-   "urls": 20,
-   "paginas": 20,
+   "respondeu": 3,
+   "bloqueado": 5,
+   "urls": 10,
+   "paginas": 0,
    "aceitas": 0,
-   "rejeitadas": {
-    "título não é cargo do perfil": 15,
-    "HTTP 403": 2,
-    "HTTP 0": 3
-   },
+   "rejeitadas": {},
    "motores": {
     "bing": {
-     "ok": 6,
-     "bloq": 2
+     "ok": 3,
+     "bloq": 5
     }
    },
-   "amostra": [
-    {
-     "url": "https://account.microsoft.com/account",
-     "titulo": "Microsoft account",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://dictionary.cambridge.org/dictionary/portuguese-english/contas",
-     "titulo": "Translation of contas",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://accounts.intuit.com/index.html",
-     "titulo": "Intuit Accounts",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.spanishdict.com/translate/cont%C3%A1s",
-     "titulo": "contar",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://dictionary.cambridge.org/us/dictionary/portuguese-english/contas",
-     "titulo": "Translation of contas",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.intercity.co.nz/",
-     "titulo": "Day Tours",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.intrcity.com/",
-     "titulo": "Book Bus Tickets Online with IntrCity SmartBus",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://intercitylines.com/",
-     "titulo": "INTERCITY LINES NATIONWIDE ENCLOSED AUTO TRANSPORT",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.trenitalia.com/en/connections/intercity.html",
-     "titulo": "Intercity",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.intercity.co.nz/north-island-buses",
-     "titulo": "North Island Buses",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://asm.transitdocs.com/",
-     "titulo": "Intercity Rail Map",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://captive-portal.neovia.com.br/",
-     "titulo": "Neovia",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://captive-portal.neovia.com.br/password.html",
-     "titulo": "Definir nova senha",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://captive-admin.neovia.com.br/docs/vouchers.html",
-     "titulo": "Vouchers Â¶",
-     "motivo": "título não é cargo do perfil"
-    }
-   ]
+   "amostra": []
   }
  },
  "dominios": {
