@@ -61,6 +61,56 @@ def montar_consultas(perfil, cidades=None):
     return list(out.values())
 
 
+def variacoes(est, perfil, cidades=None, limite=60):
+    """APRENDIZADO: novas consultas a partir do que a própria busca já achou.
+    - cargo EXATO de cada vaga aceita × 3 cidades (o anúncio real costuma usar o nome dele, não o do perfil);
+    - "<empresa> trabalhe conosco" de cada empresa que já anunciou (acha as outras vagas dela);
+    - consultas que deram vaga, trocando só a cidade (a mesma ideia em outra cidade da região)."""
+    cidades = cidades or CIDADES
+    out = {}
+    def add(q, tipo="variação"):
+        out.setdefault(q, {"q": q, "tipo": tipo, "id": hashlib.md5(q.encode()).hexdigest()[:10]})
+    for t in list((est.get("titulos") or {}))[-25:]:
+        for l in cidades[:3]:
+            add(f"vaga {t.lower()} {l}")
+    for emp in list((est.get("empresas") or {}))[-20:]:
+        add(f"{emp} trabalhe conosco vagas Rio Grande do Sul")
+    for p in est.get("placar", {}).values():
+        if p.get("hits", 0) > 0 and p.get("tipo") != "variação":
+            for l in cidades:
+                if l in p["q"]:
+                    for l2 in cidades[:6]:
+                        if l2 != l:
+                            add(p["q"].replace(l, l2))
+                    break
+    return list(out.values())[:limite]
+
+
+def sugerir_fontes(est, hosts_conhecidos=(), minimo_aceitas=2, minimo_listas=3):
+    """Sites que a busca aberta descobriu e que MERECEM virar fonte fixa (quem decide é o André, nada entra sozinho):
+    - deu 2+ vagas compatíveis em páginas diferentes; ou
+    - apareceu 3+ vezes como 'página de lista de vagas' (é onde a empresa publica a lista)."""
+    conhecidos = {h.replace("www.", "") for h in hosts_conhecidos}
+    sug = []
+    for host, d in (est.get("dominios") or {}).items():
+        if any(host == k or host.endswith("." + k) for k in conhecidos):
+            continue
+        listas = (d.get("rej") or {}).get("parece página de lista de vagas", 0)
+        if d.get("aceitas", 0) >= minimo_aceitas or listas >= minimo_listas:
+            sug.append({"host": host, "aceitas": d.get("aceitas", 0), "listas": listas, "exemplo": d.get("exemplo", ""), "ult": d.get("ult", "")})
+    return sorted(sug, key=lambda x: (-x["aceitas"], -x["listas"]))[:30]
+
+
+def tendencia(historico):
+    """Compara os últimos 7 registros com os 7 anteriores: vagas aceitas por 100 páginas abertas."""
+    def taxa(bloco):
+        pg = sum(b.get("paginas", 0) for b in bloco)
+        return round(100.0 * sum(b.get("aceitas", 0) for b in bloco) / pg, 1) if pg else None
+    ult, ant = historico[-7:], historico[-14:-7]
+    a, b = taxa(ult), taxa(ant)
+    return {"agora": a, "antes": b, "sobe": (a is not None and b is not None and a > b), "desce": (a is not None and b is not None and a < b)}
+
+
 def escolher(consultas, placar, quantas, semente):
     """Mistura o que já deu certo (placar alto) com consultas nunca testadas e algumas ao acaso. Descarta as que só deram ruído."""
     rnd = random.Random(semente)
@@ -143,6 +193,9 @@ def carregar_estado(p):
     e.setdefault("motores", {})
     e.setdefault("urls", {})
     e.setdefault("historico", [])
+    e.setdefault("dominios", {})     # por site: quantas páginas abriu, aceitou e por que recusou (base das sugestões de fonte)
+    e.setdefault("titulos", {})      # cargos EXATOS dos anúncios aceitos (viram consultas novas)
+    e.setdefault("empresas", {})     # empresas que já anunciaram (viram "trabalhe conosco")
     return e
 
 
@@ -152,6 +205,7 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
     Devolve (lidas, vagas, erro, info, resumo) como o módulo de agregadores."""
     est = carregar_estado(estado_path)
     consultas = montar_consultas(perfil)
+    consultas += [c for c in variacoes(est, perfil) if c["id"] not in {x["id"] for x in consultas}]
     if not consultas:
         return 0, [], "o perfil.json está sem cargos: gere o perfil no painel", "", {}
     quantas = 36 if profundo else 8
@@ -214,6 +268,20 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
         if placar is not None:
             placar["urls"] += 1
         urls_vistas[u] = {"d": hoje, "r": "ok" if v else motivo}
+        dm = est["dominios"].setdefault(host, {"vistas": 0, "aceitas": 0, "rej": {}, "exemplo": "", "ult": ""})
+        dm["vistas"] += 1
+        dm["ult"] = hoje
+        if v:
+            dm["aceitas"] += 1
+            dm["exemplo"] = v["url"][:140]
+            if v.get("titulo"):
+                est["titulos"][v["titulo"][:80]] = hoje
+            if v.get("empresa"):
+                est["empresas"][v["empresa"][:60]] = hoje
+        else:
+            dm["rej"][motivo] = dm["rej"].get(motivo, 0) + 1
+            if motivo == "parece página de lista de vagas" and not dm["exemplo"]:
+                dm["exemplo"] = u[:140]
         if v:
             v["via"] = {"ddg": "DuckDuckGo", "bing": "Bing", "google": "Google"}.get(motor, motor)
             v["consulta"] = c["q"]
@@ -230,8 +298,17 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
     if len(urls_vistas) > MAX_PAGINAS_URL_VISTAS:
         for k in sorted(urls_vistas, key=lambda k: urls_vistas[k].get("d", ""))[:len(urls_vistas) - MAX_PAGINAS_URL_VISTAS]:
             urls_vistas.pop(k, None)
+    for k in ("titulos", "empresas"):                     # guarda só os 40 mais recentes
+        if len(est[k]) > 40:
+            for x in sorted(est[k], key=lambda y: est[k][y])[:len(est[k]) - 40]:
+                est[k].pop(x, None)
+    if len(est["dominios"]) > 400:
+        for x in sorted(est["dominios"], key=lambda y: (est["dominios"][y]["aceitas"], est["dominios"][y]["ult"]))[:len(est["dominios"]) - 400]:
+            est["dominios"].pop(x, None)
     lista = sorted(vagas.values(), key=lambda v: (v["nivel"] != "Alta", -int((v.get("data_iso") or "0000-00-00").replace("-", ""))))[:max_vagas]
     est["historico"] = (est["historico"] + [{"d": hoje, "profundo": profundo, **{k: resumo[k] for k in ("consultas", "respondeu", "bloqueado", "urls", "paginas", "aceitas")}}])[-30:]
+    est["sugestoes_fonte"] = sugerir_fontes(est, h.get("hosts_conhecidos") or ())
+    est["tendencia"] = tendencia(est["historico"])
     est["ultimo"] = {"d": hoje, "resumo": {k: v for k, v in resumo.items() if k != "estado"}}
     resumo["estado"] = est         # o robô junta os lotes e grava no repositório (cada lote roda em máquina separada)
     try:

@@ -1,0 +1,17 @@
+PARTE 2A: A BUSCA ABERTA PASSA A APRENDER (09/12)
+
+Substitua na raiz do repositório (Add file > Upload files): busca_aberta.py e buscar_vagas.py.
+
+O QUE MUDA (tudo fica em dados/busca_aberta.json, nada entra sozinho na sua lista de fontes)
+1) VARIAÇÕES DE CONSULTA: a cada rodada a busca aproveita o que já achou:
+   - o cargo EXATO de cada vaga aceita × 3 cidades;
+   - "<empresa> trabalhe conosco" de cada empresa que já anunciou;
+   - consultas que deram vaga, trocando só a cidade.
+   O placar decide: consulta que dá vaga sobe, a que só dá ruído (4 testes, 0 vagas) deixa de ser usada.
+2) SITES DESCOBERTOS: o robô conta, por site, páginas abertas, aceitas e o motivo das recusas. Site com 2+ vagas aceitas, ou que aparece 3+ vezes como "página de lista de vagas", vira SUGESTÃO DE FONTE (fica em "sugestoes_fonte"). Sites que já são fontes suas não são sugeridos.
+3) TENDÊNCIA: vagas aceitas por 100 páginas abertas, últimos 7 registros contra os 7 anteriores (sobe/desce).
+
+COMO CONFERIR
+Depois da próxima madrugada, abra dados/busca_aberta.json no GitHub: veja "sugestoes_fonte", "tendencia", "titulos", "empresas".
+Mostrar isso no painel é a Parte 3.
+Testado só com simulações (buscadores falsos); o comportamento real aparece na primeira rodada.

@@ -2001,7 +2001,8 @@ def processar_fonte(f, browser, hist_fontes=None):
                 return descoberta._abrir(u, 9)
             tot, achadas, erro, info, resumo = busca_aberta.buscar(
                 {"nivel": nivel, "detectar_local": detectar_local, "resultados_busca": _resultados_busca, "abrir": _abrir_ba,
-                 "info_estruturada": info_estruturada, "encerrada": ENCERRADA_RE, "hosts_nao": HOSTS_NAO, "spam": spam_dominios()},
+                 "info_estruturada": info_estruturada, "encerrada": ENCERRADA_RE, "hosts_nao": HOSTS_NAO, "spam": spam_dominios(),
+                 "hosts_conhecidos": [urlparse(x).netloc.lower() for x in TODAS_URLS if x]},
                 PERFIL, RAIZ / "dados" / "busca_aberta.json", profundo=PROFUNDO, hoje=hoje_brt().isoformat())
             r["busca_aberta"] = resumo       # inclui resumo["estado"]: o montar() grava em dados/busca_aberta.json (cada lote roda numa máquina separada)
             r["status"] = "Falhou" if erro else ("OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje")
