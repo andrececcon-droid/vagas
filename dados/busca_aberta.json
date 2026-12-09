@@ -290,7 +290,7 @@
   "33da379075": {
    "q": "coordenador administrativo e financeiro Canoas candidatar-se",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -451,7 +451,7 @@
   "a5b9fbd5a4": {
    "q": "estamos contratando gestor administrativo e financeiro Canoas",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -570,9 +570,9 @@
   "bcfc4eb90a": {
    "q": "\"PROVINCIA DA CERVEJA\" trabalhe conosco coordenador OR analista OR gerente financeiro",
    "tipo": "empresa",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 5
+   "urls": 9
   },
   "5388183176": {
    "q": "gerente administrativo Eldorado do Sul candidatar-se",
@@ -587,6 +587,41 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "4a1144a58d": {
+   "q": "\"Rede La Salle\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "7acb2cddd2": {
+   "q": "\"PROVINCIA DA CERVEJA\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "68448db917": {
+   "q": "\"Santa Casa de Porto Alegre\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "79e3c3d655": {
+   "q": "vaga analista planejamento financeiro relatórios gerenciais e indicadores Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "077d519ba8": {
+   "q": "vaga analista planejamento financeiro contratos e convênios Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -595,8 +630,8 @@
    "bloq": 15
   },
   "bing": {
-   "ok": 24,
-   "bloq": 24
+   "ok": 31,
+   "bloq": 25
   },
   "google": {
    "ok": 0,
@@ -859,6 +894,78 @@
   "https://www.cnn.com/2023/09/04/africa/zimbabwe-president-mnangagwa-sworn-in-intl": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.merriam-webster.com/dictionary/province": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://provincia.io/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.thefreedictionary.com/Provincia": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.definitions.net/definition/Provincia": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.userede.com.br/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://meu.userede.com.br/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.rede-partners.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.merriam-webster.com/dictionary/rede": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://rede-expressos.pt/pt": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://wiccaacademy.com/the-wiccan-rede/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://rede-ag.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.noradsanta.org/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://truesantatracker.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.emailsanta.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://bookasantacall.com/santa-tracker": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.history.com/articles/santa-claus": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.northpoletimes.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://santaai.site/en/santa-tracker": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -921,97 +1028,107 @@
    "urls": 20,
    "paginas": 20,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 7,
+   "bloqueado": 1,
+   "urls": 36,
+   "paginas": 18,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 10,
+   "ignoradas_portais": 13,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 5,
-   "urls": 20,
-   "paginas": 20,
+   "respondeu": 7,
+   "bloqueado": 1,
+   "urls": 36,
+   "paginas": 18,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 17,
-    "HTTP 403": 3
+    "HTTP 403": 4,
+    "título não é cargo do perfil": 14
    },
    "motores": {
     "bing": {
-     "ok": 3,
-     "bloq": 5
+     "ok": 7,
+     "bloq": 1
     }
    },
    "amostra": [
     {
-     "url": "https://foreignpolicy.com/",
-     "titulo": "Foreign Policy",
+     "url": "https://provincia.io/",
+     "titulo": "Ready for CMMC Certification?",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.fpcanada.ca/",
-     "titulo": "FP Canada™ CE Store open to explore.",
+     "url": "https://www.definitions.net/definition/Provincia",
+     "titulo": "Definitions for Provincia provin·ci·a",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.fp-usa.com/",
-     "titulo": "FP Mailing Solutions",
+     "url": "https://www.userede.com.br/",
+     "titulo": "Maquininhas de Cartão e mais",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.thefp.com/",
-     "titulo": "The Free Press: Honest. Independent. Fearless.",
+     "url": "https://meu.userede.com.br/",
+     "titulo": "Rede",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.myfp-portal.com/us/login",
-     "titulo": "Login",
+     "url": "https://www.rede-partners.com/",
+     "titulo": "Rede Partners",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.fptrading.com/",
-     "titulo": "Trade forex, gold and 1,000+ instruments with a regulated broker",
+     "url": "https://wiccaacademy.com/the-wiccan-rede/",
+     "titulo": "The Wiccan Rede: Meaning, Full Poem and How to Live It",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.fp-usa.com/customer-login",
-     "titulo": "/customer-login",
+     "url": "https://rede-ag.com/",
+     "titulo": "Red E",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://fp.infosysapps.com/",
-     "titulo": "FP Portal",
+     "url": "https://www.noradsanta.org/",
+     "titulo": "Official NORAD Tracks Santa",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.bancoprovincia.com.ar/",
-     "titulo": "Banco Provincia de Buenos Aires",
+     "url": "https://truesantatracker.com/",
+     "titulo": "Santa Tracker 2026: Where is Santa right now?",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishdict.com/translate/provincia",
-     "titulo": "provincia",
+     "url": "https://www.emailsanta.com/",
+     "titulo": "email Santa .com",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dle.rae.es/provincia",
-     "titulo": "provincia",
+     "url": "https://bookasantacall.com/santa-tracker",
+     "titulo": "Santa Tracker: Where is Santa right now?",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.laprovincia.es/",
-     "titulo": "La Provincia",
+     "url": "https://www.history.com/articles/santa-claus",
+     "titulo": "Santa Claus",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://en.wiktionary.org/wiki/provincia",
-     "titulo": "provincia",
+     "url": "https://www.northpoletimes.com/",
+     "titulo": "Will Waldo Save Mikee?",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://planetrulers.com/zimbabwe-president/",
-     "titulo": "President of Zimbabwe",
+     "url": "https://santaai.site/en/santa-tracker",
+     "titulo": "Santa Claus Tracker",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -1082,10 +1199,10 @@
    "ult": "2026-12-09"
   },
   "definitions.net": {
-   "vistas": 2,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 2
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -1343,6 +1460,150 @@
    "ult": "2026-12-09"
   },
   "cnn.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "merriam-webster.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "provincia.io": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "thefreedictionary.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "userede.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "meu.userede.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "rede-partners.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "rede-expressos.pt": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "wiccaacademy.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "rede-ag.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "noradsanta.org": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "truesantatracker.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "emailsanta.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "bookasantacall.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "history.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "northpoletimes.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "santaai.site": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {
