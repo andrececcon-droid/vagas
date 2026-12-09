@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "manual = roda sempre (rodada normal); normal = pula se rodou há menos de 80 min; profunda = rodada da madrugada, só se a de hoje ainda não rodou"
+        description: "manual = roda sempre (rodada normal); normal = pula se rodou há menos de 25 min (disparo externo) ou 80 min (horários do GitHub); profunda = rodada da madrugada, só se a de hoje ainda não rodou"
         default: "manual"
 permissions:
   contents: write
@@ -61,7 +61,10 @@ jobs:
           modo = (os.environ.get("MODO", "") or "manual").strip().lower()
           if ev == "workflow_dispatch" and modo in ("normal", "profunda"):     # disparo externo (cron-job.org): age como o agendamento
               ev, sch = "schedule", ("3 5 * * *" if modo == "profunda" else "externo-normal")
-          recente = bool(ultima and (agora - ultima) < dt.timedelta(minutes=80))
+          # os relógios do cron-job.org ficam horas separados, então só pulam se a última rodada for MUITO recente (25 min);
+          # os horários do próprio GitHub (que costumam disparar em dobro) seguem com 80 min
+          janela = 25 if sch == "externo-normal" else 80
+          recente = bool(ultima and (agora - ultima) < dt.timedelta(minutes=janela))
           if ev != "schedule":                       # clique manual: sempre roda, rodada normal
               rodar, profundo = True, False
           elif sch in ("3 5 * * *", "33 6 * * *"):
