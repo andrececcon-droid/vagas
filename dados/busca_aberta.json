@@ -269,14 +269,14 @@
   "0def5a5894": {
    "q": "vaga coordenador administrativo e financeiro Esteio",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
   "c01c6c9912": {
    "q": "estamos contratando coordenador administrativo e financeiro Rio Grande do Sul",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -626,7 +626,7 @@
   "1c9bb183a2": {
    "q": "site:vagas.solides.com.br planejamento financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -657,20 +657,55 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "6bdbcd1d67": {
+   "q": "\"Santa Casa de Porto Alegre\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "37aae4f980": {
+   "q": "\"Lojas Renner\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "8757d50e4f": {
+   "q": "site:myworkdayjobs.com financeiro \"Rio Grande do Sul\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "86296bbba7": {
+   "q": "analista de controladoria experiência em contratos e convênios Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "198b1b1d05": {
+   "q": "vaga gerente financeiro orçamento Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 15
+   "bloq": 17
   },
   "bing": {
-   "ok": 34,
-   "bloq": 30
+   "ok": 38,
+   "bloq": 34
   },
   "google": {
    "ok": 0,
-   "bloq": 14
+   "bloq": 16
   }
  },
  "urls": {
@@ -1095,44 +1130,44 @@
    "urls": 10,
    "paginas": 3,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 4,
+   "bloqueado": 8,
+   "urls": 23,
+   "paginas": 0,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 3,
+   "ignoradas_portais": 6,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 5,
-   "urls": 10,
-   "paginas": 3,
+   "respondeu": 4,
+   "bloqueado": 8,
+   "urls": 23,
+   "paginas": 0,
    "aceitas": 0,
-   "rejeitadas": {
-    "título não é cargo do perfil": 3
-   },
+   "rejeitadas": {},
    "motores": {
     "bing": {
-     "ok": 3,
-     "bloq": 5
+     "ok": 4,
+     "bloq": 4
+    },
+    "google": {
+     "ok": 0,
+     "bloq": 2
+    },
+    "ddg": {
+     "ok": 0,
+     "bloq": 2
     }
    },
-   "amostra": [
-    {
-     "url": "https://www.mbservicos.com/index.html",
-     "titulo": "MB ServiÃ§os",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.mbservicos.com/scripts/form-u506.php",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.mbservicos.com/empresa.html",
-     "titulo": "MB ServiÃ§os",
-     "motivo": "título não é cargo do perfil"
-    }
-   ]
+   "amostra": []
   }
  },
  "dominios": {
