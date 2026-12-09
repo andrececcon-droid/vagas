@@ -1867,6 +1867,9 @@ def atualizar_ledger(L, resultado, dia):
         m = L.setdefault(nome, {"primeira": dia, "noites": [], "tentativas": 0, "viva": False, "bloqueia": False, "dns_ok": 0,
                                 "dominio": None, "wayback": None, "agreg": 0, "proprios": [], "provas": [], "url": r.get("url", "")})
         m["url"] = r.get("url", "") or m.get("url", "")
+        if m.get("v") != 2:      # 08/12: sites achados antes do filtro rígido (capta.org, cursor.com...) eram falsos: recomeça só essa lista
+            m["proprios"] = []
+            m["v"] = 2
         if dia not in m["noites"]:
             m["noites"] = (m["noites"] + [dia])[-30:]
         m["tentativas"] += inv.get("n", 0)
@@ -2000,7 +2003,7 @@ def processar_fonte(f, browser, hist_fontes=None):
                 {"nivel": nivel, "detectar_local": detectar_local, "resultados_busca": _resultados_busca, "abrir": _abrir_ba,
                  "info_estruturada": info_estruturada, "encerrada": ENCERRADA_RE, "hosts_nao": HOSTS_NAO, "spam": spam_dominios()},
                 PERFIL, RAIZ / "dados" / "busca_aberta.json", profundo=PROFUNDO, hoje=hoje_brt().isoformat())
-            r["busca_aberta"] = resumo
+            r["busca_aberta"] = resumo       # inclui resumo["estado"]: o montar() grava em dados/busca_aberta.json (cada lote roda numa máquina separada)
             r["status"] = "Falhou" if erro else ("OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje")
             r["detalhe"] = erro or info
             r["plataforma"] = "busca_aberta"
@@ -2352,6 +2355,14 @@ def montar(parciais, fontes):
     primeira_rodada = not hist.get("vagas")
 
     por_ordem = {r["ordem"]: r for p in parciais for r in p["resultado"]}
+    for r_ in por_ordem.values():           # placar da busca aberta: guarda no repositório e não deixa ir para o painel
+        ba_ = r_.get("busca_aberta")
+        if isinstance(ba_, dict) and ba_.get("estado"):
+            try:
+                (RAIZ / "dados").mkdir(exist_ok=True)
+                (RAIZ / "dados" / "busca_aberta.json").write_text(json.dumps(ba_.pop("estado"), ensure_ascii=False, indent=1), "utf-8")
+            except Exception:  # noqa
+                ba_.pop("estado", None)
     vagas, fora_vistas, fora = {}, set(), []
     for p in sorted(parciais, key=lambda p: p["lote"]):
         for v in p["vagas"]:

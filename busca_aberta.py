@@ -19,6 +19,9 @@ MODELOS_CARGO = ["vaga {c} {l}", "{c} {l} processo seletivo", "estamos contratan
 MODELOS_COMP = ["vaga {c} {k} {l}", "{c} experiência em {k} {l}", "contratando {c} {k} {l}"]
 CARGOS_BASE_COMP = ["analista financeiro", "coordenador financeiro", "gerente financeiro", "analista de controladoria", "analista fp&a"]
 MOTORES = ["ddg", "bing", "google"]
+# Os 3 buscadores devolvem quase só os grandes portais (Indeed, LinkedIn, Glassdoor, Infojobs, Vagas.com, Catho), que o robô já cobre ou não lê.
+# Pedimos ao buscador para tirá-los, assim sobram anúncios de empresas, consultorias e páginas "trabalhe conosco".
+EXCLUIR_SITES = " -site:linkedin.com -site:indeed.com -site:br.indeed.com -site:glassdoor.com.br -site:infojobs.com.br -site:catho.com.br -site:vagas.com.br -site:jooble.org -site:br.jooble.org -site:jobrapido.com -site:bne.com.br"
 SEM_RESULTADO = re.compile(r"captcha|unusual traffic|are you a human|verifica[cç][aã]o|robot|blocked|access denied", re.I)
 CANDIDATURA = re.compile(r"candidat|inscre|enviar (?:seu )?curr[ií]culo|aplicar|apply|envie (?:seu )?curr[ií]culo|cadastre.se|trabalhe conosco", re.I)
 MAX_PAGINAS_URL_VISTAS = 900
@@ -162,7 +165,7 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
     def _pular(m, i):
         ms = est["motores"].get(m, {"ok": 0, "bloq": 0})
         return (not profundo) and ms["ok"] == 0 and ms["bloq"] >= 12 and i % 5 != 0     # sempre bloqueado: 1 tentativa a cada 5 consultas
-    resumo = {"consultas": 0, "respondeu": 0, "bloqueado": 0, "urls": 0, "paginas": 0, "aceitas": 0, "rejeitadas": {}, "motores": {}, "amostra": []}
+    resumo = {"ignoradas_portais": 0, "consultas": 0, "respondeu": 0, "bloqueado": 0, "urls": 0, "paginas": 0, "aceitas": 0, "rejeitadas": {}, "motores": {}, "amostra": []}
     candidatos = {}     # url -> (consulta, motor)
     for i_c, c in enumerate(esc):
         resumo["consultas"] += 1
@@ -171,7 +174,7 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
             if _pular(motor, i_c):
                 continue
             ms = est["motores"].setdefault(motor, {"ok": 0, "bloq": 0})
-            ok, urls = h["resultados_busca"](motor, c["q"])
+            ok, urls = h["resultados_busca"](motor, c["q"] + EXCLUIR_SITES)
             time.sleep(pausa)
             if not ok:
                 ms["bloq"] += 1
@@ -196,6 +199,7 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
     for u, (c, motor) in candidatos.items():
         host = urlparse(u).netloc.lower().replace("www.", "")
         if not u.startswith("http") or any(x in host for x in hn) or any(host == s or host.endswith("." + s) for s in spam):
+            resumo["ignoradas_portais"] += 1
             continue
         resumo["urls"] += 1
         anterior = urls_vistas.get(u)
@@ -228,7 +232,8 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
             urls_vistas.pop(k, None)
     lista = sorted(vagas.values(), key=lambda v: (v["nivel"] != "Alta", -int((v.get("data_iso") or "0000-00-00").replace("-", ""))))[:max_vagas]
     est["historico"] = (est["historico"] + [{"d": hoje, "profundo": profundo, **{k: resumo[k] for k in ("consultas", "respondeu", "bloqueado", "urls", "paginas", "aceitas")}}])[-30:]
-    est["ultimo"] = {"d": hoje, "resumo": resumo}
+    est["ultimo"] = {"d": hoje, "resumo": {k: v for k, v in resumo.items() if k != "estado"}}
+    resumo["estado"] = est         # o robô junta os lotes e grava no repositório (cada lote roda em máquina separada)
     try:
         Path(estado_path).parent.mkdir(exist_ok=True)
         Path(estado_path).write_text(json.dumps(est, ensure_ascii=False, indent=1), "utf-8")
@@ -238,7 +243,7 @@ def buscar(h, perfil, estado_path, profundo=False, hoje="", pausa=1.6, max_vagas
     if resumo["consultas"] and not resumo["respondeu"]:
         erro = "os 3 buscadores bloquearam o robô nesta rodada (nenhuma consulta respondeu)"
     info = (f"{resumo['consultas']} consultas · buscadores responderam {resumo['respondeu']}× e bloquearam {resumo['bloqueado']}× · "
-            f"{resumo['paginas']} páginas abertas · {resumo['aceitas']} vaga(s) compatível(is)")
+            f"{resumo['ignoradas_portais']} resultados de portais ignorados · {resumo['paginas']} páginas abertas · {resumo['aceitas']} vaga(s) compatível(is)")
     return resumo["paginas"], lista, erro, info, resumo
 
 

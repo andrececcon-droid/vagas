@@ -1,0 +1,12 @@
+CORREÇÃO 08/12 (3 arquivos para a raiz do repositório, substituindo): buscar_vagas.py, busca_aberta.py, agente.py
+Depois: Actions > Buscar vagas > Run workflow.
+
+1) BUSCA ABERTA NÃO GUARDAVA O PLACAR: cada lote roda numa máquina separada e o arquivo dados/busca_aberta.json se perdia.
+   Agora o placar viaja no resultado do lote e o robô grava no repositório. A partir da próxima rodada ela aprende de verdade.
+2) BUSCA ABERTA SÓ VOLTAVA GRANDES PORTAIS: o Bing devolvia Indeed/LinkedIn/Glassdoor/Infojobs/Vagas.com/Catho (que o robô já cobre ou não lê).
+   As consultas agora pedem ao buscador para excluir esses portais. O resumo mostra quantos resultados de portais foram ignorados.
+3) SUGESTÕES FALSAS DO AGENTE (capta.org, cursor.com, rhf.org, foco.com, quartzbenefits, rede-ag, profit.com...): eram resíduo de 04/12, de antes do filtro rígido.
+   A lista de "sites próprios achados" é zerada uma vez e refeita só com o filtro novo. Quem não tiver site de verdade passa a "sugiro excluir".
+4) "ENDEREÇO NOVO" FALSO: Talent.com -> abler, Abler -> candidatos.abler, Yellow.rec -> post de blog de 2024. Agora o agente descarta
+   sugestão de fonte Agregador, de site do fornecedor (abler, gupy...) e de post de blog datado.
+Testado só com simulações.

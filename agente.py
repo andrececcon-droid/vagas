@@ -202,6 +202,17 @@ def atualizar(L, resultado, dia, profundo):
 FAMILIAS_API = ("adzuna", "jooble", "careerjet")
 
 
+def _achou_serve(r, achou):
+    """Descarta 'endereço novo' que não serve: fonte de agregador, site do próprio fornecedor (abler, gupy...), mesmo site da fonte, ou post de blog datado."""
+    from urllib.parse import urlparse
+    if r.get("grupo") == "Agregador":
+        return False
+    h = urlparse(achou).netloc.lower().replace("www.", "")
+    if any(h == x or h.endswith("." + x) for x in RAIZES_FORNECEDOR):
+        return False
+    return not re.search(r"/20\d\d/\d\d/", achou)
+
+
 def parecer(r, m, inv, api_ok):
     """Veredito honesto de uma fonte. r = resultado de hoje, m = livro do agente, inv = veredito da investigação de endereço (ou None)."""
     st, det = r.get("status", ""), (r.get("detalhe") or "")
@@ -235,7 +246,7 @@ def parecer(r, m, inv, api_ok):
         return "so_login", "Só mostra as vagas depois do login: cobrir com alerta por e-mail", None, tent, noites
     if st.startswith("Carregou sem lista") and r.get("estado_pagina") == "login":
         return "so_login", "A página pede login para mostrar as vagas", None, tent, noites
-    if (m or {}).get("achou") and (m["achou"] or "").rstrip("/") != (r.get("url") or "").rstrip("/"):
+    if (m or {}).get("achou") and (m["achou"] or "").rstrip("/") != (r.get("url") or "").rstrip("/") and _achou_serve(r, m["achou"]):
         return "trocar", "Achei onde ficam as vagas: use o endereço novo", m["achou"], tent, noites
     if st.startswith(("Não achou a lista", "Carregou sem lista", "Abriu a página, mas sem")):
         if plat and plat not in ("cloudflare_desafio", "hays_gcj") and not r.get("leitor"):
