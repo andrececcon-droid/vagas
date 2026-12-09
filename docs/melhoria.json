@@ -1,6 +1,18 @@
 {
- "gerado": "09/12/2026 11:11",
+ "gerado": "09/12/2026 15:10",
  "agora": {
+  "quando": "09/12/2026 15:10",
+  "vagas": 81,
+  "reais": 55,
+  "boas": 24,
+  "fontes": 257,
+  "fontes_ok": 20,
+  "falhou": 6,
+  "sem_lista": 3,
+  "velhas": 7,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "09/12/2026 11:11",
   "vagas": 79,
   "reais": 53,
@@ -12,31 +24,7 @@
   "velhas": 7,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "09/12/2026 10:59",
-  "vagas": 80,
-  "reais": 54,
-  "boas": 23,
-  "fontes": 256,
-  "fontes_ok": 20,
-  "falhou": 7,
-  "sem_lista": 3,
-  "velhas": 7,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "07/12/2026 14:52",
-   "vagas": 62,
-   "reais": 38,
-   "boas": 21,
-   "fontes": 256,
-   "fontes_ok": 20,
-   "falhou": 55,
-   "sem_lista": 60,
-   "velhas": 8,
-   "resgatadas": 4
-  },
   {
    "quando": "07/12/2026 20:51",
    "vagas": 75,
@@ -192,13 +180,25 @@
    "sem_lista": 3,
    "velhas": 7,
    "resgatadas": 3
+  },
+  {
+   "quando": "09/12/2026 15:10",
+   "vagas": 81,
+   "reais": 55,
+   "boas": 24,
+   "fontes": 257,
+   "fontes_ok": 20,
+   "falhou": 6,
+   "sem_lista": 3,
+   "velhas": 7,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 22,
-   "boas": 18,
+   "vagas": 23,
+   "boas": 19,
    "velhas": 7
   },
   {
@@ -209,7 +209,7 @@
   },
   {
    "fonte": "Robert Half POA",
-   "vagas": 2,
+   "vagas": 3,
    "boas": 1,
    "velhas": 0
   },
@@ -257,13 +257,13 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 21,
+  "OK, com vagas compatíveis": 20,
   "Não rodou: falta cadastrar a chave da API": 1,
   "Carregou, sem vaga compatível hoje": 31,
-  "Falhou": 7,
+  "Falhou": 6,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 171,
+  "Não rodou (ritmo): descansa de dia": 173,
   "Carregou, vagas já listadas por outra fonte": 2,
   "Não achou a lista de vagas (ficou na página inicial)": 3,
   "Carregou, vagas descartadas pelos filtros": 9,
@@ -333,13 +333,6 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -364,7 +357,7 @@
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 17,
+   "vagas": 18,
    "boas": 11
   }
  },
@@ -372,10 +365,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "26 das 79 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 53 vagas reais hoje.",
+  "26 das 81 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 55 vagas reais hoje.",
   "7 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "29 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "7 fontes falharam e 3 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
+  "30 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "6 fontes falharam e 3 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": [
