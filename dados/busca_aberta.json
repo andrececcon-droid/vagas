@@ -17,7 +17,7 @@
   "c861ba21b9": {
    "q": "vaga gestor administrativo e financeiro Rio Grande do Sul",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -45,7 +45,7 @@
   "64e6065055": {
    "q": "estamos contratando gestor administrativo e financeiro Gravataí",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 9
   },
@@ -55,20 +55,62 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "501b450bb6": {
+   "q": "analista de controladoria experiência em fechamento contábil Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7f5730c804": {
+   "q": "contratando analista de controladoria fornecedores e compras Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "9cd48164b6": {
+   "q": "gestor administrativo e financeiro Gravataí candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 9
+  },
+  "8ee572cbde": {
+   "q": "vaga analista de controladoria fechamento contábil Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "779a892cb7": {
+   "q": "contratando gerente financeiro fechamento contábil Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "15e98a2ebe": {
+   "q": "contratando analista fp&a relatórios gerenciais e indicadores Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 8
+   "bloq": 12
   },
   "bing": {
-   "ok": 4,
-   "bloq": 4
+   "ok": 8,
+   "bloq": 8
   },
   "google": {
    "ok": 0,
-   "bloq": 4
+   "bloq": 8
   }
  },
  "urls": {
@@ -131,6 +173,42 @@
   "https://www.ingles.com/verbos/estamos": {
    "d": "2026-12-09",
    "r": "HTTP 403"
+  },
+  "https://www.spanishdict.com/translate/gestor": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://gestorpr.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://en.wiktionary.org/wiki/gestor": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.collinsdictionary.com/dictionary/spanish-english/gestor": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://gestorindia.com/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://myspainvisa.com/what-is-a-gestor-in-spain/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordreference.com/esen/gestor": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.definitions.net/definition/Gestor": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dle.rae.es/gestor": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -143,27 +221,33 @@
    "urls": 15,
    "paginas": 15,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 4,
+   "bloqueado": 12,
+   "urls": 24,
+   "paginas": 9,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 2,
+   "ignoradas_portais": 3,
    "consultas": 8,
    "respondeu": 4,
-   "bloqueado": 16,
-   "urls": 15,
-   "paginas": 15,
+   "bloqueado": 12,
+   "urls": 24,
+   "paginas": 9,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 12,
-    "HTTP 403": 3
+    "título não é cargo do perfil": 8,
+    "HTTP 403": 1
    },
    "motores": {
-    "ddg": {
-     "ok": 0,
-     "bloq": 8
-    },
     "bing": {
      "ok": 4,
      "bloq": 4
@@ -171,70 +255,146 @@
     "google": {
      "ok": 0,
      "bloq": 4
+    },
+    "ddg": {
+     "ok": 0,
+     "bloq": 4
     }
    },
    "amostra": [
     {
-     "url": "https://www.vaga.com/",
-     "titulo": "Photochemical etching for complex metal components",
+     "url": "https://www.spanishdict.com/translate/gestor",
+     "titulo": "gestor",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://vagarestaurant.com/",
-     "titulo": "VAGA",
+     "url": "https://gestorpr.com/",
+     "titulo": "Conectamos ciudadanos con gestores profesionales en Puerto Rico.",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.teamvaga.com/",
-     "titulo": "Team VÅGA®",
+     "url": "https://en.wiktionary.org/wiki/gestor",
+     "titulo": "gestor",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishdict.com/translate/vaga",
-     "titulo": "vago",
+     "url": "https://gestorindia.com/",
+     "titulo": "Gestor",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.vagaservisu.com/",
-     "titulo": "Vaga Servisu TL",
+     "url": "https://myspainvisa.com/what-is-a-gestor-in-spain/",
+     "titulo": "What Is a Gestor in Spain? What a Gestor Can and Cannot Do for You",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.vaga.us/",
-     "titulo": "The Veterans Advocacy Group of America (“VAGA”) has been helping veterans and their famili",
+     "url": "https://www.wordreference.com/esen/gestor",
+     "titulo": "gestor",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishdict.com/translate/Estamos",
-     "titulo": "estar",
+     "url": "https://www.definitions.net/definition/Gestor",
+     "titulo": "Definitions for Gestor gestor",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishdict.com/conjugate/estamos",
-     "titulo": "estar",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://conjugador.reverso.net/conjugacion-espanol-verbo-estamos.html",
-     "titulo": "Conjugación verbo estamos",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://spanishstep.com/archives/452",
-     "titulo": "“estamos” in Spanish: Meaning, Usage, Examples, and Pronunciation",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.comodicequedijo.com/lleva-tilde/estamos-estamos/",
-     "titulo": "¿Lleva tilde? estamos - éstamos",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.buscapalabra.com/como-se-escribe.html?palabra=est%C3%A1mos",
-     "titulo": "¿Cómo se escribe estámos?",
+     "url": "https://dle.rae.es/gestor",
+     "titulo": "gestor, gestora",
      "motivo": "título não é cargo do perfil"
     }
    ]
   }
+ },
+ "dominios": {
+  "spanishdict.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "gestorpr.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "en.wiktionary.org": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "collinsdictionary.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "gestorindia.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "myspainvisa.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "wordreference.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "definitions.net": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "dle.rae.es": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  }
+ },
+ "titulos": {},
+ "empresas": {},
+ "sugestoes_fonte": [],
+ "tendencia": {
+  "agora": 0.0,
+  "antes": null,
+  "sobe": false,
+  "desce": false
  }
 }
