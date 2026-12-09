@@ -2044,6 +2044,9 @@ def coletar(fontes, indices):
     """Roda um lote de fontes (os índices dados), abre o link de cada vaga e já filtra, pontua e audita."""
     TODAS_URLS[:] = [x["url"] for x in fontes if isinstance(x, dict) and x.get("tipo") == "pagina" and x.get("url", "").startswith("http")]
     resultado, vagas = [], {}
+    t_lote = time.time()
+    orc_fontes = (125 if PROFUNDO else 38) * 60      # o GitHub corta o lote em 170 min (madrugada) / 60 min (dia): paramos antes, guardando o que já foi lido
+    orc_total = (145 if PROFUNDO else 50) * 60
     hp = RAIZ / "dados" / "historico.json"
     hist_fontes = json.loads(hp.read_text("utf-8")).get("fontes", {}) if hp.exists() else {}
     fora, fb = [], {"n": 0, "max": 40}
@@ -2072,6 +2075,13 @@ def coletar(fontes, indices):
         for i in indices:
             rit = ritmo_fonte(fontes[i], hist_fontes.get(fontes[i].get("nome"), {}))
             RITMO_RESUMO[rit] += 1
+            if time.time() - t_lote > orc_fontes:
+                RITMO_RESUMO["puladas"] += 1
+                resultado.append({"nome": fontes[i]["nome"], "url": fontes[i].get("url", ""), "tipo": fontes[i]["tipo"],
+                                  "grupo": fontes[i].get("grupo", ""), "status": "Não rodou (tempo do lote esgotado)",
+                                  "detalhe": "O lote levou o tempo máximo e esta fonte ficou para a próxima rodada (o resto do lote foi guardado normalmente).",
+                                  "vagas": 0, "ritmo": rit, "ordem": i})
+                continue
             if descansar_agora(rit):
                 RITMO_RESUMO["puladas"] += 1
                 resultado.append({"nome": fontes[i]["nome"], "url": fontes[i].get("url", ""), "tipo": fontes[i]["tipo"],
@@ -2108,6 +2118,8 @@ def coletar(fontes, indices):
             resultado.append(r)
         separar_fora(vagas, fora)
         for v in list(vagas.values())[:250]:
+            if time.time() - t_lote > orc_total:
+                break
             if "verificada" not in v:
                 v["verificada"], v["descricao"], info, final = verificar(v["url"], browser, fb)
                 aplicar_info(v, info)
