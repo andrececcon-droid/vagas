@@ -3,7 +3,7 @@
   "0399b72900": {
    "q": "vaga analista fp&a fp&a Porto Alegre",
    "tipo": "competência",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 6
   },
@@ -17,7 +17,7 @@
   "c861ba21b9": {
    "q": "vaga gestor administrativo e financeiro Rio Grande do Sul",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -38,23 +38,23 @@
   "58a7104483": {
    "q": "coordenador financeiro experiência em fp&a Gravataí",
    "tipo": "competência",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
   "64e6065055": {
    "q": "estamos contratando gestor administrativo e financeiro Gravataí",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 9
   },
   "a19360cc84": {
    "q": "contratando analista financeiro orçamento Porto Alegre",
    "tipo": "competência",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 0
+   "urls": 10
   },
   "501b450bb6": {
    "q": "analista de controladoria experiência em fechamento contábil Cachoeirinha",
@@ -73,7 +73,7 @@
   "9cd48164b6": {
    "q": "gestor administrativo e financeiro Gravataí candidatar-se",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 4,
    "hits": 0,
    "urls": 9
   },
@@ -101,41 +101,370 @@
   "408924beb9": {
    "q": "vaga gerente administrativo Viamão",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
   "081e5a5951": {
    "q": "especialista de informações gerenciais Sapiranga candidatar-se",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
   "0031628967": {
    "q": "vaga gestor administrativo e financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 2
   },
   "5492a6cf04": {
    "q": "gerente administrativo Canoas candidatar-se",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 9
   },
   "d19460fcc6": {
    "q": "estamos contratando coordenador administrativo e financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
   "a70077a5b0": {
    "q": "especialista de informações gerenciais Novo Hamburgo processo seletivo",
    "tipo": "cargo",
+   "testes": 3,
+   "hits": 0,
+   "urls": 0
+  },
+  "a35607cd56": {
+   "q": "vaga especialista de informações gerenciais Gravataí",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "e466d0d4c5": {
+   "q": "coordenador financeiro experiência em tesouraria e crédito Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "078528a138": {
+   "q": "analista fp&a experiência em fechamento contábil Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "92f43c9dfd": {
+   "q": "vaga coordenador financeiro fp&a Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "e1c268c6e0": {
+   "q": "estamos contratando gerente administrativo Porto Alegre",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "4415a615b9": {
+   "q": "vaga gerente financeiro fluxo de caixa Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "972089002a": {
+   "q": "vaga gerente financeiro tesouraria e crédito Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "1220817238": {
+   "q": "vaga analista fp&a fp&a Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7805b91df2": {
+   "q": "analista de controladoria experiência em fluxo de caixa Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "719d15a0e1": {
+   "q": "analista fp&a experiência em conciliação Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d49b22f75e": {
+   "q": "contratando analista fp&a contas a pagar e receber Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d4d129edfb": {
+   "q": "analista financeiro experiência em excel Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "bdb8bd9116": {
+   "q": "contratando analista financeiro compliance fiscal e trabalhista Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5a348dea3f": {
+   "q": "contratando coordenador financeiro compliance fiscal e trabalhista Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "a2e2555bff": {
+   "q": "gerente financeiro experiência em faturamento e cobrança Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "4ff731f5f8": {
+   "q": "consultor financeiro São Leopoldo processo seletivo",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "b6f029049b": {
+   "q": "contratando coordenador financeiro relatórios gerenciais e indicadores Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "8c7bacc7b7": {
+   "q": "contratando analista de controladoria contas a pagar e receber Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "0def5a5894": {
+   "q": "vaga coordenador administrativo e financeiro Esteio",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "c01c6c9912": {
+   "q": "estamos contratando coordenador administrativo e financeiro Rio Grande do Sul",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "080d17db26": {
+   "q": "contratando analista financeiro liderança de equipes Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "33da379075": {
+   "q": "coordenador administrativo e financeiro Canoas candidatar-se",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "fb61f2c357": {
+   "q": "contratando analista de controladoria relatórios gerenciais e indicadores Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "ef007f7bd4": {
+   "q": "contratando gerente financeiro contas a pagar e receber Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f509ba4a33": {
+   "q": "contratando analista fp&a fechamento contábil Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c02d2f1418": {
+   "q": "analista fp&a experiência em fluxo de caixa Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "0033036106": {
+   "q": "contratando analista de controladoria fluxo de caixa Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7f58e8afd6": {
+   "q": "vaga analista fp&a faturamento e cobrança Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f77d579567": {
+   "q": "vaga analista de controladoria contratos e convênios Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5df2f2b65c": {
+   "q": "estamos contratando gerente administrativo São Leopoldo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "fa5f36abba": {
+   "q": "coordenador de planejamento estratégico e financeiro Porto Alegre processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "2ceb590047": {
+   "q": "contratando coordenador financeiro fp&a Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "150fe1c737": {
+   "q": "contratando analista de controladoria orçamento Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "621f3d5cde": {
+   "q": "vaga gerente financeiro liderança de equipes Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "b46d90ed6e": {
+   "q": "analista financeiro experiência em relatórios gerenciais e indicadores Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "9869e4d093": {
+   "q": "vaga analista fp&a custos e margem Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "3151c6e24e": {
+   "q": "analista de controladoria experiência em relatórios gerenciais e indicadores Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "37782e13e5": {
+   "q": "estamos contratando coordenador de planejamento estratégico e financeiro Sapiranga",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7b36666872": {
+   "q": "gerente financeiro experiência em orçamento Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "484e46e4ca": {
+   "q": "analista fp&a experiência em custos e margem Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "46bd2a30d6": {
+   "q": "analista financeiro experiência em relatórios gerenciais e indicadores Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "0b20bdbd07": {
+   "q": "vaga analista fp&a fechamento contábil Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f2b38eae87": {
+   "q": "contratando analista de controladoria relatórios gerenciais e indicadores Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7815ac402a": {
+   "q": "vaga gerente financeiro compliance fiscal e trabalhista Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "a5b9fbd5a4": {
+   "q": "estamos contratando gestor administrativo e financeiro Canoas",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d7ae5534dd": {
+   "q": "coordenador de planejamento estratégico e financeiro Porto Alegre candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "4c3196b836": {
+   "q": "contratando analista de controladoria contratos e convênios Gravataí",
+   "tipo": "competência",
    "testes": 1,
    "hits": 0,
    "urls": 0
@@ -144,15 +473,15 @@
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 12
+   "bloq": 84
   },
   "bing": {
-   "ok": 14,
-   "bloq": 10
+   "ok": 65,
+   "bloq": 31
   },
   "google": {
    "ok": 0,
-   "bloq": 10
+   "bloq": 82
   }
  },
  "urls": {
@@ -287,6 +616,54 @@
   "https://www.spanishdict.com/phrases/gerente": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
+  },
+  "https://en.m.wiktionary.org/wiki/vaga": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.vaga.com/contact-us/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/estamos%20contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-997504954c9bf552f692b42d04c4d3d391831faf.html": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishenglish.com/spanish-verbs/contratar/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.definitions.net/definition/Contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.reverso.net/portuguese-english/contratando": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://en.wiktionary.org/wiki/contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.buscapalabra.com/definiciones.html?palabra=contratando": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dle.rae.es/contratar": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.ingles.com/ejemplos/contratando%22?lang=es": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
   }
  },
  "historico": [
@@ -319,86 +696,62 @@
    "urls": 33,
    "paginas": 9,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": true,
+   "consultas": 36,
+   "respondeu": 26,
+   "bloqueado": 82,
+   "urls": 44,
+   "paginas": 12,
+   "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": true,
+   "consultas": 36,
+   "respondeu": 25,
+   "bloqueado": 83,
+   "urls": 44,
+   "paginas": 0,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-09",
   "resumo": {
-   "ignoradas_portais": 4,
-   "consultas": 8,
-   "respondeu": 6,
-   "bloqueado": 4,
-   "urls": 33,
-   "paginas": 9,
+   "ignoradas_portais": 5,
+   "consultas": 36,
+   "respondeu": 25,
+   "bloqueado": 83,
+   "urls": 44,
+   "paginas": 0,
    "aceitas": 0,
-   "rejeitadas": {
-    "título não é cargo do perfil": 9
-   },
+   "rejeitadas": {},
    "motores": {
     "bing": {
-     "ok": 6,
-     "bloq": 2
+     "ok": 25,
+     "bloq": 11
     },
     "google": {
      "ok": 0,
-     "bloq": 2
+     "bloq": 36
+    },
+    "ddg": {
+     "ok": 0,
+     "bloq": 36
     }
    },
-   "amostra": [
-    {
-     "url": "https://www.spanishdict.com/translate/gerente",
-     "titulo": "gerente",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://dictionary.cambridge.org/dictionary/spanish-english/gerente",
-     "titulo": "Translation of gerente",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://spanishstep.com/archives/4294",
-     "titulo": "gerente in Spanish: Meaning, Usage and Examples",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://economipedia.com/definiciones/gerente.html",
-     "titulo": "Gerente: Qué es, funciones, objetivos y cualidades",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.wordreference.com/esen/el%20gerente",
-     "titulo": "gerente",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://humanidades.com/gerente/",
-     "titulo": "Gerente",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-gerente.html",
-     "titulo": "What does gerente mean in Spanish?",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://dle.rae.es/gerente",
-     "titulo": "gerente, gerenta",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.spanishdict.com/phrases/gerente",
-     "titulo": "gerente",
-     "motivo": "título não é cargo do perfil"
-    }
-   ]
+   "amostra": []
   }
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 3,
+   "vistas": 5,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 5
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -413,10 +766,10 @@
    "ult": "2026-12-09"
   },
   "en.wiktionary.org": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -458,19 +811,19 @@
    "ult": "2026-12-09"
   },
   "definitions.net": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
   },
   "dle.rae.es": {
-   "vistas": 2,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 2
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -512,10 +865,64 @@
    "ult": "2026-12-09"
   },
   "wordhippo.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "en.m.wiktionary.org": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {
     "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "vaga.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "spanishenglish.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "dictionary.reverso.net": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "buscapalabra.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "ingles.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
    },
    "exemplo": "",
    "ult": "2026-12-09"

@@ -1,11 +1,10 @@
 {
- "quando": "08/12/2026 14:32",
+ "quando": "09/12/2026 09:56",
  "testadas": 253,
- "abriram": 200,
+ "abriram": 197,
  "resolveram": [
   "Busca aberta na web (DuckDuckGo, Bing, Google) por cargo e competência",
   "Recrutei – Porto Alegre",
-  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
   "Efetivar",
@@ -13,6 +12,7 @@
   "BM Vagas",
   "Corsan / Aegea (Gupy)",
   "Acessa RH",
+  "RHF Talentos (Pandapé)",
   "DNA Human Resources (Solides)",
   "Recrutei – busca Porto Alegre",
   "DRH RS",
@@ -20,12 +20,10 @@
   "Datum (Recrut.ai)",
   "Holden RH",
   "Cursor RH (antigo)",
-  "Peopleware RH",
   "META Assessoria Empresarial (Solides)",
   "Vagas.com – controladoria POA",
   "99jobs",
   "Resch RH",
-  "INTRA",
   "Adecco Brasil",
   "ManpowerGroup Brasil",
   "Sólides Vagas (portal)",
@@ -34,6 +32,7 @@
   "Staff RH (site)",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
+  "Vagas POA",
   "Grupo Selpe",
   "CIEE-RS",
   "Randstad Brasil (POA)",
@@ -49,6 +48,7 @@
   "Hospital de Clínicas de Porto Alegre",
   "Santa Casa de Porto Alegre",
   "Hospital Ernesto Dornelles",
+  "Instituto de Cardiologia (ICFUC)",
   "Unimed Porto Alegre",
   "Unisinos",
   "UniRitter",
@@ -66,9 +66,19 @@
  ],
  "sem_sucesso": [
   {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
+   "nome": "INTRA",
+   "url": "https://intra.com.br/",
+   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Cursor RH",
@@ -266,6 +276,11 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
+   "nome": "Glassdoor POA – Gerente adm-financeiro",
+   "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-gerente-administrativo-financeiro-vagas-SRCH_IL.0,12_IC2417359_KO13,46.htm",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
    "nome": "Glassdoor POA – Controller",
    "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-controller-vagas-SRCH_IL.0,12_IC2417359_KO13,23.htm",
    "erro": "HTTP 403 (bloqueio ao robô)"
@@ -333,24 +348,22 @@
  ],
  "resgatadas": 4,
  "abriram_sem_lista": 69,
- "caca_tentativas": 2048,
+ "caca_tentativas": 1949,
  "caca_achou": [
   "Grupo Foco",
   "Abler",
   "Yellow.rec",
   "Funcional RH",
   "AP RH",
-  "Vagas POA",
   "Ponto Currículo",
   "Talentos do Sul",
   "Luandre RH",
   "Base RH",
   "Desenvolver RH",
-  "Instituto de Cardiologia (ICFUC)",
-  "Feevale",
   "ULBRA",
   "Grupo Zaffari",
   "Ritter Hotéis",
+  "Iguatemi Porto Alegre",
   "Fesa Group (.com.br)",
   "Flow Executive Finders",
   "Asset Recruitment",
@@ -358,14 +371,14 @@
   "Incentiva Recursos Humanos",
   "Cabalheiro Consultores",
   "Resilience Assessoria",
-  "Meta Recursos Humanos",
   "Ser Recursos Humanos",
   "RH Estratégico RS",
-  "Premium RH"
+  "Premium RH",
+  "Infojobs POA – Gerente financeiro"
  ],
  "modos": {
-  "direto": 86,
-  "cabecalho": 89,
-  "navegador": 12
+  "direto": 90,
+  "cabecalho": 86,
+  "navegador": 10
  }
 }

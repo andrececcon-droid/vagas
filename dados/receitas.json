@@ -71,24 +71,6 @@
    "pagina": "https://l.luandre.com.br/logistica",
    "metodo": "POST",
    "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":261963}",
-   "vagas": 15,
-   "visto_em": "2026-12-07"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":260101}",
-   "vagas": 11,
-   "visto_em": "2026-12-07"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
    "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":258947}",
    "vagas": 15,
    "visto_em": "2026-12-07"
@@ -119,6 +101,24 @@
    "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":258859}",
    "vagas": 15,
    "visto_em": "2026-12-08"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":null}",
+   "vagas": 11,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262903}",
+   "vagas": 15,
+   "visto_em": "2026-12-09"
   }
  ],
  "vagas.solides.com.br": [
@@ -211,24 +211,6 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-08T16:46:06.097Z",
-   "corpo": "",
-   "vagas": 23,
-   "visto_em": "2026-12-08"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-08T16:46:08.625Z",
-   "corpo": "",
-   "vagas": 22,
-   "visto_em": "2026-12-08"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
    "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-08T16:46:09.669Z",
    "corpo": "",
    "vagas": 17,
@@ -260,6 +242,24 @@
    "corpo": "",
    "vagas": 22,
    "visto_em": "2026-12-08"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-09T12:09:02.902Z",
+   "corpo": "",
+   "vagas": 25,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-09T12:09:35.766Z",
+   "corpo": "",
+   "vagas": 25,
+   "visto_em": "2026-12-09"
   }
  ],
  "www.avanterh.com.br": [
@@ -280,6 +280,15 @@
    "corpo": "",
    "vagas": 14,
    "visto_em": "2026-12-08"
+  },
+  {
+   "host": "www.avanterh.com.br",
+   "pagina": "https://www.avanterh.com.br",
+   "metodo": "GET",
+   "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%2214bcded7-0066-7c35-14d7-466cb3f09103%22%3A%221335%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.TextInputAutoFillFix%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.customImageDomain%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.isClassNameToRootEnabledNext%2C.splitSlotSelectors%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useWowImageInFastGallery%2CmenuDropdownHugContent%2CplatformGhostSlotChildren%2CtpaBrandFonts&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5711.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.avanterh.net&fileId=8a4262bf.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=true&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=true&language=pt&locale=pt-br&metaSiteId=31ff26ed-97cc-449c-bc7c-83bbcc803298&module=thunderbolt-platform&originalLanguage=pt&pageId=d54b3e_024ac2f423c1a1fb564afc09857605f3_10629.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15723.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15723.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=6dfe740b-f7af-4f4f-b128-78fe56e4cb80&siteRevision=10629&staticHTMLComponentUrl=https%3A%2F%2Fwww-avanterh-net.filesusr.com%2F&viewMode=desktop",
+   "corpo": "",
+   "vagas": 14,
+   "visto_em": "2026-12-09"
   }
  ],
  "safehire.doc9hub.com": [
