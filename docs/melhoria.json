@@ -1,7 +1,7 @@
 {
- "gerado": "10/12/2026 10:04",
+ "gerado": "10/12/2026 10:15",
  "agora": {
-  "quando": "10/12/2026 10:04",
+  "quando": "10/12/2026 10:15",
   "vagas": 96,
   "reais": 73,
   "boas": 35,
@@ -13,30 +13,18 @@
   "resgatadas": 3
  },
  "anterior": {
-  "quando": "10/12/2026 08:32",
-  "vagas": 95,
-  "reais": 72,
-  "boas": 34,
+  "quando": "10/12/2026 10:04",
+  "vagas": 96,
+  "reais": 73,
+  "boas": 35,
   "fontes": 257,
-  "fontes_ok": 19,
-  "falhou": 4,
+  "fontes_ok": 20,
+  "falhou": 5,
   "sem_lista": 3,
   "velhas": 7,
   "resgatadas": 3
  },
  "evolucao": [
-  {
-   "quando": "09/12/2026 10:41",
-   "vagas": 81,
-   "reais": 55,
-   "boas": 23,
-   "fontes": 256,
-   "fontes_ok": 20,
-   "falhou": 6,
-   "sem_lista": 3,
-   "velhas": 7,
-   "resgatadas": 3
-  },
   {
    "quando": "09/12/2026 10:54",
    "vagas": 81,
@@ -183,6 +171,18 @@
   },
   {
    "quando": "10/12/2026 10:04",
+   "vagas": 96,
+   "reais": 73,
+   "boas": 35,
+   "fontes": 257,
+   "fontes_ok": 20,
+   "falhou": 5,
+   "sem_lista": 3,
+   "velhas": 7,
+   "resgatadas": 3
+  },
+  {
+   "quando": "10/12/2026 10:15",
    "vagas": 96,
    "reais": 73,
    "boas": 35,
