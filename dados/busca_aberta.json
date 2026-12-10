@@ -983,9 +983,9 @@
   "a2549d8c75": {
    "q": "site:abler.com.br contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 1
   },
   "f4263f4c05": {
    "q": "coordenador financeiro experiência em contas a pagar e receber Canoas",
@@ -1011,9 +1011,9 @@
   "7e1aef754e": {
    "q": "site:abler.com.br financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 2
   },
   "2e9fa6204c": {
    "q": "vaga coordenador financeiro orçamento Porto Alegre",
@@ -1053,7 +1053,7 @@
   "8e416b0b49": {
    "q": "estamos contratando coordenador administrativo e financeiro Sapiranga",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 1
   },
@@ -1081,7 +1081,7 @@
   "86525877d2": {
    "q": "vaga planejamento financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 7
   },
@@ -1112,6 +1112,34 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "343d1f0d8f": {
+   "q": "site:teamtailor.com controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "4455898195": {
+   "q": "\"Forlinks\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "af03b0f9bc": {
+   "q": "estamos contratando gerente administrativo Alvorada",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "6a3b2e09e4": {
+   "q": "analista financeiro experiência em orçamento Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 8
   }
  },
  "motores": {
@@ -1120,8 +1148,8 @@
    "bloq": 25
   },
   "bing": {
-   "ok": 107,
-   "bloq": 77
+   "ok": 113,
+   "bloq": 79
   },
   "google": {
    "ok": 0,
@@ -2404,6 +2432,54 @@
   "https://dle.rae.es/cr%C3%A9dito": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "http://contas.acesso.gov.br/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://consultas.contraloria.gob.do/extranet/ConsultaGBCE/Index": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.infopedia.pt/dicionarios/lingua-portuguesa/financeiro": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.dicio.com.br/financeiros/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://economipedia.com/definiciones/analista.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.treccani.it/vocabolario/analista/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://definicion.de/analista/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/analista": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dle.rae.es/analista": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.humansolutionsbrasil.com.br/artigos/analista": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.randstad.it/candidato/lavori-piu-richiesti/analista/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.dizionario-italiano.it/dizionario-italiano.php?lemma=ANALISTA100": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -2636,70 +2712,92 @@
    "urls": 32,
    "paginas": 9,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 39,
+   "paginas": 12,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 8,
+   "ignoradas_portais": 11,
    "consultas": 8,
-   "respondeu": 5,
-   "bloqueado": 5,
-   "urls": 32,
-   "paginas": 9,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 39,
+   "paginas": 12,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 7,
-    "HTTP 403": 2
+    "título não é cargo do perfil": 11,
+    "HTTP 403": 1
    },
    "motores": {
     "bing": {
-     "ok": 5,
-     "bloq": 3
-    },
-    "google": {
-     "ok": 0,
-     "bloq": 1
-    },
-    "ddg": {
-     "ok": 0,
-     "bloq": 1
+     "ok": 6,
+     "bloq": 2
     }
    },
    "amostra": [
     {
-     "url": "https://www.creditonebank.com/",
-     "titulo": "Sign In to Pay Your Bill OR See if You Pre-Qualify for a Credit Card",
+     "url": "http://contas.acesso.gov.br/",
+     "titulo": "gov.br",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://economipedia.com/definiciones/credito.html",
-     "titulo": "Crédito: ¿Qué es y cómo funciona?",
+     "url": "https://consultas.contraloria.gob.do/extranet/ConsultaGBCE/Index",
+     "titulo": "Consulta Empleados del Estado",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.credito.co.uk/",
-     "titulo": "Login",
+     "url": "https://www.dicio.com.br/financeiros/",
+     "titulo": "financeiros",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.bbva.mx/personas/productos/creditos.html?msockid=2f9aaeab5a9c63b43b25b6805b4b62aa",
-     "titulo": "Créditos y préstamos",
+     "url": "https://economipedia.com/definiciones/analista.html",
+     "titulo": "Analista: qué es, qué hace, tipos y requisitos clave",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishdict.com/translate/cr%C3%A9dito",
-     "titulo": "crédito",
+     "url": "https://www.treccani.it/vocabolario/analista/",
+     "titulo": "Analista",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://economipedia.com/definiciones/credito-bancario.html",
-     "titulo": "Crédito bancario: qué es y diferencias con el préstamo",
+     "url": "https://definicion.de/analista/",
+     "titulo": "Analista",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dle.rae.es/cr%C3%A9dito",
-     "titulo": "crédito",
+     "url": "https://www.spanishdict.com/translate/analista",
+     "titulo": "analista",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://dle.rae.es/analista",
+     "titulo": "analista 1",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.humansolutionsbrasil.com.br/artigos/analista",
+     "titulo": "Analista: quem pode ser, atribuições, tipos de analista e salário",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.randstad.it/candidato/lavori-piu-richiesti/analista/",
+     "titulo": "lavorare come analista",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.dizionario-italiano.it/dizionario-italiano.php?lemma=ANALISTA100",
+     "titulo": "analìsta",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -2707,10 +2805,10 @@
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 10,
+   "vistas": 11,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 10
+    "título não é cargo do perfil": 11
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -2779,10 +2877,10 @@
    "ult": "2026-12-09"
   },
   "dle.rae.es": {
-   "vistas": 6,
+   "vistas": 7,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 6
+    "título não é cargo do perfil": 7
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -2806,10 +2904,10 @@
    "ult": "2026-12-09"
   },
   "economipedia.com": {
-   "vistas": 3,
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 4
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -2852,10 +2950,10 @@
    "ult": "2026-12-09"
   },
   "definicion.de": {
-   "vistas": 2,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 2
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -3257,10 +3355,10 @@
    "ult": "2026-12-10"
   },
   "dicio.com.br": {
-   "vistas": 5,
+   "vistas": 6,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 5
+    "título não é cargo do perfil": 6
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -3275,13 +3373,13 @@
    "ult": "2026-12-09"
   },
   "contas.acesso.gov.br": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "app.contasonline.com.br": {
    "vistas": 1,
@@ -4179,6 +4277,60 @@
    "aceitas": 0,
    "rej": {
     "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "consultas.contraloria.gob.do": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "infopedia.pt": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "treccani.it": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "humansolutionsbrasil.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "randstad.it": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "dizionario-italiano.it": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
    },
    "exemplo": "",
    "ult": "2026-12-10"
