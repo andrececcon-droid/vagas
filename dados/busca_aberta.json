@@ -402,9 +402,9 @@
   "37782e13e5": {
    "q": "estamos contratando coordenador de planejamento estratégico e financeiro Sapiranga",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 0
+   "urls": 3
   },
   "7b36666872": {
    "q": "gerente financeiro experiência em orçamento Porto Alegre",
@@ -500,7 +500,7 @@
   "04d55b566b": {
    "q": "coordenador de planejamento estratégico e financeiro Gravataí processo seletivo",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -703,7 +703,7 @@
   "35a2537e38": {
    "q": "site:vagas.solides.com.br controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 12
   },
@@ -738,9 +738,9 @@
   "dda16d94c0": {
    "q": "site:gupy.io financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
-   "urls": 4
+   "urls": 6
   },
   "36c8d4a004": {
    "q": "\"Intercity Hotéis\" carreiras vagas financeiro \"Porto Alegre\"",
@@ -888,6 +888,34 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "291bdeaada": {
+   "q": "site:workable.com contas a pagar \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "67eac0660a": {
+   "q": "site:abler.com.br controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5e336f3188": {
+   "q": "contratando analista de controladoria fluxo de caixa Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "7b95fa45c0": {
+   "q": "coordenador financeiro experiência em excel Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -896,8 +924,8 @@
    "bloq": 18
   },
   "bing": {
-   "ok": 74,
-   "bloq": 46
+   "ok": 78,
+   "bloq": 50
   },
   "google": {
    "ok": 0,
@@ -1708,6 +1736,66 @@
   "https://rheinassistenz.career.softgarden.de/jobs/61252312/Pers%C3%B6nliche-Assistenz---Initiativbewerbung-m-w-d-/": {
    "d": "2026-12-09",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.justanswer.com/email/mttbn-gmail-inbox-suddenly-empty-nothing.html?msockid=1d9d57978a1c6ef728564fbc8b016fe2": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.justanswer.com/email/mazy2-emails-go-trash-instead-inbox-att.html?msockid=1d9d57978a1c6ef728564fbc8b016fe2": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.chubb.com/br-pt/claims.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.chubbtravelinsurance.com/cti/br-pt/home/claims.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.chubb.com/br-pt/claims/abra-um-sinistro.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://la.studio.chubb.com/myaccount/br/nubank/cellphone/default/es-PRT": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://brportal.chubb.com/portal/apolicedigital.aspx?sid=WZYP": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.chubbtravelinsurance.com/cti/br-pt/home/contact.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://clientes.chubb.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.segurofacil.com.br/seguradora/chubb-seguros": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://la.studio.chubb.com/myaccount/br/chubb/default/default/es-PRT": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://segurospessoais.chubbinsured.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://es.thefreedictionary.com/estamos": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-estamos.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.ingles.com/traductor/estamos": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
   }
  },
  "historico": [
@@ -1860,101 +1948,100 @@
    "urls": 47,
    "paginas": 18,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 4,
+   "bloqueado": 4,
+   "urls": 25,
+   "paginas": 15,
+   "aceitas": 0
   }
  ],
  "ultimo": {
-  "d": "2026-12-09",
+  "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 4,
+   "ignoradas_portais": 15,
    "consultas": 8,
-   "respondeu": 8,
-   "bloqueado": 0,
-   "urls": 47,
-   "paginas": 18,
+   "respondeu": 4,
+   "bloqueado": 4,
+   "urls": 25,
+   "paginas": 15,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 16,
-    "HTTP 403": 2
+    "HTTP 403": 3,
+    "título não é cargo do perfil": 12
    },
    "motores": {
     "bing": {
-     "ok": 8,
-     "bloq": 0
+     "ok": 4,
+     "bloq": 4
     }
    },
    "amostra": [
     {
-     "url": "https://dictionary.cambridge.org/dictionary/portuguese-english/financeiro",
-     "titulo": "Translation of financeiro",
+     "url": "https://www.chubb.com/br-pt/claims.html",
+     "titulo": "Bem Vindo ao Portal de Sinistros da Chubb",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dictionary.cambridge.org/us/dictionary/portuguese-english/financeiro",
-     "titulo": "Translation of financeiro",
+     "url": "https://www.chubbtravelinsurance.com/cti/br-pt/home/claims.html",
+     "titulo": "Sinistros",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://baeckerei-burkard.career.softgarden.de/",
-     "titulo": "Karriereseite und Stellenangebote",
+     "url": "https://www.chubb.com/br-pt/claims/abra-um-sinistro.html",
+     "titulo": "Cada sinistro é um compromisso da Chubb",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://elpro.career.softgarden.de/jobs/54641508/-Initiativbewerbung/",
-     "titulo": "Initiativbewerbung",
+     "url": "https://la.studio.chubb.com/myaccount/br/nubank/cellphone/default/es-PRT",
+     "titulo": "MyAccount",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://gerhardi.career.softgarden.de/jobs/61511912/Initiativbewerbung/",
-     "titulo": "Initiativbewerbung",
+     "url": "https://brportal.chubb.com/portal/apolicedigital.aspx?sid=WZYP",
+     "titulo": "Chubb Seguros",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://stuermer-gruppe.career.softgarden.de/",
-     "titulo": "Karriereseite und Stellenangebote",
+     "url": "https://www.chubbtravelinsurance.com/cti/br-pt/home/contact.html",
+     "titulo": "Contato Chubb Seguros",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://zum-franziskaner.career.softgarden.de/",
-     "titulo": "Karriereseite und Stellenangebote",
+     "url": "https://clientes.chubb.com/",
+     "titulo": "Portal Clientes",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://haus-nazareth-sig.career.softgarden.de/jobs/65554741/Anerkennungsjahr-2027/",
-     "titulo": "Anerkennungsjahr 2027",
+     "url": "https://www.segurofacil.com.br/seguradora/chubb-seguros",
+     "titulo": "Chubb Seguros",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://tristar-hotelgruppe.career.softgarden.de/jobs/69185137/Front-Office-Agent-STARS-/",
-     "titulo": "Front Office Agent (STARS)*",
+     "url": "https://la.studio.chubb.com/myaccount/br/chubb/default/default/es-PRT",
+     "titulo": "MyAccount",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://rheinassistenz.career.softgarden.de/",
-     "titulo": "Karriereseite und Stellenangebote",
+     "url": "https://segurospessoais.chubbinsured.com/",
+     "titulo": "Chubb",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://shimadzu-eu.career.softgarden.de/",
-     "titulo": "Karriereseite und Stellenangebote",
+     "url": "https://es.thefreedictionary.com/estamos",
+     "titulo": "estar",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://wurzbacher.career.softgarden.de/",
-     "titulo": "Karriereseite und Stellenangebote",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.vaga.com/company-careers/",
-     "titulo": "Careers",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://vaga.co.mz/?nexturl=/home",
-     "titulo": "Vaga",
+     "url": "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-estamos.html",
+     "titulo": "What does estamos mean in Spanish?",
      "motivo": "título não é cargo do perfil"
     }
-   ],
-   "listas_abertas": 1
+   ]
   }
  },
  "dominios": {
@@ -2076,13 +2163,13 @@
    "ult": "2026-12-09"
   },
   "wordhippo.com": {
-   "vistas": 3,
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 4
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "en.m.wiktionary.org": {
    "vistas": 2,
@@ -2949,13 +3036,13 @@
    "ult": "2026-12-09"
   },
   "ingles.com": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 1
+    "HTTP 403": 2
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "linguee.com": {
    "vistas": 1,
@@ -3073,6 +3160,87 @@
    },
    "exemplo": "",
    "ult": "2026-12-09"
+  },
+  "justanswer.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "chubb.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "chubbtravelinsurance.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "la.studio.chubb.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "brportal.chubb.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "clientes.chubb.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "segurofacil.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "segurospessoais.chubbinsured.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "es.thefreedictionary.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
   }
  },
  "titulos": {},
