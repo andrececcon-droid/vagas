@@ -452,7 +452,7 @@
   "rodadas": 81,
   "lidas_ok": 47,
   "dias_lista": 8,
-  "candidatos": 154635,
+  "candidatos": 154599,
   "aceitos": 88,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -4926,7 +4926,7 @@
   "aceitos": 36,
   "erros": {
    "Demorou demais (timeout)": {
-    "n": 25,
+    "n": 26,
     "ultimo": "2026-12-10"
    },
    "Conexão recusada": {
@@ -4938,17 +4938,17 @@
     "ultimo": "2026-12-07"
    },
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
-    "n": 1,
-    "ultimo": "2026-12-06"
+    "n": 3,
+    "ultimo": "2026-12-10"
    }
   },
   "licoes": [
-   "06/12: achei a lista de vagas em http://www.feevale.br/oportunidades → próxima vez abro direto",
    "07/12: Certificado/SSL; outra forma de abrir resolveu",
    "08/12: Demorou demais (timeout); outra forma de abrir resolveu",
    "08/12: achei a lista de vagas em https://feevale.br/oportunidades → próxima vez abro direto",
    "09/12: Demorou demais (timeout); outra forma de abrir resolveu",
-   "10/12: Demorou demais (timeout); outra forma de abrir resolveu"
+   "10/12: Demorou demais (timeout); outra forma de abrir resolveu",
+   "10/12: Erro de rede: Page.evaluate: Execution context was destroyed, mo; outra forma de abrir resolveu"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -6436,7 +6436,7 @@
   "rodadas": 82,
   "lidas_ok": 82,
   "dias_lista": 13,
-  "candidatos": 755,
+  "candidatos": 758,
   "aceitos": 205,
   "erros": {},
   "licoes": [
@@ -6596,7 +6596,7 @@
   "rodadas": 82,
   "lidas_ok": 82,
   "dias_lista": 13,
-  "candidatos": 128,
+  "candidatos": 127,
   "aceitos": 103,
   "erros": {},
   "licoes": [
@@ -10190,17 +10190,17 @@
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 493,
+    "n": 492,
     "ultimo": "2026-12-10"
    }
   },
   "licoes": [
-   "09/12: achei a lista de vagas em http://www.fiergs.org.br/ → próxima vez abro direto",
    "09/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 10 tentativa(s) com formas diferentes",
    "09/12: achei a lista de vagas em https://fiergs.org.br/ → próxima vez abro direto",
    "10/12: HTTP 403 (bloqueio ao robô); outra forma de abrir resolveu",
    "10/12: achei a lista de vagas em http://www.fiergs.org.br/ → próxima vez abro direto",
-   "10/12: achei a lista de vagas em https://www.fiergs.org.br/ → próxima vez abro direto"
+   "10/12: achei a lista de vagas em https://www.fiergs.org.br/ → próxima vez abro direto",
+   "10/12: achei a lista de vagas em https://fiergs.org.br/ → próxima vez abro direto"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -10218,7 +10218,7 @@
    "2026-12-10"
   ],
   "melhor": "navegador",
-  "lista_url": "http://www.fiergs.org.br/",
+  "lista_url": "https://fiergs.org.br/",
   "resgate_em": "2026-12-06",
   "resgate_achou": false,
   "modos_ok": [
