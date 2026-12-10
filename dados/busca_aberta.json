@@ -458,9 +458,9 @@
   "d7ae5534dd": {
    "q": "coordenador de planejamento estratégico e financeiro Porto Alegre candidatar-se",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
-   "urls": 16
+   "urls": 27
   },
   "4c3196b836": {
    "q": "contratando analista de controladoria contratos e convênios Gravataí",
@@ -500,7 +500,7 @@
   "04d55b566b": {
    "q": "coordenador de planejamento estratégico e financeiro Gravataí processo seletivo",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -703,7 +703,7 @@
   "35a2537e38": {
    "q": "site:vagas.solides.com.br controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 12
   },
@@ -738,9 +738,9 @@
   "dda16d94c0": {
    "q": "site:gupy.io financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 4
   },
   "36c8d4a004": {
    "q": "\"Intercity Hotéis\" carreiras vagas financeiro \"Porto Alegre\"",
@@ -860,6 +860,34 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "332b16c128": {
+   "q": "site:workable.com planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "03b3ae0750": {
+   "q": "site:myworkdayjobs.com planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "bf8ac43d81": {
+   "q": "vaga gerente financeiro orçamento Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 3
+  },
+  "27e20c51ef": {
+   "q": "vaga analista planejamento financeiro excel Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -868,7 +896,7 @@
    "bloq": 18
   },
   "bing": {
-   "ok": 66,
+   "ok": 74,
    "bloq": 46
   },
   "google": {
@@ -1608,6 +1636,78 @@
   "https://www.ingles.com/ejemplos/contratando%22?lang=es": {
    "d": "2026-12-09",
    "r": "HTTP 403"
+  },
+  "https://dictionary.cambridge.org/dictionary/portuguese-english/financeiro": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/us/dictionary/portuguese-english/financeiro": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.reverso.net/portuguese-english/financeiro": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://www.linguee.com/portuguese-english/translation/financeiro.html": {
+   "d": "2026-12-09",
+   "r": "HTTP 403"
+  },
+  "https://baeckerei-burkard.career.softgarden.de/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://elpro.career.softgarden.de/jobs/54641508/-Initiativbewerbung/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://gerhardi.career.softgarden.de/jobs/61511912/Initiativbewerbung/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://stuermer-gruppe.career.softgarden.de/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://zum-franziskaner.career.softgarden.de/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://haus-nazareth-sig.career.softgarden.de/jobs/65554741/Anerkennungsjahr-2027/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://tristar-hotelgruppe.career.softgarden.de/jobs/69185137/Front-Office-Agent-STARS-/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://rheinassistenz.career.softgarden.de/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://shimadzu-eu.career.softgarden.de/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://wurzbacher.career.softgarden.de/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.vaga.com/company-careers/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://vaga.co.mz/?nexturl=/home": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://vaga.ai/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
+  },
+  "https://rheinassistenz.career.softgarden.de/jobs/61252312/Pers%C3%B6nliche-Assistenz---Initiativbewerbung-m-w-d-/": {
+   "d": "2026-12-09",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -1750,6 +1850,16 @@
    "urls": 36,
    "paginas": 22,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-09",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 8,
+   "bloqueado": 0,
+   "urls": 47,
+   "paginas": 18,
+   "aceitas": 0
   }
  ],
  "ultimo": {
@@ -1757,105 +1867,94 @@
   "resumo": {
    "ignoradas_portais": 4,
    "consultas": 8,
-   "respondeu": 5,
-   "bloqueado": 5,
-   "urls": 36,
-   "paginas": 22,
+   "respondeu": 8,
+   "bloqueado": 0,
+   "urls": 47,
+   "paginas": 18,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 18,
-    "HTTP 403": 3,
-    "HTTP 0": 1
+    "título não é cargo do perfil": 16,
+    "HTTP 403": 2
    },
    "motores": {
     "bing": {
-     "ok": 5,
-     "bloq": 3
-    },
-    "google": {
-     "ok": 0,
-     "bloq": 1
-    },
-    "ddg": {
-     "ok": 0,
-     "bloq": 1
+     "ok": 8,
+     "bloq": 0
     }
    },
    "amostra": [
     {
-     "url": "https://www.dictionary.com/articles/mr-mrs",
-     "titulo": "Mr., Mrs., Miss, and Ms.: What They Mean And How To Use Them",
+     "url": "https://dictionary.cambridge.org/dictionary/portuguese-english/financeiro",
+     "titulo": "Translation of financeiro",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dictionary.cambridge.org/dictionary/english/mr",
-     "titulo": "Meaning of Mr in English",
+     "url": "https://dictionary.cambridge.org/us/dictionary/portuguese-english/financeiro",
+     "titulo": "Translation of financeiro",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://vocaberry.com/vocabulary/personal-titles-mr-mrs-ms-miss/",
-     "titulo": "Personal Titles: Mr., Mrs., Ms., and Miss",
+     "url": "https://baeckerei-burkard.career.softgarden.de/",
+     "titulo": "Karriereseite und Stellenangebote",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dictionary.cambridge.org/us/dictionary/english/mr",
-     "titulo": "Meaning of Mr in English",
+     "url": "https://elpro.career.softgarden.de/jobs/54641508/-Initiativbewerbung/",
+     "titulo": "Initiativbewerbung",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.dictionary.com/browse/mr",
-     "titulo": "MR",
+     "url": "https://gerhardi.career.softgarden.de/jobs/61511912/Initiativbewerbung/",
+     "titulo": "Initiativbewerbung",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://grammarist.com/usage/mr-mrs-ms-and-miss/",
-     "titulo": "Mr., Mrs., Ms. and Miss",
+     "url": "https://stuermer-gruppe.career.softgarden.de/",
+     "titulo": "Karriereseite und Stellenangebote",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://educacao-executiva.fgv.br/produto/controladoria-01tV200000LHR9lIAH",
-     "titulo": "",
+     "url": "https://zum-franziskaner.career.softgarden.de/",
+     "titulo": "Karriereseite und Stellenangebote",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://concursos.estrategia.com/portal/o-que-e-controladoria-confira/",
-     "titulo": "O que é controladoria? confira as atribuições!",
+     "url": "https://haus-nazareth-sig.career.softgarden.de/jobs/65554741/Anerkennungsjahr-2027/",
+     "titulo": "Anerkennungsjahr 2027",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://claranet.gupy.io/jobs/12674876?jobBoardSource=gupy_public_page",
-     "titulo": "Analista de Backoffice Jr",
+     "url": "https://tristar-hotelgruppe.career.softgarden.de/jobs/69185137/Front-Office-Agent-STARS-/",
+     "titulo": "Front Office Agent (STARS)*",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://claranet.gupy.io/jobs/12435157?jobBoardSource=gupy_public_page",
-     "titulo": "Analista de Service Desk PL",
+     "url": "https://rheinassistenz.career.softgarden.de/",
+     "titulo": "Karriereseite und Stellenangebote",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishdict.com/translate/contratando",
-     "titulo": "contratar",
+     "url": "https://shimadzu-eu.career.softgarden.de/",
+     "titulo": "Karriereseite und Stellenangebote",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishdict.com/translate/estamos%20contratando",
-     "titulo": "estamos contratando",
+     "url": "https://wurzbacher.career.softgarden.de/",
+     "titulo": "Karriereseite und Stellenangebote",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-997504954c9bf552f692b42d04c4d3d391831faf.html",
-     "titulo": "What does contratando mean in Spanish?",
+     "url": "https://www.vaga.com/company-careers/",
+     "titulo": "Careers",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishenglish.com/spanish-verbs/contratar/",
-     "titulo": "Contratar Conjugation: to hire, to take on",
+     "url": "https://vaga.co.mz/?nexturl=/home",
+     "titulo": "Vaga",
      "motivo": "título não é cargo do perfil"
     }
    ],
-   "rigor": {
-    "cargo_fora_do_perfil": 1
-   }
+   "listas_abertas": 1
   }
  },
  "dominios": {
@@ -1941,10 +2040,10 @@
    "ult": "2026-12-09"
   },
   "dictionary.cambridge.org": {
-   "vistas": 6,
+   "vistas": 8,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 6
+    "título não é cargo do perfil": 8
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -2049,10 +2148,10 @@
    "ult": "2026-12-09"
   },
   "vaga.com": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -2832,10 +2931,10 @@
    "ult": "2026-12-09"
   },
   "dictionary.reverso.net": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 1
+    "HTTP 403": 2
    },
    "exemplo": "",
    "ult": "2026-12-09"
@@ -2854,6 +2953,123 @@
    "aceitas": 0,
    "rej": {
     "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "linguee.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "baeckerei-burkard.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "elpro.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "gerhardi.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "stuermer-gruppe.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "zum-franziskaner.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "haus-nazareth-sig.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "tristar-hotelgruppe.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "rheinassistenz.career.softgarden.de": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "shimadzu-eu.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "wurzbacher.career.softgarden.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "vaga.co.mz": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-09"
+  },
+  "vaga.ai": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
    },
    "exemplo": "",
    "ult": "2026-12-09"
