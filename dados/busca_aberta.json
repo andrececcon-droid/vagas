@@ -1039,7 +1039,7 @@
   "cbbb04dce6": {
    "q": "site:recrutei.com.br financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 10
   },
@@ -1067,9 +1067,9 @@
   "658d33cf8f": {
    "q": "site:recrutei.com.br controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 0
+   "urls": 7
   },
   "61a10dd7db": {
    "q": "analista de controladoria experiência em liderança de equipes Gravataí",
@@ -1081,9 +1081,9 @@
   "86525877d2": {
    "q": "vaga planejamento financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
-   "urls": 9
+   "urls": 16
   },
   "550c459df4": {
    "q": "\"Ecossistema ARGENTA\" carreiras vagas financeiro \"Porto Alegre\"",
@@ -1109,7 +1109,7 @@
   "dca5d5ab89": {
    "q": "estamos contratando planejamento financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1168,20 +1168,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "21c93eda8a": {
+   "q": "site:teamtailor.com administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "4f6d374f29": {
+   "q": "\"Lojas Renner\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "bd403852e1": {
+   "q": "estamos contratando coordenador administrativo e financeiro Alvorada",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "8f4d35b5f5": {
+   "q": "vaga gerente administrativo Guaíba",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 26
+   "bloq": 27
   },
   "bing": {
-   "ok": 116,
-   "bloq": 84
+   "ok": 122,
+   "bloq": 86
   },
   "google": {
    "ok": 0,
-   "bloq": 25
+   "bloq": 26
   }
  },
  "urls": {
@@ -2544,6 +2572,102 @@
   "https://www.yelp.com/menu/vaga-restaurant-and-bar-encinitas/lounge-and-bar?msockid=0ae4da4dd20c666201edc266d36e6714": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "https://web.whatsapp.com/": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://www.reddit.com/r/paloaltonetworks/comments/ze06ej/block_whatsapp_web_file_transfer/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/whatsapp/comments/hr9lua/cant_scan_qr_code_from_whatsapp_web_please_help/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://discussions.apple.com/docs/DOC-13282": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.reddit.com/r/whatsapp/comments/5qwo2i/whatsapp_web_online_status/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/whatsapp/comments/srkvi5/solution_whatsapp_desktop_app_super_laggy_when/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/whatsapp/comments/4snuwu/whatsapp_web_desktop_app_font_resizing/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/whatsapp/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/whatsapp/comments/uegnc6/whatsapp_web_keeps_showing_1_notification/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/whatsapp/comments/187k0s9/whatsapp_web_consuming_way_too_much_cpu_pc/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://chatgpt.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://chatgpt.com/pt-PT/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://openai.com/index/chatgpt/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://openai.com/pt-BR/index/chatgpt/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://learn.chatgpt.com/docs/web": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://learn.chatgpt.com/docs": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://platform.openai.com/onboarding?app=chat&callbackHost=chatgpt.com": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.axonbr.com.br/senomark": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.axonbr.com.br/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.axonbr.com.br/ultraclip": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.axonbr.com.br/bard-ghiatas": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.axonbr.com.br/bard-magnum": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.axonbr.com.br/dual-trigger": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.axonbr.com.br/bard-ultrawire": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -2796,26 +2920,37 @@
    "urls": 18,
    "paginas": 9,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 6,
+   "bloqueado": 4,
+   "urls": 34,
+   "paginas": 24,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 12,
+   "ignoradas_portais": 3,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 7,
-   "urls": 18,
-   "paginas": 9,
+   "respondeu": 6,
+   "bloqueado": 4,
+   "urls": 34,
+   "paginas": 24,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 7,
-    "HTTP 403": 2
+    "HTTP 400": 1,
+    "HTTP 403": 8,
+    "título não é cargo do perfil": 15
    },
    "motores": {
     "bing": {
-     "ok": 3,
-     "bloq": 5
+     "ok": 6,
+     "bloq": 2
     },
     "google": {
      "ok": 0,
@@ -2828,38 +2963,73 @@
    },
    "amostra": [
     {
-     "url": "https://www.spanishdict.com/translate/grupo",
-     "titulo": "grupo",
+     "url": "https://discussions.apple.com/docs/DOC-13282",
+     "titulo": "Apple Support",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dictionary.cambridge.org/dictionary/spanish-english/grupo",
-     "titulo": "Translation of grupo",
+     "url": "https://chatgpt.com/",
+     "titulo": "ChatGPT",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dle.rae.es/grupo",
-     "titulo": "grupo",
+     "url": "https://chatgpt.com/pt-PT/",
+     "titulo": "ChatGPT",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://concepto.de/grupo/",
-     "titulo": "Grupo",
+     "url": "https://openai.com/index/chatgpt/",
+     "titulo": "Introducing ChatGPT",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://gruppo.com/",
-     "titulo": "Gruppo®",
+     "url": "https://openai.com/pt-BR/index/chatgpt/",
+     "titulo": "Conheça o ChatGPT",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://definicion.de/grupo/",
-     "titulo": "Grupo",
+     "url": "https://learn.chatgpt.com/docs/web",
+     "titulo": "ChatGPT on the web",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.yelp.com/menu/vaga-restaurant-and-bar-encinitas/lounge-and-bar?msockid=0ae4da4dd20c666201edc266d36e6714",
-     "titulo": "Javascript Error Detected",
+     "url": "https://learn.chatgpt.com/docs",
+     "titulo": "Overview",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://platform.openai.com/onboarding?app=chat&callbackHost=chatgpt.com",
+     "titulo": "OpenAI Platform",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.axonbr.com.br/senomark",
+     "titulo": "",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.axonbr.com.br/",
+     "titulo": "Axon Healthcare",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.axonbr.com.br/ultraclip",
+     "titulo": "",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.axonbr.com.br/bard-ghiatas",
+     "titulo": "",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.axonbr.com.br/bard-magnum",
+     "titulo": "",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.axonbr.com.br/dual-trigger",
+     "titulo": "",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -4174,10 +4344,10 @@
    "ult": "2026-12-10"
   },
   "reddit.com": {
-   "vistas": 13,
+   "vistas": 21,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 13
+    "HTTP 403": 21
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -4412,6 +4582,69 @@
    "aceitas": 0,
    "rej": {
     "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "web.whatsapp.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 400": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "discussions.apple.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "chatgpt.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "openai.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "learn.chatgpt.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "platform.openai.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "axonbr.com.br": {
+   "vistas": 7,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 7
    },
    "exemplo": "",
    "ult": "2026-12-10"
