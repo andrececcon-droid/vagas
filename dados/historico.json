@@ -6666,6 +6666,22 @@
    "primeira": "2026-12-09",
    "titulo": "4 Vagas para gerente financeiro - Porto Alegre",
    "ultima": "2026-12-10"
+  },
+  "https://www.glassdoor.com.br/job-listing/gerente-de-controladoria-cont%C3%A1bil-peopleware-rh-jobbol-JV_IC2417359_KO0,47_KE48,54.htm?jl=1010335651767": {
+   "primeira": "2026-12-10",
+   "titulo": "GERENTE DE CONTROLADORIA CONTÁBIL - ... (Peopleware Rh)",
+   "ultima": "2026-12-10",
+   "avisada": true
+  },
+  "https://www.adzuna.com.br/porto-alegre/gerente-financeiro": {
+   "primeira": "2026-12-10",
+   "titulo": "12 Vagas para gerente financeiro - Porto Alegre",
+   "ultima": "2026-12-10"
+  },
+  "https://www.adzuna.com.br/details/5961972859": {
+   "primeira": "2026-12-10",
+   "titulo": "Gestor de Produtos Financeiros | Porto Alegre - RS",
+   "ultima": "2026-12-10"
   }
  },
  "execucoes": [
@@ -6965,9 +6981,9 @@
    "fontes_ok": 49
   },
   {
-   "quando": "10/12/2026 08:29",
-   "vagas": 93,
-   "fontes_ok": 103
+   "quando": "10/12/2026 08:32",
+   "vagas": 95,
+   "fontes_ok": 50
   }
  ],
  "fontes": {
@@ -7012,7 +7028,7 @@
   "Peopleware RH": {
    "falhas": 0,
    "tentou": "2026-12-10",
-   "rodadas": 215,
+   "rodadas": 214,
    "vagas_total": 0
   },
   "Solucionare RH (Pandapé)": {
@@ -7123,7 +7139,7 @@
   "Place RH": {
    "falhas": 0,
    "tentou": "2026-12-10",
-   "rodadas": 160,
+   "rodadas": 159,
    "vagas_total": 0
   },
   "Conecta Talentos": {
@@ -7594,7 +7610,7 @@
    "falhas": 0,
    "tentou": "2026-12-10",
    "rodadas": 130,
-   "vagas_total": 46,
+   "vagas_total": 45,
    "ultima_vaga": "2026-12-10"
   },
   "ULBRA": {
@@ -8285,7 +8301,7 @@
    "ultima_vaga": "2026-12-10"
   },
   "Staff RH (Selecty)": {
-   "falhas": 13,
+   "falhas": 0,
    "tentou": "2026-12-10",
    "rodadas": 75,
    "vagas_total": 0
@@ -9619,6 +9635,18 @@
   "4 vagas para gerente financeiro porto alegre|porto alegre": {
    "primeira": "2026-12-09",
    "url": "https://www.adzuna.com.br/search?cat=1&loc=106495&q=gerente%20financeiro"
+  },
+  "gerente de controladoria contabil|porto alegre": {
+   "primeira": "2026-12-10",
+   "url": "https://www.glassdoor.com.br/job-listing/gerente-de-controladoria-cont%C3%A1bil-peopleware-rh-jobbol-JV_IC2417359_KO0,47_KE48,54.htm?jl=1010335651767"
+  },
+  "12 vagas para gerente financeiro porto alegre|porto alegre": {
+   "primeira": "2026-12-10",
+   "url": "https://www.adzuna.com.br/porto-alegre/gerente-financeiro"
+  },
+  "gestor de produtos financeiros porto alegre rs|porto alegre": {
+   "primeira": "2026-12-10",
+   "url": "https://www.adzuna.com.br/details/5961972859"
   }
  }
 }

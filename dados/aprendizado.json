@@ -292,11 +292,11 @@
    "2026-12-09",
    "2026-12-10"
   ],
-  "rodadas": 113,
-  "lidas_ok": 113,
+  "rodadas": 112,
+  "lidas_ok": 112,
   "dias_lista": 13,
-  "candidatos": 746,
-  "aceitos": 22,
+  "candidatos": 739,
+  "aceitos": 21,
   "erros": {
    "Demorou demais (timeout)": {
     "n": 1,
@@ -452,7 +452,7 @@
   "rodadas": 79,
   "lidas_ok": 45,
   "dias_lista": 8,
-  "candidatos": 147381,
+  "candidatos": 147409,
   "aceitos": 84,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -556,7 +556,7 @@
   "rodadas": 80,
   "lidas_ok": 80,
   "dias_lista": 13,
-  "candidatos": 802,
+  "candidatos": 801,
   "aceitos": 5,
   "erros": {},
   "licoes": [
@@ -1133,11 +1133,11 @@
    "2026-12-09",
    "2026-12-10"
   ],
-  "rodadas": 109,
-  "lidas_ok": 68,
+  "rodadas": 108,
+  "lidas_ok": 67,
   "dias_lista": 7,
-  "candidatos": 880,
-  "aceitos": 176,
+  "candidatos": 860,
+  "aceitos": 172,
   "erros": {
    "HTTP 404 (endereço mudou)": {
     "n": 539,
@@ -4922,7 +4922,7 @@
   "rodadas": 79,
   "lidas_ok": 79,
   "dias_lista": 11,
-  "candidatos": 470,
+  "candidatos": 479,
   "aceitos": 36,
   "erros": {
    "Demorou demais (timeout)": {
@@ -8825,7 +8825,7 @@
   "rodadas": 80,
   "lidas_ok": 80,
   "dias_lista": 13,
-  "candidatos": 1326,
+  "candidatos": 1329,
   "aceitos": 476,
   "erros": {},
   "licoes": [
@@ -10088,9 +10088,9 @@
    "2026-12-10"
   ],
   "rodadas": 75,
-  "lidas_ok": 13,
-  "dias_lista": 8,
-  "candidatos": 150,
+  "lidas_ok": 14,
+  "dias_lista": 9,
+  "candidatos": 168,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
@@ -10118,7 +10118,8 @@
    "2026-12-06",
    "2026-12-07",
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ],
   "melhor": "navegador",
   "lista_url": "https://staffrh.selecty.com.br/",
@@ -10189,7 +10190,7 @@
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 483,
+    "n": 485,
     "ultimo": "2026-12-10"
    }
   },
