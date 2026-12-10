@@ -1,6 +1,18 @@
 {
- "gerado": "10/12/2026 10:19",
+ "gerado": "10/12/2026 10:35",
  "agora": {
+  "quando": "10/12/2026 10:35",
+  "vagas": 120,
+  "reais": 101,
+  "boas": 53,
+  "fontes": 257,
+  "fontes_ok": 19,
+  "falhou": 7,
+  "sem_lista": 3,
+  "velhas": 10,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "10/12/2026 10:19",
   "vagas": 116,
   "reais": 97,
@@ -12,31 +24,7 @@
   "velhas": 10,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "10/12/2026 10:15",
-  "vagas": 96,
-  "reais": 73,
-  "boas": 35,
-  "fontes": 257,
-  "fontes_ok": 20,
-  "falhou": 5,
-  "sem_lista": 3,
-  "velhas": 7,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "09/12/2026 10:59",
-   "vagas": 80,
-   "reais": 54,
-   "boas": 23,
-   "fontes": 256,
-   "fontes_ok": 20,
-   "falhou": 7,
-   "sem_lista": 3,
-   "velhas": 7,
-   "resgatadas": 3
-  },
   {
    "quando": "09/12/2026 11:11",
    "vagas": 79,
@@ -192,13 +180,25 @@
    "sem_lista": 4,
    "velhas": 10,
    "resgatadas": 3
+  },
+  {
+   "quando": "10/12/2026 10:35",
+   "vagas": 120,
+   "reais": 101,
+   "boas": 53,
+   "fontes": 257,
+   "fontes_ok": 19,
+   "falhou": 7,
+   "sem_lista": 3,
+   "velhas": 10,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
-   "vagas": 44,
-   "boas": 27,
+   "vagas": 47,
+   "boas": 28,
    "velhas": 3
   },
   {
@@ -250,13 +250,13 @@
    "velhas": 0
   },
   {
-   "fonte": "Stanton Chase Brasil",
-   "vagas": 1,
+   "fonte": "Page Executive",
+   "vagas": 2,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Page Executive",
+   "fonte": "Stanton Chase Brasil",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
@@ -265,14 +265,14 @@
  "status_fontes": {
   "OK, com vagas compatíveis": 19,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 29,
-  "Falhou": 5,
+  "Carregou, sem vaga compatível hoje": 30,
+  "Falhou": 7,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 175,
   "Carregou, vagas já listadas por outra fonte": 3,
-  "Não achou a lista de vagas (ficou na página inicial)": 4,
-  "Carregou, vagas descartadas pelos filtros": 10,
+  "Não achou a lista de vagas (ficou na página inicial)": 3,
+  "Carregou, vagas descartadas pelos filtros": 8,
   "Abriu a página, mas sem nenhuma vaga listada": 1
  },
  "consertar": [
@@ -289,6 +289,13 @@
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Place RH",
+   "url": "https://www.placerh.com.br/LoginHandler.ashx",
+   "grupo": "Favorita",
+   "status": "Falhou",
+   "detalhe": "HTTP 404 · 2 página(s) visitada(s) · lista: não encontrada"
   },
   {
    "nome": "Staff RH (Selecty)",
@@ -319,13 +326,6 @@
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Feevale",
-   "url": "https://www.feevale.br/",
-   "grupo": "Empresa",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 5 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
    "url": "https://www.glassdoor.com.br/Vaga/porto-alegre-gerente-administrativo-financeiro-vagas-SRCH_IL.0,12_IC2417359_KO13,46.htm",
    "grupo": "Agregador",
@@ -338,6 +338,13 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada"
   }
  ],
  "cobertura_cargos": {
@@ -362,18 +369,18 @@
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 26,
-   "boas": 18
+   "vagas": 28,
+   "boas": 19
   }
  },
  "lacunas": [],
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "19 das 116 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 97 vagas reais hoje.",
+  "19 das 120 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 101 vagas reais hoje.",
   "10 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "44 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "5 fontes falharam e 4 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
+  "46 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "7 fontes falharam e 3 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": [
