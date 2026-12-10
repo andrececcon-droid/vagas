@@ -1,7 +1,7 @@
 {
- "quando": "09/12/2026 09:56",
+ "quando": "10/12/2026 08:29",
  "testadas": 253,
- "abriram": 197,
+ "abriram": 198,
  "resolveram": [
   "Busca aberta na web (DuckDuckGo, Bing, Google) por cargo e competência",
   "Recrutei – Porto Alegre",
@@ -24,6 +24,7 @@
   "Vagas.com – controladoria POA",
   "99jobs",
   "Resch RH",
+  "INTRA",
   "Adecco Brasil",
   "ManpowerGroup Brasil",
   "Sólides Vagas (portal)",
@@ -32,7 +33,6 @@
   "Staff RH (site)",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
-  "Vagas POA",
   "Grupo Selpe",
   "CIEE-RS",
   "Randstad Brasil (POA)",
@@ -74,11 +74,6 @@
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "INTRA",
-   "url": "https://intra.com.br/",
-   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Cursor RH",
@@ -347,19 +342,21 @@
   }
  ],
  "resgatadas": 4,
- "abriram_sem_lista": 69,
- "caca_tentativas": 1949,
+ "abriram_sem_lista": 70,
+ "caca_tentativas": 2015,
  "caca_achou": [
   "Grupo Foco",
   "Abler",
   "Yellow.rec",
   "Funcional RH",
   "AP RH",
+  "Vagas POA",
   "Ponto Currículo",
   "Talentos do Sul",
   "Luandre RH",
   "Base RH",
   "Desenvolver RH",
+  "Feevale",
   "ULBRA",
   "Grupo Zaffari",
   "Ritter Hotéis",
@@ -371,14 +368,14 @@
   "Incentiva Recursos Humanos",
   "Cabalheiro Consultores",
   "Resilience Assessoria",
+  "Meta Recursos Humanos",
   "Ser Recursos Humanos",
   "RH Estratégico RS",
-  "Premium RH",
-  "Infojobs POA – Gerente financeiro"
+  "Premium RH"
  ],
  "modos": {
-  "direto": 90,
-  "cabecalho": 86,
+  "direto": 82,
+  "cabecalho": 94,
   "navegador": 10
  }
 }

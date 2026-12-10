@@ -108,7 +108,7 @@
   "081e5a5951": {
    "q": "especialista de informações gerenciais Sapiranga candidatar-se",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -136,16 +136,16 @@
   "a70077a5b0": {
    "q": "especialista de informações gerenciais Novo Hamburgo processo seletivo",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
-   "urls": 0
+   "urls": 7
   },
   "a35607cd56": {
    "q": "vaga especialista de informações gerenciais Gravataí",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 4,
    "hits": 0,
-   "urls": 0
+   "urls": 3
   },
   "e466d0d4c5": {
    "q": "coordenador financeiro experiência em tesouraria e crédito Gravataí",
@@ -171,7 +171,7 @@
   "e1c268c6e0": {
    "q": "estamos contratando gerente administrativo Porto Alegre",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -248,9 +248,9 @@
   "4ff731f5f8": {
    "q": "consultor financeiro São Leopoldo processo seletivo",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 4,
    "hits": 0,
-   "urls": 0
+   "urls": 19
   },
   "b6f029049b": {
    "q": "contratando coordenador financeiro relatórios gerenciais e indicadores Porto Alegre",
@@ -402,7 +402,7 @@
   "37782e13e5": {
    "q": "estamos contratando coordenador de planejamento estratégico e financeiro Sapiranga",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 4,
    "hits": 0,
    "urls": 3
   },
@@ -626,7 +626,7 @@
   "1c9bb183a2": {
    "q": "site:vagas.solides.com.br planejamento financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 9
   },
@@ -675,9 +675,9 @@
   "8757d50e4f": {
    "q": "site:myworkdayjobs.com financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 17
   },
   "86296bbba7": {
    "q": "analista de controladoria experiência em contratos e convênios Porto Alegre",
@@ -710,7 +710,7 @@
   "83a5411cfc": {
    "q": "site:kenoby.com financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 7
   },
@@ -724,9 +724,9 @@
   "fe7c5101e3": {
    "q": "vaga especialista de informações gerenciais Eldorado do Sul",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 2
   },
   "5b36a52dd7": {
    "q": "site:teamtailor.com contas a pagar \"Porto Alegre\"",
@@ -766,9 +766,9 @@
   "5e0b499258": {
    "q": "site:lever.co financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 9
   },
   "85360ce92a": {
    "q": "site:workable.com financeiro \"Porto Alegre\"",
@@ -836,7 +836,7 @@
   "5908179980": {
    "q": "site:kenoby.com financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -871,9 +871,9 @@
   "03b3ae0750": {
    "q": "site:myworkdayjobs.com planejamento financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 10
   },
   "bf8ac43d81": {
    "q": "vaga gerente financeiro orçamento Cachoeirinha",
@@ -899,7 +899,7 @@
   "67eac0660a": {
    "q": "site:abler.com.br controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -916,20 +916,328 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "53c75a69cc": {
+   "q": "\"Oleoplan\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "dc8b19d5e7": {
+   "q": "site:myworkdayjobs.com contas a pagar \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "ea8e7b2a3e": {
+   "q": "\"HT Micron\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "add0fd20c9": {
+   "q": "\"KLEY HERTZ FARMACÊUTICA S/A\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7505754202": {
+   "q": "site:totvs.app controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "21c93eda8a": {
+   "q": "site:teamtailor.com administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7e070ada51": {
+   "q": "\"Edenred\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "bbaa3a589a": {
+   "q": "\"HT Micron\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "36a0b00927": {
+   "q": "\"Unicred\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "3fe7e352b4": {
+   "q": "\"Umana Brasil\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "137bb7c9af": {
+   "q": "site:workable.com controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c5614a0e83": {
+   "q": "analista planejamento financeiro experiência em relatórios gerenciais e indicadores Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 3
+  },
+  "52b31ff0c7": {
+   "q": "estamos contratando gestor administrativo e financeiro Sapiranga",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "938840c538": {
+   "q": "contratando analista financeiro faturamento e cobrança Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "95b7dafebe": {
+   "q": "vaga analista de controladoria fechamento contábil Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "e1b76b06fe": {
+   "q": "gerente financeiro experiência em contratos e convênios Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "18f89f8f1d": {
+   "q": "vaga consultor financeiro Eldorado do Sul",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 2
+  },
+  "d72b235083": {
+   "q": "vaga analista financeiro faturamento e cobrança Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "8973d0a328": {
+   "q": "contratando coordenador financeiro contas a pagar e receber Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "41baeac1eb": {
+   "q": "estamos contratando consultor financeiro Sapiranga",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "d599ccf175": {
+   "q": "vaga gerente financeiro custos e margem Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "872c4f7dfa": {
+   "q": "vaga analista financeiro tesouraria e crédito Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "e70b001980": {
+   "q": "site:vagas.solides.com.br financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "49d61acfd3": {
+   "q": "\"Baterias Moura\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "0e7a8e7ea6": {
+   "q": "\"BUZIN TRANSPORTES E COMERCIO LTDA\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f778ef01ab": {
+   "q": "site:lever.co contas a pagar \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "afbe951262": {
+   "q": "site:pandape.com.br financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "a2fb990e8f": {
+   "q": "site:gupy.io administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "4f6d374f29": {
+   "q": "\"Lojas Renner\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "2cac2879f0": {
+   "q": "site:gupy.io controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "8202e21caf": {
+   "q": "site:gupy.io planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "b234710cb7": {
+   "q": "\"BERTUZZI ASSESSORIA E GESTAO DE NEGOCIOS LTDA\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f99d19dc3e": {
+   "q": "site:totvs.app financeiro \"Rio Grande do Sul\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c142768cba": {
+   "q": "vaga analista planejamento financeiro contas a pagar e receber Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "301c44c38d": {
+   "q": "vaga consultor financeiro Sapiranga",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "5781c43ec5": {
+   "q": "vaga analista de controladoria contas a pagar e receber Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "832bac065b": {
+   "q": "contratando analista planejamento financeiro conciliação Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "fc18280506": {
+   "q": "planejamento financeiro Sapucaia do Sul processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "a3ab7f94dd": {
+   "q": "contratando coordenador financeiro fechamento contábil Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 9
+  },
+  "9e8c9965ee": {
+   "q": "analista financeiro experiência em custos e margem Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "88e6b41175": {
+   "q": "contratando gerente financeiro relatórios gerenciais e indicadores Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d0d3fe1a7b": {
+   "q": "vaga gerente financeiro fluxo de caixa Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "85f65be911": {
+   "q": "vaga gerente financeiro orçamento Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 1
+  },
+  "ebcf19c057": {
+   "q": "coordenador administrativo e financeiro Guaíba processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 18
+   "bloq": 90
   },
   "bing": {
-   "ok": 78,
-   "bloq": 50
+   "ok": 123,
+   "bloq": 77
   },
   "google": {
    "ok": 0,
-   "bloq": 17
+   "bloq": 89
   }
  },
  "urls": {
@@ -1796,6 +2104,546 @@
   "https://www.ingles.com/traductor/estamos": {
    "d": "2026-12-10",
    "r": "HTTP 403"
+  },
+  "https://landmarkstrategy.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://thelandmarkcorp.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://landmarkstrategy.com/contact/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://thelandmarkcorp.com/about/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "http://lmstrategies.com/": {
+   "d": "2026-12-10",
+   "r": "vaga encerrada"
+  },
+  "https://www.bbb.org/us/ny/west-seneca/profile/debt-buyers/landmark-strategy-group-llc-0041-236014472": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.vineyardutah.gov/business_detail_T13_R617.php": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://en.bmc-medical.com/col224/72": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://en.bmc-medical.com/index.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://oa.bmc-medical.com/wui/index.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "http://pt-br.bmc-medical.com/pt/col1468/19353": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://es-la.bmc-medical.com/esp/col1239/19228": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.bmc-medical.com/col111/21.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://fr.bmc-medical.com/fra/col1006/index": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenred.com/en": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://myaccount.edenredbenefits.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenred.it/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.edenredbenefits.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://client.edenredplus.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://clientes.edenred.es/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://edenred.cl/inicio-sesion/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenred.mx/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://nowy.myedenred.pl/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenred.fr/page/bienvenue-dans-votre-espace-client": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.unicreditgroup.eu/en/press-media.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://markets.ft.com/data/equities/tearsheet/profile?s=UNCFF:PKL": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://bankzop.com/brazilian-banks/unicred-do-brasil/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.borsaitaliana.it/borsa/search/scheda.html?code=IT0005239360": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://portal.gupy.io/job-search/term=unicred": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.bcb.gov.br/fis/tarifas/htms/00315557a.asp?frame=1": {
+   "d": "2026-12-10",
+   "r": "HTTP 0"
+  },
+  "https://www.abcdacomunicacao.com.br/unicred-do-brasil-recebe-selo-ouro-no-programa-patrocinadores-do-futuro/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://passageirodeprimeira.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.finanznachrichten.de/nachrichten-aktien/unicredit-spa.htm": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://atlaspublico.com.br/empresa/00315557000545": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://web.whatsapp.com/": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://www.whatsapp.com/": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://www.whatsapp.com/download": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://wa.me/": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://faq.whatsapp.com/497209988909970": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://www.whatsapp.com/?lang=pt": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://faq.whatsapp.com/1324084875126592/": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://blog.whatsapp.com/whats-app-web": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://www.whatsapp.com/messaging": {
+   "d": "2026-12-10",
+   "r": "HTTP 400"
+  },
+  "https://sites.uel.br/proex/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://sites.uel.br/proex/sistemas/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://sites.uel.br/proex/editais/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://sites.uel.br/proex/programas-e-projetos/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://sites.uel.br/proex/canais-de-atendimento/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://sites.uel.br/proex/por-extenso-2025/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://portal.uel.br/portais/pro-reitorias/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://sistemas.uel.br/index2": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.uel.br/documentos/pages/certificados.php": {
+   "d": "2026-12-10",
+   "r": "HTTP 502"
+  },
+  "https://vagajobs.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=37978d7062b463e13b0b955b634962ee": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://novamedic.es/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://novamedic.es/equipo-medico/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://novamedic.es/servicios/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://novamedic.es/valoracion-alopecia-gratuita/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://novamedic.es/clients/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://novamedic.es/dra-maria-jose-barba/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://novamedic.es/clinica-capilar-madrid/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=33a688970bc4620532ff90bc0a2f63bd": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://carreiras.itau.com.br/vaga/sao-paulo/vem-ser-ituber-oportunidades-para-pessoas-com-deficiencia-todo-o-brasil/35299/33052783584": {
+   "d": "2026-12-10",
+   "r": "HTTP 404"
+  },
+  "https://carreiras.itau.com.br/vaga/sao-paulo/coordenacao-de-planejamento-e-analise-financeira/35299/100503312576": {
+   "d": "2026-12-10",
+   "r": "HTTP 404"
+  },
+  "https://carreiras.itau.com.br/vaga/sao-paulo/anl-sv-merc-capit/35299/101574015888": {
+   "d": "2026-12-10",
+   "r": "HTTP 404"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=35c6e1bd651e65de0934f99664c0646e": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.hondaoftomballenespanol.com/meet-our-staff/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.hondaoftomballenespanol.com/buscar/2026-cvt-6-speed-manual-7-speed-auto-shift-manual-2026/?fe=26:30&q=2026&tn=216&tn=293&tn=7022&yr=2026": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.hondaoftomballenespanol.com/buscar/2026-cvt-7-speed-auto-shift-manual-2026/?fe=26:30&fe=31:35&q=2026&tn=216&tn=7022&yr=2026": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.hondaoftomballenespanol.com/buscar/2026-cvt-6-speed-automatic-6-speed-manual-2026/?fe=26:30&q=2026&tn=216&tn=281&tn=293&yr=2026": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.hondaoftomballenespanol.com/buscar/2026-honda-cvt-7-speed-auto-shift-manual-2026/?fe=26:30&fe=41:45&mk=23&q=2026&tn=216&tn=7022&yr=2026": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.hondaoftomballenespanol.com/buscar/2026-cvt/?fe=26:30&lc=5303&tn=216&yr=2026": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.hondaoftomballenespanol.com/buscar/2026-cvt-e-cvt-8-speed-dual-clutch-8-speed-cvt/?tn=216&tn=68871&tn=69896&tn=74423&yr=2026": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=14e10eeff9a566d5120916c4f865676b": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=05d37b27f9d36cd31a1b630cf8296d78": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=078366b73d536ad609017e9c3cd86b01": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=32f754f3a07a67dc22384cd8a16766d2": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.spotify.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://open.spotify.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://open.spotify.com/intl-es": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://accounts.spotify.com/en/login": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spotify.com/us/download/windows/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://accounts.spotify.com/pt-BR/login": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://spotify.link/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://members.spotify.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://open.spotify.com/browse/home": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://open.spotify.com/download/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://privateplay.vip/creators/eduarda-quiarelli": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://cnnamador.com/search/quiarelli-eduarda/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://cnnamador.com/search/%E2%80%AAeduarda-quiarelli%E2%80%AC/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://en.cnnamador.com/search/quiarelli-eduarda/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.erome.com/search?q=eduarda+gutierrez": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.xvideosincesto.com/293b83-tiktoker-eduarda-a-dudinha-transando-pelada-vazou-dando-cuzinho-2025/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://fappeningbook.com/eduarda-quiarelli-nude/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.erome.com/search?q=eduarda": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://fapachi.com/eduarda-quiarelli/media/0010": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://pt.erome.com/search?q=eduarda+quiarelli": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.amazon.com/baterias/s?k=baterias": {
+   "d": "2026-12-10",
+   "r": "HTTP 503"
+  },
+  "https://bateriasonline.com/es/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.walmart.com/cp/batteries/1076905": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.walmart.com/c/kp/baterias-para-autos": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://baterias.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.lowes.com/c/Batteries-Electrical?msockid=013ea72d804c63d311d6bf06812c6261": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.interstatebatteries.com/es/locations/interstate-batteries-of-miami-and-florida-keys-fl": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://locations.oreillyauto.com/es-us/fl/miami/baterias-5154.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://baterias.com/baterias": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.batteriesplus.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://obsproject.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://forum.murthy.com/topic/158123-expired-i-94-but-valid-h1-b-visa-till-april-2025/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/152481-i94-date-issue-while-entering-usa-with-new-i797/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/153142-shortened-i-94-at-cbp-deferred-inspection-site/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/159727-i-94-issue-with-expired-passport/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/160135-h1b-b2-h1b-with-i-140-approved/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/160313-can-h4-stay-us-even-after-240-days-of-i94-expiry-date/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/160643-i797-i94-not-matching/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/157281-admit-date-difference-between-i94-i797a-date/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/159322-updating-i-94-with-latest-i-797/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://forum.murthy.com/topic/160087-i94-didnt-get-updated-with-new-i797/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=3c57dbc2fd9464a02225c3e9fc35659b": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=2c3151b5b4ce63011061499eb5bf628a": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=3b6b4510343669c30b2e5d3b354d6805": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=281ba6e953cb615d3eeebec2522860bc": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=23e60b3fa741690c3da61314a6936829": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://chatgpt.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://chatgpt.com/?locale=pt-BR": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://openai.com/index/chatgpt/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://platform.openai.com/onboarding?app=chat": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://m.chatgpt.com/pt-BR/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://deepai.org/chat/gpt-chat": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://learn.chatgpt.com/docs/web": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://openai.com/index/start-using-chatgpt-instantly/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://learn.chatgpt.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=2bb3d0b273de6d7a388ec89972656c92": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=03f7e58a30fa67e825d1fda1319a663b": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=1b6cc67c7a1b66f13005de577b6467fc": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
   }
  },
  "historico": [
@@ -1958,87 +2806,126 @@
    "urls": 25,
    "paginas": 15,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": true,
+   "consultas": 36,
+   "respondeu": 24,
+   "bloqueado": 84,
+   "urls": 95,
+   "paginas": 77,
+   "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": true,
+   "consultas": 36,
+   "respondeu": 21,
+   "bloqueado": 87,
+   "urls": 80,
+   "paginas": 58,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 15,
-   "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 4,
-   "urls": 25,
-   "paginas": 15,
+   "ignoradas_portais": 30,
+   "consultas": 36,
+   "respondeu": 21,
+   "bloqueado": 87,
+   "urls": 80,
+   "paginas": 58,
    "aceitas": 0,
    "rejeitadas": {
-    "HTTP 403": 3,
-    "título não é cargo do perfil": 12
+    "título não é cargo do perfil": 37,
+    "HTTP 403": 20,
+    "HTTP 503": 1
    },
    "motores": {
     "bing": {
-     "ok": 4,
-     "bloq": 4
+     "ok": 21,
+     "bloq": 15
+    },
+    "google": {
+     "ok": 0,
+     "bloq": 36
+    },
+    "ddg": {
+     "ok": 0,
+     "bloq": 36
     }
    },
    "amostra": [
     {
-     "url": "https://www.chubb.com/br-pt/claims.html",
-     "titulo": "Bem Vindo ao Portal de Sinistros da Chubb",
+     "url": "https://www.spotify.com/",
+     "titulo": "Spotify",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.chubbtravelinsurance.com/cti/br-pt/home/claims.html",
-     "titulo": "Sinistros",
+     "url": "https://open.spotify.com/",
+     "titulo": "Spotify",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.chubb.com/br-pt/claims/abra-um-sinistro.html",
-     "titulo": "Cada sinistro é um compromisso da Chubb",
+     "url": "https://open.spotify.com/intl-es",
+     "titulo": "Spotify",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://la.studio.chubb.com/myaccount/br/nubank/cellphone/default/es-PRT",
-     "titulo": "MyAccount",
+     "url": "https://accounts.spotify.com/en/login",
+     "titulo": "Welcome back",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://brportal.chubb.com/portal/apolicedigital.aspx?sid=WZYP",
-     "titulo": "Chubb Seguros",
+     "url": "https://www.spotify.com/us/download/windows/",
+     "titulo": "Windows download",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.chubbtravelinsurance.com/cti/br-pt/home/contact.html",
-     "titulo": "Contato Chubb Seguros",
+     "url": "https://accounts.spotify.com/pt-BR/login",
+     "titulo": "Olá de novo",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://clientes.chubb.com/",
-     "titulo": "Portal Clientes",
+     "url": "https://spotify.link/",
+     "titulo": "Spotify",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.segurofacil.com.br/seguradora/chubb-seguros",
-     "titulo": "Chubb Seguros",
+     "url": "https://members.spotify.com/",
+     "titulo": "Spotify",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://la.studio.chubb.com/myaccount/br/chubb/default/default/es-PRT",
-     "titulo": "MyAccount",
+     "url": "https://open.spotify.com/browse/home",
+     "titulo": "Spotify",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://segurospessoais.chubbinsured.com/",
-     "titulo": "Chubb",
+     "url": "https://open.spotify.com/download/",
+     "titulo": "Spotify",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://es.thefreedictionary.com/estamos",
-     "titulo": "estar",
+     "url": "https://privateplay.vip/creators/eduarda-quiarelli",
+     "titulo": "Eduarda Quiarelli",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.wordhippo.com/what-is/the-meaning-of/spanish-word-estamos.html",
-     "titulo": "What does estamos mean in Spanish?",
+     "url": "https://cnnamador.com/search/quiarelli-eduarda/",
+     "titulo": "quiarelli eduarda Videos (340 Resultados)",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://cnnamador.com/search/%E2%80%AAeduarda-quiarelli%E2%80%AC/",
+     "titulo": "‪eduarda quiarelli‬ Videos (340 Resultados)",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://en.cnnamador.com/search/quiarelli-eduarda/",
+     "titulo": "quiarelli eduarda (340 Resultados)",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -2199,13 +3086,13 @@
    "ult": "2026-12-09"
   },
   "yelp.com": {
-   "vistas": 4,
+   "vistas": 19,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 4
+    "HTTP 403": 19
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "opentable.com": {
    "vistas": 1,
@@ -3241,6 +4128,663 @@
    },
    "exemplo": "",
    "ult": "2026-12-10"
+  },
+  "landmarkstrategy.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "thelandmarkcorp.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "lmstrategies.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "vaga encerrada": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "bbb.org": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "vineyardutah.gov": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "en.bmc-medical.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "oa.bmc-medical.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "pt-br.bmc-medical.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "es-la.bmc-medical.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "bmc-medical.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "fr.bmc-medical.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "edenred.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "myaccount.edenredbenefits.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "edenred.it": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "edenredbenefits.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "client.edenredplus.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "clientes.edenred.es": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "edenred.cl": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "edenred.mx": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "nowy.myedenred.pl": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "edenred.fr": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "unicreditgroup.eu": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "markets.ft.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "bankzop.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "borsaitaliana.it": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "portal.gupy.io": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "bcb.gov.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 0": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "abcdacomunicacao.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "passageirodeprimeira.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "finanznachrichten.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "atlaspublico.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "web.whatsapp.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 400": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "whatsapp.com": {
+   "vistas": 4,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 400": 4
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "wa.me": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 400": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "faq.whatsapp.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 400": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "blog.whatsapp.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 400": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "sites.uel.br": {
+   "vistas": 6,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 6
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "portal.uel.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "sistemas.uel.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "uel.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 502": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "vagajobs.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "novamedic.es": {
+   "vistas": 7,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 7
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "carreiras.itau.com.br": {
+   "vistas": 3,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 404": 3
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "hondaoftomballenespanol.com": {
+   "vistas": 7,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 7
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "spotify.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "open.spotify.com": {
+   "vistas": 4,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 4
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "accounts.spotify.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "spotify.link": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "members.spotify.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "privateplay.vip": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "cnnamador.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "en.cnnamador.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "erome.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "xvideosincesto.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "fappeningbook.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "fapachi.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "pt.erome.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "amazon.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 503": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "bateriasonline.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "walmart.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "baterias.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "lowes.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "interstatebatteries.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "locations.oreillyauto.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "batteriesplus.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "obsproject.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "forum.murthy.com": {
+   "vistas": 10,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 10
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "chatgpt.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "openai.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "platform.openai.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "m.chatgpt.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "deepai.org": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "learn.chatgpt.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
   }
  },
  "titulos": {},
@@ -3277,10 +4821,10 @@
  "sugestoes_regra": [],
  "ats": {
   "Gupy": {
-   "paginas": 16,
+   "paginas": 17,
    "aceitas": 0,
    "listas": 1,
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   }
  }
 }
