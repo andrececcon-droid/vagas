@@ -983,7 +983,7 @@
   "a2549d8c75": {
    "q": "site:abler.com.br contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 1
   },
@@ -997,7 +997,7 @@
   "cd31e03807": {
    "q": "planejamento financeiro Cachoeirinha processo seletivo",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -1011,7 +1011,7 @@
   "7e1aef754e": {
    "q": "site:abler.com.br financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 2
   },
@@ -1081,9 +1081,9 @@
   "86525877d2": {
    "q": "vaga planejamento financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 7
+   "urls": 9
   },
   "550c459df4": {
    "q": "\"Ecossistema ARGENTA\" carreiras vagas financeiro \"Porto Alegre\"",
@@ -1140,20 +1140,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 8
+  },
+  "d69e1db1a6": {
+   "q": "site:teamtailor.com planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "b8e672b578": {
+   "q": "\"Grupo Studio\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "db47f92799": {
+   "q": "gerente administrativo Alvorada candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "86a8899de2": {
+   "q": "analista financeiro experiência em planejamento financeiro Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 25
+   "bloq": 26
   },
   "bing": {
-   "ok": 113,
-   "bloq": 79
+   "ok": 116,
+   "bloq": 84
   },
   "google": {
    "ok": 0,
-   "bloq": 24
+   "bloq": 25
   }
  },
  "urls": {
@@ -2480,6 +2508,42 @@
   "https://www.dizionario-italiano.it/dizionario-italiano.php?lemma=ANALISTA100": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/grupo": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/dictionary/spanish-english/grupo": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dle.rae.es/grupo": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://concepto.de/grupo/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.yelp.com/search?find_desc=grupo&find_loc=Carson%2C+CA&msockid=0ad7e0ec791567152fc8f8c7784f668f": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://gruppo.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://definicion.de/grupo/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.yelp.com/biz/vaga-restaurant-and-bar-encinitas?msockid=0ae4da4dd20c666201edc266d36e6714": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.yelp.com/menu/vaga-restaurant-and-bar-encinitas/lounge-and-bar?msockid=0ae4da4dd20c666201edc266d36e6714": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -2722,82 +2786,80 @@
    "urls": 39,
    "paginas": 12,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 7,
+   "urls": 18,
+   "paginas": 9,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 11,
+   "ignoradas_portais": 12,
    "consultas": 8,
-   "respondeu": 6,
-   "bloqueado": 2,
-   "urls": 39,
-   "paginas": 12,
+   "respondeu": 3,
+   "bloqueado": 7,
+   "urls": 18,
+   "paginas": 9,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 11,
-    "HTTP 403": 1
+    "título não é cargo do perfil": 7,
+    "HTTP 403": 2
    },
    "motores": {
     "bing": {
-     "ok": 6,
-     "bloq": 2
+     "ok": 3,
+     "bloq": 5
+    },
+    "google": {
+     "ok": 0,
+     "bloq": 1
+    },
+    "ddg": {
+     "ok": 0,
+     "bloq": 1
     }
    },
    "amostra": [
     {
-     "url": "http://contas.acesso.gov.br/",
-     "titulo": "gov.br",
+     "url": "https://www.spanishdict.com/translate/grupo",
+     "titulo": "grupo",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://consultas.contraloria.gob.do/extranet/ConsultaGBCE/Index",
-     "titulo": "Consulta Empleados del Estado",
+     "url": "https://dictionary.cambridge.org/dictionary/spanish-english/grupo",
+     "titulo": "Translation of grupo",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.dicio.com.br/financeiros/",
-     "titulo": "financeiros",
+     "url": "https://dle.rae.es/grupo",
+     "titulo": "grupo",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://economipedia.com/definiciones/analista.html",
-     "titulo": "Analista: qué es, qué hace, tipos y requisitos clave",
+     "url": "https://concepto.de/grupo/",
+     "titulo": "Grupo",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.treccani.it/vocabolario/analista/",
-     "titulo": "Analista",
+     "url": "https://gruppo.com/",
+     "titulo": "Gruppo®",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://definicion.de/analista/",
-     "titulo": "Analista",
+     "url": "https://definicion.de/grupo/",
+     "titulo": "Grupo",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.spanishdict.com/translate/analista",
-     "titulo": "analista",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://dle.rae.es/analista",
-     "titulo": "analista 1",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.humansolutionsbrasil.com.br/artigos/analista",
-     "titulo": "Analista: quem pode ser, atribuições, tipos de analista e salário",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.randstad.it/candidato/lavori-piu-richiesti/analista/",
-     "titulo": "lavorare come analista",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dizionario-italiano.it/dizionario-italiano.php?lemma=ANALISTA100",
-     "titulo": "analìsta",
+     "url": "https://www.yelp.com/menu/vaga-restaurant-and-bar-encinitas/lounge-and-bar?msockid=0ae4da4dd20c666201edc266d36e6714",
+     "titulo": "Javascript Error Detected",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -2805,10 +2867,10 @@
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 11,
+   "vistas": 12,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 11
+    "título não é cargo do perfil": 12
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -2877,19 +2939,19 @@
    "ult": "2026-12-09"
   },
   "dle.rae.es": {
-   "vistas": 7,
+   "vistas": 8,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 7
+    "título não é cargo do perfil": 8
    },
    "exemplo": "",
    "ult": "2026-12-10"
   },
   "dictionary.cambridge.org": {
-   "vistas": 11,
+   "vistas": 12,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 11
+    "título não é cargo do perfil": 12
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -2950,19 +3012,20 @@
    "ult": "2026-12-09"
   },
   "definicion.de": {
-   "vistas": 3,
+   "vistas": 4,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 4
    },
    "exemplo": "",
    "ult": "2026-12-10"
   },
   "yelp.com": {
-   "vistas": 19,
+   "vistas": 22,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 19
+    "HTTP 403": 21,
+    "título não é cargo do perfil": 1
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -4327,6 +4390,24 @@
    "ult": "2026-12-10"
   },
   "dizionario-italiano.it": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "concepto.de": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "gruppo.com": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {
