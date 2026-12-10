@@ -1,6 +1,18 @@
 {
- "gerado": "09/12/2026 18:44",
+ "gerado": "09/12/2026 21:51",
  "agora": {
+  "quando": "09/12/2026 21:51",
+  "vagas": 94,
+  "reais": 71,
+  "boas": 33,
+  "fontes": 257,
+  "fontes_ok": 19,
+  "falhou": 7,
+  "sem_lista": 3,
+  "velhas": 7,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "09/12/2026 18:44",
   "vagas": 94,
   "reais": 71,
@@ -12,31 +24,7 @@
   "velhas": 7,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "09/12/2026 17:16",
-  "vagas": 94,
-  "reais": 70,
-  "boas": 31,
-  "fontes": 257,
-  "fontes_ok": 21,
-  "falhou": 6,
-  "sem_lista": 3,
-  "velhas": 7,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "09/12/2026 08:15",
-   "vagas": 77,
-   "reais": 52,
-   "boas": 21,
-   "fontes": 256,
-   "fontes_ok": 20,
-   "falhou": 5,
-   "sem_lista": 3,
-   "velhas": 7,
-   "resgatadas": 3
-  },
   {
    "quando": "09/12/2026 08:25",
    "vagas": 79,
@@ -192,6 +180,18 @@
    "sem_lista": 3,
    "velhas": 7,
    "resgatadas": 3
+  },
+  {
+   "quando": "09/12/2026 21:51",
+   "vagas": 94,
+   "reais": 71,
+   "boas": 33,
+   "fontes": 257,
+   "fontes_ok": 19,
+   "falhou": 7,
+   "sem_lista": 3,
+   "velhas": 7,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
@@ -263,10 +263,10 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 20,
+  "OK, com vagas compatíveis": 19,
   "Não rodou: falta cadastrar a chave da API": 1,
   "Carregou, sem vaga compatível hoje": 29,
-  "Falhou": 6,
+  "Falhou": 7,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 174,
@@ -339,6 +339,13 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -374,7 +381,7 @@
   "23 das 94 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 71 vagas reais hoje.",
   "7 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
   "37 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "6 fontes falharam e 3 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
+  "7 fontes falharam e 3 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": [
@@ -382,43 +389,43 @@
    "titulo": "Analista de Controladoria (CÓPIA)",
    "empresa": "INSPIRARH",
    "url": "https://inspirarh.gupy.io/job/eyJqb2JJZCI6MzYwMTgwNywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-   "dias": 1469
+   "dias": 1470
   },
   {
    "titulo": "Analista de Planejamento e Orçamento PL (FP&A) ",
    "empresa": "SLC Agrícola",
    "url": "https://slcagricola.gupy.io/job/eyJqb2JJZCI6MTI3MzYwNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 49
+   "dias": 50
   },
   {
    "titulo": "Analista Financeiro Pleno (Presencial)",
    "empresa": "HT Micron",
    "url": "https://htmicron.gupy.io/job/eyJqb2JJZCI6MTEwNDM1NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 259
+   "dias": 260
   },
   {
    "titulo": "Analista de Controladoria Pl - Segmento Tecnologia ",
    "empresa": "DB",
    "url": "https://db.gupy.io/job/eyJqb2JJZCI6MTI2MjgyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 71
+   "dias": 72
   },
   {
    "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
    "empresa": "GABRIEL MALHEIROS ADVOGADOS",
    "url": "https://gabrielmalheirosadvogados.gupy.io/job/eyJqb2JJZCI6MTI3Mzk5MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 54
+   "dias": 55
   },
   {
    "titulo": "Analista Financeiro - DRSUL Caxias do Sul",
    "empresa": "Grupo DRSUL Concessionárias",
    "url": "https://grupodrsul.gupy.io/job/eyJqb2JJZCI6MTE2NDkwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 147
+   "dias": 148
   },
   {
    "titulo": "Analista de Tesouraria",
    "empresa": "Deltasul Utilidades Ltda",
    "url": "https://deltasul.gupy.io/job/eyJqb2JJZCI6MTI3NjUzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 48
+   "dias": 49
   }
  ]
 }
