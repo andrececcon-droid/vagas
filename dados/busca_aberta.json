@@ -122,9 +122,9 @@
   "5492a6cf04": {
    "q": "gerente administrativo Canoas candidatar-se",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
-   "urls": 9
+   "urls": 16
   },
   "d19460fcc6": {
    "q": "estamos contratando coordenador administrativo e financeiro Cachoeirinha",
@@ -927,7 +927,7 @@
   "56c3226089": {
    "q": "site:abler.com.br planejamento financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -955,7 +955,7 @@
   "8aff826919": {
    "q": "site:abler.com.br administrativo financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 9
   },
@@ -997,23 +997,51 @@
   "cd31e03807": {
    "q": "planejamento financeiro Cachoeirinha processo seletivo",
    "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "ff75a7c252": {
+   "q": "\"Moreleh Ind e Com Ltda\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "7e1aef754e": {
+   "q": "site:abler.com.br financeiro \"Rio Grande do Sul\"",
+   "tipo": "ats",
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "2e9fa6204c": {
+   "q": "vaga coordenador financeiro orçamento Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "1f340e67ef": {
+   "q": "coordenador administrativo e financeiro Sapiranga processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 20
+   "bloq": 21
   },
   "bing": {
-   "ok": 92,
-   "bloq": 60
+   "ok": 96,
+   "bloq": 64
   },
   "google": {
    "ok": 0,
-   "bloq": 19
+   "bloq": 20
   }
  },
  "urls": {
@@ -1984,6 +2012,114 @@
   "https://joinselfstorage.com.br/hubspot/": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.reddit.com/r/Gamivo/comments/1by559n/smart_subscription_is_clearly_a_scam_be_warned/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/Gamivo/comments/n1nier/nothing_new_here_gamivo_smart_is_a_scam/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/Gamivo/comments/kp6mw5/my_paypal_keeps_getting_denied/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/Gamivo/comments/16tpgh1/code_hasnt_been_delivered_in_30_minutes/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/Gamivo/comments/12fvakl/for_all_that_have_that_unwanted_smart_sub/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/Gamivo/comments/roa2bs/support_slow_as_hell/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/pcmasterrace/comments/dg1zs8/is_gamivo_legit/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/sportsbook/comments/f0tyvk/beware_of_gamivo_smart_autosubscription_scam/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/Gamivo/comments/105pg99/gamivo_is_a_scam_especially_their_automatic_smart/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/Gamivo/comments/17mwpge/to_any_potential_customers_please_stay_away_from/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.reddit.com/r/windows/comments/14xwmlh/windows_11_has_a_new_useless_troubleshooter/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://support.microsoft.com/en-us/windows/how-to-get-help-in-windows-711b6492-0435-0038-8706-7c6b0feb200a": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://support.microsoft.com/sv-se/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.reddit.com/r/WindowsHelp/comments/17usbf6/new_windows_11_no_wifi_driver_help/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://support.microsoft.com/en-us/windows/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://support.microsoft.com/ja-jp/support/get-help/about-get-help": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://support.microsoft.com/en-us/support/get-help/about-get-help": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.reddit.com/r/WindowsHelp/comments/1cfasdo/how_to_get_help_in_windows_11_tab_keeps_opening/": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://support.microsoft.com/zh-tw/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.els-industries.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.els-industries.com/en/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.els-industries.com/en/complaints-channel/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.els-industries.com/en/els/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.els-industries.com/en/contact/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.els-industries.com/en/news/1351-en/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.els-industries.com/noticias/author/lramirez/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -2176,23 +2312,36 @@
    "urls": 45,
    "paginas": 0,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 4,
+   "bloqueado": 6,
+   "urls": 30,
+   "paginas": 27,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 2,
+   "ignoradas_portais": 0,
    "consultas": 8,
-   "respondeu": 5,
-   "bloqueado": 5,
-   "urls": 45,
-   "paginas": 0,
+   "respondeu": 4,
+   "bloqueado": 6,
+   "urls": 30,
+   "paginas": 27,
    "aceitas": 0,
-   "rejeitadas": {},
+   "rejeitadas": {
+    "HTTP 403": 13,
+    "título não é cargo do perfil": 14
+   },
    "motores": {
     "bing": {
-     "ok": 5,
-     "bloq": 3
+     "ok": 4,
+     "bloq": 4
     },
     "google": {
      "ok": 0,
@@ -2203,7 +2352,78 @@
      "bloq": 1
     }
    },
-   "amostra": []
+   "amostra": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/how-to-get-help-in-windows-711b6492-0435-0038-8706-7c6b0feb200a",
+     "titulo": "How to get help in Windows",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://support.microsoft.com/sv-se/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+     "titulo": "Gör dig redo för Windows 11-uppgraderingen",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/windows/",
+     "titulo": "Windows help & learning",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+     "titulo": "Getting ready for the Windows 11 upgrade",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://support.microsoft.com/ja-jp/support/get-help/about-get-help",
+     "titulo": "ヘルプについて",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/support/get-help/about-get-help",
+     "titulo": "About Get Help",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://support.microsoft.com/zh-tw/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+     "titulo": "準備進行 Windows 11 升級",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.els-industries.com/",
+     "titulo": "ENGINEERED LAND SYSTEMS",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.els-industries.com/en/",
+     "titulo": "ENGINEERED LAND SYSTEMS",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.els-industries.com/en/complaints-channel/",
+     "titulo": "Complaints channel",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.els-industries.com/en/els/",
+     "titulo": "ELS",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.els-industries.com/en/contact/",
+     "titulo": "Contact",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.els-industries.com/en/news/1351-en/",
+     "titulo": "ELS NEW PLANT IS ALMOST READY!",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.els-industries.com/noticias/author/lramirez/",
+     "titulo": "Laura Ramírez, autor en ELS Industries",
+     "motivo": "título não é cargo do perfil"
+    }
+   ]
   }
  },
  "dominios": {
@@ -3505,6 +3725,33 @@
    "ult": "2026-12-10"
   },
   "joinselfstorage.com.br": {
+   "vistas": 7,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 7
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "reddit.com": {
+   "vistas": 13,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 13
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "support.microsoft.com": {
+   "vistas": 7,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 7
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "els-industries.com": {
    "vistas": 7,
    "aceitas": 0,
    "rej": {
