@@ -248,7 +248,7 @@
   "4ff731f5f8": {
    "q": "consultor financeiro São Leopoldo processo seletivo",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 1
   },
@@ -402,9 +402,9 @@
   "37782e13e5": {
    "q": "estamos contratando coordenador de planejamento estratégico e financeiro Sapiranga",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
-   "urls": 5
+   "urls": 6
   },
   "7b36666872": {
    "q": "gerente financeiro experiência em orçamento Porto Alegre",
@@ -710,7 +710,7 @@
   "83a5411cfc": {
    "q": "site:kenoby.com financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 7
   },
@@ -836,9 +836,9 @@
   "5908179980": {
    "q": "site:kenoby.com financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 3
   },
   "4b7e752174": {
    "q": "\"MR Comércio Importação e Exportação Ltda\" trabalhe conosco coordenador OR analista OR gerente financeiro",
@@ -944,6 +944,34 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "77591e5711": {
+   "q": "site:totvs.app planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "8aff826919": {
+   "q": "site:abler.com.br administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 9
+  },
+  "5433363d8e": {
+   "q": "vaga gerente financeiro faturamento e cobrança Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "2e9a5194f9": {
+   "q": "contratando analista financeiro custos e margem Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
@@ -952,8 +980,8 @@
    "bloq": 19
   },
   "bing": {
-   "ok": 81,
-   "bloq": 55
+   "ok": 87,
+   "bloq": 57
   },
   "google": {
    "ok": 0,
@@ -1848,6 +1876,86 @@
   "https://search.google/": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.dicionariofinanceiro.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.soescola.com/glossario/financeiro-o-que-e-significado": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dicionario.priberam.org/financeiro": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.dicio.com.br/administrativo/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.guiadacarreira.com.br/blog/o-que-faz-um-assistente-administrativo": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://definicion.de/administrativo/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://emprego.sapo.pt/offers?pesquisa=administrativa": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.randstad.pt/candidatos/carreiras/assistente-administrativo/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/dictionary/english/administrative": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dicionario.priberam.org/administrativo": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://faculdade.grancursosonline.com.br/blog/agente-administrativo/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.significados.com.br/administracao/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://context.reverso.net/translation/spanish-english/estamos": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://joinselfstorage.com.br/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://joinselfstorage.com.br/produto/boxgg-reserva/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://joinselfstorage.com.br/produto/boxm-reserva/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://joinselfstorage.com.br/box-m-2/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://joinselfstorage.com.br/obrigado/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://joinselfstorage.com.br/produto/locker-reserva/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://joinselfstorage.com.br/hubspot/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -2020,58 +2128,113 @@
    "urls": 14,
    "paginas": 6,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 36,
+   "paginas": 20,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 8,
+   "ignoradas_portais": 2,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 7,
-   "urls": 14,
-   "paginas": 6,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 36,
+   "paginas": 20,
    "aceitas": 0,
    "rejeitadas": {
-    "HTTP 429": 2,
-    "título não é cargo do perfil": 4
+    "título não é cargo do perfil": 19,
+    "HTTP 403": 1
    },
    "motores": {
     "bing": {
-     "ok": 3,
-     "bloq": 5
-    },
-    "google": {
-     "ok": 0,
-     "bloq": 1
-    },
-    "ddg": {
-     "ok": 0,
-     "bloq": 1
+     "ok": 6,
+     "bloq": 2
     }
    },
    "amostra": [
     {
-     "url": "https://tripla.inhire.app/vagas",
-     "titulo": "Tripla",
+     "url": "https://www.dicionariofinanceiro.com/",
+     "titulo": "Dicionário Financeiro",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://tripla.inhire.app/vagas/ba2888e3-cb65-40f0-96ee-53f3775362d2/asa-belo-jardim-tecnico-de-qualidade",
-     "titulo": "Tripla",
+     "url": "https://www.soescola.com/glossario/financeiro-o-que-e-significado",
+     "titulo": "Financeiro: O que é, significado",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://tripla.inhire.app/vagas/1391cb17-6aaf-4645-842a-73ca85800bd9/analista-de-ciberseguranca-junior-defensive-cybersecurity",
-     "titulo": "Tripla",
+     "url": "https://dicionario.priberam.org/financeiro",
+     "titulo": "Significado de financeiro",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://search.google/",
-     "titulo": "Google Search, reimagined with AI",
+     "url": "https://www.dicio.com.br/administrativo/",
+     "titulo": "administrativo",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.guiadacarreira.com.br/blog/o-que-faz-um-assistente-administrativo",
+     "titulo": "O que faz um assistente administrativo? Conheça a profissão",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://definicion.de/administrativo/",
+     "titulo": "Administrativo",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://emprego.sapo.pt/offers?pesquisa=administrativa",
+     "titulo": "Ofertas de Emprego para: administrativa",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.randstad.pt/candidatos/carreiras/assistente-administrativo/",
+     "titulo": "assistente administrativo",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://dictionary.cambridge.org/dictionary/english/administrative",
+     "titulo": "Meaning of administrative in English",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://dicionario.priberam.org/administrativo",
+     "titulo": "Significado de administrativo",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://faculdade.grancursosonline.com.br/blog/agente-administrativo/",
+     "titulo": "Agente administrativo: o que faz, salário e como se qualificar?",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.significados.com.br/administracao/",
+     "titulo": "Administração",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://joinselfstorage.com.br/",
+     "titulo": "UM ESPAÇO SEGURO",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://joinselfstorage.com.br/produto/boxgg-reserva/",
+     "titulo": "BOX GG",
      "motivo": "título não é cargo do perfil"
     }
-   ]
+   ],
+   "rigor": {
+    "cargo_fora_do_perfil": 6
+   }
   }
  },
  "dominios": {
@@ -2157,13 +2320,13 @@
    "ult": "2026-12-09"
   },
   "dictionary.cambridge.org": {
-   "vistas": 8,
+   "vistas": 9,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 8
+    "título não é cargo do perfil": 9
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "spanishstep.com": {
    "vistas": 1,
@@ -2221,13 +2384,13 @@
    "ult": "2026-12-09"
   },
   "definicion.de": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "yelp.com": {
    "vistas": 19,
@@ -2617,22 +2780,22 @@
    "ult": "2026-12-09"
   },
   "significados.com.br": {
-   "vistas": 1,
-   "aceitas": 0,
-   "rej": {
-    "título não é cargo do perfil": 1
-   },
-   "exemplo": "",
-   "ult": "2026-12-09"
-  },
-  "dicio.com.br": {
    "vistas": 2,
    "aceitas": 0,
    "rej": {
     "título não é cargo do perfil": 2
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
+  },
+  "dicio.com.br": {
+   "vistas": 3,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 3
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
   },
   "account.microsoft.com": {
    "vistas": 2,
@@ -3299,6 +3462,87 @@
    },
    "exemplo": "",
    "ult": "2026-12-10"
+  },
+  "dicionariofinanceiro.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "soescola.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "dicionario.priberam.org": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "guiadacarreira.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "emprego.sapo.pt": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "randstad.pt": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "faculdade.grancursosonline.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "context.reverso.net": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "joinselfstorage.com.br": {
+   "vistas": 7,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 7
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
   }
  },
  "titulos": {},
@@ -3312,7 +3556,7 @@
  },
  "rigor": {
   "cargo_fora_do_perfil": {
-   "n": 3,
+   "n": 9,
    "amostra": [
     {
      "url": "https://www.saintpaul.com.br/blog/gestao-negocios/o-que-e-controladoria-funcoes-e-diferenca-para-a-contabilidade",
@@ -3328,11 +3572,47 @@
      "url": "https://claranet.gupy.io/jobs/12674876?jobBoardSource=gupy_public_page",
      "titulo": "Analista de Backoffice Jr",
      "d": "2026-12-09"
+    },
+    {
+     "url": "https://www.guiadacarreira.com.br/blog/o-que-faz-um-assistente-administrativo",
+     "titulo": "O que faz um assistente administrativo? Conheça a profissão",
+     "d": "2026-12-10"
+    },
+    {
+     "url": "https://definicion.de/administrativo/",
+     "titulo": "Administrativo",
+     "d": "2026-12-10"
+    },
+    {
+     "url": "https://emprego.sapo.pt/offers?pesquisa=administrativa",
+     "titulo": "Ofertas de Emprego para: administrativa",
+     "d": "2026-12-10"
+    },
+    {
+     "url": "https://www.randstad.pt/candidatos/carreiras/assistente-administrativo/",
+     "titulo": "assistente administrativo",
+     "d": "2026-12-10"
+    },
+    {
+     "url": "https://dicionario.priberam.org/administrativo",
+     "titulo": "Significado de administrativo",
+     "d": "2026-12-10"
+    },
+    {
+     "url": "https://faculdade.grancursosonline.com.br/blog/agente-administrativo/",
+     "titulo": "Agente administrativo: o que faz, salário e como se qualificar?",
+     "d": "2026-12-10"
     }
    ]
   }
  },
- "sugestoes_regra": [],
+ "sugestoes_regra": [
+  {
+   "regra": "cargo_fora_do_perfil",
+   "n": 9,
+   "texto": "Há anúncios da sua área com nomes de cargo que o perfil não tem. Veja os exemplos e, se fizer sentido, acrescente esses cargos ao perfil."
+  }
+ ],
  "ats": {
   "Gupy": {
    "paginas": 17,
