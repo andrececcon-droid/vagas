@@ -983,7 +983,7 @@
   "a2549d8c75": {
    "q": "site:abler.com.br contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1011,7 +1011,7 @@
   "7e1aef754e": {
    "q": "site:abler.com.br financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1025,7 +1025,7 @@
   "1f340e67ef": {
    "q": "coordenador administrativo e financeiro Sapiranga processo seletivo",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 20
   },
@@ -1053,7 +1053,7 @@
   "8e416b0b49": {
    "q": "estamos contratando coordenador administrativo e financeiro Sapiranga",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 1
   },
@@ -1084,20 +1084,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 7
+  },
+  "550c459df4": {
+   "q": "\"Ecossistema ARGENTA\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "1e5fc15475": {
+   "q": "\"CREDITO REAL IMOVEIS E CONDOMINIOS S A\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 9
+  },
+  "ce71359091": {
+   "q": "analista financeiro experiência em excel Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "dca5d5ab89": {
+   "q": "estamos contratando planejamento financeiro Cachoeirinha",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 24
+   "bloq": 25
   },
   "bing": {
-   "ok": 102,
-   "bloq": 74
+   "ok": 107,
+   "bloq": 77
   },
   "google": {
    "ok": 0,
-   "bloq": 23
+   "bloq": 24
   }
  },
  "urls": {
@@ -2340,6 +2368,42 @@
   "https://www.randstad.com.br/vagas/s-engenharias-suprimentos-logistica/": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.creditonebank.com/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://economipedia.com/definiciones/credito.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.credito.co.uk/": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.bbva.mx/personas/productos/creditos.html?msockid=2f9aaeab5a9c63b43b25b6805b4b62aa": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/cr%C3%A9dito": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://economipedia.com/definiciones/credito-bancario.html": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.fdic.gov/espanol/credito-y-prestamos": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.bbva.com.co/personas/productos/prestamos/online.html": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://dle.rae.es/cr%C3%A9dito": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -2562,26 +2626,36 @@
    "urls": 38,
    "paginas": 28,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 32,
+   "paginas": 9,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 1,
+   "ignoradas_portais": 8,
    "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 6,
-   "urls": 38,
-   "paginas": 28,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 32,
+   "paginas": 9,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 19,
-    "HTTP 403": 9
+    "título não é cargo do perfil": 7,
+    "HTTP 403": 2
    },
    "motores": {
     "bing": {
-     "ok": 4,
-     "bloq": 4
+     "ok": 5,
+     "bloq": 3
     },
     "google": {
      "ok": 0,
@@ -2594,88 +2668,52 @@
    },
    "amostra": [
     {
-     "url": "https://www.dicio.com.br/coordenador/",
-     "titulo": "coordenador",
+     "url": "https://www.creditonebank.com/",
+     "titulo": "Sign In to Pay Your Bill OR See if You Pre-Qualify for a Credit Card",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dictionary.cambridge.org/dictionary/portuguese-english/coordenador",
-     "titulo": "Translation of coordenador",
+     "url": "https://economipedia.com/definiciones/credito.html",
+     "titulo": "Crédito: ¿Qué es y cómo funciona?",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://businessideas.com.br/o-que-faz-um-coordenador-e-quais-sao-suas-principais-responsabilidades/",
-     "titulo": "O que faz um coordenador e quais são suas principais responsabilidades",
+     "url": "https://www.credito.co.uk/",
+     "titulo": "Login",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.randstad.com.br/profissoes/coordenador/",
-     "titulo": "coordenador",
+     "url": "https://www.bbva.mx/personas/productos/creditos.html?msockid=2f9aaeab5a9c63b43b25b6805b4b62aa",
+     "titulo": "Créditos y préstamos",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.dicionarioinformal.com.br/coordenador/",
-     "titulo": "Coordenador",
+     "url": "https://www.spanishdict.com/translate/cr%C3%A9dito",
+     "titulo": "crédito",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.dicio.com.br/coordenadora/",
-     "titulo": "coordenadora",
+     "url": "https://economipedia.com/definiciones/credito-bancario.html",
+     "titulo": "Crédito bancario: qué es y diferencias con el préstamo",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://www.fm2s.com.br/blog/gerente-coordenador-supervisor",
-     "titulo": "Gerente x Coordenador x Supervisor: papéis, salários e diferenças",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://genyo.com.br/coordenador/",
-     "titulo": "Coordenador: Funções e responsabilidades para as áreas de RH e DP",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://educacional.com.br/gestao-escolar/coordenador-pedagogico/",
-     "titulo": "Coordenador pedagógico: conheça as funções e como é a rotina",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://store.steampowered.com/",
-     "titulo": "Bem-vindo(a) ao Steam",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dayaht.com/booking",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dayaht.com/inquiry-services-page",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dayaht.com/fale-conosco",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dayaht.com/blog-feed.xml",
-     "titulo": "",
+     "url": "https://dle.rae.es/cr%C3%A9dito",
+     "titulo": "crédito",
      "motivo": "título não é cargo do perfil"
     }
-   ],
-   "listas_abertas": 1
+   ]
   }
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 9,
+   "vistas": 10,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 9
+    "título não é cargo do perfil": 10
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "gestorpr.com": {
    "vistas": 1,
@@ -2741,13 +2779,13 @@
    "ult": "2026-12-09"
   },
   "dle.rae.es": {
-   "vistas": 5,
+   "vistas": 6,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 5
+    "título não é cargo do perfil": 6
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "dictionary.cambridge.org": {
    "vistas": 11,
@@ -2768,13 +2806,13 @@
    "ult": "2026-12-09"
   },
   "economipedia.com": {
-   "vistas": 1,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "humanidades.com": {
    "vistas": 2,
@@ -4096,6 +4134,51 @@
    "aceitas": 0,
    "rej": {
     "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "creditonebank.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "credito.co.uk": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "bbva.mx": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "fdic.gov": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "bbva.com.co": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
    },
    "exemplo": "",
    "ult": "2026-12-10"
