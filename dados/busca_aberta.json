@@ -1039,7 +1039,7 @@
   "cbbb04dce6": {
    "q": "site:recrutei.com.br financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 10
   },
@@ -1067,7 +1067,7 @@
   "658d33cf8f": {
    "q": "site:recrutei.com.br controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 7
   },
@@ -1109,7 +1109,7 @@
   "dca5d5ab89": {
    "q": "estamos contratando planejamento financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1186,13 +1186,41 @@
   "bd403852e1": {
    "q": "estamos contratando coordenador administrativo e financeiro Alvorada",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 0
+   "urls": 2
   },
   "8f4d35b5f5": {
    "q": "vaga gerente administrativo Guaíba",
    "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f778ef01ab": {
+   "q": "site:lever.co contas a pagar \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "0c87a20e63": {
+   "q": "\"Forlinks\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f88c5566f3": {
+   "q": "analista planejamento financeiro experiência em faturamento e cobrança Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f740079ac4": {
+   "q": "analista financeiro experiência em fluxo de caixa Canoas",
+   "tipo": "competência",
    "testes": 1,
    "hits": 0,
    "urls": 0
@@ -1201,15 +1229,15 @@
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 27
+   "bloq": 29
   },
   "bing": {
-   "ok": 122,
-   "bloq": 86
+   "ok": 125,
+   "bloq": 91
   },
   "google": {
    "ok": 0,
-   "bloq": 26
+   "bloq": 28
   }
  },
  "urls": {
@@ -2668,6 +2696,14 @@
   "https://www.axonbr.com.br/bard-ultrawire": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.wordreference.com/definicion/estamos": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.buscapalabra.com/definiciones.html?palabra=estamos": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -2930,6 +2966,16 @@
    "urls": 34,
    "paginas": 24,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 9,
+   "urls": 14,
+   "paginas": 2,
+   "aceitas": 0
   }
  ],
  "ultimo": {
@@ -2937,99 +2983,37 @@
   "resumo": {
    "ignoradas_portais": 3,
    "consultas": 8,
-   "respondeu": 6,
-   "bloqueado": 4,
-   "urls": 34,
-   "paginas": 24,
+   "respondeu": 3,
+   "bloqueado": 9,
+   "urls": 14,
+   "paginas": 2,
    "aceitas": 0,
    "rejeitadas": {
-    "HTTP 400": 1,
-    "HTTP 403": 8,
-    "título não é cargo do perfil": 15
+    "título não é cargo do perfil": 2
    },
    "motores": {
     "bing": {
-     "ok": 6,
-     "bloq": 2
+     "ok": 3,
+     "bloq": 5
     },
     "google": {
      "ok": 0,
-     "bloq": 1
+     "bloq": 2
     },
     "ddg": {
      "ok": 0,
-     "bloq": 1
+     "bloq": 2
     }
    },
    "amostra": [
     {
-     "url": "https://discussions.apple.com/docs/DOC-13282",
-     "titulo": "Apple Support",
+     "url": "https://www.wordreference.com/definicion/estamos",
+     "titulo": "estamos",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://chatgpt.com/",
-     "titulo": "ChatGPT",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://chatgpt.com/pt-PT/",
-     "titulo": "ChatGPT",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://openai.com/index/chatgpt/",
-     "titulo": "Introducing ChatGPT",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://openai.com/pt-BR/index/chatgpt/",
-     "titulo": "Conheça o ChatGPT",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://learn.chatgpt.com/docs/web",
-     "titulo": "ChatGPT on the web",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://learn.chatgpt.com/docs",
-     "titulo": "Overview",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://platform.openai.com/onboarding?app=chat&callbackHost=chatgpt.com",
-     "titulo": "OpenAI Platform",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.axonbr.com.br/senomark",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.axonbr.com.br/",
-     "titulo": "Axon Healthcare",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.axonbr.com.br/ultraclip",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.axonbr.com.br/bard-ghiatas",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.axonbr.com.br/bard-magnum",
-     "titulo": "",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.axonbr.com.br/dual-trigger",
-     "titulo": "",
+     "url": "https://www.buscapalabra.com/definiciones.html?palabra=estamos",
+     "titulo": "Definición de estamos",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -3091,13 +3075,13 @@
    "ult": "2026-12-09"
   },
   "wordreference.com": {
-   "vistas": 2,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 2
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "definitions.net": {
    "vistas": 4,
@@ -4020,13 +4004,13 @@
    "ult": "2026-12-09"
   },
   "buscapalabra.com": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-10"
   },
   "ingles.com": {
    "vistas": 2,
