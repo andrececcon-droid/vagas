@@ -784,6 +784,37 @@ def bloqueios_aprendidos():
     return urls, firmes
 
 
+# --- Fontes que o robô do GitHub não consegue ler: vão para a extensão do Chrome (que renderiza JavaScript e não é bloqueada) ---
+STATUS_LE = ("OK, com vagas compatíveis", "Carregou, sem vaga compatível hoje", "Carregou, vagas descartadas pelos filtros",
+             "Carregou, vagas já listadas por outra fonte", "Carregou, só vagas fora do RS")
+STATUS_ILEGIVEL = ("Não lida (exige login", "Carregou sem lista de vagas", "Não achou a lista de vagas", "Abriu a página, mas sem nenhuma vaga")
+HOSTS_JA_NO_COLETOR = ("indeed.", "glassdoor.", "linkedin.com", "infojobs.", "catho.", "vagas.com.br", "adzuna.", "jooble.", "careerjet.", "bne.com", "trabalhabrasil", "jobsora", "jobrapido")
+
+
+def fontes_para_coletor(resultados, anterior, spam, hoje):
+    """Junta o que já estava na lista com o que esta rodada viu: entra a fonte que o robô não consegue ler (bloqueio 403, página sem lista,
+    JavaScript, login); sai a que o robô passou a ler. Fonte que não rodou nesta rodada mantém o que já estava. Endereço que não existe (DNS) não entra."""
+    atual = {x["url"]: x for x in (anterior or []) if isinstance(x, dict) and x.get("url")}
+    for r in resultados:
+        url = str(r.get("url") or "")
+        if r.get("tipo") != "pagina" or not url.startswith("http"):
+            continue
+        host = urlparse(url).netloc.lower()
+        if any(h in host for h in HOSTS_JA_NO_COLETOR) or any(d and d in host for d in (spam or [])):
+            atual.pop(url, None)
+            continue
+        st, det = str(r.get("status") or ""), str(r.get("detalhe") or "")
+        if st in STATUS_LE:
+            atual.pop(url, None)
+        elif st.startswith(STATUS_ILEGIVEL):
+            atual[url] = {"nome": r.get("nome", url)[:60], "url": url, "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+                          "desde": (atual.get(url) or {}).get("desde", hoje)}
+        elif st == "Falhou" and ("403" in det or "bloqueio" in det.lower()) and "DNS" not in det:
+            atual[url] = {"nome": r.get("nome", url)[:60], "url": url, "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+                          "desde": (atual.get(url) or {}).get("desde", hoje)}
+    return sorted(atual.values(), key=lambda x: x["nome"].lower())[:90]
+
+
 def _ler(html, final):
     info = info_estruturada(html)
     soup = BeautifulSoup(html, "html.parser")
@@ -2409,6 +2440,14 @@ def montar(parciais, fontes):
                 (RAIZ / "dados" / "busca_aberta.json").write_text(json.dumps(ba_.pop("estado"), ensure_ascii=False, indent=1), "utf-8")
             except Exception:  # noqa
                 ba_.pop("estado", None)
+    try:                                    # lista de fontes ilegíveis para a extensão do Chrome (dados/fontes_coletor.json)
+        fc_p = RAIZ / "dados" / "fontes_coletor.json"
+        fc_ant = (json.loads(fc_p.read_text("utf-8")).get("fontes") if fc_p.exists() else []) or []
+        fc_nova = fontes_para_coletor(list(por_ordem.values()), fc_ant, spam_dominios(), hoje_brt().isoformat())
+        (RAIZ / "dados").mkdir(exist_ok=True)
+        fc_p.write_text(json.dumps({"gerado_em": hoje_brt().isoformat(), "fontes": fc_nova}, ensure_ascii=False, indent=1), "utf-8")
+    except Exception as e_:  # noqa
+        print("fontes_coletor.json não atualizado:", str(e_)[:80])
     resumo_coletor = None
     for r_ in por_ordem.values():
         if isinstance(r_.get("coletor_local"), dict):
