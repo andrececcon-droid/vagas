@@ -26,7 +26,7 @@ def _dias(a, b):
 def buscar(h, caminho, hoje):
     """h: nivel(titulo), detectar_local(texto, titulo)->(local, regiao), encerrada (regex). Devolve (lidas, vagas, erro, info, resumo)."""
     p = Path(caminho)
-    resumo = {"existe": p.exists(), "coletado_em": "", "origem": "", "recebidas": 0, "aceitas": 0, "rejeitadas": {}, "por_fonte": {}}
+    resumo = {"existe": p.exists(), "coletado_em": "", "origem": "", "recebidas": 0, "aceitas": 0, "rejeitadas": {}, "por_fonte": {}, "recusadas": []}
     if not p.exists():
         return 0, [], None, "o coletor do PC ainda não enviou nada", resumo
     try:
@@ -39,8 +39,12 @@ def buscar(h, caminho, hoje):
     resumo["recebidas"] = len(itens)
     rej = resumo["rejeitadas"]
 
+    atual = {}
+
     def nao(motivo):
         rej[motivo] = rej.get(motivo, 0) + 1
+        if len(resumo["recusadas"]) < 80 and atual.get("t"):        # amostra para a auditoria: o André confere se o filtro cortou vaga boa
+            resumo["recusadas"].append({"t": atual["t"][:90], "e": atual.get("e", "")[:40], "l": atual.get("l", "")[:40], "f": atual.get("f", "")[:20], "m": motivo[:50]})
 
     vistos, achadas = set(), []
     for it in itens[:400]:
@@ -49,6 +53,8 @@ def buscar(h, caminho, hoje):
         if not url.startswith("http") or not titulo:
             nao("sem link direto ou sem título")
             continue
+        atual.clear()
+        atual.update({"t": titulo, "e": str(it.get("empresa") or ""), "l": str(it.get("local") or ""), "f": str(it.get("fonte") or "")})
         chave = url.split("#")[0]
         if chave in vistos:
             nao("repetida no envio")

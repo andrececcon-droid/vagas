@@ -222,6 +222,8 @@ function kSolta(v){var x=tb(v.titulo);return x.length>=8?x+"|"+cb(v.local):""}
 function ks(v){var k=[nrm(v.url),"t:"+sem(v.titulo)+"|"+sem(v.empresa||v.fonte)+"|"+sem(v.local)],f=kFirme(v);if(f)k.push(f);(v.tambem||[]).forEach(function(x){if(x&&x.url)k.push(nrm(x.url))});return k}
 /* vagas repetidas: o que você marcou com "Vaga repetida" (guardado no aparelho e enviado ao robô) */
 var REPK="vagas_rep_v1",REPL=ler(REPK,[]),REPM={};
+var BLK=ler("vagas_blk_v1",[]),RVOK=ler("vagas_rvok_v1",{}),RVTODAS=false;
+function blkSave(){try{localStorage.setItem("vagas_blk_v1",JSON.stringify(BLK));localStorage.setItem("vagas_rvok_v1",JSON.stringify(RVOK))}catch(x){}}
 function repIndex(){REPM={};REPL.forEach(function(r){if(r&&r.s)REPM[r.s]=r})}repIndex();
 function repSave(){try{localStorage.setItem(REPK,JSON.stringify(REPL))}catch(x){}repIndex()}
 function est(v){var k=ks(v);for(var i=0;i<k.length;i++)if(E[k[i]])return E[k[i]];var s=kSolta(v),r=s&&REPM[s];if(r&&nrm(v.url)!==r.o&&(r.e||"")===(eb(v.empresa)||"")&&CF[kFirme(v)]!=="c")return "r";return CF[kFirme(v)]||""}
@@ -317,6 +319,8 @@ function auditoriaTexto(){var A=D.auditoria||{},L=[],S=D.saude||{},B=A.busca_abe
  if((B.melhores||[]).length)ln("   Melhores consultas: "+B.melhores.map(function(x){return x.q+" ("+x.hits+"/"+x.testes+")"}).join(" | "));
  if((B.sugestoes_fonte||[]).length)ln("   Sites descobertos aguardando decisão: "+B.sugestoes_fonte.map(function(x){return x.host}).join(", "));
  var CL=A.coletor_local;ln("   Coletor do PC: "+(CL&&CL.existe?("último envio "+(CL.coletado_em||"?")+" · "+CL.recebidas+" enviadas · "+CL.aceitas+" aceitas · "+(Object.keys(CL.rejeitadas||{}).map(function(k){return k+" "+CL.rejeitadas[k]}).join(" · ")||"sem recusas")):"ainda não enviou nada"));
+ ((CL&&CL.recusadas)||[]).slice(0,40).forEach(function(r){ln("      recusada: "+r.t+(r.e?" · "+r.e:"")+(r.l?" · "+r.l:"")+" · "+(r.f||"")+" — "+r.m)});
+ ln("   Bloqueios seus (nunca mais / link inválido) no aparelho: "+BLK.length+(A.bloqueadas_painel?" · retiradas pelo robô nesta rodada: "+A.bloqueadas_painel:""));
  var ag=((A.agente||{}).lista||[]).length,inv=A.investigacao&&A.investigacao.resumo;
  ln("");ln("6) DECISÕES PENDENTES COM VOCÊ: sugestões do agente "+ag+(inv?" · investigação: apagar "+inv.apagar+", bloqueadas "+inv.bloqueada:"")+" · sites para spam "+(D.spam_dominios||[]).length);
  ((A.agente||{}).lista||[]).slice(0,8).forEach(function(x){ln("   - "+x.nome+": "+x.texto)});
@@ -354,11 +358,12 @@ function filtrar(){var t=q.value.toLowerCase(),L=[];
  else L.sort(function(a,b){return notaDe(b[0])-notaDe(a[0])||(b[0].nova?1:0)-(a[0].nova?1:0)});
  return L}
 function draw(){RG=regras();var c=0,n=0,p=0,oc=0,hi=0,nv=0;
- var sp=0,rp=0;D.vagas.forEach(function(v){var s=vista(v);if(s=="c")c++;else if(s=="n")n++;else if(s=="o")oc++;else if(s=="r")rp++;else if(s=="z")sp++;else{p++;if(v.nota>=80&&!v.prov)hi++;if(v.nova)nv++}});
- var cur=fm.value;fm.innerHTML='<option value="">Para ver ('+p+')</option><option value="c">Me candidatei ('+c+')</option><option value="n">Não aplicável ('+n+')</option><option value="o">Ocultas por regras ('+oc+')</option><option value="r">Repetidas ('+rp+')</option><option value="e">Encerradas ('+((D.encerradas||[]).length)+')</option>';fm.value=cur;
- $("resumo").innerHTML='<span class="pill"><b>'+p+'</b> vagas para ver</span>'+(hi?'<span class="pill ok"><b>'+hi+'</b> muito compatíveis (nota 80+)</span>':'')+(nv?'<span class="pill md"><b>'+nv+'</b> novas</span>':'')+'<span class="pill"><b>'+c+'</b> candidaturas</span>'+(AX.vagas.length?'<span class="pill">📧 <b>'+AX.vagas.length+'</b> de e-mails</span>':'');
- var L=fm.value==="e"?[]:filtrar(),h="";
- if(fm.value==="e"){var EN=D.encerradas||[];h=EN.length?'<div class="sub" style="margin:6px 0">Vagas que o robô deixou de ver na lista da fonte por 3 rodadas, ou cuja página diz que foi encerrada. Ficam aqui por 30 dias.</div><div class="grid">'+EN.map(function(e){return '<div class="card"><h3>'+esc(e.titulo||"(sem título)")+'</h3><div class="meta">'+esc(e.empresa||"empresa não informada")+(e.local?" · 📍 "+esc(e.local):"")+'</div><div class="meta">'+esc(e.fonte||"")+' · encerrada em '+esc(e.encerrada_em||"")+'</div><div class="meta">'+esc(e.motivo||"")+'</div>'+(e.url?'<div class="meta"><a href="'+esc(e.url)+'" target="_blank" rel="noopener">Ver o link antigo</a></div>':'')+'</div>'}).join("")+'</div>':'<div class="box">Nenhuma vaga encerrada até agora. Elas aparecem aqui quando o robô vê que sumiram da fonte.</div>'}
+ var sp=0,rp=0,rv=revLista().length;D.vagas.forEach(function(v){var s=vista(v);if(s=="c")c++;else if(s=="n")n++;else if(s=="o")oc++;else if(s=="r")rp++;else if(s=="z")sp++;else{p++;if(v.nota>=80&&!v.prov)hi++;if(v.nova)nv++}});
+ var cur=fm.value;fm.innerHTML='<option value="">Para ver ('+p+')</option><option value="rv">🔎 Revisar ('+rv+')</option><option value="c">Me candidatei ('+c+')</option><option value="n">Não aplicável ('+n+')</option><option value="o">Ocultas por regras ('+oc+')</option><option value="r">Repetidas ('+rp+')</option><option value="e">Encerradas ('+((D.encerradas||[]).length)+')</option>';fm.value=cur;
+ $("resumo").innerHTML='<span class="pill"><b>'+p+'</b> vagas para ver</span>'+(hi?'<span class="pill ok"><b>'+hi+'</b> muito compatíveis (nota 80+)</span>':'')+(nv?'<span class="pill md"><b>'+nv+'</b> novas</span>':'')+(rv?'<span class="pill md" id="irrev" style="cursor:pointer" title="Vagas boas que estão escondidas como repetida ou não aplicável">🔎 <b>'+rv+'</b> para revisar</span>':'')+'<span class="pill"><b>'+c+'</b> candidaturas</span>'+(AX.vagas.length?'<span class="pill">📧 <b>'+AX.vagas.length+'</b> de e-mails</span>':'');
+ var L=(fm.value==="e"||fm.value==="rv")?[]:filtrar(),h="";
+ if(fm.value==="rv"){h=revHtml()}
+ else if(fm.value==="e"){var EN=D.encerradas||[];h=EN.length?'<div class="sub" style="margin:6px 0">Vagas que o robô deixou de ver na lista da fonte por 3 rodadas, ou cuja página diz que foi encerrada. Ficam aqui por 30 dias.</div><div class="grid">'+EN.map(function(e){return '<div class="card"><h3>'+esc(e.titulo||"(sem título)")+'</h3><div class="meta">'+esc(e.empresa||"empresa não informada")+(e.local?" · 📍 "+esc(e.local):"")+'</div><div class="meta">'+esc(e.fonte||"")+' · encerrada em '+esc(e.encerrada_em||"")+'</div><div class="meta">'+esc(e.motivo||"")+'</div>'+(e.url?'<div class="meta"><a href="'+esc(e.url)+'" target="_blank" rel="noopener">Ver o link antigo</a></div>':'')+'</div>'}).join("")+'</div>':'<div class="box">Nenhuma vaga encerrada até agora. Elas aparecem aqui quando o robô vê que sumiram da fonte.</div>'}
  else if(!L.length){h='<div class="box">'+(D.vagas.length&&!p&&!fm.value?'<b>Você já marcou todas as '+D.vagas.length+' vagas desta rodada.</b><div class="meta">Elas não sumiram: estão em “Me candidatei” e “Não aplicável”. Vagas novas aparecem aqui.</div>':'Nenhuma vaga nesta lista.')+'</div>'}
  else if(fg.value==="nota"){var gs=[["Muito compatíveis (nota 80 ou mais)",function(v){return !v.prov&&v.nota>=80}],["Compatíveis (65 a 79)",function(v){return !v.prov&&v.nota<80}],["Vindas de e-mail (nota provisória)",function(v){return !!v.prov||v.nota==null}]];
   gs.forEach(function(g){var A=L.filter(function(x){return g[1](x[0])});if(A.length)h+='<div class="grp">'+g[0]+' · '+A.length+'</div><div class="grid">'+A.map(function(x){return card(x[0],x[1])}).join("")+'</div>'})}
@@ -393,6 +398,42 @@ document.addEventListener("click",function(e){if(e.target.id==="repcopy"){var s0
  if(e.target.id==="sdenv"){var t=tok();if(!t){$("sdmsg").textContent="Salve o token na engrenagem ⚙ ou use “Copiar JSON”.";return}
   var url="https://api.github.com/repos/"+REPO+"/contents/spam_dominios.json",hd={"Authorization":"Bearer "+t,"Accept":"application/vnd.github+json"};$("sdmsg").textContent="Enviando...";
   fetch(url,{headers:hd}).then(function(r){return r.status==200?r.json():(r.status==404?{}:Promise.reject(r.status))}).then(function(cur){var c={message:"Sites spam (painel)",content:btoa(unescape(encodeURIComponent(sdJson())))};if(cur.sha)c.sha=cur.sha;return fetch(url,{method:"PUT",headers:hd,body:JSON.stringify(c)})}).then(function(r){if(!r.ok)return Promise.reject(r.status);$("sdmsg").textContent="Enviado. O robô usa na próxima rodada."}).catch(function(c){$("sdmsg").textContent="Não consegui enviar ("+c+"). Use “Copiar JSON”."})}});
+/* ---------- Revisar: vagas boas escondidas como repetida / não aplicável ---------- */
+function revLista(){var A=[];D.vagas.forEach(function(v,i){var s=vista(v);if((s==="r"||s==="n")&&!RVOK[ks(v)[0]]&&((v.nota||0)>=80||RVTODAS))A.push([v,i])});A.sort(function(a,b){return (b[0].nota||0)-(a[0].nota||0)});return A}
+function revOriginal(v){var s=kSolta(v),r=s&&REPM[s];if(!r||!r.o)return null;var w=null;D.vagas.forEach(function(x){if(!w&&nrm(x.url)===r.o&&x!==v)w=x});return w||{url:r.o,titulo:"(abrir a original)",empresa:""}}
+function revCard(v,i){var s=vista(v),n=v.nota,o=s==="r"?revOriginal(v):null;
+ return '<div class="card"><div class="top"><div class="ring '+(n>=80?"hi":"md")+'" style="--p:'+(n||0)+'"><b>'+(n==null?"?":n)+'</b></div><div><h3>'+esc(v.titulo)+'</h3><div class="meta">'+esc(v.empresa||v.fonte)+' · '+esc(v.fonte)+'</div><div class="loc">📍 '+esc(v.local||"local não informado")+'</div></div></div>'+
+ '<div class="meta">'+(s==="r"?'🔁 Está escondida como <b>repetida</b>'+(o?' de: <a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+esc((o.titulo||"")+(o.empresa?" · "+o.empresa:""))+'</a>':' (a original não está nesta lista)'):'✕ Está como <b>não aplicável</b>')+'</div>'+
+ '<div class="acts"><a class="go" href="'+esc(v.url)+'" target="_blank" rel="noopener">Abrir vaga →</a>'+
+ '<button class="tg c" data-rv="'+i+'" data-a="volta" title="Volta para a lista Para ver">↩ Devolver para ver</button>'+
+ '<button class="tg" data-rv="'+i+'" data-a="rep" title="Confirma que é repetida e ensina o robô">🔁 É repetida</button>'+
+ '<button class="tg n" data-rv="'+i+'" data-a="inv" title="O link não abre / não é a vaga: o robô para de trazer este link">🔗 Link inválido</button>'+
+ '<button class="tg n" data-rv="'+i+'" data-a="nunca" title="O robô aprende e nunca mais coloca esta vaga">🚫 Nunca mais mostrar</button></div></div>'}
+function revHtml(){var A=revLista(),CL=(D.auditoria||{}).coletor_local||{},RC=CL.recusadas||[],h='';
+ h+='<div class="box"><b>🔎 Revisar vagas escondidas ('+A.length+')</b><div class="sub" style="margin-top:4px">Aqui estão as vagas '+(RVTODAS?'':'com nota 80 ou mais ')+'que ficaram escondidas como <b>repetida</b> ou <b>não aplicável</b>. Para cada uma, escolha: devolver para “Para ver”, confirmar que é repetida, dizer que o link é inválido ou mandar o robô <b>nunca mais</b> trazer a vaga. Depois toque em “Enviar para o robô” para ele aprender.</div>'+
+ '<p style="margin-top:8px"><label class="sub"><input type="checkbox" id="rvtodas"'+(RVTODAS?' checked':'')+'> mostrar também as de nota abaixo de 80</label> &nbsp; <button class="btn" id="rvenv">Enviar para o robô</button> <button class="btn" id="rvcopy">Copiar JSON</button> <span class="sub" id="rvmsg"></span></p>'+
+ '<div class="sub">Guardado neste aparelho: '+BLK.length+' bloqueio(s) e '+REPL.length+' repetida(s).</div></div>';
+ h+=A.length?'<div class="grid">'+A.map(function(x){return revCard(x[0],x[1])}).join("")+'</div>':'<div class="box">Nada para revisar agora. ✓</div>';
+ h+='<details class="box" style="margin-top:12px"><summary><b>🧹 Recusadas pelo robô no coletor do PC ('+(CL.existe?(CL.recebidas-CL.aceitas):0)+')</b> — confira se o filtro cortou vaga boa</summary>'+(RC.length?'<div style="margin-top:8px">'+RC.map(function(r){return '<div class="meta">• <b>'+esc(r.t)+'</b>'+(r.e?' · '+esc(r.e):'')+(r.l?' · '+esc(r.l):'')+' · '+esc(r.f||"")+' — <i>'+esc(r.m)+'</i></div>'}).join("")+(CL.recusadas&&CL.recebidas-CL.aceitas>RC.length?'<div class="sub">Mostrando '+RC.length+' de '+(CL.recebidas-CL.aceitas)+'.</div>':'')+'</div>':'<div class="sub" style="margin-top:8px">A lista aparece depois da próxima rodada do robô com a atualização.</div>')+'</details>';
+ if(BLK.length)h+='<details class="box" style="margin-top:12px"><summary><b>🚫 Bloqueadas por você ('+BLK.length+')</b></summary><div style="margin-top:8px">'+BLK.map(function(b,k){return '<div class="meta">• '+esc(b.t||b.u||"")+(b.e?' · '+esc(b.e):'')+' — '+(b.m==="link"?"link inválido":"nunca mais")+' <a href="#" data-bu="'+k+'">desfazer</a></div>'}).join("")+'</div></details>';
+ return h}
+function revBlocoJson(){return JSON.stringify(BLK,null,1)}
+function ghPut(nome,texto,msg,fim){var t0=tok();if(!t0){msg.textContent="Salve o token na engrenagem ⚙ ou use “Copiar JSON”.";return}
+ var u0="https://api.github.com/repos/"+REPO+"/contents/"+nome,h0={"Authorization":"Bearer "+t0,"Accept":"application/vnd.github+json"};
+ fetch(u0,{headers:h0}).then(function(r){return r.status==200?r.json():(r.status==404?{}:Promise.reject(r.status))}).then(function(cur){var c={message:"Painel: "+nome,content:btoa(unescape(encodeURIComponent(texto)))};if(cur.sha)c.sha=cur.sha;return fetch(u0,{method:"PUT",headers:h0,body:JSON.stringify(c)})}).then(function(r){if(!r.ok)return Promise.reject(r.status);fim(true)}).catch(function(c){msg.textContent="Não consegui enviar ("+c+"). Use “Copiar JSON”.";fim(false)})}
+function revClique(e){var u=e.target.closest("[data-bu]");if(u){e.preventDefault();var b=BLK[+u.getAttribute("data-bu")];if(b){BLK.splice(+u.getAttribute("data-bu"),1);D.vagas.forEach(function(v){if((b.u&&nrm(v.url)===nrm(b.u))||(b.t&&tb(v.titulo)===tb(b.t)&&(b.e||"")===(v.empresa||""))){ks(v).forEach(function(x){if(E[x]==="n")delete E[x]});delete RVOK[ks(v)[0]]}});salvar();blkSave();draw();toast("Bloqueio desfeito. Envie de novo para o robô.")}return}
+ var b=e.target.closest("[data-rv]");if(!b)return;var v=D.vagas[+b.getAttribute("data-rv")],a=b.getAttribute("data-a");if(!v)return;var k0=ks(v)[0];
+ if(a==="volta"){var s=kSolta(v)||("u:"+nrm(v.url));REPL=REPL.filter(function(r){return r.s!==s});repSave();ks(v).forEach(function(x){if(E[x]==="r"||E[x]==="n")delete E[x]});BLK=BLK.filter(function(z){return nrm(z.u||"")!==nrm(v.url)});delete RVOK[k0];salvar();blkSave();draw();toast("Voltou para “Para ver”.");return}
+ if(a==="rep"){if(vista(v)!=="r")repMarcar(v);RVOK[k0]=1;blkSave();draw();toast("Confirmada como repetida.");return}
+ var urls=[v.url].concat((v.tambem||[]).map(function(x){return x.url}).filter(Boolean));
+ urls.forEach(function(u,k){BLK.push(k?{u:u,m:a==="inv"?"link":"nunca",em:hojeLocal()}:{u:u,t:v.titulo,e:v.empresa||"",c:v.local||"",m:a==="inv"?"link":"nunca",em:hojeLocal()})});
+ ks(v).forEach(function(x){E[x]="n"});RVOK[k0]=1;salvar();blkSave();draw();toast(a==="inv"?"Link inválido anotado. Envie para o robô aprender.":"Pronto: o robô vai aprender a não trazer mais esta vaga.")}
+document.addEventListener("click",function(e){
+ if(e.target.id==="rvtodas"){RVTODAS=e.target.checked;draw();return}
+ if(e.target.id==="rvcopy"){var s0=revBlocoJson();(navigator.clipboard?navigator.clipboard.writeText(s0):Promise.reject()).then(function(){$("rvmsg").textContent="Copiado. Crie bloqueios.json no GitHub e cole."}).catch(function(){prompt("Copie:",s0)});return}
+ if(e.target.id==="rvenv"){var m=$("rvmsg");m.textContent="Enviando...";ghPut("bloqueios.json",revBlocoJson(),m,function(ok1){if(!ok1)return;ghPut("repetidas.json",repJson(),m,function(ok2){if(ok2)m.textContent="Enviado. O robô aprende na próxima rodada."})});return}
+ var ir=e.target.closest("#irrev");if(ir){fm.value="rv";draw();window.scrollTo(0,0)}});
+$("lista").addEventListener("click",revClique);
 $("lista").addEventListener("click",cliqueCartao);$("lspam").addEventListener("click",cliqueCartao);
 [q,fm,fr,fo,fg].forEach(function(e){e.addEventListener("input",draw)});
 

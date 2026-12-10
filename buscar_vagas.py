@@ -762,6 +762,28 @@ def repetidas_aprendidas():
         return {}
 
 
+def bloqueios_aprendidos():
+    """Vagas que o André mandou 'nunca mais mostrar' ou 'link inválido' no painel (bloqueios.json): saem do painel pelo link ou por cargo+empresa+cidade."""
+    p = RAIZ / "bloqueios.json"
+    urls, firmes = set(), set()
+    try:
+        lista = json.loads(p.read_text("utf-8")) if p.exists() else []
+        lista = lista if isinstance(lista, list) else lista.get("bloqueios", [])
+        for x in lista:
+            if not isinstance(x, dict):
+                continue
+            if x.get("u"):
+                urls.add(str(x["u"]).split("#")[0])
+            fake = {"titulo": str(x.get("t", "")), "empresa": str(x.get("e", "")), "local": str(x.get("c", ""))}
+            if fake["empresa"].strip():
+                k = chave_dup(fake)
+                if k:
+                    firmes.add(k)
+    except Exception:
+        pass
+    return urls, firmes
+
+
 def _ler(html, final):
     info = info_estruturada(html)
     soup = BeautifulSoup(html, "html.parser")
@@ -2403,6 +2425,13 @@ def montar(parciais, fontes):
 
     for u in [u for u in vagas if "jobsora" in u.lower() or "jobrapido" in u.lower()]:
         del vagas[u]          # Jobsora e Jobrapido não são usados (pedido do André)
+    bl_urls, bl_firmes = bloqueios_aprendidos()
+    bloqueadas_n = 0
+    for u in list(vagas):
+        v = vagas[u]
+        if u.split("#")[0] in bl_urls or (bl_firmes and chave_dup(v) in bl_firmes):
+            del vagas[u]                # o André mandou nunca mais mostrar / link inválido (bloqueios.json)
+            bloqueadas_n += 1
     vagas, encerradas_lista, ausentes_n = acompanhar_ausentes(vagas, resultado_por_nome(por_ordem), dia, fora)
     # a mesma vaga vinda de várias fontes/empresas vira um cartão só (os outros links ficam em "Também em")
     unicos, firmes, soltas, repetidas = {}, {}, {}, 0
@@ -2682,7 +2711,7 @@ def montar(parciais, fontes):
         "decisoes": decisoes_audit,
         "madrugada": resumo_madrugada(resultado, agora),
         "busca_aberta": resumo_busca_aberta(),
-        "coletor_local": resumo_coletor,
+        "coletor_local": resumo_coletor, "bloqueadas_painel": bloqueadas_n,
         "repetidas": dict(REP_RESUMO),
         "ritmo": resumo_ritmo(resultado),
         "termometro_sites": termo_sites,
