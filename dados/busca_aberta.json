@@ -927,7 +927,7 @@
   "56c3226089": {
    "q": "site:abler.com.br planejamento financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -955,9 +955,9 @@
   "8aff826919": {
    "q": "site:abler.com.br administrativo financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 9
+   "urls": 12
   },
   "5433363d8e": {
    "q": "vaga gerente financeiro faturamento e cobrança Canoas",
@@ -997,7 +997,7 @@
   "cd31e03807": {
    "q": "planejamento financeiro Cachoeirinha processo seletivo",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1025,23 +1025,51 @@
   "1f340e67ef": {
    "q": "coordenador administrativo e financeiro Sapiranga processo seletivo",
    "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 10
+  },
+  "19cb580b54": {
+   "q": "\"BUZIN TRANSPORTES E COMERCIO LTDA\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "cbbb04dce6": {
+   "q": "site:recrutei.com.br financeiro \"Porto Alegre\"",
+   "tipo": "ats",
    "testes": 1,
    "hits": 0,
    "urls": 10
+  },
+  "4f0bac7c94": {
+   "q": "coordenador financeiro experiência em orçamento Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "8e416b0b49": {
+   "q": "estamos contratando coordenador administrativo e financeiro Sapiranga",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 21
+   "bloq": 23
   },
   "bing": {
-   "ok": 96,
-   "bloq": 64
+   "ok": 98,
+   "bloq": 70
   },
   "google": {
    "ok": 0,
-   "bloq": 20
+   "bloq": 22
   }
  },
  "urls": {
@@ -2120,6 +2148,58 @@
   "https://www.els-industries.com/noticias/author/lramirez/": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.allkpop.com/article/2026/02/sm-entertainment-reveals-revenue-figures-for-q4-2025": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2026/04/sm-entertainment-executives-mina-jungmin-choi-and-ji-won-kim-included-in-billboards-2026-women-in-music-list": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2024/04/onew-departs-sm-entertainment-signs-exclusive-contract-with-new-agency-griffin-entertainment": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2020/03/sm-entertainment-reveals-new-ceo-and-cmo-joining-the-label": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2023/04/former-sm-entertainment-ceo-lee-sung-soo-returns-as-a-c-level-executive-unlike-his-promise": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2023/02/lee-sung-soo-releases-a-second-statement-addressing-hybe-and-lee-soo-man-announces-his-intention-to-step-down-from-his-position-as-ceo-of-sm-entertainment": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2026/11/liveworks-company-ceo-lee-jang-eon-key-figure-behind-shinhwas-golden-era-after-sm-dies-at-53": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2024/05/baekhyuns-inb100-joins-parent-company-one-hundred-founded-by-mc-mong": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2025/04/is-sm-entertainment-facing-a-leadership-void-after-lee-soo-mans-departure-from-the-company": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://www.allkpop.com/article/2026/04/hybe-sm-jyp-yg-form-joint-venture-for-global-k-pop-festival-phenomenon-led-by-jy-park": {
+   "d": "2026-12-10",
+   "r": "HTTP 403"
+  },
+  "https://portal.estrategia.com/concursos/administrativo/tecnico-administrativo/": {
+   "d": "2026-12-10",
+   "r": "fora do RS ou local não informado"
+  },
+  "https://emprego.sapo.pt/offers?pesquisa=administrativo": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/us/dictionary/english/administrative": {
+   "d": "2026-12-10",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -2322,108 +2402,68 @@
    "urls": 30,
    "paginas": 27,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-10",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 2,
+   "bloqueado": 10,
+   "urls": 18,
+   "paginas": 13,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-10",
   "resumo": {
-   "ignoradas_portais": 0,
+   "ignoradas_portais": 2,
    "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 6,
-   "urls": 30,
-   "paginas": 27,
+   "respondeu": 2,
+   "bloqueado": 10,
+   "urls": 18,
+   "paginas": 13,
    "aceitas": 0,
    "rejeitadas": {
-    "HTTP 403": 13,
-    "título não é cargo do perfil": 14
+    "HTTP 403": 10,
+    "fora do RS ou local não informado": 1,
+    "título não é cargo do perfil": 2
    },
    "motores": {
     "bing": {
-     "ok": 4,
-     "bloq": 4
+     "ok": 2,
+     "bloq": 6
     },
     "google": {
      "ok": 0,
-     "bloq": 1
+     "bloq": 2
     },
     "ddg": {
      "ok": 0,
-     "bloq": 1
+     "bloq": 2
     }
    },
    "amostra": [
     {
-     "url": "https://support.microsoft.com/en-us/windows/how-to-get-help-in-windows-711b6492-0435-0038-8706-7c6b0feb200a",
-     "titulo": "How to get help in Windows",
+     "url": "https://portal.estrategia.com/concursos/administrativo/tecnico-administrativo/",
+     "titulo": "Técnico Administrativo: funções, salário e áreas de atuação",
+     "motivo": "fora do RS ou local não informado"
+    },
+    {
+     "url": "https://emprego.sapo.pt/offers?pesquisa=administrativo",
+     "titulo": "Ofertas de Emprego para: administrativo",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://support.microsoft.com/sv-se/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
-     "titulo": "Gör dig redo för Windows 11-uppgraderingen",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://support.microsoft.com/en-us/windows/",
-     "titulo": "Windows help & learning",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
-     "titulo": "Getting ready for the Windows 11 upgrade",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://support.microsoft.com/ja-jp/support/get-help/about-get-help",
-     "titulo": "ヘルプについて",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://support.microsoft.com/en-us/support/get-help/about-get-help",
-     "titulo": "About Get Help",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://support.microsoft.com/zh-tw/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
-     "titulo": "準備進行 Windows 11 升級",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.els-industries.com/",
-     "titulo": "ENGINEERED LAND SYSTEMS",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.els-industries.com/en/",
-     "titulo": "ENGINEERED LAND SYSTEMS",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.els-industries.com/en/complaints-channel/",
-     "titulo": "Complaints channel",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.els-industries.com/en/els/",
-     "titulo": "ELS",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.els-industries.com/en/contact/",
-     "titulo": "Contact",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.els-industries.com/en/news/1351-en/",
-     "titulo": "ELS NEW PLANT IS ALMOST READY!",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.els-industries.com/noticias/author/lramirez/",
-     "titulo": "Laura Ramírez, autor en ELS Industries",
+     "url": "https://dictionary.cambridge.org/us/dictionary/english/administrative",
+     "titulo": "Meaning of administrative in English",
      "motivo": "título não é cargo do perfil"
     }
-   ]
+   ],
+   "rigor": {
+    "local_nao_informado": 1,
+    "cargo_fora_do_perfil": 1
+   }
   }
  },
  "dominios": {
@@ -2509,10 +2549,10 @@
    "ult": "2026-12-09"
   },
   "dictionary.cambridge.org": {
-   "vistas": 9,
+   "vistas": 10,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 9
+    "título não é cargo do perfil": 10
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -3689,10 +3729,10 @@
    "ult": "2026-12-10"
   },
   "emprego.sapo.pt": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
    "ult": "2026-12-10"
@@ -3759,6 +3799,24 @@
    },
    "exemplo": "",
    "ult": "2026-12-10"
+  },
+  "allkpop.com": {
+   "vistas": 10,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 10
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
+  },
+  "portal.estrategia.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "fora do RS ou local não informado": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-10"
   }
  },
  "titulos": {},
@@ -3772,7 +3830,7 @@
  },
  "rigor": {
   "cargo_fora_do_perfil": {
-   "n": 9,
+   "n": 10,
    "amostra": [
     {
      "url": "https://www.saintpaul.com.br/blog/gestao-negocios/o-que-e-controladoria-funcoes-e-diferenca-para-a-contabilidade",
@@ -3818,6 +3876,21 @@
      "url": "https://faculdade.grancursosonline.com.br/blog/agente-administrativo/",
      "titulo": "Agente administrativo: o que faz, salário e como se qualificar?",
      "d": "2026-12-10"
+    },
+    {
+     "url": "https://emprego.sapo.pt/offers?pesquisa=administrativo",
+     "titulo": "Ofertas de Emprego para: administrativo",
+     "d": "2026-12-10"
+    }
+   ]
+  },
+  "local_nao_informado": {
+   "n": 1,
+   "amostra": [
+    {
+     "url": "https://portal.estrategia.com/concursos/administrativo/tecnico-administrativo/",
+     "titulo": "Técnico Administrativo: funções, salário e áreas de atuação",
+     "d": "2026-12-10"
     }
    ]
   }
@@ -3825,7 +3898,7 @@
  "sugestoes_regra": [
   {
    "regra": "cargo_fora_do_perfil",
-   "n": 9,
+   "n": 10,
    "texto": "Há anúncios da sua área com nomes de cargo que o perfil não tem. Veja os exemplos e, se fizer sentido, acrescente esses cargos ao perfil."
   }
  ],
