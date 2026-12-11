@@ -1,6 +1,18 @@
 {
- "gerado": "11/12/2026 07:38",
+ "gerado": "11/12/2026 08:15",
  "agora": {
+  "quando": "11/12/2026 08:15",
+  "vagas": 129,
+  "reais": 108,
+  "boas": 61,
+  "fontes": 257,
+  "fontes_ok": 20,
+  "falhou": 7,
+  "sem_lista": 2,
+  "velhas": 13,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "11/12/2026 07:38",
   "vagas": 124,
   "reais": 104,
@@ -12,31 +24,7 @@
   "velhas": 11,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "11/12/2026 07:12",
-  "vagas": 120,
-  "reais": 100,
-  "boas": 54,
-  "fontes": 257,
-  "fontes_ok": 20,
-  "falhou": 7,
-  "sem_lista": 2,
-  "velhas": 11,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "10/12/2026 10:19",
-   "vagas": 116,
-   "reais": 97,
-   "boas": 52,
-   "fontes": 257,
-   "fontes_ok": 19,
-   "falhou": 5,
-   "sem_lista": 4,
-   "velhas": 10,
-   "resgatadas": 3
-  },
   {
    "quando": "10/12/2026 10:35",
    "vagas": 120,
@@ -192,26 +180,32 @@
    "sem_lista": 2,
    "velhas": 11,
    "resgatadas": 3
+  },
+  {
+   "quando": "11/12/2026 08:15",
+   "vagas": 129,
+   "reais": 108,
+   "boas": 61,
+   "fontes": 257,
+   "fontes_ok": 20,
+   "falhou": 7,
+   "sem_lista": 2,
+   "velhas": 13,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
-   "vagas": 51,
-   "boas": 33,
-   "velhas": 4
+   "vagas": 55,
+   "boas": 36,
+   "velhas": 6
   },
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
    "vagas": 23,
    "boas": 20,
    "velhas": 7
-  },
-  {
-   "fonte": "Michael Page",
-   "vagas": 2,
-   "boas": 2,
-   "velhas": 0
   },
   {
    "fonte": "Robert Half POA",
@@ -228,6 +222,12 @@
   {
    "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
    "vagas": 2,
+   "boas": 1,
+   "velhas": 0
+  },
+  {
+   "fonte": "Michael Page",
+   "vagas": 1,
    "boas": 1,
    "velhas": 0
   },
@@ -250,20 +250,20 @@
    "velhas": 0
   },
   {
-   "fonte": "Stanton Chase Brasil",
-   "vagas": 1,
+   "fonte": "Page Executive",
+   "vagas": 2,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Page Executive",
+   "fonte": "Stanton Chase Brasil",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 19,
+  "OK, com vagas compatíveis": 20,
   "Não rodou: falta cadastrar a chave da API": 1,
   "Carregou, sem vaga compatível hoje": 26,
   "Falhou": 7,
@@ -272,8 +272,9 @@
   "Não rodou (ritmo): descansa de dia": 177,
   "Carregou, vagas já listadas por outra fonte": 3,
   "Não achou a lista de vagas (ficou na página inicial)": 2,
-  "Carregou, vagas descartadas pelos filtros": 10,
-  "Abriu a página, mas sem nenhuma vaga listada": 1
+  "Carregou, vagas descartadas pelos filtros": 8,
+  "Abriu a página, mas sem nenhuma vaga listada": 1,
+  "Carregou, só vagas fora do RS": 1
  },
  "consertar": [
   {
@@ -346,16 +347,16 @@
    "boas": 8
   },
   "Coordenador adm-financeiro": {
-   "vagas": 13,
-   "boas": 11
+   "vagas": 14,
+   "boas": 12
   },
   "Controller / Controladoria": {
-   "vagas": 25,
-   "boas": 21
+   "vagas": 26,
+   "boas": 22
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 6,
-   "boas": 6
+   "vagas": 7,
+   "boas": 7
   },
   "CFO / Diretor financeiro": {
    "vagas": 2,
@@ -370,9 +371,9 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "20 das 124 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 104 vagas reais hoje.",
-  "11 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "47 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "21 das 129 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 108 vagas reais hoje.",
+  "13 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "49 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "7 fontes falharam e 2 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
@@ -418,6 +419,18 @@
    "empresa": "Grupo IESA",
    "url": "https://grupoiesa.gupy.io/job/eyJqb2JJZCI6MTI3ODU3NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
    "dias": 46
+  },
+  {
+   "titulo": "COORDENADOR DE CONTROLADORIA E FINANCEIRO",
+   "empresa": "Empresa consolidada, com sólida trajetória no mercado e atuação regional, reconh",
+   "url": "https://www.placerh.com.br/oportunidade/efetiva-com-contrato/143713/coordenador-de-controladoria-e-financeiro",
+   "dias": 53
+  },
+  {
+   "titulo": "ANALISTA DE PLANEJAMENTO FINANCEIRO",
+   "empresa": "Escritório de advocacia com atuação consolidada há várias décadas no mercado jur",
+   "url": "https://www.placerh.com.br/oportunidade/efetiva-com-contrato/141910/analista-de-planejamento-financeiro",
+   "dias": 113
   },
   {
    "titulo": "Analista Financeiro",
