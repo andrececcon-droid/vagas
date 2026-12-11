@@ -1368,9 +1368,9 @@
   "446d70984f": {
    "q": "vaga gestor administrativo e financeiro Novo Hamburgo",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
-   "urls": 0
+   "urls": 2
   },
   "6fbc220c87": {
    "q": "gerente administrativo São Leopoldo processo seletivo",
@@ -1536,7 +1536,7 @@
   "5745159693": {
    "q": "estamos contratando gestor administrativo e financeiro Novo Hamburgo",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1620,7 +1620,7 @@
   "a7428786f6": {
    "q": "site:gupy.io financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1648,7 +1648,7 @@
   "2cac2879f0": {
    "q": "site:gupy.io controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1672,20 +1672,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "8202e21caf": {
+   "q": "site:gupy.io planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "77f9833134": {
+   "q": "\"FACE DOCTOR SERVICOS DE FRANCHISING LTDA\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 4
+  },
+  "d3240b2884": {
+   "q": "gestor administrativo e financeiro Eldorado do Sul processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "f20382fed1": {
+   "q": "vaga analista financeiro relatórios gerenciais e indicadores Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 107
+   "bloq": 108
   },
   "bing": {
-   "ok": 179,
-   "bloq": 149
+   "ok": 184,
+   "bloq": 152
   },
   "google": {
    "ok": 0,
-   "bloq": 106
+   "bloq": 107
   }
  },
  "urls": {
@@ -3440,19 +3468,61 @@
   "https://frutasjofesa.com/historia/": {
    "d": "2026-12-11",
    "r": "título não é cargo do perfil"
+  },
+  "https://m.me/@": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.realsimple.com/beauty-fashion/what-is-my-face-shape": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://www.meta.com/facebook-app/": {
+   "d": "2026-12-11",
+   "r": "HTTP 400"
+  },
+  "https://huggingface.co/spaces/FaceOnLive/Face-Search-Online": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.restaurantji.com/ca/encinitas/vaga-restaurant-and-bar-/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.hyatt.com/content/dam/hotel/propertysites/assets/alila/sanen/documents/en_us/dining/vaga/VAGA_Dinner_Menu.pdf": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://littleprowl.myshopify.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://outpost-co-store.myshopify.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://microsmt.myshopify.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://wearavra.myshopify.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://abidinggraceshop.myshopify.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://wrapwizstore.myshopify.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://countylineapparel-store.myshopify.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
-  {
-   "d": "2026-12-09",
-   "profundo": false,
-   "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 6,
-   "urls": 25,
-   "paginas": 2,
-   "aceitas": 0
-  },
   {
    "d": "2026-12-09",
    "profundo": false,
@@ -3742,19 +3812,33 @@
    "urls": 25,
    "paginas": 0,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 30,
+   "paginas": 13,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-11",
   "resumo": {
-   "ignoradas_portais": 5,
+   "ignoradas_portais": 7,
    "consultas": 8,
    "respondeu": 5,
    "bloqueado": 5,
-   "urls": 25,
-   "paginas": 0,
+   "urls": 30,
+   "paginas": 13,
    "aceitas": 0,
-   "rejeitadas": {},
+   "rejeitadas": {
+    "título não é cargo do perfil": 10,
+    "HTTP 403": 2,
+    "HTTP 400": 1
+   },
    "motores": {
     "bing": {
      "ok": 5,
@@ -3769,7 +3853,58 @@
      "bloq": 1
     }
    },
-   "amostra": []
+   "amostra": [
+    {
+     "url": "https://m.me/@",
+     "titulo": "",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://huggingface.co/spaces/FaceOnLive/Face-Search-Online",
+     "titulo": "Spaces FaceOnLive / Face-Search-Online Like 893 Running More actions",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.restaurantji.com/ca/encinitas/vaga-restaurant-and-bar-/",
+     "titulo": "VAGA Restaurant & Bar",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://littleprowl.myshopify.com/",
+     "titulo": "Little Prowl",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://outpost-co-store.myshopify.com/",
+     "titulo": "OutPost",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://microsmt.myshopify.com/",
+     "titulo": "microsmt",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://wearavra.myshopify.com/",
+     "titulo": "AVRA",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://abidinggraceshop.myshopify.com/",
+     "titulo": "Abiding Grace",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://wrapwizstore.myshopify.com/",
+     "titulo": "WrapWiz",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://countylineapparel-store.myshopify.com/",
+     "titulo": "County Line Apparel",
+     "motivo": "título não é cargo do perfil"
+    }
+   ]
   }
  },
  "dominios": {
@@ -4659,13 +4794,13 @@
    "ult": "2026-12-09"
   },
   "m.me": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-11"
   },
   "face-online.org": {
    "vistas": 1,
@@ -5743,6 +5878,114 @@
    "aceitas": 0,
    "rej": {
     "título não é cargo do perfil": 7
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "realsimple.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "meta.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 400": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "huggingface.co": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "restaurantji.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "hyatt.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "littleprowl.myshopify.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "outpost-co-store.myshopify.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "microsmt.myshopify.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "wearavra.myshopify.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "abidinggraceshop.myshopify.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "wrapwizstore.myshopify.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "countylineapparel-store.myshopify.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
    },
    "exemplo": "",
    "ult": "2026-12-11"

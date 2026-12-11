@@ -345,12 +345,6 @@
   },
   {
    "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-10"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
    "url": "https://fiergs.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
