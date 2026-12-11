@@ -1060,7 +1060,7 @@
   "5bde34c36d": {
    "q": "site:pandape.com.br financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1186,7 +1186,7 @@
   "bd403852e1": {
    "q": "estamos contratando coordenador administrativo e financeiro Alvorada",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 2
   },
@@ -1228,7 +1228,7 @@
   "e70b001980": {
    "q": "site:vagas.solides.com.br financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1242,12 +1242,40 @@
   "fc18280506": {
    "q": "planejamento financeiro Sapucaia do Sul processo seletivo",
    "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 1
+  },
+  "c15647506d": {
+   "q": "analista financeiro experiência em relatórios gerenciais e indicadores Porto Alegre",
+   "tipo": "competência",
    "testes": 1,
    "hits": 0,
    "urls": 0
   },
-  "c15647506d": {
-   "q": "analista financeiro experiência em relatórios gerenciais e indicadores Porto Alegre",
+  "726aba6ff7": {
+   "q": "site:vagas.solides.com.br administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 2
+  },
+  "bcc53c142f": {
+   "q": "site:inhire.app financeiro \"Rio Grande do Sul\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "d8a0a59904": {
+   "q": "estamos contratando planejamento financeiro Sapucaia do Sul",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "dfe52adbfc": {
+   "q": "contratando gerente financeiro conciliação Porto Alegre",
    "tipo": "competência",
    "testes": 1,
    "hits": 0,
@@ -1257,15 +1285,15 @@
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 31
+   "bloq": 32
   },
   "bing": {
-   "ok": 127,
-   "bloq": 97
+   "ok": 132,
+   "bloq": 100
   },
   "google": {
    "ok": 0,
-   "bloq": 30
+   "bloq": 31
   }
  },
  "urls": {
@@ -2732,6 +2760,18 @@
   "https://www.buscapalabra.com/definiciones.html?palabra=estamos": {
    "d": "2026-12-10",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.dicio.com.br/administrativa/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dicionario.priberam.org/administrativa": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://novaescola.org.br/conteudo/7488/planejamento": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
@@ -3014,34 +3054,65 @@
    "urls": 10,
    "paginas": 0,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 28,
+   "paginas": 3,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-11",
   "resumo": {
-   "ignoradas_portais": 0,
+   "ignoradas_portais": 2,
    "consultas": 8,
-   "respondeu": 2,
-   "bloqueado": 10,
-   "urls": 10,
-   "paginas": 0,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 28,
+   "paginas": 3,
    "aceitas": 0,
-   "rejeitadas": {},
+   "rejeitadas": {
+    "título não é cargo do perfil": 3
+   },
    "motores": {
     "bing": {
-     "ok": 2,
-     "bloq": 6
+     "ok": 5,
+     "bloq": 3
     },
     "google": {
      "ok": 0,
-     "bloq": 2
+     "bloq": 1
     },
     "ddg": {
      "ok": 0,
-     "bloq": 2
+     "bloq": 1
     }
    },
-   "amostra": []
+   "amostra": [
+    {
+     "url": "https://www.dicio.com.br/administrativa/",
+     "titulo": "administrativa",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://dicionario.priberam.org/administrativa",
+     "titulo": "Significado de administrativa",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://novaescola.org.br/conteudo/7488/planejamento",
+     "titulo": "Planejamento",
+     "motivo": "título não é cargo do perfil"
+    }
+   ],
+   "rigor": {
+    "cargo_fora_do_perfil": 1
+   }
   }
  },
  "dominios": {
@@ -3597,13 +3668,13 @@
    "ult": "2026-12-10"
   },
   "dicio.com.br": {
-   "vistas": 6,
+   "vistas": 7,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 6
+    "título não é cargo do perfil": 7
    },
    "exemplo": "",
-   "ult": "2026-12-10"
+   "ult": "2026-12-11"
   },
   "account.microsoft.com": {
    "vistas": 2,
@@ -4290,13 +4361,13 @@
    "ult": "2026-12-10"
   },
   "dicionario.priberam.org": {
-   "vistas": 2,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 2
+    "título não é cargo do perfil": 3
    },
    "exemplo": "",
-   "ult": "2026-12-10"
+   "ult": "2026-12-11"
   },
   "guiadacarreira.com.br": {
    "vistas": 1,
@@ -4657,6 +4728,15 @@
    },
    "exemplo": "",
    "ult": "2026-12-10"
+  },
+  "novaescola.org.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
   }
  },
  "titulos": {},
@@ -4670,7 +4750,7 @@
  },
  "rigor": {
   "cargo_fora_do_perfil": {
-   "n": 10,
+   "n": 11,
    "amostra": [
     {
      "url": "https://www.saintpaul.com.br/blog/gestao-negocios/o-que-e-controladoria-funcoes-e-diferenca-para-a-contabilidade",
@@ -4738,7 +4818,7 @@
  "sugestoes_regra": [
   {
    "regra": "cargo_fora_do_perfil",
-   "n": 10,
+   "n": 11,
    "texto": "Há anúncios da sua área com nomes de cargo que o perfil não tem. Veja os exemplos e, se fizer sentido, acrescente esses cargos ao perfil."
   }
  ],
