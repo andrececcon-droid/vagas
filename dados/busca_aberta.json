@@ -1298,7 +1298,7 @@
   "3c07aa9b95": {
    "q": "site:kenoby.com controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1410,7 +1410,7 @@
   "2a9909bd51": {
    "q": "estamos contratando gestor administrativo e financeiro Porto Alegre",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -1452,7 +1452,7 @@
   "25d99ce680": {
    "q": "site:vagas.solides.com.br contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1515,7 +1515,7 @@
   "38d51dfb52": {
    "q": "gestor administrativo e financeiro Porto Alegre processo seletivo",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 3
   },
@@ -1616,6 +1616,34 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "a7428786f6": {
+   "q": "site:gupy.io financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "86025af4d8": {
+   "q": "\"BUZIN TRANSPORTES\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "08cf3cf4f2": {
+   "q": "analista financeiro experiência em contas a pagar e receber Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c939df0c4a": {
+   "q": "gerente administrativo Sapiranga candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
   }
  },
  "motores": {
@@ -1624,8 +1652,8 @@
    "bloq": 106
   },
   "bing": {
-   "ok": 170,
-   "bloq": 142
+   "ok": 174,
+   "bloq": 146
   },
   "google": {
    "ok": 0,
@@ -3356,19 +3384,37 @@
   "https://spanishstep.com/archives/38110": {
    "d": "2026-12-11",
    "r": "título não é cargo do perfil"
+  },
+  "https://frutasjofesa.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://frutasjofesa.com/aviso-legal/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://frutasjofesa.com/clientes/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://frutasjofesa.com/contacto/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://frutasjofesa.com/colegios/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://frutasjofesa.com/declaracion-de-financiacion/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://frutasjofesa.com/historia/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
-  {
-   "d": "2026-12-09",
-   "profundo": false,
-   "consultas": 8,
-   "respondeu": 6,
-   "bloqueado": 4,
-   "urls": 33,
-   "paginas": 9,
-   "aceitas": 0
-  },
   {
    "d": "2026-12-09",
    "profundo": false,
@@ -3658,34 +3704,74 @@
    "urls": 27,
    "paginas": 0,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 4,
+   "bloqueado": 4,
+   "urls": 22,
+   "paginas": 7,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-11",
   "resumo": {
-   "ignoradas_portais": 3,
+   "ignoradas_portais": 12,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 9,
-   "urls": 27,
-   "paginas": 0,
+   "respondeu": 4,
+   "bloqueado": 4,
+   "urls": 22,
+   "paginas": 7,
    "aceitas": 0,
-   "rejeitadas": {},
+   "rejeitadas": {
+    "título não é cargo do perfil": 7
+   },
    "motores": {
     "bing": {
-     "ok": 3,
-     "bloq": 5
-    },
-    "google": {
-     "ok": 0,
-     "bloq": 2
-    },
-    "ddg": {
-     "ok": 0,
-     "bloq": 2
+     "ok": 4,
+     "bloq": 4
     }
    },
-   "amostra": []
+   "amostra": [
+    {
+     "url": "https://frutasjofesa.com/",
+     "titulo": "Frutas Jofesa SL. Mayorista de frutas y verduras",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://frutasjofesa.com/aviso-legal/",
+     "titulo": "Aviso Legal",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://frutasjofesa.com/clientes/",
+     "titulo": "Somos proveedores de frutas y verduras para clientes de todo Galicia",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://frutasjofesa.com/contacto/",
+     "titulo": "Contacto Frutas Jofesa",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://frutasjofesa.com/colegios/",
+     "titulo": "Catálogos productos FIT FRUIT",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://frutasjofesa.com/declaracion-de-financiacion/",
+     "titulo": "Declaración de financiación",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://frutasjofesa.com/historia/",
+     "titulo": "Historia Frutas Jofesa",
+     "motivo": "título não é cargo do perfil"
+    }
+   ]
   }
  },
  "dominios": {
@@ -5650,6 +5736,15 @@
    "aceitas": 0,
    "rej": {
     "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "frutasjofesa.com": {
+   "vistas": 7,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 7
    },
    "exemplo": "",
    "ult": "2026-12-11"
