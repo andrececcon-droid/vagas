@@ -3,9 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "47 9 * * *"          # todo dia, 06h47 em Brasília
-  workflow_run:                   # e logo depois de cada rodada do robô
-    workflows: ["Buscar vagas", "Buscar contatos de head hunters"]
-    types: [completed]
+    - cron: "47 22 * * *"         # e 19h47: uma auditoria por dia de manhã e uma no fim da tarde (antes rodava depois de TODA rodada: 150 commits de ruído)
 permissions:
   contents: write
   issues: write

@@ -1,9 +1,8 @@
 name: Robô melhorador
 on:
   workflow_dispatch:
-  workflow_run:                   # logo depois de cada rodada do robô de vagas
-    workflows: ["Buscar vagas"]
-    types: [completed]
+  schedule:
+    - cron: "17 10 * * *"         # 07h17 em Brasília, uma vez por dia (antes rodava depois de TODA rodada: 90 commits de ruído)
 permissions:
   contents: write
 concurrency:
