@@ -284,7 +284,7 @@
   "url": "https://vagaspoa.com/",
   "ultima": "2026-12-11",
   "url_viva": "https://vagaspoa.com/",
-  "viva_em": "2026-12-09",
+  "viva_em": "2026-12-11",
   "v": 2
  },
  "Rhizoma RH": {
@@ -2492,7 +2492,7 @@
    "2026-12-11"
   ],
   "tentativas": 14,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
   "dominio": null,
@@ -2504,7 +2504,8 @@
   ],
   "url": "https://www.pontocurriculo.com.br",
   "v": 2,
-  "ultima": "2026-12-11"
+  "ultima": "2026-12-11",
+  "viva_em": "2026-12-11"
  },
  "Employer RH": {
   "primeira": "2026-12-11",
