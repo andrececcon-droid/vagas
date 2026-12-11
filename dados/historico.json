@@ -6897,11 +6897,6 @@
  },
  "execucoes": [
   {
-   "quando": "02/12/2026 17:59",
-   "vagas": 141,
-   "fontes_ok": 39
-  },
-  {
    "quando": "02/12/2026 18:12",
    "vagas": 141,
    "fontes_ok": 39
@@ -7195,180 +7190,185 @@
    "quando": "11/12/2026 01:44",
    "vagas": 121,
    "fontes_ok": 46
+  },
+  {
+   "quando": "11/12/2026 03:25",
+   "vagas": 119,
+   "fontes_ok": 98
   }
  ],
  "fontes": {
   "Recrutei – Porto Alegre": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Randstad": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Hays": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 142,
+   "rodadas": 143,
    "vagas_total": 0
   },
   "Robert Half – Porto Alegre": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
-   "vagas_total": 387,
+   "rodadas": 144,
+   "vagas_total": 390,
    "ultima_vaga": "2026-12-11"
   },
   "Michael Page – Rio Grande do Sul": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
-   "vagas_total": 181,
+   "rodadas": 144,
+   "vagas_total": 183,
    "ultima_vaga": "2026-12-11"
   },
   "Metta": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Peopleware RH": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 226,
+   "rodadas": 228,
    "vagas_total": 0
   },
   "Solucionare RH (Pandapé)": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
-   "vagas_total": 186,
+   "rodadas": 144,
+   "vagas_total": 187,
    "ultima_vaga": "2026-12-11"
   },
   "Efetivar": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Portal de Talentos Senior": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 142,
+   "rodadas": 143,
    "vagas_total": 1,
    "ultima_vaga": "2026-12-07"
   },
   "Engenha": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 240,
+   "rodadas": 242,
    "vagas_total": 12,
    "ultima_vaga": "2026-12-07"
   },
   "BM Vagas": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 13
   },
   "Corsan / Aegea (Gupy)": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 70
   },
   "InNova RH": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Acessa RH": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 142,
+   "rodadas": 143,
    "vagas_total": 0
   },
   "RHF Talentos (Pandapé)": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 17
   },
   "DNA Human Resources (Solides)": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Recrutei – busca Porto Alegre": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Viver RH": {
-   "falhas": 8,
+   "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 142,
+   "rodadas": 143,
    "vagas_total": 0
   },
   "TKRH": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 56
   },
   "DRH RS": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Morbach RH": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "VIP Desenvolvimento Humano": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Recrutei – Prime RH": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 142,
+   "rodadas": 143,
    "vagas_total": 0
   },
   "Place RH": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 171,
+   "rodadas": 173,
    "vagas_total": 0
   },
   "Conecta Talentos": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Datum (Recrut.ai)": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Holden RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Gelre": {
@@ -7379,973 +7379,973 @@
   },
   "Grupo Foco": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Cursor RH (antigo)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "META Assessoria Empresarial (Solides)": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 0
   },
   "Vagas.com – analista financeiro POA": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 142,
+   "rodadas": 143,
    "vagas_total": 91
   },
   "Vagas.com – gerente financeiro POA": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 94
   },
   "Vagas.com – coordenador financeiro POA": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 92
   },
   "Vagas.com – controladoria POA": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Vagas.com – controller POA": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
-   "vagas_total": 235,
+   "rodadas": 144,
+   "vagas_total": 236,
    "ultima_vaga": "2026-12-11"
   },
   "Vagas.com – Adecco": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Abler": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "99jobs": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Yellow.rec": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Resch RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "INTRA": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Adecco Brasil": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 79
   },
   "ManpowerGroup Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Grupo Cia de Talentos": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Sólides Vagas (portal)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Remotar (vagas remotas)": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 61
   },
   "Funcional RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Peopleware RH (site)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Cursor RH": {
-   "falhas": 39,
-   "tentou": "2026-12-10",
-   "rodadas": 36,
+   "falhas": 40,
+   "tentou": "2026-12-11",
+   "rodadas": 37,
    "vagas_total": 0
   },
   "Personal RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Interlig RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Neo Tempus RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Staff RH (site)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Camilla Terra Consultoria": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Quartz RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Avante RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "AP RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "SINE Porto Alegre / FGTAS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Vagas POA": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 47,
+   "tentou": "2026-12-11",
+   "rodadas": 48,
    "vagas_total": 0
   },
   "Metta Capital Humano": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Rhizoma RH": {
-   "falhas": 39,
-   "tentou": "2026-12-10",
-   "rodadas": 36,
+   "falhas": 40,
+   "tentou": "2026-12-11",
+   "rodadas": 37,
    "vagas_total": 0
   },
   "Grupo Selpe": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Ponto Currículo": {
-   "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "falhas": 1,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Serh Consultoria": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "RPO Talentos": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Talentos do Sul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Lydians RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "CIEE-RS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Randstad Brasil (POA)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 127,
+   "tentou": "2026-12-11",
+   "rodadas": 128,
    "vagas_total": 31
   },
   "Gi Group Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 93,
+   "tentou": "2026-12-11",
+   "rodadas": 94,
    "vagas_total": 1
   },
   "Luandre RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Employer RH": {
-   "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "falhas": 1,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Gruphet RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "RH Desenvolvimento": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Capta RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Base RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 36,
+   "tentou": "2026-12-11",
+   "rodadas": 37,
    "vagas_total": 0
   },
   "Lopes RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Desenvolver RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Humanos RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Solução RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Rede Sul RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Integra RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Hunt RH": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 73
   },
   "deBernt": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 36
   },
   "Wide": {
-   "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "falhas": 1,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Page Personnel": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 68,
+   "tentou": "2026-12-11",
+   "rodadas": 69,
    "vagas_total": 0
   },
   "LHH Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Talenses Group": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 67,
-   "vagas_total": 74,
+   "rodadas": 68,
+   "vagas_total": 76,
    "ultima_vaga": "2026-12-11"
   },
   "Exec": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Mindsearch": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Hospital Moinhos de Vento": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Hospital Mãe de Deus": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Hospital de Clínicas de Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Santa Casa de Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Hospital Ernesto Dornelles": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Grupo Hospitalar Conceição": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 38
   },
   "Instituto de Cardiologia (ICFUC)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Unimed Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 73,
+   "tentou": "2026-12-11",
+   "rodadas": 74,
    "vagas_total": 0
   },
   "PUCRS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Unisinos": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Feevale": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 142,
+   "rodadas": 143,
    "vagas_total": 45,
    "ultima_vaga": "2026-12-10"
   },
   "ULBRA": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "UniRitter": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Rede Marista": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Rede La Salle": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Senac RS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Sesc RS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Sebrae RS": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Fecomércio-RS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "CREA-RS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Banrisul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Badesul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "BRDE": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Cresol": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Agibank": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Grupo Zaffari": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Lojas Renner": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Gerdau": {
-   "falhas": 3,
-   "tentou": "2026-12-10",
-   "rodadas": 49,
+   "falhas": 4,
+   "tentou": "2026-12-11",
+   "rodadas": 50,
    "vagas_total": 0
   },
   "Grupo RBS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Melnick": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
+   "rodadas": 144,
    "vagas_total": 75
   },
   "Goldsztein": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Dell Technologies (Eldorado do Sul)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "CMPC (Guaíba)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Braskem": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Sulgás": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Ritter Hotéis": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Iguatemi Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 59,
+   "tentou": "2026-12-11",
+   "rodadas": 60,
    "vagas_total": 0
   },
   "SC Internacional": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Grêmio": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Evermonte Executive Search": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Agnis Executive Search": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Page Executive": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 125,
-   "vagas_total": 143,
+   "rodadas": 126,
+   "vagas_total": 144,
    "ultima_vaga": "2026-12-11"
   },
   "Boyden Executive Search": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Korn Ferry Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Amrop Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Stanton Chase Brasil": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 143,
-   "vagas_total": 92,
+   "rodadas": 144,
+   "vagas_total": 93,
    "ultima_vaga": "2026-12-11"
   },
   "Fesa Group (.com.br)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Flow Executive Finders": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Signium Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Asset Recruitment": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Fortus Group RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Scheffel RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Guma Gestão Estratégica": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Incentiva Recursos Humanos": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 36,
+   "tentou": "2026-12-11",
+   "rodadas": 37,
    "vagas_total": 0
   },
   "HUNT IT": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "RHF Talentos Porto Alegre": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Cabalheiro Consultores": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 36,
+   "tentou": "2026-12-11",
+   "rodadas": 37,
    "vagas_total": 0
   },
   "Resilience Assessoria": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Right Management Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Mercer Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "RH Canoas": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Meta Recursos Humanos": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Lippia RH": {
-   "falhas": 39,
-   "tentou": "2026-12-10",
-   "rodadas": 36,
+   "falhas": 40,
+   "tentou": "2026-12-11",
+   "rodadas": 37,
    "vagas_total": 0
   },
   "Conexão RH Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Ser Recursos Humanos": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "RH Estratégico RS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 36,
+   "tentou": "2026-12-11",
+   "rodadas": 37,
    "vagas_total": 0
   },
   "Solução Serviços Terceirizados e RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Exclusiva RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Grupo Razão RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Wyser (Gi Group)": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Experis Brasil": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Talent Group": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 142,
+   "rodadas": 143,
    "vagas_total": 44
   },
   "Profit RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Premium RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Target Recursos Humanos": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Foco em Pessoas RH": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Talentos & Carreiras RS": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Sul Empregos": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Valor Humano Consultoria": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Desenvolver Talentos RS": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Estágio Sul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 85,
+   "tentou": "2026-12-11",
+   "rodadas": 86,
    "vagas_total": 0
   },
   "Proativa RH": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 86,
+   "tentou": "2026-12-11",
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Seleção Humana RS": {
-   "falhas": 40,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 41,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Adzuna POA – Gerente financeiro": {
-   "falhas": 38,
-   "tentou": "2026-12-10",
-   "rodadas": 38,
+   "falhas": 39,
+   "tentou": "2026-12-11",
+   "rodadas": 39,
    "vagas_total": 0
   },
   "Adzuna POA – Gerente adm-financeiro": {
-   "falhas": 37,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 38,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Adzuna POA – Coordenador financeiro": {
-   "falhas": 38,
-   "tentou": "2026-12-10",
-   "rodadas": 38,
+   "falhas": 39,
+   "tentou": "2026-12-11",
+   "rodadas": 39,
    "vagas_total": 0
   },
   "Adzuna POA – Coord. adm-financeiro": {
-   "falhas": 38,
-   "tentou": "2026-12-10",
-   "rodadas": 38,
+   "falhas": 39,
+   "tentou": "2026-12-11",
+   "rodadas": 39,
    "vagas_total": 0
   },
   "Adzuna POA – Controller": {
-   "falhas": 37,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 38,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Adzuna POA – Analista financeiro": {
-   "falhas": 38,
-   "tentou": "2026-12-10",
-   "rodadas": 38,
+   "falhas": 39,
+   "tentou": "2026-12-11",
+   "rodadas": 39,
    "vagas_total": 0
   },
   "Adzuna POA – FP&A": {
-   "falhas": 38,
-   "tentou": "2026-12-10",
-   "rodadas": 38,
+   "falhas": 39,
+   "tentou": "2026-12-11",
+   "rodadas": 39,
    "vagas_total": 0
   },
   "Adzuna RS – Controller": {
-   "falhas": 38,
-   "tentou": "2026-12-10",
-   "rodadas": 38,
+   "falhas": 39,
+   "tentou": "2026-12-11",
+   "rodadas": 39,
    "vagas_total": 0
   },
   "Infojobs POA – Gerente financeiro": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 108,
+   "rodadas": 109,
    "vagas_total": 332,
    "ultima_vaga": "2026-12-10"
   },
   "Infojobs POA – Gerente administrativo": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 108,
-   "vagas_total": 160,
+   "rodadas": 109,
+   "vagas_total": 162,
    "ultima_vaga": "2026-12-11"
   },
   "Infojobs POA – Coordenador financeiro": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 107,
-   "vagas_total": 613,
+   "rodadas": 108,
+   "vagas_total": 615,
    "ultima_vaga": "2026-12-11"
   },
   "Infojobs POA – Coord. administrativo": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 108,
+   "rodadas": 109,
    "vagas_total": 68,
    "ultima_vaga": "2026-12-07"
   },
   "Infojobs POA – Controller": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 108,
+   "rodadas": 109,
    "vagas_total": 178,
    "ultima_vaga": "2026-12-09"
   },
   "Infojobs POA – Analista financeiro": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 107,
-   "vagas_total": 1491,
+   "rodadas": 108,
+   "vagas_total": 1499,
    "ultima_vaga": "2026-12-11"
   },
   "Jobsora RS – Coord. financeiro/controladoria": {
@@ -8368,196 +8368,196 @@
   },
   "Catho POA – Gerente financeiro e controller": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 65,
+   "tentou": "2026-12-11",
+   "rodadas": 66,
    "vagas_total": 16,
    "ultima_vaga": "2026-12-10"
   },
   "Catho POA – Coordenador financeiro": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 108,
-   "vagas_total": 235,
+   "rodadas": 109,
+   "vagas_total": 237,
    "ultima_vaga": "2026-12-11"
   },
   "Catho POA – Gerente adm-financeiro": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 108,
+   "rodadas": 109,
    "vagas_total": 27
   },
   "Indeed POA – Gerente financeiro": {
-   "falhas": 38,
-   "tentou": "2026-12-10",
-   "rodadas": 38,
+   "falhas": 39,
+   "tentou": "2026-12-11",
+   "rodadas": 39,
    "vagas_total": 0
   },
   "Indeed POA – Gerente adm-financeiro": {
-   "falhas": 38,
-   "tentou": "2026-12-10",
-   "rodadas": 38,
+   "falhas": 39,
+   "tentou": "2026-12-11",
+   "rodadas": 39,
    "vagas_total": 0
   },
   "Indeed POA – Controller": {
-   "falhas": 37,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 38,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Glassdoor POA – Gerente adm-financeiro": {
-   "falhas": 25,
+   "falhas": 26,
    "tentou": "2026-12-11",
-   "rodadas": 95,
-   "vagas_total": 561,
+   "rodadas": 96,
+   "vagas_total": 576,
    "ultima_vaga": "2026-12-11"
   },
   "Glassdoor POA – Controller": {
-   "falhas": 37,
-   "tentou": "2026-12-10",
-   "rodadas": 37,
+   "falhas": 38,
+   "tentou": "2026-12-11",
+   "rodadas": 38,
    "vagas_total": 0
   },
   "Tunni (vagas, salário a partir de R$ 7 mil)": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 105,
-   "vagas_total": 12,
+   "rodadas": 106,
+   "vagas_total": 13,
    "ultima_vaga": "2026-12-11"
   },
   "Robert Half POA – Gerente financeiro": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 105,
-   "vagas_total": 109,
+   "rodadas": 106,
+   "vagas_total": 110,
    "ultima_vaga": "2026-12-11"
   },
   "Robert Half POA – Finanças": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 105,
-   "vagas_total": 125,
+   "rodadas": 106,
+   "vagas_total": 127,
    "ultima_vaga": "2026-12-11"
   },
   "Robert Half POA – Diretor financeiro": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 48,
+   "tentou": "2026-12-11",
+   "rodadas": 49,
    "vagas_total": 0
   },
   "Robert Half POA – Gerente controladoria": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 47,
+   "tentou": "2026-12-11",
+   "rodadas": 48,
    "vagas_total": 0
   },
   "Robert Half POA – Financeiro": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 48,
+   "tentou": "2026-12-11",
+   "rodadas": 49,
    "vagas_total": 0
   },
   "Vagas.com.br – Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 48,
+   "tentou": "2026-12-11",
+   "rodadas": 49,
    "vagas_total": 0
   },
   "Talentosdosul": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 99,
+   "rodadas": 100,
    "vagas_total": 0
   },
   "Santannaagenciadeempregos": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 101,
+   "rodadas": 102,
    "vagas_total": 0
   },
   "Agenciapublicoalvo": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 101,
+   "rodadas": 102,
    "vagas_total": 0
   },
   "Solucionare": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 101,
+   "rodadas": 102,
    "vagas_total": 0
   },
   "Muvrh": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 202,
-   "vagas_total": 408,
+   "rodadas": 204,
+   "vagas_total": 412,
    "ultima_vaga": "2026-12-11"
   },
   "Placerh": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 101,
+   "rodadas": 102,
    "vagas_total": 60
   },
   "Safehire": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 99,
+   "rodadas": 100,
    "vagas_total": 0
   },
   "Irigarayguindastesetransportes": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 99,
-   "vagas_total": 45,
+   "rodadas": 100,
+   "vagas_total": 46,
    "ultima_vaga": "2026-12-11"
   },
   "Staff RH (Selecty)": {
-   "falhas": 12,
+   "falhas": 13,
    "tentou": "2026-12-11",
-   "rodadas": 87,
+   "rodadas": 88,
    "vagas_total": 0
   },
   "Dinamiza RH": {
-   "falhas": 87,
+   "falhas": 88,
    "tentou": "2026-12-11",
-   "rodadas": 87,
+   "rodadas": 88,
    "vagas_total": 0
   },
   "Sistema FIERGS (Senai e Sesi)": {
-   "falhas": 4,
+   "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 86,
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Sicredi": {
    "falhas": 0,
    "tentou": "2026-12-11",
-   "rodadas": 86,
+   "rodadas": 87,
    "vagas_total": 0
   },
   "Panvel": {
-   "falhas": 87,
+   "falhas": 88,
    "tentou": "2026-12-11",
-   "rodadas": 87,
+   "rodadas": 88,
    "vagas_total": 0
   },
   "CEEE Equatorial": {
-   "falhas": 87,
+   "falhas": 88,
    "tentou": "2026-12-11",
-   "rodadas": 87,
+   "rodadas": 88,
    "vagas_total": 0
   },
   "Jooble Brasil – gerente financeiro – Porto Alegre": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – gerente financeiro – Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – gerente financeiro – Porto Alegre": {
@@ -8568,15 +8568,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – gerente financeiro – Rio Grande do Sul": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – gerente financeiro – Rio Grande do Sul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – gerente financeiro – Rio Grande do Sul": {
@@ -8587,15 +8587,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – gerente administrativo financeiro – Porto Alegre": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – gerente administrativo financeiro – Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – gerente administrativo financeiro – Porto Alegre": {
@@ -8606,15 +8606,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – gerente administrativo financeiro – Rio Grande do Sul": {
-   "falhas": 19,
-   "tentou": "2026-12-10",
-   "rodadas": 19,
+   "falhas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 20,
    "vagas_total": 0
   },
   "Talent.com Brasil – gerente administrativo financeiro – Rio Grande do Sul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – gerente administrativo financeiro – Rio Grande do Sul": {
@@ -8625,15 +8625,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – controller – Porto Alegre": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – controller – Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – controller – Porto Alegre": {
@@ -8644,15 +8644,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – controller – Rio Grande do Sul": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – controller – Rio Grande do Sul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – controller – Rio Grande do Sul": {
@@ -8663,15 +8663,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – coordenador financeiro – Porto Alegre": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – coordenador financeiro – Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – coordenador financeiro – Porto Alegre": {
@@ -8682,15 +8682,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – coordenador financeiro – Rio Grande do Sul": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – coordenador financeiro – Rio Grande do Sul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 19,
+   "tentou": "2026-12-11",
+   "rodadas": 20,
    "vagas_total": 0
   },
   "Jobrapido Brasil – coordenador financeiro – Rio Grande do Sul": {
@@ -8701,15 +8701,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – fp&a – Porto Alegre": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – fp&a – Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – fp&a – Porto Alegre": {
@@ -8720,15 +8720,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – fp&a – Rio Grande do Sul": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – fp&a – Rio Grande do Sul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – fp&a – Rio Grande do Sul": {
@@ -8739,15 +8739,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – diretor financeiro – Porto Alegre": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – diretor financeiro – Porto Alegre": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – diretor financeiro – Porto Alegre": {
@@ -8758,15 +8758,15 @@
    "ultima_vaga": "2026-12-02"
   },
   "Jooble Brasil – diretor financeiro – Rio Grande do Sul": {
-   "falhas": 20,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "falhas": 21,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Talent.com Brasil – diretor financeiro – Rio Grande do Sul": {
    "falhas": 0,
-   "tentou": "2026-12-10",
-   "rodadas": 20,
+   "tentou": "2026-12-11",
+   "rodadas": 21,
    "vagas_total": 0
   },
   "Jobrapido Brasil – diretor financeiro – Rio Grande do Sul": {
@@ -8777,9 +8777,9 @@
    "ultima_vaga": "2026-12-02"
   },
   "Indeed POA – Coordenador financeiro": {
-   "falhas": 13,
-   "tentou": "2026-12-10",
-   "rodadas": 13,
+   "falhas": 14,
+   "tentou": "2026-12-11",
+   "rodadas": 14,
    "vagas_total": 0
   }
  },

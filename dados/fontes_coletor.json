@@ -2,16 +2,100 @@
  "gerado_em": "2026-12-11",
  "fontes": [
   {
+   "nome": "Abler",
+   "url": "https://abler.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Amrop Brasil",
+   "url": "https://www.amrop.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "AP RH",
+   "url": "https://aprh.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Asset Recruitment",
+   "url": "https://assetrecruitment.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Badesul",
+   "url": "https://www.badesul.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Banrisul",
+   "url": "https://www.banrisul.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Base RH",
+   "url": "https://baserh.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Boyden Executive Search",
+   "url": "https://www.boyden.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
   },
   {
+   "nome": "Conexão RH Porto Alegre",
+   "url": "https://www.conexaorh.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Dell Technologies (Eldorado do Sul)",
+   "url": "https://jobs.dell.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Desenvolver Talentos RS",
+   "url": "https://www.desenvolvertalentos.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Exclusiva RH",
+   "url": "https://www.exclusivarh.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Exec",
+   "url": "https://www.exec.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Experis Brasil",
+   "url": "https://www.experis.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
   },
   {
    "nome": "Feevale",
@@ -26,10 +110,52 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Flow Executive Finders",
+   "url": "https://www.flowef.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
    "nome": "Fortus Group RH",
    "url": "https://www.fortus.com.br",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Funcional RH",
+   "url": "https://funcionalrh.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Goldsztein",
+   "url": "https://www.goldsztein.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Grupo Cia de Talentos",
+   "url": "https://www.ciadetalentos.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Grupo Foco",
+   "url": "https://grupofoco.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Grupo Zaffari",
+   "url": "https://www.zaffari.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Grêmio",
+   "url": "https://www.gremio.net/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
   },
   {
    "nome": "Iguatemi Porto Alegre",
@@ -38,10 +164,46 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Iguatemi Porto Alegre",
+   "url": "https://iguatemiportoalegre.com.br/oportunidades",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Incentiva Recursos Humanos",
+   "url": "https://incentivarh.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
    "nome": "InNova RH",
    "url": "https://www.innovarecursoshumanos.com.br/#oportunidades",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Integra RH",
+   "url": "https://www.integrarh.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "LHH Brasil",
+   "url": "https://www.lhh.com/br/pt/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Luandre RH",
+   "url": "https://www.luandre.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Lydians RH",
+   "url": "https://www.lydians.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
   },
   {
    "nome": "Melnick",
@@ -50,10 +212,28 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Meta Recursos Humanos",
+   "url": "https://www.metarh.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
    "nome": "Metta",
    "url": "https://www.metta.com.vc/mural_vagas",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Metta Capital Humano",
+   "url": "https://www.mettacapitalhumano.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Mindsearch",
+   "url": "https://www.mindsearch.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
   },
   {
    "nome": "Morbach RH",
@@ -62,10 +242,34 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Neo Tempus RH",
+   "url": "https://www.neotempus.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Peopleware RH (site)",
+   "url": "https://www.peopleware.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Personal RH",
+   "url": "https://www.personalrh.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Premium RH",
+   "url": "https://premiumrh.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
   },
   {
    "nome": "Recrutei – Prime RH",
@@ -74,10 +278,70 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Rede La Salle",
+   "url": "https://www.lasalle.org.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Rede Marista",
+   "url": "https://www.marista.edu.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Resilience Assessoria",
+   "url": "https://resiliencerh.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "RH Canoas",
+   "url": "http://rhcanoas.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "RH Estratégico RS",
+   "url": "https://rhestrategico.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Right Management Brasil",
+   "url": "https://www.rightmanagement.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Ritter Hotéis",
+   "url": "https://www.ritterhoteis.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
    "nome": "Safehire",
    "url": "https://safehire.doc9hub.com/vagas",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "SC Internacional",
+   "url": "https://www.internacional.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Ser Recursos Humanos",
+   "url": "https://serrh.com/vagas",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Signium Brasil",
+   "url": "https://www.signium.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
   },
   {
    "nome": "Sistema FIERGS (Senai e Sesi)",
@@ -86,10 +350,106 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://fiergs.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Solução Serviços Terceirizados e RH",
+   "url": "https://www.solucaoservicos.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
    "nome": "Staff RH (Selecty)",
    "url": "https://staffrh.selecty.com.br/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Talent.com Brasil – controller – Porto Alegre",
+   "url": "https://br.talent.com/jobs?k=controller&l=Porto+Alegre%2C+RS",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – coordenador financeiro – Porto Alegre",
+   "url": "https://br.talent.com/jobs?k=coordenador+financeiro&l=Porto+Alegre%2C+RS",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – coordenador financeiro – Rio Grande do S",
+   "url": "https://br.talent.com/jobs?k=coordenador+financeiro&l=Rio+Grande+do+Sul",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – diretor financeiro – Porto Alegre",
+   "url": "https://br.talent.com/jobs?k=diretor+financeiro&l=Porto+Alegre%2C+RS",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – diretor financeiro – Rio Grande do Sul",
+   "url": "https://br.talent.com/jobs?k=diretor+financeiro&l=Rio+Grande+do+Sul",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – fp&a – Porto Alegre",
+   "url": "https://br.talent.com/jobs?k=fp%26a&l=Porto+Alegre%2C+RS",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – fp&a – Rio Grande do Sul",
+   "url": "https://br.talent.com/jobs?k=fp%26a&l=Rio+Grande+do+Sul",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – gerente administrativo financeiro – Port",
+   "url": "https://br.talent.com/jobs?k=gerente+administrativo+financeiro&l=Porto+Alegre%2C+RS",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – gerente administrativo financeiro – Rio ",
+   "url": "https://br.talent.com/jobs?k=gerente+administrativo+financeiro&l=Rio+Grande+do+Sul",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – gerente financeiro – Porto Alegre",
+   "url": "https://br.talent.com/jobs?k=gerente+financeiro&l=Porto+Alegre%2C+RS",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Talent.com Brasil – gerente financeiro – Rio Grande do Sul",
+   "url": "https://br.talent.com/jobs?k=gerente+financeiro&l=Rio+Grande+do+Sul",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Target Recursos Humanos",
+   "url": "https://www.targetrh.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Vagas POA",
+   "url": "https://vagaspoa.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Valor Humano Consultoria",
+   "url": "https://www.valorhumano.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
   },
   {
    "nome": "VIP Desenvolvimento Humano",
@@ -102,6 +462,18 @@
    "url": "https://rhviver.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Wyser (Gi Group)",
+   "url": "https://www.wyser.com.br",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
+  },
+  {
+   "nome": "Yellow.rec",
+   "url": "https://yellow.rec.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-11"
   }
  ]
 }

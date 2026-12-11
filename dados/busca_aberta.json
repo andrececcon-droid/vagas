@@ -101,9 +101,9 @@
   "408924beb9": {
    "q": "vaga gerente administrativo Viamão",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 4
   },
   "081e5a5951": {
    "q": "especialista de informações gerenciais Sapiranga candidatar-se",
@@ -346,7 +346,7 @@
   "5df2f2b65c": {
    "q": "estamos contratando gerente administrativo São Leopoldo",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -675,7 +675,7 @@
   "8757d50e4f": {
    "q": "site:myworkdayjobs.com financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 17
   },
@@ -871,7 +871,7 @@
   "03b3ae0750": {
    "q": "site:myworkdayjobs.com planejamento financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 10
   },
@@ -1060,7 +1060,7 @@
   "5bde34c36d": {
    "q": "site:pandape.com.br financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -1130,7 +1130,7 @@
   "af03b0f9bc": {
    "q": "estamos contratando gerente administrativo Alvorada",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1158,9 +1158,9 @@
   "db47f92799": {
    "q": "gerente administrativo Alvorada candidatar-se",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 0
+   "urls": 1
   },
   "86a8899de2": {
    "q": "analista financeiro experiência em planejamento financeiro Gravataí",
@@ -1193,7 +1193,7 @@
   "8f4d35b5f5": {
    "q": "vaga gerente administrativo Guaíba",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1228,21 +1228,21 @@
   "e70b001980": {
    "q": "site:vagas.solides.com.br financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
   "cb9d2d5970": {
    "q": "site:myworkdayjobs.com administrativo financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
   "fc18280506": {
    "q": "planejamento financeiro Sapucaia do Sul processo seletivo",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 4,
    "hits": 0,
    "urls": 1
   },
@@ -1256,21 +1256,21 @@
   "726aba6ff7": {
    "q": "site:vagas.solides.com.br administrativo financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 2
   },
   "bcc53c142f": {
    "q": "site:inhire.app financeiro \"Rio Grande do Sul\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
   "d8a0a59904": {
    "q": "estamos contratando planejamento financeiro Sapucaia do Sul",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1280,20 +1280,328 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "9e6c46201a": {
+   "q": "site:myworkdayjobs.com financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7505754202": {
+   "q": "site:totvs.app controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "3c07aa9b95": {
+   "q": "site:kenoby.com controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "ba5014bf62": {
+   "q": "site:greenhouse.io controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "2ca228f675": {
+   "q": "\"Baterias Moura\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "de1929569b": {
+   "q": "\"WEBCONTINENTAL LTDA\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "ebc812e4cb": {
+   "q": "site:inhire.app administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "f49ae9c58e": {
+   "q": "\"MR Comércio Importação e Exportação Ltda\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 2
+  },
+  "3fe7e352b4": {
+   "q": "\"Umana Brasil\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "af734ab9a6": {
+   "q": "site:totvs.app contas a pagar \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 5
+  },
+  "5ffc846d87": {
+   "q": "site:inhire.app contas a pagar \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "f5325fe511": {
+   "q": "especialista de informações gerenciais Cachoeirinha candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 9
+  },
+  "446d70984f": {
+   "q": "vaga gestor administrativo e financeiro Novo Hamburgo",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "6fbc220c87": {
+   "q": "gerente administrativo São Leopoldo processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5f1aa26ecb": {
+   "q": "vaga especialista de informações gerenciais Viamão",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5af0fbc554": {
+   "q": "consultor financeiro Guaíba candidatar-se",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "3184a41b69": {
+   "q": "gerente administrativo Cachoeirinha processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "dd428ddf22": {
+   "q": "contratando analista financeiro fechamento contábil Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "2a9909bd51": {
+   "q": "estamos contratando gestor administrativo e financeiro Porto Alegre",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "a7400c4068": {
+   "q": "vaga analista planejamento financeiro tesouraria e crédito Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "0a2b3ec5de": {
+   "q": "coordenador de planejamento estratégico e financeiro Canoas processo seletivo",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "19bbb65b30": {
+   "q": "vaga planejamento financeiro Sapiranga",
+   "tipo": "cargo",
+   "testes": 2,
+   "hits": 0,
+   "urls": 0
+  },
+  "b31a458122": {
+   "q": "\"Ecossistema ARGENTA\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c4039860de": {
+   "q": "\"Dc imoveis\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 7
+  },
+  "25d99ce680": {
+   "q": "site:vagas.solides.com.br contas a pagar \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7948d18428": {
+   "q": "site:pandape.com.br controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "49d61acfd3": {
+   "q": "\"Baterias Moura\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "8b6cb17926": {
+   "q": "site:lever.co financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "41f431b5aa": {
+   "q": "site:kenoby.com planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "df98c73fdd": {
+   "q": "\"Build Way\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 5
+  },
+  "a9f04e1430": {
+   "q": "\"Android Industries\" carreiras vagas financeiro \"Porto Alegre\"",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 6
+  },
+  "61469e5b31": {
+   "q": "site:greenhouse.io planejamento financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "7e070ada51": {
+   "q": "\"Edenred\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 10
+  },
+  "38d51dfb52": {
+   "q": "gestor administrativo e financeiro Porto Alegre processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 3
+  },
+  "e1666c3153": {
+   "q": "estamos contratando planejamento financeiro Guaíba",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "cea9d6e261": {
+   "q": "gerente financeiro experiência em fluxo de caixa Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5745159693": {
+   "q": "estamos contratando gestor administrativo e financeiro Novo Hamburgo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "151faff913": {
+   "q": "vaga analista planejamento financeiro orçamento Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "e44d9c4734": {
+   "q": "coordenador administrativo e financeiro São Leopoldo processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f63eb047f7": {
+   "q": "contratando analista financeiro relatórios gerenciais e indicadores Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "f656ce496f": {
+   "q": "gerente financeiro experiência em faturamento e cobrança Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "67a16c92fa": {
+   "q": "contratando analista financeiro tesouraria e crédito Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c39f314eb1": {
+   "q": "coordenador financeiro experiência em fechamento contábil Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "5781c43ec5": {
+   "q": "vaga analista de controladoria contas a pagar e receber Canoas",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 32
+   "bloq": 104
   },
   "bing": {
-   "ok": 132,
-   "bloq": 100
+   "ok": 167,
+   "bloq": 137
   },
   "google": {
    "ok": 0,
-   "bloq": 31
+   "bloq": 103
   }
  },
  "urls": {
@@ -2772,19 +3080,257 @@
   "https://novaescola.org.br/conteudo/7488/planejamento": {
    "d": "2026-12-11",
    "r": "título não é cargo do perfil"
+  },
+  "https://mrsubmarine.com/": {
+   "d": "2026-12-11",
+   "r": "HTTP 0"
+  },
+  "https://usdictionary.com/definitions/mr/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.humana.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://umana.org/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://my2.humana.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.umana.it/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.southern-med.com/dr-ernesto-umana": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://account.humana.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.holistic-justice.com/about": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://umanayanarestaurant.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.umanaph.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.hilton.com/en/hotels/dpsolol-umana-bali-resort/?msockid=322797466d0964b924528f6a6cae65f8": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://en.wiktionary.org/wiki/contas": {
+   "d": "2026-12-11",
+   "r": "HTTP 429"
+  },
+  "https://dictionary.reverso.net/portuguese-english/contas": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://www.definitions.net/definition/CONTAS": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://en.bab.la/dictionary/portuguese-english/contas": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://www.linguee.com/portuguese-english/translation/contas.html": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://my.clevelandclinic.org/health/body/22279-vagus-nerve": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://vagajobs.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/dictionary/portuguese-english/vaga": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.amazon.com/stores/VAGA/page/1F0486A5-D388-4B77-922A-69BE5B9BE926": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordreference.com/esen/gerente": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/especialista": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dle.rae.es/especialista": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordreference.com/esen/especialista": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/dictionary/spanish-english/especialista": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.wordreference.com/definicion/especialista": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.cuidadodesalud.gov/es/glossary/specialist/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.ingles.com/traductor/especialista": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://definicion.de/especialista/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.merriam-webster.com/dictionary/specialist": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://discord.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.dc.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.dcshoes.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.dc.com/comics": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dc.gov/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://beta.dc.gov/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.dcuniverseinfinite.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.buildchicago.org/": {
+   "d": "2026-12-11",
+   "r": "HTTP 520"
+  },
+  "https://www.build.com/account?msockid=13b78eddcd7d6ae921ea96f1cc486b35": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://topgames.gg/buildnow-gg": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://build.microsoft.com/en-US/home": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.buildchicago.org/who-we-are/": {
+   "d": "2026-12-11",
+   "r": "HTTP 520"
+  },
+  "https://www.android.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://developer.android.com/studio": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://developer.android.com/studio/install": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.android.com/phones/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.androidcentral.com/apps-software/android-os/android-17-is-finally-here": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.androidauthority.com/what-is-android-328076/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://myaccount.edenredbenefits.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenred.com/en": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenredbenefits.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenredusa.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://login.edenredbenefits.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://login.edenredbenefits.com/V6.aspx": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenred.mx/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://edenredpay.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.edenred.com/en/candidates/welcome-edenred": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://client.edenredplus.com/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.spanishdict.com/translate/gestoras": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://dictionary.cambridge.org/dictionary/portuguese-english/gestor": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://spanishstep.com/archives/38110": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
-  {
-   "d": "2026-12-09",
-   "profundo": false,
-   "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 16,
-   "urls": 15,
-   "paginas": 15,
-   "aceitas": 0
-  },
   {
    "d": "2026-12-09",
    "profundo": false,
@@ -3064,66 +3610,140 @@
    "urls": 28,
    "paginas": 3,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": true,
+   "consultas": 36,
+   "respondeu": 18,
+   "bloqueado": 90,
+   "urls": 61,
+   "paginas": 31,
+   "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": true,
+   "consultas": 36,
+   "respondeu": 17,
+   "bloqueado": 91,
+   "urls": 76,
+   "paginas": 31,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-11",
   "resumo": {
-   "ignoradas_portais": 2,
-   "consultas": 8,
-   "respondeu": 5,
-   "bloqueado": 5,
-   "urls": 28,
-   "paginas": 3,
+   "ignoradas_portais": 14,
+   "consultas": 36,
+   "respondeu": 17,
+   "bloqueado": 91,
+   "urls": 76,
+   "paginas": 31,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 28,
+    "HTTP 520": 2,
+    "HTTP 403": 1
    },
    "motores": {
     "bing": {
-     "ok": 5,
-     "bloq": 3
+     "ok": 17,
+     "bloq": 19
     },
     "google": {
      "ok": 0,
-     "bloq": 1
+     "bloq": 36
     },
     "ddg": {
      "ok": 0,
-     "bloq": 1
+     "bloq": 36
     }
    },
    "amostra": [
     {
-     "url": "https://www.dicio.com.br/administrativa/",
-     "titulo": "administrativa",
+     "url": "https://discord.com/",
+     "titulo": "Group chat that’s all fun & games",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://dicionario.priberam.org/administrativa",
-     "titulo": "Significado de administrativa",
+     "url": "https://www.dc.com/",
+     "titulo": "WATCHMEN",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://novaescola.org.br/conteudo/7488/planejamento",
-     "titulo": "Planejamento",
+     "url": "https://www.dcshoes.com/",
+     "titulo": "DC Shoes® Skate Shoes & Snowboard Boots",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.dc.com/comics",
+     "titulo": "Comics",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://dc.gov/",
+     "titulo": "DC",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://beta.dc.gov/",
+     "titulo": "Welcome to Washington, DC",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.dcuniverseinfinite.com/",
+     "titulo": "Let It Scroll!",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://topgames.gg/buildnow-gg",
+     "titulo": "BuildNow GG",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://build.microsoft.com/en-US/home",
+     "titulo": "Your home for Microsoft Build",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.android.com/",
+     "titulo": "Experience the future first on Android.",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://developer.android.com/studio",
+     "titulo": "Fazer o download do Android Studio e das ferramentas de apps: desenvolvedores Android",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://developer.android.com/studio/install",
+     "titulo": "Instalar o Android Studio Mantenha tudo organizado com as coleções Salve e categorize o co",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.android.com/phones/",
+     "titulo": "More choice, more possibilities.",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.androidcentral.com/apps-software/android-os/android-17-is-finally-here",
+     "titulo": "Android 17 is finally here",
      "motivo": "título não é cargo do perfil"
     }
-   ],
-   "rigor": {
-    "cargo_fora_do_perfil": 1
-   }
+   ]
   }
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 12,
+   "vistas": 14,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 12
+    "título não é cargo do perfil": 14
    },
    "exemplo": "",
-   "ult": "2026-12-10"
+   "ult": "2026-12-11"
   },
   "gestorpr.com": {
    "vistas": 1,
@@ -3135,13 +3755,14 @@
    "ult": "2026-12-09"
   },
   "en.wiktionary.org": {
-   "vistas": 4,
+   "vistas": 5,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 4
+    "título não é cargo do perfil": 4,
+    "HTTP 429": 1
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-11"
   },
   "collinsdictionary.com": {
    "vistas": 2,
@@ -3171,49 +3792,49 @@
    "ult": "2026-12-09"
   },
   "wordreference.com": {
-   "vistas": 3,
+   "vistas": 6,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 3
+    "título não é cargo do perfil": 6
    },
    "exemplo": "",
-   "ult": "2026-12-10"
+   "ult": "2026-12-11"
   },
   "definitions.net": {
-   "vistas": 4,
+   "vistas": 5,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 4
+    "título não é cargo do perfil": 5
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-11"
   },
   "dle.rae.es": {
-   "vistas": 8,
+   "vistas": 9,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 8
+    "título não é cargo do perfil": 9
    },
    "exemplo": "",
-   "ult": "2026-12-10"
+   "ult": "2026-12-11"
   },
   "dictionary.cambridge.org": {
-   "vistas": 12,
+   "vistas": 15,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 12
+    "título não é cargo do perfil": 15
    },
    "exemplo": "",
-   "ult": "2026-12-10"
+   "ult": "2026-12-11"
   },
   "spanishstep.com": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 1
+    "título não é cargo do perfil": 2
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-11"
   },
   "economipedia.com": {
    "vistas": 4,
@@ -3262,13 +3883,13 @@
    "ult": "2026-12-09"
   },
   "definicion.de": {
-   "vistas": 4,
+   "vistas": 5,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 4
+    "título não é cargo do perfil": 5
    },
    "exemplo": "",
-   "ult": "2026-12-10"
+   "ult": "2026-12-11"
   },
   "yelp.com": {
    "vistas": 22,
@@ -3452,13 +4073,13 @@
    "ult": "2026-12-09"
   },
   "merriam-webster.com": {
-   "vistas": 5,
+   "vistas": 6,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 5
+    "HTTP 403": 6
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-11"
   },
   "provincia.io": {
    "vistas": 1,
@@ -3938,13 +4559,13 @@
    "ult": "2026-12-09"
   },
   "build.com": {
-   "vistas": 1,
+   "vistas": 2,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 1
+    "HTTP 403": 2
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-11"
   },
   "crazygames.com": {
    "vistas": 1,
@@ -4091,13 +4712,13 @@
    "ult": "2026-12-09"
   },
   "dictionary.reverso.net": {
-   "vistas": 2,
+   "vistas": 3,
    "aceitas": 0,
    "rej": {
-    "HTTP 403": 2
+    "HTTP 403": 3
    },
    "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-11"
   },
   "buscapalabra.com": {
    "vistas": 2,
@@ -4109,22 +4730,22 @@
    "ult": "2026-12-10"
   },
   "ingles.com": {
+   "vistas": 3,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 3
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "linguee.com": {
    "vistas": 2,
    "aceitas": 0,
    "rej": {
     "HTTP 403": 2
    },
    "exemplo": "",
-   "ult": "2026-12-10"
-  },
-  "linguee.com": {
-   "vistas": 1,
-   "aceitas": 0,
-   "rej": {
-    "HTTP 403": 1
-   },
-   "exemplo": "",
-   "ult": "2026-12-09"
+   "ult": "2026-12-11"
   },
   "baeckerei-burkard.career.softgarden.de": {
    "vistas": 1,
@@ -4730,6 +5351,348 @@
    "ult": "2026-12-10"
   },
   "novaescola.org.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "mrsubmarine.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 0": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "usdictionary.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "humana.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "umana.org": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "my2.humana.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "umana.it": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "southern-med.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "account.humana.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "holistic-justice.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "umanayanarestaurant.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "umanaph.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "hilton.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "en.bab.la": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "my.clevelandclinic.org": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "vagajobs.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "amazon.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "cuidadodesalud.gov": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "discord.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "dc.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "dcshoes.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "dc.gov": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "beta.dc.gov": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "dcuniverseinfinite.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "buildchicago.org": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 520": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "topgames.gg": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "build.microsoft.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "android.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "developer.android.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "androidcentral.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "androidauthority.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "myaccount.edenredbenefits.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "edenred.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "edenredbenefits.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "edenredusa.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "login.edenredbenefits.com": {
+   "vistas": 2,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 2
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "edenred.mx": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "edenredpay.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "client.edenredplus.com": {
    "vistas": 1,
    "aceitas": 0,
    "rej": {

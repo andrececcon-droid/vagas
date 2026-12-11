@@ -1,7 +1,7 @@
 {
- "quando": "10/12/2026 08:29",
+ "quando": "11/12/2026 03:25",
  "testadas": 253,
- "abriram": 198,
+ "abriram": 195,
  "resolveram": [
   "Busca aberta na web (DuckDuckGo, Bing, Google) por cargo e competência",
   "Recrutei – Porto Alegre",
@@ -37,11 +37,9 @@
   "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
-  "Employer RH",
   "Humanos RH",
   "Hunt RH",
   "deBernt",
-  "Wide",
   "Page Personnel",
   "Hospital Moinhos de Vento",
   "Hospital Mãe de Deus",
@@ -52,7 +50,6 @@
   "Unimed Porto Alegre",
   "Unisinos",
   "UniRitter",
-  "Sistema FIERGS (Senai e Sesi)",
   "Senac RS",
   "Sesc RS",
   "Fecomércio-RS",
@@ -62,7 +59,10 @@
   "Cresol",
   "Agibank",
   "Lojas Renner",
-  "Grupo RBS"
+  "CMPC (Guaíba)",
+  "Braskem",
+  "Evermonte Executive Search",
+  "Agnis Executive Search"
  ],
  "sem_sucesso": [
   {
@@ -96,6 +96,11 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
+   "nome": "Ponto Currículo",
+   "url": "https://www.pontocurriculo.com.br",
+   "erro": "Conexão recusada"
+  },
+  {
    "nome": "Serh Consultoria",
    "url": "https://www.serhconsultoria.com.br",
    "erro": "Endereço não existe (DNS)"
@@ -104,6 +109,11 @@
    "nome": "RPO Talentos",
    "url": "https://www.rpotalentos.com.br",
    "erro": "Endereço não existe (DNS)"
+  },
+  {
+   "nome": "Employer RH",
+   "url": "https://www.employer.com.br",
+   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Gruphet RH",
@@ -134,6 +144,11 @@
    "nome": "Rede Sul RH",
    "url": "https://www.redesulrh.com.br",
    "erro": "Endereço não existe (DNS)"
+  },
+  {
+   "nome": "Wide",
+   "url": "https://wide.works/",
+   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Sebrae RS",
@@ -343,21 +358,21 @@
  ],
  "resgatadas": 4,
  "abriram_sem_lista": 70,
- "caca_tentativas": 2015,
+ "caca_tentativas": 2014,
  "caca_achou": [
+  "Viver RH",
   "Grupo Foco",
   "Abler",
   "Yellow.rec",
   "Funcional RH",
   "AP RH",
   "Vagas POA",
-  "Ponto Currículo",
   "Talentos do Sul",
   "Luandre RH",
   "Base RH",
   "Desenvolver RH",
-  "Feevale",
   "ULBRA",
+  "Sistema FIERGS (Senai e Sesi)",
   "Grupo Zaffari",
   "Ritter Hotéis",
   "Iguatemi Porto Alegre",
@@ -374,8 +389,8 @@
   "Premium RH"
  ],
  "modos": {
-  "direto": 82,
-  "cabecalho": 94,
-  "navegador": 10
+  "direto": 93,
+  "cabecalho": 82,
+  "navegador": 8
  }
 }

@@ -71,42 +71,6 @@
    "pagina": "https://l.luandre.com.br/logistica",
    "metodo": "POST",
    "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":null}",
-   "vagas": 11,
-   "visto_em": "2026-12-09"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262903}",
-   "vagas": 15,
-   "visto_em": "2026-12-09"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262871}",
-   "vagas": 15,
-   "visto_em": "2026-12-10"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
-   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":261848}",
-   "vagas": 14,
-   "visto_em": "2026-12-10"
-  },
-  {
-   "host": "l.luandre.com.br",
-   "pagina": "https://l.luandre.com.br/logistica",
-   "metodo": "POST",
-   "url": "https://api.luandre.com.br/api/vagas/public/",
    "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":259442}",
    "vagas": 13,
    "visto_em": "2026-12-10"
@@ -119,6 +83,42 @@
    "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":258631}",
    "vagas": 12,
    "visto_em": "2026-12-10"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":262858}",
+   "vagas": 15,
+   "visto_em": "2026-12-11"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":261845}",
+   "vagas": 14,
+   "visto_em": "2026-12-11"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":259416}",
+   "vagas": 13,
+   "visto_em": "2026-12-11"
+  },
+  {
+   "host": "l.luandre.com.br",
+   "pagina": "https://l.luandre.com.br/logistica",
+   "metodo": "POST",
+   "url": "https://api.luandre.com.br/api/vagas/public/",
+   "corpo": "{\"cargoId\":[],\"regimeContratacao\":[],\"escolaridade\":[],\"salarioDe\":null,\"cep\":null,\"distancia\":50,\"estadoId\":[],\"vagaId\":[],\"cidadeId\":[],\"areaId\":[22],\"codigoEmpresaProtheus\":\"LUA\",\"QuantidadeVagas\":15,\"UltimoVagaId\":258628}",
+   "vagas": 12,
+   "visto_em": "2026-12-11"
   }
  ],
  "vagas.solides.com.br": [
@@ -211,55 +211,55 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-10T10:29:54.795Z",
+   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-11T05:25:01.577Z",
    "corpo": "",
-   "vagas": 20,
-   "visto_em": "2026-12-10"
+   "vagas": 17,
+   "visto_em": "2026-12-11"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-10T10:29:57.378Z",
+   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-11T05:25:04.192Z",
    "corpo": "",
-   "vagas": 16,
-   "visto_em": "2026-12-10"
+   "vagas": 26,
+   "visto_em": "2026-12-11"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-10T10:29:58.391Z",
-   "corpo": "",
-   "vagas": 18,
-   "visto_em": "2026-12-10"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-10T10:29:59.150Z",
+   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-11T05:25:05.079Z",
    "corpo": "",
    "vagas": 19,
-   "visto_em": "2026-12-10"
+   "visto_em": "2026-12-11"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-10T10:29:59.853Z",
+   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-11T05:25:05.678Z",
    "corpo": "",
-   "vagas": 27,
-   "visto_em": "2026-12-10"
+   "vagas": 14,
+   "visto_em": "2026-12-11"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-10T10:30:00.475Z",
+   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-11T05:25:07.018Z",
    "corpo": "",
-   "vagas": 28,
-   "visto_em": "2026-12-10"
+   "vagas": 12,
+   "visto_em": "2026-12-11"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-11T05:25:07.768Z",
+   "corpo": "",
+   "vagas": 21,
+   "visto_em": "2026-12-11"
   }
  ],
  "www.avanterh.com.br": [
@@ -398,6 +398,17 @@
    "corpo": "",
    "vagas": 4,
    "visto_em": "2026-12-05"
+  }
+ ],
+ "www.senacrs.com.br": [
+  {
+   "host": "www.senacrs.com.br",
+   "pagina": "https://www.senacrs.com.br/",
+   "metodo": "POST",
+   "url": "https://api.senacrs.com.br/bff/site-senac/v1/api/course/getByIds",
+   "corpo": "{\"ids\":[\"8a2bab14-59a8-467a-9848-879b60bca2e9\",\"82a55834-36ad-4806-ae3e-6dcf4811d81a\",\"0838f8cd-673d-4755-8c3e-229913234c6f\",\"ab1741b1-deb2-4bcb-81f3-578fba05238d\",\"22874cc9-5541-4d65-b064-399aa3fa6c1f\",\"e887654e-73f0-453d-95c8-2e7041cd468e\",\"3c995feb-1b86-4895-8ebc-e07865efff5b\",\"3dd555bb-690e-44ef-a642-71e181c9fcf8\"]}",
+   "vagas": 3,
+   "visto_em": "2026-12-11"
   }
  ]
 }
