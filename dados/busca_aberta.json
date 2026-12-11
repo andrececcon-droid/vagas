@@ -1536,7 +1536,7 @@
   "5745159693": {
    "q": "estamos contratando gestor administrativo e financeiro Novo Hamburgo",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1620,7 +1620,7 @@
   "a7428786f6": {
    "q": "site:gupy.io financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -1648,9 +1648,9 @@
   "2cac2879f0": {
    "q": "site:gupy.io controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
-   "urls": 0
+   "urls": 1
   },
   "07f9e856af": {
    "q": "\"WEBCONTINENTAL LTDA\" trabalhe conosco coordenador OR analista OR gerente financeiro",
@@ -1690,12 +1690,40 @@
   "d3240b2884": {
    "q": "gestor administrativo e financeiro Eldorado do Sul processo seletivo",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
-   "urls": 7
+   "urls": 11
   },
   "f20382fed1": {
    "q": "vaga analista financeiro relatórios gerenciais e indicadores Gravataí",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "a2fb990e8f": {
+   "q": "site:gupy.io administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "42215c4e16": {
+   "q": "\"ASSOCIACAO SAO PIETRO SAUDE\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "afef327e17": {
+   "q": "estamos contratando gestor administrativo e financeiro Eldorado do Sul",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "4505dd131c": {
+   "q": "contratando analista financeiro relatórios gerenciais e indicadores Gravataí",
    "tipo": "competência",
    "testes": 1,
    "hits": 0,
@@ -1708,8 +1736,8 @@
    "bloq": 108
   },
   "bing": {
-   "ok": 184,
-   "bloq": 152
+   "ok": 190,
+   "bloq": 154
   },
   "google": {
    "ok": 0,
@@ -3520,19 +3548,29 @@
   "https://countylineapparel-store.myshopify.com/": {
    "d": "2026-12-11",
    "r": "título não é cargo do perfil"
+  },
+  "https://www.emagia.com/pt/resources/glossary/controllership/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://oficinavirtual.gestora.bo/": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://www.gestorescolarweb.com.br/": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
+  },
+  "https://www.linguee.es/espanol-ingles/traduccion/gestor.html": {
+   "d": "2026-12-11",
+   "r": "HTTP 403"
+  },
+  "https://www.spanishdict.com/translate/gestor%20in%20english": {
+   "d": "2026-12-11",
+   "r": "título não é cargo do perfil"
   }
  },
  "historico": [
-  {
-   "d": "2026-12-09",
-   "profundo": false,
-   "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 5,
-   "urls": 20,
-   "paginas": 20,
-   "aceitas": 0
-  },
   {
    "d": "2026-12-09",
    "profundo": false,
@@ -3822,86 +3860,52 @@
    "urls": 30,
    "paginas": 13,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 45,
+   "paginas": 5,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-11",
   "resumo": {
-   "ignoradas_portais": 7,
+   "ignoradas_portais": 5,
    "consultas": 8,
-   "respondeu": 5,
-   "bloqueado": 5,
-   "urls": 30,
-   "paginas": 13,
+   "respondeu": 6,
+   "bloqueado": 2,
+   "urls": 45,
+   "paginas": 5,
    "aceitas": 0,
    "rejeitadas": {
-    "título não é cargo do perfil": 10,
-    "HTTP 403": 2,
-    "HTTP 400": 1
+    "título não é cargo do perfil": 3,
+    "HTTP 403": 2
    },
    "motores": {
     "bing": {
-     "ok": 5,
-     "bloq": 3
-    },
-    "google": {
-     "ok": 0,
-     "bloq": 1
-    },
-    "ddg": {
-     "ok": 0,
-     "bloq": 1
+     "ok": 6,
+     "bloq": 2
     }
    },
    "amostra": [
     {
-     "url": "https://m.me/@",
+     "url": "https://www.emagia.com/pt/resources/glossary/controllership/",
+     "titulo": "Dominando a Controladoria: A Espinha Dorsal da Integridade Financeira e do Crescimento Est",
+     "motivo": "título não é cargo do perfil"
+    },
+    {
+     "url": "https://www.gestorescolarweb.com.br/",
      "titulo": "",
      "motivo": "título não é cargo do perfil"
     },
     {
-     "url": "https://huggingface.co/spaces/FaceOnLive/Face-Search-Online",
-     "titulo": "Spaces FaceOnLive / Face-Search-Online Like 893 Running More actions",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.restaurantji.com/ca/encinitas/vaga-restaurant-and-bar-/",
-     "titulo": "VAGA Restaurant & Bar",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://littleprowl.myshopify.com/",
-     "titulo": "Little Prowl",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://outpost-co-store.myshopify.com/",
-     "titulo": "OutPost",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://microsmt.myshopify.com/",
-     "titulo": "microsmt",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://wearavra.myshopify.com/",
-     "titulo": "AVRA",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://abidinggraceshop.myshopify.com/",
-     "titulo": "Abiding Grace",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://wrapwizstore.myshopify.com/",
-     "titulo": "WrapWiz",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://countylineapparel-store.myshopify.com/",
-     "titulo": "County Line Apparel",
+     "url": "https://www.spanishdict.com/translate/gestor%20in%20english",
+     "titulo": "Gestor in english",
      "motivo": "título não é cargo do perfil"
     }
    ]
@@ -3909,10 +3913,10 @@
  },
  "dominios": {
   "spanishdict.com": {
-   "vistas": 14,
+   "vistas": 15,
    "aceitas": 0,
    "rej": {
-    "título não é cargo do perfil": 14
+    "título não é cargo do perfil": 15
    },
    "exemplo": "",
    "ult": "2026-12-11"
@@ -5986,6 +5990,42 @@
    "aceitas": 0,
    "rej": {
     "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "emagia.com": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "oficinavirtual.gestora.bo": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "gestorescolarweb.com.br": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "título não é cargo do perfil": 1
+   },
+   "exemplo": "",
+   "ult": "2026-12-11"
+  },
+  "linguee.es": {
+   "vistas": 1,
+   "aceitas": 0,
+   "rej": {
+    "HTTP 403": 1
    },
    "exemplo": "",
    "ult": "2026-12-11"
