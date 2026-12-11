@@ -1,6 +1,18 @@
 {
- "gerado": "11/12/2026 00:21",
+ "gerado": "11/12/2026 01:44",
  "agora": {
+  "quando": "11/12/2026 01:44",
+  "vagas": 121,
+  "reais": 102,
+  "boas": 54,
+  "fontes": 257,
+  "fontes_ok": 19,
+  "falhou": 7,
+  "sem_lista": 2,
+  "velhas": 12,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "11/12/2026 00:21",
   "vagas": 123,
   "reais": 104,
@@ -12,31 +24,7 @@
   "velhas": 12,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "10/12/2026 20:29",
-  "vagas": 122,
-  "reais": 103,
-  "boas": 52,
-  "fontes": 257,
-  "fontes_ok": 19,
-  "falhou": 7,
-  "sem_lista": 2,
-  "velhas": 10,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "10/12/2026 08:29",
-   "vagas": 93,
-   "reais": 70,
-   "boas": 33,
-   "fontes": 257,
-   "fontes_ok": 19,
-   "falhou": 55,
-   "sem_lista": 62,
-   "velhas": 7,
-   "resgatadas": 4
-  },
   {
    "quando": "10/12/2026 08:32",
    "vagas": 95,
@@ -192,6 +180,18 @@
    "sem_lista": 2,
    "velhas": 12,
    "resgatadas": 3
+  },
+  {
+   "quando": "11/12/2026 01:44",
+   "vagas": 121,
+   "reais": 102,
+   "boas": 54,
+   "fontes": 257,
+   "fontes_ok": 19,
+   "falhou": 7,
+   "sem_lista": 2,
+   "velhas": 12,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
@@ -244,14 +244,14 @@
    "velhas": 0
   },
   {
-   "fonte": "Page Executive",
-   "vagas": 4,
+   "fonte": "Robert Half",
+   "vagas": 3,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Robert Half",
-   "vagas": 3,
+   "fonte": "Page Executive",
+   "vagas": 2,
    "boas": 0,
    "velhas": 0
   },
@@ -263,17 +263,17 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 18,
+  "OK, com vagas compatíveis": 19,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 26,
+  "Carregou, sem vaga compatível hoje": 27,
   "Falhou": 7,
-  "Abriu a página, mas sem nenhuma vaga listada": 2,
   "Carregou sem lista de vagas (JavaScript ou login)": 5,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 175,
   "Carregou, vagas já listadas por outra fonte": 3,
   "Não achou a lista de vagas (ficou na página inicial)": 2,
-  "Carregou, vagas descartadas pelos filtros": 11,
+  "Carregou, vagas descartadas pelos filtros": 10,
+  "Abriu a página, mas sem nenhuma vaga listada": 1,
   "Carregou, só vagas fora do RS": 1
  },
  "consertar": [
@@ -371,9 +371,9 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "19 das 123 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 104 vagas reais hoje.",
+  "19 das 121 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 102 vagas reais hoje.",
   "12 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "48 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "46 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "7 fontes falharam e 2 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
