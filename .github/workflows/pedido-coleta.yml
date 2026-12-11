@@ -1,0 +1,34 @@
+name: Pedido de coleta do Chrome
+# O botão "Buscar agora" do painel chama este workflow; ele grava dados/pedido_coleta.json.
+# A extensão do Chrome confere esse arquivo a cada 5 minutos e, com o Chrome aberto, coleta e envia as vagas.
+# Serve para quando o token do painel só tem permissão de "Actions" (o GitHub recusa gravar arquivo direto).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pedido-coleta
+  cancel-in-progress: false
+
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gravar pedido
+        run: |
+          mkdir -p dados
+          printf '{"pedido":"%s"}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > dados/pedido_coleta.json
+      - name: Guardar no GitHub
+        run: |
+          git config user.name "painel-pedido"
+          git config user.email "painel@users.noreply.github.com"
+          git add dados/pedido_coleta.json
+          git commit -m "Pedido de coleta do Chrome (botão Buscar agora)"
+          for i in 1 2 3 4; do
+            if git push; then exit 0; fi
+            git pull --rebase -X theirs || true
+            sleep $((i*5))
+          done
+          exit 1
