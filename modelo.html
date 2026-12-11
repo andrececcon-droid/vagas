@@ -379,10 +379,11 @@ function repMarcar(v){var s=kSolta(v)||("u:"+nrm(v.url)),o="",melhor=0;
 function repDesfazer(v){var s=kSolta(v)||("u:"+nrm(v.url));REPL=REPL.filter(function(r){return r.s!==s});repSave();ks(v).forEach(function(x){if(E[x]==="r")delete E[x]});salvar();draw();toast("Voltou para a lista.")}
 function falsaEnviar(){var m={textContent:""};if(!tok()){toast("🚩 Foi para Spam. Para o robô aprender, abra 🔎 Revisar › Enviar (ou salve o token na engrenagem ⚙).");return}
  ghPut("bloqueios.json",revBlocoJson(),m,function(ok){toast(ok?"🚩 Vaga falsa: foi para Spam e o robô vai aprender na próxima rodada.":"🚩 Foi para Spam neste aparelho. "+m.textContent)})}
-function cliqueCartao(e){var b=e.target.closest("[data-i],[data-cp],[data-lib],[data-sp],[data-rp],[data-rd],[data-fk],[data-fd]");if(!b)return;
- if(b.hasAttribute("data-fk")){var vf=D.vagas[b.getAttribute("data-fk")],urls=[vf.url].concat((vf.tambem||[]).map(function(x){return x.url}).filter(Boolean));
+function falsaMarcar(vf){var urls=[vf.url].concat((vf.tambem||[]).map(function(x){return x.url}).filter(Boolean));
   urls.forEach(function(u,k){if(!BLK.some(function(z){return nrm(z.u||"")===nrm(u)}))BLK.push(k?{u:u,m:"falsa",em:hojeLocal()}:{u:u,t:vf.titulo,e:vf.empresa||"",c:vf.local||"",m:"falsa",em:hojeLocal()})});
-  ks(vf).forEach(function(x){E[x]="z"});salvar();blkSave();draw();drawCand();falsaEnviar();return}
+  ks(vf).forEach(function(x){E[x]="z"});salvar();blkSave();draw();drawCand();falsaEnviar()}
+function cliqueCartao(e){var b=e.target.closest("[data-i],[data-cp],[data-lib],[data-sp],[data-rp],[data-rd],[data-fk],[data-fd]");if(!b)return;
+ if(b.hasAttribute("data-fk")){falsaMarcar(D.vagas[b.getAttribute("data-fk")]);return}
  if(b.hasAttribute("data-fd")){var vd=D.vagas[b.getAttribute("data-fd")];BLK=BLK.filter(function(z){return !(z.m==="falsa"&&nrm(z.u||"")===nrm(vd.url))});ks(vd).forEach(function(x){if(E[x]==="z")delete E[x]});salvar();blkSave();draw();drawCand();toast("Voltou para Para ver. Envie em 🔎 Revisar para o robô esquecer o bloqueio.");return}
  if(b.hasAttribute("data-rp")){repMarcar(D.vagas[b.getAttribute("data-rp")]);return}
  if(b.hasAttribute("data-rd")){repDesfazer(D.vagas[b.getAttribute("data-rd")]);return}
@@ -830,13 +831,13 @@ function drawHoje(){var L=[];D.vagas.forEach(function(v,i){if(vista(v)==="")L.pu
  else{h+='<div class="hj-t">'+(B.length===1?"1 vaga boa para ver hoje":B.length+" vagas boas para ver hoje")+'</div>';
   var m=B[0],v=m[0],i=m[1];
   h+='<div class="hj-main"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><h3>'+esc(v.titulo)+'</h3>'+nBadge(v)+'</div><div class="meta">'+esc(v.empresa||v.fonte)+'</div><div class="meta">'+(v.local?"📍 "+esc(v.local):"📍 Local não informado")+(v.nova?" · Nova":"")+'</div>'+
-  '<div class="acts"><a class="go" href="'+esc(v.url)+'" target="_blank" rel="noopener">Abrir vaga →</a><button class="tg c" data-hi="'+i+'" data-t="c">✓ Me candidatei</button><button class="tg n" data-hi="'+i+'" data-t="n">✕ Não aplicável</button><button class="tg" data-hr="'+i+'" title="É a mesma vaga de outro canal">🔁 Repetida</button></div></div>';
+  '<div class="acts"><a class="go" href="'+esc(v.url)+'" target="_blank" rel="noopener">Abrir vaga →</a><button class="tg c" data-hi="'+i+'" data-t="c">✓ Me candidatei</button><button class="tg n" data-hi="'+i+'" data-t="n">✕ Não aplicável</button><button class="tg" data-hr="'+i+'" title="É a mesma vaga de outro canal">🔁 Repetida</button><button class="tg n" data-hf="'+i+'" title="Vaga falsa ou site de cliques: vai para Spam e o robô nunca mais traz">🚩 Vaga falsa</button></div></div>';
   B.slice(1,4).forEach(function(x){var w=x[0];h+='<a class="hj-row" href="'+esc(w.url)+'" target="_blank" rel="noopener"><div><h3>'+esc(w.titulo)+'</h3><div class="meta">'+esc(w.empresa||w.fonte)+(w.local?" · "+esc(w.local):"")+'</div></div>'+nBadge(w)+'</a>'});
   if(B.length>4)h+='<div class="sub">+ '+(B.length-4)+' outras na aba Vagas</div>'}
  h+='<div class="hj-b"><button data-go="hh">✉ '+(dev?"Hoje: "+dev+(dev===1?" head hunter":" head hunters"):"Head hunters")+'</button><button data-go="vagas">☰ Ver tudo ('+L.length+')</button></div>';
  $("hoje").innerHTML=h}
 $("hoje").addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(g){aba(g.getAttribute("data-go"));return}
- var br=e.target.closest("[data-hr]");if(br){repMarcar(D.vagas[br.getAttribute("data-hr")]);return}var b=e.target.closest("[data-hi]");if(!b)return;var v=D.vagas[b.getAttribute("data-hi")];marcar(v,b.getAttribute("data-t"));salvar();draw();drawCand()});
+ var bf=e.target.closest("[data-hf]");if(bf){falsaMarcar(D.vagas[bf.getAttribute("data-hf")]);return}var br=e.target.closest("[data-hr]");if(br){repMarcar(D.vagas[br.getAttribute("data-hr")]);return}var b=e.target.closest("[data-hi]");if(!b)return;var v=D.vagas[b.getAttribute("data-hi")];marcar(v,b.getAttribute("data-t"));salvar();draw();drawCand()});
 var _draw=draw;draw=function(){_draw();drawHoje()};
 var _hhDraw=hhDraw;hhDraw=function(){_hhDraw();drawHoje()};
 /* ---------- aba Mapa: para onde o robô foi + onde ficam as vagas ---------- */
