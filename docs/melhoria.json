@@ -1,6 +1,18 @@
 {
- "gerado": "10/12/2026 20:29",
+ "gerado": "11/12/2026 00:21",
  "agora": {
+  "quando": "11/12/2026 00:21",
+  "vagas": 123,
+  "reais": 104,
+  "boas": 54,
+  "fontes": 257,
+  "fontes_ok": 18,
+  "falhou": 7,
+  "sem_lista": 2,
+  "velhas": 12,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "10/12/2026 20:29",
   "vagas": 122,
   "reais": 103,
@@ -12,31 +24,7 @@
   "velhas": 10,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "10/12/2026 18:33",
-  "vagas": 121,
-  "reais": 102,
-  "boas": 54,
-  "fontes": 257,
-  "fontes_ok": 19,
-  "falhou": 7,
-  "sem_lista": 2,
-  "velhas": 10,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "10/12/2026 07:13",
-   "vagas": 94,
-   "reais": 71,
-   "boas": 33,
-   "fontes": 257,
-   "fontes_ok": 19,
-   "falhou": 6,
-   "sem_lista": 3,
-   "velhas": 7,
-   "resgatadas": 3
-  },
   {
    "quando": "10/12/2026 08:29",
    "vagas": 93,
@@ -192,6 +180,18 @@
    "sem_lista": 2,
    "velhas": 10,
    "resgatadas": 3
+  },
+  {
+   "quando": "11/12/2026 00:21",
+   "vagas": 123,
+   "reais": 104,
+   "boas": 54,
+   "fontes": 257,
+   "fontes_ok": 18,
+   "falhou": 7,
+   "sem_lista": 2,
+   "velhas": 12,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
@@ -199,13 +199,19 @@
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
    "vagas": 47,
    "boas": 28,
-   "velhas": 3
+   "velhas": 4
   },
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
    "vagas": 24,
    "boas": 20,
-   "velhas": 7
+   "velhas": 8
+  },
+  {
+   "fonte": "Michael Page",
+   "vagas": 2,
+   "boas": 2,
+   "velhas": 0
   },
   {
    "fonte": "Robert Half POA",
@@ -238,20 +244,14 @@
    "velhas": 0
   },
   {
+   "fonte": "Page Executive",
+   "vagas": 4,
+   "boas": 0,
+   "velhas": 0
+  },
+  {
    "fonte": "Robert Half",
    "vagas": 3,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
-   "fonte": "Page Executive",
-   "vagas": 3,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
-   "fonte": "Michael Page",
-   "vagas": 2,
    "boas": 0,
    "velhas": 0
   },
@@ -263,17 +263,17 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 19,
+  "OK, com vagas compatíveis": 18,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 27,
+  "Carregou, sem vaga compatível hoje": 26,
   "Falhou": 7,
+  "Abriu a página, mas sem nenhuma vaga listada": 2,
   "Carregou sem lista de vagas (JavaScript ou login)": 5,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 174,
+  "Não rodou (ritmo): descansa de dia": 175,
   "Carregou, vagas já listadas por outra fonte": 3,
   "Não achou a lista de vagas (ficou na página inicial)": 2,
   "Carregou, vagas descartadas pelos filtros": 11,
-  "Abriu a página, mas sem nenhuma vaga listada": 1,
   "Carregou, só vagas fora do RS": 1
  },
  "consertar": [
@@ -352,14 +352,14 @@
   },
   "Controller / Controladoria": {
    "vagas": 26,
-   "boas": 19
+   "boas": 21
   },
   "FP&A / planejamento financeiro": {
    "vagas": 6,
    "boas": 6
   },
   "CFO / Diretor financeiro": {
-   "vagas": 3,
+   "vagas": 2,
    "boas": 0
   },
   "Analista pleno/sênior": {
@@ -371,9 +371,9 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "19 das 122 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 103 vagas reais hoje.",
-  "10 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "47 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "19 das 123 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 104 vagas reais hoje.",
+  "12 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
+  "48 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "7 fontes falharam e 2 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
@@ -382,61 +382,73 @@
    "titulo": "Analista de Controladoria (CÓPIA)",
    "empresa": "INSPIRARH",
    "url": "https://inspirarh.gupy.io/job/eyJqb2JJZCI6MzYwMTgwNywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
-   "dias": 1470
+   "dias": 1471
   },
   {
    "titulo": "Analista de Planejamento e Orçamento PL (FP&A) ",
    "empresa": "SLC Agrícola",
    "url": "https://slcagricola.gupy.io/job/eyJqb2JJZCI6MTI3MzYwNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 50
+   "dias": 51
   },
   {
    "titulo": "Analista Financeiro Pleno (Presencial)",
    "empresa": "HT Micron",
    "url": "https://htmicron.gupy.io/job/eyJqb2JJZCI6MTEwNDM1NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 260
+   "dias": 261
   },
   {
    "titulo": "Analista Financeiro",
    "empresa": "GEOCENTER CONSULTORIA E PROJETOS",
    "url": "https://www.adzuna.com.br/details/5928794690",
-   "dias": 57
+   "dias": 58
   },
   {
    "titulo": "Analista de Controladoria Pl - Segmento Tecnologia ",
    "empresa": "DB",
    "url": "https://db.gupy.io/job/eyJqb2JJZCI6MTI2MjgyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 72
+   "dias": 73
   },
   {
    "titulo": "Analista Financeiro",
    "empresa": "Forlinks",
    "url": "https://www.adzuna.com.br/details/5908286709",
-   "dias": 69
+   "dias": 70
+  },
+  {
+   "titulo": "Analista de Controladoria PL",
+   "empresa": "Grupo IESA",
+   "url": "https://grupoiesa.gupy.io/job/eyJqb2JJZCI6MTI3ODU3NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 46
+  },
+  {
+   "titulo": "Analista Financeiro",
+   "empresa": "doc9",
+   "url": "https://safehire.doc9hub.com/vagas/92103cf7-62af-43e8-80fe-7a4bdb559d89",
+   "dias": 46
   },
   {
    "titulo": "Coordenador Financeiro",
    "empresa": "Fabine Vareira RH",
    "url": "https://br.indeed.com/viewjob?jk=a4af90989c9a2dc2",
-   "dias": 52
-  },
-  {
-   "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
-   "empresa": "GABRIEL MALHEIROS ADVOGADOS",
-   "url": "https://gabrielmalheirosadvogados.gupy.io/job/eyJqb2JJZCI6MTI3Mzk5MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 55
+   "dias": 53
   },
   {
    "titulo": "Analista Financeiro - DRSUL Caxias do Sul",
    "empresa": "Grupo DRSUL Concessionárias",
    "url": "https://grupodrsul.gupy.io/job/eyJqb2JJZCI6MTE2NDkwNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 148
+   "dias": 149
   },
   {
    "titulo": "Analista de Tesouraria",
    "empresa": "Deltasul Utilidades Ltda",
    "url": "https://deltasul.gupy.io/job/eyJqb2JJZCI6MTI3NjUzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-   "dias": 49
+   "dias": 50
+  },
+  {
+   "titulo": "ANALISTA ADMINISTRATIVO – FINANCEIRO (CONTAS A PAGAR E A RECEBER)",
+   "empresa": "GABRIEL MALHEIROS ADVOGADOS",
+   "url": "https://gabrielmalheirosadvogados.gupy.io/job/eyJqb2JJZCI6MTI3Mzk5MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "dias": 56
   }
  ]
 }
