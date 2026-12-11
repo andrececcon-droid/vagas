@@ -795,6 +795,8 @@ def fontes_para_coletor(resultados, anterior, spam, hoje):
     """Junta o que já estava na lista com o que esta rodada viu: entra a fonte que o robô não consegue ler (bloqueio 403, página sem lista,
     JavaScript, login); sai a que o robô passou a ler. Fonte que não rodou nesta rodada mantém o que já estava. Endereço que não existe (DNS) não entra."""
     atual = {x["url"]: x for x in (anterior or []) if isinstance(x, dict) and x.get("url")}
+    par_ = {_nu(x["url"]) for x in carregar_paradas()}
+    atual = {u: x for u, x in atual.items() if _nu(u) not in par_}
     for r in resultados:
         url = str(r.get("url") or "")
         if r.get("tipo") != "pagina" or not url.startswith("http"):
@@ -813,6 +815,71 @@ def fontes_para_coletor(resultados, anterior, spam, hoje):
             atual[url] = {"nome": r.get("nome", url)[:60], "url": url, "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
                           "desde": (atual.get(url) or {}).get("desde", hoje)}
     return sorted(atual.values(), key=lambda x: x["nome"].lower())[:90]
+
+
+# ---------------------------------------------------------------------------
+# FONTES PARADAS (pedido do André, 11/12): fonte que não abre NÃO é mais procurada. Ela vai para uma lista no painel
+# (Auditoria > fontes) e fica parada até ele decidir: excluir de vez ou trocar o endereço. Sem decisão, ninguém mexe.
+# A extensão do Chrome também respeita essa lista (lê dados/fontes_paradas.json) e avisa o robô das páginas que ela não conseguiu abrir.
+# ---------------------------------------------------------------------------
+PARADAS_P = RAIZ / "dados" / "fontes_paradas.json"
+URLS_TODAS = set()
+
+
+def _nu(u):
+    return re.sub(r"^https?://(www\.)?", "", str(u or "").strip().lower()).rstrip("/")
+
+
+def carregar_paradas():
+    try:
+        return [x for x in (json.loads(PARADAS_P.read_text("utf-8")).get("fontes") or []) if isinstance(x, dict) and x.get("url")]
+    except Exception:  # noqa
+        return []
+
+
+def motivo_inacessivel(r, h):
+    """Por que esta fonte deve parar (ou None). Bloqueio 403/login NÃO é inacessível: isso vai para o Chrome."""
+    if r.get("tipo") != "pagina" or r.get("status") != "Falhou":
+        return None
+    det = str(r.get("detalhe") or "")
+    if "Endereço não existe" in det or "nodename nor servname" in det or "Name or service not known" in det:
+        return "o endereço não existe mais (DNS)"
+    m = re.search(r"HTTP (\d{3})", det)
+    code = int(m.group(1)) if m else 0
+    if code in (404, 410):
+        return f"a página não existe (HTTP {code})"
+    if code in (401, 403, 429):
+        return None
+    if (h or {}).get("falhas", 0) >= 2:
+        return "não abriu em 2 rodadas seguidas" + (f" (HTTP {code})" if code else "")
+    return None
+
+
+def atualizar_paradas(resultado, hist_fontes, hoje):
+    atual = {_nu(x["url"]): x for x in carregar_paradas()}
+    for k in [k for k in atual if URLS_TODAS and k not in URLS_TODAS]:      # você excluiu ou trocou o endereço: sai da lista
+        atual.pop(k, None)
+    for r in resultado:
+        mot = motivo_inacessivel(r, (hist_fontes or {}).get(r["nome"]))
+        if mot and r.get("url") and _nu(r["url"]) not in atual:
+            atual[_nu(r["url"])] = {"nome": r["nome"], "url": r["url"], "motivo": mot, "desde": hoje, "origem": "robô"}
+    try:                                    # páginas que o Chrome (extensão) não conseguiu abrir em coletas seguidas e que o robô também não lê
+        cl = json.loads((RAIZ / "dados" / "coletor_local.json").read_text("utf-8"))
+        fc = json.loads((RAIZ / "dados" / "fontes_coletor.json").read_text("utf-8")).get("fontes") or []
+        nao_le = {_nu(x.get("url")) for x in fc}
+        for x in cl.get("fontes_falhas") or []:
+            k = _nu(x.get("url"))
+            if k in URLS_TODAS and k in nao_le and k not in atual:
+                atual[k] = {"nome": x.get("nome") or x["url"], "url": x["url"], "motivo": x.get("motivo") or "o Chrome não conseguiu abrir", "desde": hoje, "origem": "chrome"}
+    except Exception:  # noqa
+        pass
+    lista = sorted(atual.values(), key=lambda x: x["nome"].lower())
+    try:
+        (RAIZ / "dados").mkdir(exist_ok=True)
+        PARADAS_P.write_text(json.dumps({"gerado_em": hoje, "fontes": lista}, ensure_ascii=False, indent=1), "utf-8")
+    except Exception:  # noqa
+        pass
+    return lista
 
 
 def _ler(html, final):
@@ -2541,6 +2608,7 @@ def montar(parciais, fontes):
         h["vagas_total"] = h.get("vagas_total", 0) + r["vagas"]
         if r["vagas"] > 0:
             h["ultima_vaga"] = dia
+    paradas_lista = atualizar_paradas(resultado, hf, dia)
 
     ap = RAIZ / "dados" / "aprendizado.json"
     try:
@@ -2744,6 +2812,7 @@ def montar(parciais, fontes):
         "controle": teste_controle(lista, todos_desc, resultado), "minha_lista": minha,
         "aprendizado": aprendizado,
         "investigacao": investigacao,
+        "paradas": paradas_lista,
         "agente": agente_audit,
         "motor": motor,
         "sugestoes": sug_audit,
@@ -2937,6 +3006,9 @@ def main():
     fontes = json.loads(Path(caminho).read_text("utf-8"))
     fontes = com_extras(fontes)
     fontes = aplicar_decisoes(fontes)
+    URLS_TODAS.update(_nu(x.get("url")) for x in fontes if x.get("url"))
+    _par = {_nu(x["url"]) for x in carregar_paradas()}
+    fontes = [x for x in fontes if not (x.get("tipo") == "pagina" and _nu(x.get("url")) in _par)]      # paradas: aguardam decisão, não são procuradas
     fontes = [x for x in fontes if "jobrapido" not in (x.get("url", "") + x.get("nome", "")).lower()]  # Jobrapido excluído (pedido do André)
     if modo == "plano":
         lotes = max(1, -(-len(fontes) // int(opcao(args, "--tamanho", "30"))))
