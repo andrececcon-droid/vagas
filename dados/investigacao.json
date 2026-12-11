@@ -2512,7 +2512,7 @@
    "2026-12-11"
   ],
   "tentativas": 14,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 8,
   "dominio": null,
@@ -2524,7 +2524,8 @@
   ],
   "url": "https://www.employer.com.br",
   "v": 2,
-  "ultima": "2026-12-11"
+  "ultima": "2026-12-11",
+  "viva_em": "2026-12-11"
  },
  "Wide": {
   "primeira": "2026-12-11",
@@ -2532,7 +2533,7 @@
    "2026-12-11"
   ],
   "tentativas": 10,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 6,
   "dominio": null,
@@ -2544,6 +2545,7 @@
   ],
   "url": "https://wide.works/",
   "v": 2,
-  "ultima": "2026-12-11"
+  "ultima": "2026-12-11",
+  "viva_em": "2026-12-11"
  }
 }
