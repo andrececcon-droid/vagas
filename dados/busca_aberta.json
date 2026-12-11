@@ -1039,7 +1039,7 @@
   "cbbb04dce6": {
    "q": "site:recrutei.com.br financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 10
   },
@@ -1067,7 +1067,7 @@
   "658d33cf8f": {
    "q": "site:recrutei.com.br controladoria \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 7
   },
@@ -1109,7 +1109,7 @@
   "dca5d5ab89": {
    "q": "estamos contratando planejamento financeiro Cachoeirinha",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -1186,7 +1186,7 @@
   "bd403852e1": {
    "q": "estamos contratando coordenador administrativo e financeiro Alvorada",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 2
   },
@@ -1224,20 +1224,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "e70b001980": {
+   "q": "site:vagas.solides.com.br financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "cb9d2d5970": {
+   "q": "site:myworkdayjobs.com administrativo financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "fc18280506": {
+   "q": "planejamento financeiro Sapucaia do Sul processo seletivo",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c15647506d": {
+   "q": "analista financeiro experiência em relatórios gerenciais e indicadores Porto Alegre",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 29
+   "bloq": 31
   },
   "bing": {
-   "ok": 125,
-   "bloq": 91
+   "ok": 127,
+   "bloq": 97
   },
   "google": {
    "ok": 0,
-   "bloq": 28
+   "bloq": 30
   }
  },
  "urls": {
@@ -2976,25 +3004,33 @@
    "urls": 14,
    "paginas": 2,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 2,
+   "bloqueado": 10,
+   "urls": 10,
+   "paginas": 0,
+   "aceitas": 0
   }
  ],
  "ultimo": {
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "resumo": {
-   "ignoradas_portais": 3,
+   "ignoradas_portais": 0,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 9,
-   "urls": 14,
-   "paginas": 2,
+   "respondeu": 2,
+   "bloqueado": 10,
+   "urls": 10,
+   "paginas": 0,
    "aceitas": 0,
-   "rejeitadas": {
-    "título não é cargo do perfil": 2
-   },
+   "rejeitadas": {},
    "motores": {
     "bing": {
-     "ok": 3,
-     "bloq": 5
+     "ok": 2,
+     "bloq": 6
     },
     "google": {
      "ok": 0,
@@ -3005,18 +3041,7 @@
      "bloq": 2
     }
    },
-   "amostra": [
-    {
-     "url": "https://www.wordreference.com/definicion/estamos",
-     "titulo": "estamos",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.buscapalabra.com/definiciones.html?palabra=estamos",
-     "titulo": "Definición de estamos",
-     "motivo": "título não é cargo do perfil"
-    }
-   ]
+   "amostra": []
   }
  },
  "dominios": {
