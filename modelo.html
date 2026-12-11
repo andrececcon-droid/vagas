@@ -264,7 +264,7 @@ var SD=sdLoad();function sdSave(){try{localStorage.setItem(SD_K,JSON.stringify(S
 function sdBase(h){return String(h||"").toLowerCase().replace(/^www\./,"")}
 function sdLista(){var o={};SD.forEach(function(d){o[d]=1});(D.spam_dominios||[]).forEach(function(d){o[sdBase(d)]=1});return Object.keys(o).sort()}
 function sdSite(v){var h=sdBase(hostDe(v.url||""));return /mail\.google\.com$/.test(h)?"":h}
-function ehSpam(v){var h=hostDe(v.url||"");if(/(^|\.)(infojobs\.com\.br|catho\.com\.br|vagas\.com\.br)/i.test(h))return true;h=sdBase(h);return sdLista().some(function(d){return h===d||h.slice(-d.length-1)==="."+d})}
+function ehSpam(v){var h=hostDe(v.url||"");if(/(^|\.)(infojobs\.com\.br|catho\.com\.br|vagas\.com\.br|emprego\.pt)/i.test(h))return true;h=sdBase(h);return sdLista().some(function(d){return h===d||h.slice(-d.length-1)==="."+d})}
 function hostDe(u){try{return new URL(u).hostname}catch(x){return ""}}
 function vista(v){var s=est(v);if(s)return s;if(ehSpam(v))return "z";if(R.liberadas[ks(v)[0]])return "";return motivoOculta(v,RG)?"o":""}
 
@@ -339,7 +339,7 @@ function card(v,i){var s=est(v),n=v.nota,lk=LINK[v.link_status]||LINK.nao_testad
  (mo?'<div class="meta">🧠 Oculta por regra: '+esc(mo)+' <a href="#" data-lib="'+i+'">Liberar</a></div>':'')+
  '<details class="why"><summary>Por que essa nota?</summary><div>'+(det?det+'<br>':'')+esc(v.porque||"")+(v.tambem&&v.tambem.length?'<br>Também em: '+v.tambem.map(function(t){return '<a href="'+esc(t.url)+'" target="_blank" rel="noopener">'+esc(t.fonte)+'</a>'}).join(", "):"")+'</div></details>'+
  '<div class="acts"><a class="go" href="'+esc(v.url)+'" target="_blank" rel="noopener">Abrir vaga →</a>'+(v.email_url&&v.email_url!==v.url?'<a class="tg" href="'+esc(v.email_url)+'" target="_blank" rel="noopener" style="text-decoration:none">✉ E-mail</a>':'')+
- '<button class="tg c'+(s=="c"?" on":"")+'" data-i="'+i+'" data-t="c">✓ Me candidatei</button><button class="tg n'+(s=="n"?" on":"")+'" data-i="'+i+'" data-t="n">✕ Não aplicável</button>'+
+ '<button class="tg c'+(s=="c"?" on":"")+'" data-i="'+i+'" data-t="c">✓ Me candidatei</button><button class="tg n'+(s=="n"?" on":"")+'" data-i="'+i+'" data-t="n">✕ Não aplicável</button>'+(est(v)==="z"?'<button class="tg" data-fd="'+i+'" title="Esta vaga não é falsa: volta para Para ver">↩ Não é falsa</button>':'<button class="tg n" data-fk="'+i+'" title="Vaga falsa ou site de cliques: vai para a aba Spam, some do painel e o robô aprende a não trazer mais">🚩 Vaga falsa</button>')+
  '<button class="tg" data-cp="'+i+'" title="Copiar a vaga para pedir ajuda ao Claude">📋</button>'+(s==="r"?'<button class="tg" data-rd="'+i+'" title="Esta vaga não é repetida">↩ Não é repetida</button>':'<button class="tg" data-rp="'+i+'" title="É a mesma vaga de outro canal: esconde e ensina o robô">🔁 Vaga repetida</button>')+(sdSite(v)&&!ehSpam(v)?'<button class="tg" data-sp="'+i+'" title="Manda todas as vagas deste site para a aba Spam">🚫 Site é spam</button>':'')+'</div></div>'}
 function termoChip(t){var c=t.nivel==="quente"?"q":t.nivel==="morna"?"m":"f",tip=(t.bons&&t.bons.length?"Bom: "+t.bons.join("; ")+". ":"")+(t.ruins&&t.ruins.length?"Atenção: "+t.ruins.join("; ")+". ":"")+(t.site&&t.site!=="sem dados"?"Site: "+t.site+". ":"")+"É um termômetro de confiança para você conferir antes de gastar tempo, não uma garantia.";
  return'<span class="termo '+c+'" title="'+esc(tip)+'">🌡️ <i><b style="width:'+t.pontos+'%"></b></i>'+t.nivel+(t.ruins&&t.ruins.length?" · "+esc(t.ruins[0]):"")+'</span>'}
@@ -377,7 +377,13 @@ function repMarcar(v){var s=kSolta(v)||("u:"+nrm(v.url)),o="",melhor=0;
  REPL=REPL.filter(function(r){return r.s!==s});REPL.push({s:s,t:tb(v.titulo),c:cb(v.local),e:eb(v.empresa),o:o,em:hojeLocal()});repSave();ks(v).forEach(function(x){E[x]="r"});salvar();draw();drawCand();
  toast(o?"🔁 Marquei como repetida. O robô vai aprender com isso.":"🔁 Marquei como repetida (não achei a original aqui). O robô vai aprender.")}
 function repDesfazer(v){var s=kSolta(v)||("u:"+nrm(v.url));REPL=REPL.filter(function(r){return r.s!==s});repSave();ks(v).forEach(function(x){if(E[x]==="r")delete E[x]});salvar();draw();toast("Voltou para a lista.")}
-function cliqueCartao(e){var b=e.target.closest("[data-i],[data-cp],[data-lib],[data-sp],[data-rp],[data-rd]");if(!b)return;
+function falsaEnviar(){var m={textContent:""};if(!tok()){toast("🚩 Foi para Spam. Para o robô aprender, abra 🔎 Revisar › Enviar (ou salve o token na engrenagem ⚙).");return}
+ ghPut("bloqueios.json",revBlocoJson(),m,function(ok){toast(ok?"🚩 Vaga falsa: foi para Spam e o robô vai aprender na próxima rodada.":"🚩 Foi para Spam neste aparelho. "+m.textContent)})}
+function cliqueCartao(e){var b=e.target.closest("[data-i],[data-cp],[data-lib],[data-sp],[data-rp],[data-rd],[data-fk],[data-fd]");if(!b)return;
+ if(b.hasAttribute("data-fk")){var vf=D.vagas[b.getAttribute("data-fk")],urls=[vf.url].concat((vf.tambem||[]).map(function(x){return x.url}).filter(Boolean));
+  urls.forEach(function(u,k){if(!BLK.some(function(z){return nrm(z.u||"")===nrm(u)}))BLK.push(k?{u:u,m:"falsa",em:hojeLocal()}:{u:u,t:vf.titulo,e:vf.empresa||"",c:vf.local||"",m:"falsa",em:hojeLocal()})});
+  ks(vf).forEach(function(x){E[x]="z"});salvar();blkSave();draw();drawCand();falsaEnviar();return}
+ if(b.hasAttribute("data-fd")){var vd=D.vagas[b.getAttribute("data-fd")];BLK=BLK.filter(function(z){return !(z.m==="falsa"&&nrm(z.u||"")===nrm(vd.url))});ks(vd).forEach(function(x){if(E[x]==="z")delete E[x]});salvar();blkSave();draw();drawCand();toast("Voltou para Para ver. Envie em 🔎 Revisar para o robô esquecer o bloqueio.");return}
  if(b.hasAttribute("data-rp")){repMarcar(D.vagas[b.getAttribute("data-rp")]);return}
  if(b.hasAttribute("data-rd")){repDesfazer(D.vagas[b.getAttribute("data-rd")]);return}
  if(b.hasAttribute("data-sp")){var d=sdSite(D.vagas[b.getAttribute("data-sp")]);if(d&&SD.indexOf(d)<0){SD.push(d);sdSave()}draw();toast("🚫 "+d+" agora é spam: todas as vagas desse site foram para a aba Spam.");return}
@@ -421,7 +427,7 @@ function revBlocoJson(){return JSON.stringify(BLK,null,1)}
 function ghPut(nome,texto,msg,fim){var t0=tok();if(!t0){msg.textContent="Salve o token na engrenagem ⚙ ou use “Copiar JSON”.";return}
  var u0="https://api.github.com/repos/"+REPO+"/contents/"+nome,h0={"Authorization":"Bearer "+t0,"Accept":"application/vnd.github+json"};
  fetch(u0,{headers:h0}).then(function(r){return r.status==200?r.json():(r.status==404?{}:Promise.reject(r.status))}).then(function(cur){var c={message:"Painel: "+nome,content:btoa(unescape(encodeURIComponent(texto)))};if(cur.sha)c.sha=cur.sha;return fetch(u0,{method:"PUT",headers:h0,body:JSON.stringify(c)})}).then(function(r){if(!r.ok)return Promise.reject(r.status);fim(true)}).catch(function(c){msg.textContent="Não consegui enviar ("+c+"). Use “Copiar JSON”.";fim(false)})}
-function revClique(e){var u=e.target.closest("[data-bu]");if(u){e.preventDefault();var b=BLK[+u.getAttribute("data-bu")];if(b){BLK.splice(+u.getAttribute("data-bu"),1);D.vagas.forEach(function(v){if((b.u&&nrm(v.url)===nrm(b.u))||(b.t&&tb(v.titulo)===tb(b.t)&&(b.e||"")===(v.empresa||""))){ks(v).forEach(function(x){if(E[x]==="n")delete E[x]});delete RVOK[ks(v)[0]]}});salvar();blkSave();draw();toast("Bloqueio desfeito. Envie de novo para o robô.")}return}
+function revClique(e){var u=e.target.closest("[data-bu]");if(u){e.preventDefault();var b=BLK[+u.getAttribute("data-bu")];if(b){BLK.splice(+u.getAttribute("data-bu"),1);D.vagas.forEach(function(v){if((b.u&&nrm(v.url)===nrm(b.u))||(b.t&&tb(v.titulo)===tb(b.t)&&(b.e||"")===(v.empresa||""))){ks(v).forEach(function(x){if(E[x]==="n"||E[x]==="z")delete E[x]});delete RVOK[ks(v)[0]]}});salvar();blkSave();draw();toast("Bloqueio desfeito. Envie de novo para o robô.")}return}
  var b=e.target.closest("[data-rv]");if(!b)return;var v=D.vagas[+b.getAttribute("data-rv")],a=b.getAttribute("data-a");if(!v)return;var k0=ks(v)[0];
  if(a==="volta"){var s=kSolta(v)||("u:"+nrm(v.url));REPL=REPL.filter(function(r){return r.s!==s});repSave();ks(v).forEach(function(x){if(E[x]==="r"||E[x]==="n")delete E[x]});BLK=BLK.filter(function(z){return nrm(z.u||"")!==nrm(v.url)});delete RVOK[k0];salvar();blkSave();draw();toast("Voltou para “Para ver”.");return}
  if(a==="rep"){if(vista(v)!=="r")repMarcar(v);RVOK[k0]=1;blkSave();draw();toast("Confirmada como repetida.");return}
