@@ -2489,6 +2489,8 @@ def acompanhar_ausentes(vagas, status_fonte, dia, fora=()):
             enc[url] = {"v": antiga, "em": dia, "motivo": f"velha demais: a nota caiu abaixo de {NOTA_MIN}"}
             del vistas[url]
             continue
+        if antiga.get("link_status") == "nao_abre" and any(h in urlparse(url).netloc.lower() for h in HOSTS_NAO_TESTAR):
+            antiga["link_status"] = "nao_testado"      # esse site bloqueia o robô: "não abre" era só o bloqueio, não um link quebrado
         antiga["ausente"] = rec.get("aus", 0)
         antiga["nova"] = False
         carregadas[url] = antiga
