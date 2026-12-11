@@ -943,7 +943,10 @@ $("binst").addEventListener("click",function(){if(dp){dp.prompt();dp=null;$("bin
 if("serviceWorker" in navigator&&location.protocol.indexOf("http")==0)navigator.serviceWorker.register("sw.js").catch(function(){});
 
 /* Buscar agora também pede a coleta do Chrome: grava dados/pedido_coleta.json; a extensão confere a cada 5 min e, com o Chrome aberto, coleta e envia */
-function pedirChrome(){var m={textContent:""};ghPut("dados/pedido_coleta.json",JSON.stringify({pedido:new Date().toISOString()}),m,function(ok){toast(ok?"Pedido enviado ao Chrome: ele coleta em até 5 minutos (se estiver aberto).":"O robô foi chamado, mas não consegui pedir a coleta ao Chrome.")})}
+function pedirChrome(){var m={textContent:""},ok_=function(){toast("Pedido enviado ao Chrome: ele coleta em até 5 minutos (se estiver aberto).")};
+ ghPut("dados/pedido_coleta.json",JSON.stringify({pedido:new Date().toISOString()}),m,function(ok){if(ok){ok_();return}
+  fetch("https://api.github.com/repos/"+REPO+"/actions/workflows/pedido-coleta.yml/dispatches",{method:"POST",headers:{Authorization:"Bearer "+tok(),Accept:"application/vnd.github+json"},body:JSON.stringify({ref:"main"})}).then(function(r){
+   if(r.status==204)ok_();else toast("O robô foi chamado, mas o pedido ao Chrome falhou ("+r.status+(r.status==404?": falta o arquivo .github/workflows/pedido-coleta.yml no GitHub":"")+"). Use o ícone da extensão: Coletar agora.")}).catch(function(){toast("O robô foi chamado, mas não consegui pedir ao Chrome (sem conexão). Use o ícone da extensão: Coletar agora.")})})}
 /* links sem endereço (fontes que são API) não abrem nada */
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(a&&!a.getAttribute("href")){e.preventDefault()}},true);
 /* ---------- botão Buscar agora ---------- */
