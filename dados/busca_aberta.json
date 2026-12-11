@@ -1256,7 +1256,7 @@
   "726aba6ff7": {
    "q": "site:vagas.solides.com.br administrativo financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 2
   },
@@ -1410,7 +1410,7 @@
   "2a9909bd51": {
    "q": "estamos contratando gestor administrativo e financeiro Porto Alegre",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1452,7 +1452,7 @@
   "25d99ce680": {
    "q": "site:vagas.solides.com.br contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1515,7 +1515,7 @@
   "38d51dfb52": {
    "q": "gestor administrativo e financeiro Porto Alegre processo seletivo",
    "tipo": "cargo",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 3
   },
@@ -1588,20 +1588,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 0
+  },
+  "afbe951262": {
+   "q": "site:pandape.com.br financeiro \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "c3b6428c71": {
+   "q": "site:inhire.app controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "fac6879c70": {
+   "q": "contratando analista financeiro planejamento financeiro Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "0a1a815653": {
+   "q": "coordenador administrativo e financeiro Novo Hamburgo candidatar-se",
+   "tipo": "cargo",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 104
+   "bloq": 106
   },
   "bing": {
-   "ok": 167,
-   "bloq": 137
+   "ok": 170,
+   "bloq": 142
   },
   "google": {
    "ok": 0,
-   "bloq": 103
+   "bloq": 105
   }
  },
  "urls": {
@@ -3335,16 +3363,6 @@
    "d": "2026-12-09",
    "profundo": false,
    "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 12,
-   "urls": 24,
-   "paginas": 9,
-   "aceitas": 0
-  },
-  {
-   "d": "2026-12-09",
-   "profundo": false,
-   "consultas": 8,
    "respondeu": 6,
    "bloqueado": 4,
    "urls": 33,
@@ -3630,109 +3648,44 @@
    "urls": 76,
    "paginas": 31,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 9,
+   "urls": 27,
+   "paginas": 0,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-11",
   "resumo": {
-   "ignoradas_portais": 14,
-   "consultas": 36,
-   "respondeu": 17,
-   "bloqueado": 91,
-   "urls": 76,
-   "paginas": 31,
+   "ignoradas_portais": 3,
+   "consultas": 8,
+   "respondeu": 3,
+   "bloqueado": 9,
+   "urls": 27,
+   "paginas": 0,
    "aceitas": 0,
-   "rejeitadas": {
-    "título não é cargo do perfil": 28,
-    "HTTP 520": 2,
-    "HTTP 403": 1
-   },
+   "rejeitadas": {},
    "motores": {
     "bing": {
-     "ok": 17,
-     "bloq": 19
+     "ok": 3,
+     "bloq": 5
     },
     "google": {
      "ok": 0,
-     "bloq": 36
+     "bloq": 2
     },
     "ddg": {
      "ok": 0,
-     "bloq": 36
+     "bloq": 2
     }
    },
-   "amostra": [
-    {
-     "url": "https://discord.com/",
-     "titulo": "Group chat that’s all fun & games",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dc.com/",
-     "titulo": "WATCHMEN",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dcshoes.com/",
-     "titulo": "DC Shoes® Skate Shoes & Snowboard Boots",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dc.com/comics",
-     "titulo": "Comics",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://dc.gov/",
-     "titulo": "DC",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://beta.dc.gov/",
-     "titulo": "Welcome to Washington, DC",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.dcuniverseinfinite.com/",
-     "titulo": "Let It Scroll!",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://topgames.gg/buildnow-gg",
-     "titulo": "BuildNow GG",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://build.microsoft.com/en-US/home",
-     "titulo": "Your home for Microsoft Build",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.android.com/",
-     "titulo": "Experience the future first on Android.",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://developer.android.com/studio",
-     "titulo": "Fazer o download do Android Studio e das ferramentas de apps: desenvolvedores Android",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://developer.android.com/studio/install",
-     "titulo": "Instalar o Android Studio Mantenha tudo organizado com as coleções Salve e categorize o co",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.android.com/phones/",
-     "titulo": "More choice, more possibilities.",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://www.androidcentral.com/apps-software/android-os/android-17-is-finally-here",
-     "titulo": "Android 17 is finally here",
-     "motivo": "título não é cargo do perfil"
-    }
-   ]
+   "amostra": []
   }
  },
  "dominios": {
