@@ -1,6 +1,18 @@
 {
- "gerado": "11/12/2026 08:15",
+ "gerado": "11/12/2026 08:26",
  "agora": {
+  "quando": "11/12/2026 08:26",
+  "vagas": 127,
+  "reais": 107,
+  "boas": 60,
+  "fontes": 257,
+  "fontes_ok": 20,
+  "falhou": 6,
+  "sem_lista": 2,
+  "velhas": 13,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "11/12/2026 08:15",
   "vagas": 129,
   "reais": 108,
@@ -12,31 +24,7 @@
   "velhas": 13,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "11/12/2026 07:38",
-  "vagas": 124,
-  "reais": 104,
-  "boas": 59,
-  "fontes": 257,
-  "fontes_ok": 19,
-  "falhou": 7,
-  "sem_lista": 2,
-  "velhas": 11,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "10/12/2026 10:35",
-   "vagas": 120,
-   "reais": 101,
-   "boas": 53,
-   "fontes": 257,
-   "fontes_ok": 19,
-   "falhou": 7,
-   "sem_lista": 3,
-   "velhas": 10,
-   "resgatadas": 3
-  },
   {
    "quando": "10/12/2026 12:13",
    "vagas": 120,
@@ -192,13 +180,25 @@
    "sem_lista": 2,
    "velhas": 13,
    "resgatadas": 3
+  },
+  {
+   "quando": "11/12/2026 08:26",
+   "vagas": 127,
+   "reais": 107,
+   "boas": 60,
+   "fontes": 257,
+   "fontes_ok": 20,
+   "falhou": 6,
+   "sem_lista": 2,
+   "velhas": 13,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
-   "vagas": 55,
-   "boas": 36,
+   "vagas": 54,
+   "boas": 35,
    "velhas": 6
   },
   {
@@ -265,8 +265,8 @@
  "status_fontes": {
   "OK, com vagas compatíveis": 20,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 26,
-  "Falhou": 7,
+  "Carregou, sem vaga compatível hoje": 27,
+  "Falhou": 6,
   "Carregou sem lista de vagas (JavaScript ou login)": 5,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 177,
@@ -332,13 +332,6 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -371,10 +364,10 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "21 das 129 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 108 vagas reais hoje.",
+  "20 das 127 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 107 vagas reais hoje.",
   "13 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "49 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "7 fontes falharam e 2 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
+  "48 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "6 fontes falharam e 2 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": [
