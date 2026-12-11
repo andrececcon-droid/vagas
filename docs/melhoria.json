@@ -1,6 +1,18 @@
 {
- "gerado": "11/12/2026 07:12",
+ "gerado": "11/12/2026 07:38",
  "agora": {
+  "quando": "11/12/2026 07:38",
+  "vagas": 124,
+  "reais": 104,
+  "boas": 59,
+  "fontes": 257,
+  "fontes_ok": 19,
+  "falhou": 7,
+  "sem_lista": 2,
+  "velhas": 11,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "11/12/2026 07:12",
   "vagas": 120,
   "reais": 100,
@@ -12,31 +24,7 @@
   "velhas": 11,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "11/12/2026 03:25",
-  "vagas": 119,
-  "reais": 100,
-  "boas": 54,
-  "fontes": 257,
-  "fontes_ok": 19,
-  "falhou": 58,
-  "sem_lista": 61,
-  "velhas": 11,
-  "resgatadas": 4
- },
  "evolucao": [
-  {
-   "quando": "10/12/2026 10:15",
-   "vagas": 96,
-   "reais": 73,
-   "boas": 35,
-   "fontes": 257,
-   "fontes_ok": 20,
-   "falhou": 5,
-   "sem_lista": 3,
-   "velhas": 7,
-   "resgatadas": 3
-  },
   {
    "quando": "10/12/2026 10:19",
    "vagas": 116,
@@ -192,13 +180,25 @@
    "sem_lista": 2,
    "velhas": 11,
    "resgatadas": 3
+  },
+  {
+   "quando": "11/12/2026 07:38",
+   "vagas": 124,
+   "reais": 104,
+   "boas": 59,
+   "fontes": 257,
+   "fontes_ok": 19,
+   "falhou": 7,
+   "sem_lista": 2,
+   "velhas": 11,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
-   "vagas": 47,
-   "boas": 28,
+   "vagas": 51,
+   "boas": 33,
    "velhas": 4
   },
   {
@@ -263,16 +263,16 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 20,
+  "OK, com vagas compatíveis": 19,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 27,
+  "Carregou, sem vaga compatível hoje": 26,
   "Falhou": 7,
   "Carregou sem lista de vagas (JavaScript ou login)": 5,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 176,
+  "Não rodou (ritmo): descansa de dia": 177,
   "Carregou, vagas já listadas por outra fonte": 3,
   "Não achou a lista de vagas (ficou na página inicial)": 2,
-  "Carregou, vagas descartadas pelos filtros": 9,
+  "Carregou, vagas descartadas pelos filtros": 10,
   "Abriu a página, mas sem nenhuma vaga listada": 1
  },
  "consertar": [
@@ -342,8 +342,8 @@
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 21,
-   "boas": 6
+   "vagas": 23,
+   "boas": 8
   },
   "Coordenador adm-financeiro": {
    "vagas": 13,
@@ -362,17 +362,17 @@
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 28,
-   "boas": 19
+   "vagas": 30,
+   "boas": 22
   }
  },
  "lacunas": [],
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "20 das 120 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 100 vagas reais hoje.",
+  "20 das 124 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 104 vagas reais hoje.",
   "11 vagas reais têm mais de 45 dias de publicadas; provavelmente já fecharam. Na próxima parte o robô passa a rebaixar vaga velha.",
-  "45 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "47 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "7 fontes falharam e 2 ficaram na página inicial de 257: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
