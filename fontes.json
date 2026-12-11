@@ -22,7 +22,8 @@
   "tipo": "busca_aberta",
   "url": "",
   "grupo": "Agregador",
-  "nota": "Sem lista de sites: procura anúncios de vaga na internet, na Grande POA e RS"
+  "nota": "Sem lista de sites: procura anúncios de vaga na internet, na Grande POA e RS",
+  "pausada": "0 vagas aceitas: DuckDuckGo/Google bloqueiam o robô"
  },
  {
   "nome": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
@@ -1193,49 +1194,57 @@
   "nome": "Adzuna POA – Gerente financeiro",
   "tipo": "pagina",
   "url": "https://www.adzuna.com.br/porto-alegre/gerente-financeiro",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Adzuna POA – Gerente adm-financeiro",
   "tipo": "pagina",
   "url": "https://www.adzuna.com.br/porto-alegre/gerente-administrativo-financeiro",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Adzuna POA – Coordenador financeiro",
   "tipo": "pagina",
   "url": "https://www.adzuna.com.br/porto-alegre/coordenador-financeiro",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Adzuna POA – Coord. adm-financeiro",
   "tipo": "pagina",
   "url": "https://www.adzuna.com.br/porto-alegre/coordenador-administrativo-financeiro",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Adzuna POA – Controller",
   "tipo": "pagina",
   "url": "https://www.adzuna.com.br/porto-alegre/controller",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Adzuna POA – Analista financeiro",
   "tipo": "pagina",
   "url": "https://www.adzuna.com.br/porto-alegre/analista-financeiro",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Adzuna POA – FP&A",
   "tipo": "pagina",
   "url": "https://www.adzuna.com.br/porto-alegre/fp-a",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Adzuna RS – Controller",
   "tipo": "pagina",
   "url": "https://www.adzuna.com.br/rio-grande-do-sul/controller",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Infojobs POA – Gerente financeiro",
@@ -1299,28 +1308,32 @@
   "tipo": "pagina",
   "url": "https://br.indeed.com/q-gerente-financeiro-l-porto-alegre,-rs-vagas.html",
   "grupo": "Agregador",
-  "nota": "Indeed costuma bloquear robôs; o Raio-X mostra se leu."
+  "nota": "Indeed costuma bloquear robôs; o Raio-X mostra se leu.",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Indeed POA – Gerente adm-financeiro",
   "tipo": "pagina",
   "url": "https://br.indeed.com/q-gerente-administrativo-financeiro-l-porto-alegre,-rs-vagas.html",
   "grupo": "Agregador",
-  "nota": "Indeed costuma bloquear robôs; o Raio-X mostra se leu."
+  "nota": "Indeed costuma bloquear robôs; o Raio-X mostra se leu.",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Indeed POA – Controller",
   "tipo": "pagina",
   "url": "https://br.indeed.com/q-controller-l-porto-alegre,-rs-vagas.html",
   "grupo": "Agregador",
-  "nota": "Indeed costuma bloquear robôs; o Raio-X mostra se leu."
+  "nota": "Indeed costuma bloquear robôs; o Raio-X mostra se leu.",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Indeed POA – Coordenador financeiro",
   "tipo": "pagina",
   "url": "https://br.indeed.com/q-coordenador-financeiro-l-porto-alegre,-rs-vagas.html",
   "grupo": "Agregador",
-  "nota": "Indeed costuma bloquear robôs; o Raio-X mostra se leu."
+  "nota": "Indeed costuma bloquear robôs; o Raio-X mostra se leu.",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -1393,144 +1406,168 @@
   "nome": "Jooble Brasil – gerente financeiro – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-gerente-financeiro/Porto-Alegre",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – gerente financeiro – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=gerente+financeiro&l=Porto+Alegre%2C+RS",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – gerente financeiro – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-gerente-financeiro/Rio-Grande-do-Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – gerente financeiro – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=gerente+financeiro&l=Rio+Grande+do+Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – gerente administrativo financeiro – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Porto-Alegre",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – gerente administrativo financeiro – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=gerente+administrativo+financeiro&l=Porto+Alegre%2C+RS",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – gerente administrativo financeiro – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-gerente-administrativo-financeiro/Rio-Grande-do-Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – gerente administrativo financeiro – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=gerente+administrativo+financeiro&l=Rio+Grande+do+Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – controller – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-controller/Porto-Alegre",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – controller – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=controller&l=Porto+Alegre%2C+RS",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – controller – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-controller/Rio-Grande-do-Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – controller – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=controller&l=Rio+Grande+do+Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – coordenador financeiro – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-coordenador-financeiro/Porto-Alegre",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – coordenador financeiro – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=coordenador+financeiro&l=Porto+Alegre%2C+RS",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – coordenador financeiro – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-coordenador-financeiro/Rio-Grande-do-Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – coordenador financeiro – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=coordenador+financeiro&l=Rio+Grande+do+Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – fp&a – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-fpa/Porto-Alegre",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – fp&a – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=fp%26a&l=Porto+Alegre%2C+RS",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – fp&a – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-fpa/Rio-Grande-do-Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – fp&a – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=fp%26a&l=Rio+Grande+do+Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – diretor financeiro – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-diretor-financeiro/Porto-Alegre",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – diretor financeiro – Porto Alegre",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=diretor+financeiro&l=Porto+Alegre%2C+RS",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  },
  {
   "nome": "Jooble Brasil – diretor financeiro – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.jooble.org/emprego-diretor-financeiro/Rio-Grande-do-Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "coberta pelo Chrome"
  },
  {
   "nome": "Talent.com Brasil – diretor financeiro – Rio Grande do Sul",
   "tipo": "pagina",
   "url": "https://br.talent.com/jobs?k=diretor+financeiro&l=Rio+Grande+do+Sul",
-  "grupo": "Agregador"
+  "grupo": "Agregador",
+  "pausada": "nunca entregou vaga"
  }
 ]

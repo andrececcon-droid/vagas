@@ -320,7 +320,7 @@ function auditoriaTexto(){var A=D.auditoria||{},L=[],S=D.saude||{},B=A.busca_abe
  if((B.sugestoes_fonte||[]).length)ln("   Sites descobertos aguardando decisão: "+B.sugestoes_fonte.map(function(x){return x.host}).join(", "));
  var CL=A.coletor_local;ln("   Coletor do PC: "+(CL&&CL.existe?("último envio "+(CL.coletado_em||"?")+" · "+CL.recebidas+" enviadas · "+CL.aceitas+" aceitas · "+(Object.keys(CL.rejeitadas||{}).map(function(k){return k+" "+CL.rejeitadas[k]}).join(" · ")||"sem recusas")):"ainda não enviou nada"));
  ((CL&&CL.recusadas)||[]).slice(0,40).forEach(function(r){ln("      recusada: "+r.t+(r.e?" · "+r.e:"")+(r.l?" · "+r.l:"")+" · "+(r.f||"")+" — "+r.m)});
- ln("   Fontes paradas aguardando sua decisão: "+((A.paradas||[]).length)+((A.paradas||[]).slice(0,12).map(function(x){return "\n      parada: "+x.nome+" — "+(x.motivo||"")}).join("")));
+ ln("   Fontes paradas aguardando sua decisão: "+((A.fontes_paradas||[]).length)+((A.fontes_paradas||[]).slice(0,12).map(function(x){return "\n      parada: "+x.nome+" — "+(x.motivo||"")}).join("")));
  ln("   Bloqueios seus (nunca mais / link inválido) no aparelho: "+BLK.length+(A.bloqueadas_painel?" · retiradas pelo robô nesta rodada: "+A.bloqueadas_painel:""));
  var ag=((A.agente||{}).lista||[]).length,inv=A.investigacao&&A.investigacao.resumo;
  ln("");ln("6) DECISÕES PENDENTES COM VOCÊ: sugestões do agente "+ag+(inv?" · investigação: apagar "+inv.apagar+", bloqueadas "+inv.bloqueada:"")+" · sites para spam "+(D.spam_dominios||[]).length);
@@ -383,7 +383,7 @@ function falsaEnviar(){var m={textContent:""};if(!tok()){toast("🚩 Foi para Sp
 function falsaMarcar(vf){var urls=[vf.url].concat((vf.tambem||[]).map(function(x){return x.url}).filter(Boolean));
   urls.forEach(function(u,k){if(!BLK.some(function(z){return nrm(z.u||"")===nrm(u)}))BLK.push(k?{u:u,m:"falsa",em:hojeLocal()}:{u:u,t:vf.titulo,e:vf.empresa||"",c:vf.local||"",m:"falsa",em:hojeLocal()})});
   ks(vf).forEach(function(x){E[x]="z"});salvar();blkSave();draw();drawCand();falsaEnviar()}
-function paradasPend(){var d=(typeof DEC!=="undefined"&&DEC)||{excluir:[],editar:[]};return ((D.auditoria&&D.auditoria.paradas)||[]).filter(function(x){return !(d.excluir||[]).some(function(y){return y.nome===x.nome||y.url===x.url})&&!(d.editar||[]).some(function(y){return y.nome===x.nome||y.url_antiga===x.url})})}
+function paradasPend(){var d=(typeof DEC!=="undefined"&&DEC)||{excluir:[],editar:[]};return ((D.auditoria&&D.auditoria.fontes_paradas)||[]).filter(function(x){return !(d.excluir||[]).some(function(y){return y.nome===x.nome||y.url===x.url})&&!(d.editar||[]).some(function(y){return y.nome===x.nome||y.url_antiga===x.url})})}
 function cliqueCartao(e){var b=e.target.closest("[data-i],[data-cp],[data-lib],[data-sp],[data-rp],[data-rd],[data-fk],[data-fd]");if(!b)return;
  if(b.hasAttribute("data-fk")){falsaMarcar(D.vagas[b.getAttribute("data-fk")]);return}
  if(b.hasAttribute("data-fd")){var vd=D.vagas[b.getAttribute("data-fd")];BLK=BLK.filter(function(z){return !(z.m==="falsa"&&nrm(z.u||"")===nrm(vd.url))});ks(vd).forEach(function(x){if(E[x]==="z")delete E[x]});salvar();blkSave();draw();drawCand();toast("Voltou para Para ver. Envie em 🔎 Revisar para o robô esquecer o bloqueio.");return}
@@ -942,6 +942,10 @@ var dp=null;window.addEventListener("beforeinstallprompt",function(e){e.preventD
 $("binst").addEventListener("click",function(){if(dp){dp.prompt();dp=null;$("binst").hidden=true}});
 if("serviceWorker" in navigator&&location.protocol.indexOf("http")==0)navigator.serviceWorker.register("sw.js").catch(function(){});
 
+/* Buscar agora também pede a coleta do Chrome: grava dados/pedido_coleta.json; a extensão confere a cada 5 min e, com o Chrome aberto, coleta e envia */
+function pedirChrome(){var m={textContent:""};ghPut("dados/pedido_coleta.json",JSON.stringify({pedido:new Date().toISOString()}),m,function(ok){toast(ok?"Pedido enviado ao Chrome: ele coleta em até 5 minutos (se estiver aberto).":"O robô foi chamado, mas não consegui pedir a coleta ao Chrome.")})}
+/* links sem endereço (fontes que são API) não abrem nada */
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(a&&!a.getAttribute("href")){e.preventDefault()}},true);
 /* ---------- botão Buscar agora ---------- */
 var H=location.hostname,P=location.pathname.split("/")[1];
 var REPO=(H.indexOf(".github.io")>0&&P)?H.split(".")[0]+"/"+P:"andrececcon-droid/vagas";
@@ -958,7 +962,7 @@ function acomp(t0){var n=0;(function ciclo(){n++;fetch(API+"/runs?per_page=5&eve
 up.addEventListener("click",function(){var t=tok();if(!t){$("cfg").hidden=false;toast("Cole o token do GitHub em Configurações.");return}if(G.url&&G.key)lerEmails(false);
  up.disabled=true;msg("Pedindo ao GitHub para buscar…");var t0=Date.now();
  fetch(API+"/dispatches",{method:"POST",headers:{Authorization:"Bearer "+t,Accept:"application/vnd.github+json"},body:JSON.stringify({ref:"main"})}).then(function(r){
-  if(r.status==204){msg("Busca iniciada.");acomp(t0)}else{up.disabled=false;msg(r.status==401||r.status==403||r.status==404?"O token não funcionou (confira se tem permissão Actions: leitura e escrita).":"O GitHub recusou ("+r.status+").")}
+  if(r.status==204){msg("Busca iniciada. Pedindo também a coleta do Chrome…");acomp(t0);pedirChrome()}else{up.disabled=false;msg(r.status==401||r.status==403||r.status==404?"O token não funcionou (confira se tem permissão Actions: leitura e escrita).":"O GitHub recusou ("+r.status+").")}
  }).catch(function(){up.disabled=false;msg("Sem conexão com o GitHub.")})});
 
 /* ---------- início ---------- */

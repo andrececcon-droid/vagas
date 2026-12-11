@@ -1,0 +1,14 @@
+PACOTE 11/12 — Passos 1, 2 e 3 + correção do painel em branco
+
+COMO SUBIR (GitHub > repositório vagas > Add file > Upload files, arraste a pasta/arquivos mantendo os caminhos):
+  buscar_vagas.py, modelo.html, fontes.json            (raiz do repositório)
+  .github/workflows/auditoria.yml e melhorador.yml     (pasta .github/workflows)
+Depois: clique em "Buscar agora" no painel.
+
+EXTENSÃO: coletor-chrome-v1.8 (substitua os arquivos na pasta da extensão; NÃO clique em Remover; em chrome://extensions clique no botão de recarregar).
+
+O QUE MUDOU
+Correção: o painel ficava em branco (aba Mapa e outras) por um erro meu (nome repetido "paradas"). Corrigido.
+Passo 1: páginas de lista/salário não entram mais como vaga; Glassdoor/LinkedIn/Indeed não têm o link testado pelo robô; 37 fontes (Adzuna, Jooble, Indeed, Talent.com) e a busca aberta ficaram "pausadas" (continuam no fontes.json; o Chrome já lê); Auditoria 2x/dia e Melhorador 1x/dia.
+Passo 2: vaga com data de publicação > 45 dias sai da lista (vai para Encerradas); fonte só é "fria" se a lista foi lida de verdade; links sem endereço não abrem mais aba vazia.
+Passo 3: "Buscar agora" grava dados/pedido_coleta.json; a extensão confere a cada 5 min e, com o Chrome aberto, coleta e envia.

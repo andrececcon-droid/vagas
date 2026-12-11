@@ -1080,7 +1080,7 @@ def ritmo_fonte(f, h):
     if rod < RITMO_MIN_RODADAS:
         return "quente"
     if tot == 0:
-        return "fria"
+        return "fria" if h.get("leu", 0) >= RITMO_MIN_RODADAS else "morna"     # nunca leu a lista: não dá para dizer que está sem vaga
     ult = h.get("ultima_vaga")
     if ult:
         try:
@@ -1125,6 +1125,12 @@ def pontuar(v):
     return v["nota"]
 
 
+LISTA_RE = re.compile(r"^\s*(?:\d+\s+)?(?:vagas?\s*(?::|(?:de|para|em)\b)|tudo\s+sobre\s+o\s+cargo|empregos?\s+(?:de|para|em)\b|sal[aá]rios?\s+(?:do|da|de|para|m[eé]dio)\b|quanto\s+ganha|ofertas?\s+de\s+emprego)", re.I)
+LISTA_URL_RE = re.compile(r"glassdoor\.[a-z.]+/(?:Sal(?:[aá]|%C3%A1)rios|Salary|Vaga/[^?]*-empregos-)", re.I)
+VAGA_VELHA_DIAS = 45       # vaga com data de publicação mais antiga que isso sai da lista
+HOSTS_NAO_TESTAR = ("glassdoor.", "linkedin.com", "indeed.")      # bloqueiam o robô (Cloudflare/login): o link é conferido pelo Chrome, não pelo GitHub
+
+
 def avaliar(v):
     """Cruza a vaga com as competências do currículo, calcula a nota e explica o porquê."""
     desc = v.get("descricao", "")
@@ -1152,10 +1158,20 @@ def avaliar(v):
                       else "; só o título foi lido, sem descrição (competências 12/35)")
                    + f"; local {d['local']}/15; atualidade {d['atualidade']}/10")
     v["descartar"] = ""
+    idade = None
+    if v.get("data_iso"):
+        try:
+            idade = (hoje_brt() - dt.date.fromisoformat(v["data_iso"])).days
+        except ValueError:
+            pass
     sal = salario_max(v.get("titulo", "") + " \n" + desc)
     v["salario_max"] = sal
     v["salario_aviso"] = bool(sal is None and v.get("regiao") == "rs")   # interior do RS sem salário informado
-    if v.get("link_status") == "geral":
+    if LISTA_RE.search(v.get("titulo", "")) or LISTA_URL_RE.search(v.get("url", "")):
+        v["descartar"] = "Não é uma vaga: é página de lista de vagas ou de salários"
+    elif idade is not None and idade > VAGA_VELHA_DIAS:
+        v["descartar"] = f"Vaga publicada há {idade} dias (limite {VAGA_VELHA_DIAS})"
+    elif v.get("link_status") == "geral":
         v["descartar"] = "O link leva à página inicial do site, e não à vaga"
     elif v.get("encerrada"):
         v["descartar"] = "Vaga encerrada (" + (v.get("encerrada_motivo") or "prazo de inscrição vencido") + ")"
@@ -2251,6 +2267,9 @@ def coletar(fontes, indices):
         for v in list(vagas.values())[:250]:
             if time.time() - t_lote > orc_total:
                 break
+            if "verificada" not in v and any(h in urlparse(v["url"]).netloc.lower() for h in HOSTS_NAO_TESTAR):
+                v["verificada"], v["descricao"], v["link_status"] = False, v.get("descricao", ""), "nao_testado"
+                continue
             if "verificada" not in v:
                 v["verificada"], v["descricao"], info, final = verificar(v["url"], browser, fb)
                 aplicar_info(v, info)
@@ -2440,6 +2459,9 @@ def acompanhar_ausentes(vagas, status_fonte, dia, fora=()):
         if url in atuais:
             continue
         antiga = rec.get("v") or {}
+        if LISTA_RE.search(antiga.get("titulo", "")) or LISTA_URL_RE.search(url):
+            del vistas[url]          # página de lista ou de salários que entrou como vaga antes do filtro
+            continue
         if (chave_dup(antiga) and chave_dup(antiga) in chaves_atuais) or (chave_tok_emp(antiga) and chave_tok_emp(antiga) in chaves_atuais):
             del vistas[url]          # é a mesma vaga com outro endereço: já está na lista
             continue
@@ -2453,6 +2475,14 @@ def acompanhar_ausentes(vagas, status_fonte, dia, fora=()):
             pontuar(antiga)          # a idade da vaga continua contando
         except Exception:
             pass
+        try:
+            _id = (hoje_brt() - dt.date.fromisoformat(antiga.get("data_iso") or "")).days
+        except ValueError:
+            _id = 0
+        if _id > VAGA_VELHA_DIAS:
+            enc[url] = {"v": antiga, "em": dia, "motivo": f"publicada há {_id} dias (limite {VAGA_VELHA_DIAS})"}
+            del vistas[url]
+            continue
         if antiga.get("nota") is not None:
             antiga["nivel"] = "Alta" if antiga["nota"] >= 80 else "Média"
         if antiga.get("nota", 100) < NOTA_MIN:
@@ -2606,6 +2636,8 @@ def montar(parciais, fontes):
         h["falhas"] = h["falhas"] + 1 if r["status"] == "Falhou" else 0
         h["rodadas"] = h.get("rodadas", 0) + 1
         h["vagas_total"] = h.get("vagas_total", 0) + r["vagas"]
+        if r["status"] in STATUS_LE:
+            h["leu"] = h.get("leu", 0) + 1          # a lista foi realmente lida (sem isso, "0 vagas" pode ser só página ilegível)
         if r["vagas"] > 0:
             h["ultima_vaga"] = dia
     paradas_lista = atualizar_paradas(resultado, hf, dia)
@@ -2812,7 +2844,7 @@ def montar(parciais, fontes):
         "controle": teste_controle(lista, todos_desc, resultado), "minha_lista": minha,
         "aprendizado": aprendizado,
         "investigacao": investigacao,
-        "paradas": paradas_lista,
+        "fontes_paradas": paradas_lista,
         "agente": agente_audit,
         "motor": motor,
         "sugestoes": sug_audit,
@@ -3009,6 +3041,7 @@ def main():
     URLS_TODAS.update(_nu(x.get("url")) for x in fontes if x.get("url"))
     _par = {_nu(x["url"]) for x in carregar_paradas()}
     fontes = [x for x in fontes if not (x.get("tipo") == "pagina" and _nu(x.get("url")) in _par)]      # paradas: aguardam decisão, não são procuradas
+    fontes = [x for x in fontes if not x.get("pausada")]      # pausadas (ex.: cobertas pelo Chrome): fora da rodada do robô, continuam no fontes.json
     fontes = [x for x in fontes if "jobrapido" not in (x.get("url", "") + x.get("nome", "")).lower()]  # Jobrapido excluído (pedido do André)
     if modo == "plano":
         lotes = max(1, -(-len(fontes) // int(opcao(args, "--tamanho", "30"))))
