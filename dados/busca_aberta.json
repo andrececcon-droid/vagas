@@ -1368,7 +1368,7 @@
   "446d70984f": {
    "q": "vaga gestor administrativo e financeiro Novo Hamburgo",
    "tipo": "cargo",
-   "testes": 2,
+   "testes": 3,
    "hits": 0,
    "urls": 0
   },
@@ -1452,7 +1452,7 @@
   "25d99ce680": {
    "q": "site:vagas.solides.com.br contas a pagar \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 0
   },
@@ -1515,7 +1515,7 @@
   "38d51dfb52": {
    "q": "gestor administrativo e financeiro Porto Alegre processo seletivo",
    "tipo": "cargo",
-   "testes": 3,
+   "testes": 4,
    "hits": 0,
    "urls": 3
   },
@@ -1620,7 +1620,7 @@
   "a7428786f6": {
    "q": "site:gupy.io financeiro \"Porto Alegre\"",
    "tipo": "ats",
-   "testes": 1,
+   "testes": 2,
    "hits": 0,
    "urls": 0
   },
@@ -1644,20 +1644,48 @@
    "testes": 1,
    "hits": 0,
    "urls": 7
+  },
+  "2cac2879f0": {
+   "q": "site:gupy.io controladoria \"Porto Alegre\"",
+   "tipo": "ats",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "07f9e856af": {
+   "q": "\"WEBCONTINENTAL LTDA\" trabalhe conosco coordenador OR analista OR gerente financeiro",
+   "tipo": "empresa",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "e9f73c2267": {
+   "q": "vaga analista planejamento financeiro excel Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
+  },
+  "97cd75ed07": {
+   "q": "vaga analista de controladoria planejamento financeiro Cachoeirinha",
+   "tipo": "competência",
+   "testes": 1,
+   "hits": 0,
+   "urls": 0
   }
  },
  "motores": {
   "ddg": {
    "ok": 0,
-   "bloq": 106
+   "bloq": 107
   },
   "bing": {
-   "ok": 174,
-   "bloq": 146
+   "ok": 179,
+   "bloq": 149
   },
   "google": {
    "ok": 0,
-   "bloq": 105
+   "bloq": 106
   }
  },
  "urls": {
@@ -3419,16 +3447,6 @@
    "d": "2026-12-09",
    "profundo": false,
    "consultas": 8,
-   "respondeu": 3,
-   "bloqueado": 10,
-   "urls": 20,
-   "paginas": 9,
-   "aceitas": 0
-  },
-  {
-   "d": "2026-12-09",
-   "profundo": false,
-   "consultas": 8,
    "respondeu": 4,
    "bloqueado": 6,
    "urls": 25,
@@ -3714,64 +3732,44 @@
    "urls": 22,
    "paginas": 7,
    "aceitas": 0
+  },
+  {
+   "d": "2026-12-11",
+   "profundo": false,
+   "consultas": 8,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 25,
+   "paginas": 0,
+   "aceitas": 0
   }
  ],
  "ultimo": {
   "d": "2026-12-11",
   "resumo": {
-   "ignoradas_portais": 12,
+   "ignoradas_portais": 5,
    "consultas": 8,
-   "respondeu": 4,
-   "bloqueado": 4,
-   "urls": 22,
-   "paginas": 7,
+   "respondeu": 5,
+   "bloqueado": 5,
+   "urls": 25,
+   "paginas": 0,
    "aceitas": 0,
-   "rejeitadas": {
-    "título não é cargo do perfil": 7
-   },
+   "rejeitadas": {},
    "motores": {
     "bing": {
-     "ok": 4,
-     "bloq": 4
+     "ok": 5,
+     "bloq": 3
+    },
+    "google": {
+     "ok": 0,
+     "bloq": 1
+    },
+    "ddg": {
+     "ok": 0,
+     "bloq": 1
     }
    },
-   "amostra": [
-    {
-     "url": "https://frutasjofesa.com/",
-     "titulo": "Frutas Jofesa SL. Mayorista de frutas y verduras",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://frutasjofesa.com/aviso-legal/",
-     "titulo": "Aviso Legal",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://frutasjofesa.com/clientes/",
-     "titulo": "Somos proveedores de frutas y verduras para clientes de todo Galicia",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://frutasjofesa.com/contacto/",
-     "titulo": "Contacto Frutas Jofesa",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://frutasjofesa.com/colegios/",
-     "titulo": "Catálogos productos FIT FRUIT",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://frutasjofesa.com/declaracion-de-financiacion/",
-     "titulo": "Declaración de financiación",
-     "motivo": "título não é cargo do perfil"
-    },
-    {
-     "url": "https://frutasjofesa.com/historia/",
-     "titulo": "Historia Frutas Jofesa",
-     "motivo": "título não é cargo do perfil"
-    }
-   ]
+   "amostra": []
   }
  },
  "dominios": {
