@@ -837,6 +837,9 @@ def carregar_paradas():
         return []
 
 
+PARADA_DIAS = 3       # só para a fonte que falhou em 3 DIAS diferentes (antes: 2 rodadas, e há várias rodadas por dia: parou 41 fontes boas de uma vez)
+
+
 def motivo_inacessivel(r, h):
     """Por que esta fonte deve parar (ou None). Bloqueio 403/login NÃO é inacessível: isso vai para o Chrome."""
     if r.get("tipo") != "pagina" or r.get("status") != "Falhou":
@@ -850,8 +853,8 @@ def motivo_inacessivel(r, h):
         return f"a página não existe (HTTP {code})"
     if code in (401, 403, 429):
         return None
-    if (h or {}).get("falhas", 0) >= 2:
-        return "não abriu em 2 rodadas seguidas" + (f" (HTTP {code})" if code else "")
+    if len(set((h or {}).get("falha_dias", []))) >= PARADA_DIAS:
+        return f"não abriu em {PARADA_DIAS} dias seguidos" + (f" (HTTP {code})" if code else "")
     return None
 
 
@@ -859,6 +862,11 @@ def atualizar_paradas(resultado, hist_fontes, hoje):
     atual = {_nu(x["url"]): x for x in carregar_paradas()}
     for k in [k for k in atual if URLS_TODAS and k not in URLS_TODAS]:      # você excluiu ou trocou o endereço: sai da lista
         atual.pop(k, None)
+    for k, x in list(atual.items()):                       # solta as paradas só por "falha passageira" que não se confirmou em dias diferentes
+        if x.get("origem") == "robô" and re.match(r"não abriu em \d+ rodadas", x.get("motivo", "")):
+            hh = (hist_fontes or {}).get(x["nome"]) or {}
+            if len(set(hh.get("falha_dias", []))) < PARADA_DIAS:
+                atual.pop(k, None)
     for r in resultado:
         mot = motivo_inacessivel(r, (hist_fontes or {}).get(r["nome"]))
         if mot and r.get("url") and _nu(r["url"]) not in atual:
@@ -2636,6 +2644,13 @@ def montar(parciais, fontes):
         h = hf.setdefault(r["nome"], {"falhas": 0, "tentou": dia})
         h["tentou"] = dia
         h["falhas"] = h["falhas"] + 1 if r["status"] == "Falhou" else 0
+        if r["status"] == "Falhou":
+            fd = h.setdefault("falha_dias", [])
+            if dia not in fd:
+                fd.append(dia)
+            del fd[:-5]
+        else:
+            h["falha_dias"] = []              # voltou a abrir: zera (vale por DIAS diferentes, não por rodadas do mesmo dia)
         h["rodadas"] = h.get("rodadas", 0) + 1
         h["vagas_total"] = h.get("vagas_total", 0) + r["vagas"]
         if r["status"] in STATUS_LE:
