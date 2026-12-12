@@ -6542,7 +6542,7 @@
   "https://www.pageexecutive.com/job-detail/cfo-hk-listed-pharma-business-based-china-hk/ref/jn-082026-7087776": {
    "primeira": "2026-12-09",
    "titulo": "CFO - HK Listed Pharma Business - Based in Chi... Hong Kong, Asia Pacific Permanent",
-   "ultima": "2026-12-09"
+   "ultima": "2026-12-12"
   },
   "https://petiskeira.gupy.io/job/eyJqb2JJZCI6MTMwMDkwNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal": {
    "primeira": "2026-12-09",
@@ -7076,11 +7076,6 @@
  },
  "execucoes": [
   {
-   "quando": "06/12/2026 10:44",
-   "vagas": 62,
-   "fontes_ok": 48
-  },
-  {
    "quando": "06/12/2026 10:59",
    "vagas": 62,
    "fontes_ok": 50
@@ -7374,137 +7369,160 @@
    "quando": "12/12/2026 10:12",
    "vagas": 88,
    "fontes_ok": 42
+  },
+  {
+   "quando": "12/12/2026 10:47",
+   "vagas": 88,
+   "fontes_ok": 43
   }
  ],
  "fontes": {
   "Recrutei – Porto Alegre": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Randstad": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Hays": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 163,
+   "rodadas": 164,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Robert Half – Porto Alegre": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 450,
+   "rodadas": 165,
+   "vagas_total": 453,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Michael Page – Rio Grande do Sul": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 205,
+   "rodadas": 165,
+   "vagas_total": 206,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Metta": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 0
+   "rodadas": 165,
+   "vagas_total": 0,
+   "falha_dias": []
   },
   "Peopleware RH": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 252,
+   "rodadas": 253,
    "vagas_total": 0,
-   "leu": 19
+   "leu": 20,
+   "falha_dias": []
   },
   "Solucionare RH (Pandapé)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 203,
+   "rodadas": 165,
+   "vagas_total": 204,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Efetivar": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Portal de Talentos Senior": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 163,
+   "rodadas": 164,
    "vagas_total": 2,
    "ultima_vaga": "2026-12-11",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Engenha": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 282,
+   "rodadas": 284,
    "vagas_total": 32,
    "ultima_vaga": "2026-12-12",
-   "leu": 30
+   "leu": 32,
+   "falha_dias": []
   },
   "BM Vagas": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 13,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Corsan / Aegea (Gupy)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 70,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "InNova RH": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 0
+   "rodadas": 165,
+   "vagas_total": 0,
+   "falha_dias": []
   },
   "Acessa RH": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 163,
+   "rodadas": 164,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "RHF Talentos (Pandapé)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 17,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "DNA Human Resources (Solides)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Recrutei – busca Porto Alegre": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Viver RH": {
    "falhas": 5,
@@ -7515,55 +7533,63 @@
   "TKRH": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 56,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "DRH RS": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Morbach RH": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 0
+   "rodadas": 165,
+   "vagas_total": 0,
+   "falha_dias": []
   },
   "VIP Desenvolvimento Humano": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 0
+   "rodadas": 165,
+   "vagas_total": 0,
+   "falha_dias": []
   },
   "Recrutei – Prime RH": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 163,
-   "vagas_total": 0
+   "rodadas": 164,
+   "vagas_total": 0,
+   "falha_dias": []
   },
   "Place RH": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 196,
+   "rodadas": 197,
    "vagas_total": 0,
-   "leu": 18
+   "leu": 19,
+   "falha_dias": []
   },
   "Conecta Talentos": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Datum (Recrut.ai)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Holden RH": {
    "falhas": 0,
@@ -7594,31 +7620,35 @@
   "META Assessoria Empresarial (Solides)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Vagas.com – analista financeiro POA": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 163,
+   "rodadas": 164,
    "vagas_total": 91,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Vagas.com – gerente financeiro POA": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 94,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Vagas.com – coordenador financeiro POA": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 95,
    "ultima_vaga": "2026-12-11",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Vagas.com – controladoria POA": {
    "falhas": 0,
@@ -7630,10 +7660,11 @@
   "Vagas.com – controller POA": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 241,
    "ultima_vaga": "2026-12-11",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Vagas.com – Adecco": {
    "falhas": 0,
@@ -7678,9 +7709,10 @@
   "Adecco Brasil": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 79,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "ManpowerGroup Brasil": {
    "falhas": 0,
@@ -7705,9 +7737,10 @@
   "Remotar (vagas remotas)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 61,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Funcional RH": {
    "falhas": 2,
@@ -7939,9 +7972,10 @@
   "Hunt RH": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
+   "rodadas": 165,
    "vagas_total": 73,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "deBernt": {
    "falhas": 0,
@@ -7973,10 +8007,11 @@
   "Talenses Group": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 88,
-   "vagas_total": 116,
+   "rodadas": 89,
+   "vagas_total": 118,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Exec": {
    "falhas": 0,
@@ -8063,9 +8098,10 @@
   "Feevale": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 163,
+   "rodadas": 164,
    "vagas_total": 45,
-   "ultima_vaga": "2026-12-10"
+   "ultima_vaga": "2026-12-10",
+   "falha_dias": []
   },
   "ULBRA": {
    "falhas": 0,
@@ -8189,8 +8225,9 @@
   "Melnick": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 75
+   "rodadas": 165,
+   "vagas_total": 75,
+   "falha_dias": []
   },
   "Goldsztein": {
    "falhas": 0,
@@ -8265,10 +8302,11 @@
   "Page Executive": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 146,
-   "vagas_total": 177,
+   "rodadas": 147,
+   "vagas_total": 179,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Boyden Executive Search": {
    "falhas": 0,
@@ -8292,10 +8330,11 @@
   "Stanton Chase Brasil": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 164,
-   "vagas_total": 113,
+   "rodadas": 165,
+   "vagas_total": 114,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Fesa Group (.com.br)": {
    "falhas": 2,
@@ -8452,9 +8491,10 @@
   "Talent Group": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 163,
+   "rodadas": 164,
    "vagas_total": 44,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Profit RH": {
    "falhas": 42,
@@ -8575,50 +8615,56 @@
   "Infojobs POA – Gerente financeiro": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 129,
+   "rodadas": 130,
    "vagas_total": 332,
    "ultima_vaga": "2026-12-10",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Infojobs POA – Gerente administrativo": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 129,
-   "vagas_total": 201,
+   "rodadas": 130,
+   "vagas_total": 202,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Infojobs POA – Coordenador financeiro": {
-   "falhas": 1,
+   "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 128,
-   "vagas_total": 655,
+   "rodadas": 129,
+   "vagas_total": 657,
    "ultima_vaga": "2026-12-12",
-   "leu": 14
+   "leu": 15,
+   "falha_dias": []
   },
   "Infojobs POA – Coord. administrativo": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 129,
+   "rodadas": 130,
    "vagas_total": 69,
    "ultima_vaga": "2026-12-12",
-   "leu": 14
+   "leu": 15,
+   "falha_dias": []
   },
   "Infojobs POA – Controller": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 129,
+   "rodadas": 130,
    "vagas_total": 181,
    "ultima_vaga": "2026-12-11",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Infojobs POA – Analista financeiro": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 128,
-   "vagas_total": 1607,
+   "rodadas": 129,
+   "vagas_total": 1611,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Jobsora RS – Coord. financeiro/controladoria": {
    "falhas": 0,
@@ -8649,10 +8695,11 @@
   "Catho POA – Coordenador financeiro": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 129,
+   "rodadas": 130,
    "vagas_total": 260,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Catho POA – Gerente adm-financeiro": {
    "falhas": 0,
@@ -8680,12 +8727,13 @@
    "vagas_total": 0
   },
   "Glassdoor POA – Gerente adm-financeiro": {
-   "falhas": 1,
+   "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 116,
-   "vagas_total": 711,
+   "rodadas": 117,
+   "vagas_total": 715,
    "ultima_vaga": "2026-12-12",
-   "leu": 1
+   "leu": 2,
+   "falha_dias": []
   },
   "Glassdoor POA – Controller": {
    "falhas": 42,
@@ -8696,26 +8744,29 @@
   "Tunni (vagas, salário a partir de R$ 7 mil)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 126,
+   "rodadas": 127,
    "vagas_total": 25,
    "ultima_vaga": "2026-12-11",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Robert Half POA – Gerente financeiro": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 126,
-   "vagas_total": 130,
+   "rodadas": 127,
+   "vagas_total": 131,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Robert Half POA – Finanças": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 126,
-   "vagas_total": 167,
+   "rodadas": 127,
+   "vagas_total": 169,
    "ultima_vaga": "2026-12-12",
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Robert Half POA – Diretor financeiro": {
    "falhas": 0,
@@ -8748,98 +8799,120 @@
   "Talentosdosul": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 120,
+   "rodadas": 121,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Santannaagenciadeempregos": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 122,
+   "rodadas": 123,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Agenciapublicoalvo": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 122,
+   "rodadas": 123,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Solucionare": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 122,
+   "rodadas": 123,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Muvrh": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 244,
-   "vagas_total": 462,
+   "rodadas": 246,
+   "vagas_total": 464,
    "ultima_vaga": "2026-12-12",
-   "leu": 30
+   "leu": 32,
+   "falha_dias": []
   },
   "Placerh": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 122,
+   "rodadas": 123,
    "vagas_total": 60,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Safehire": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 120,
-   "vagas_total": 0
+   "rodadas": 121,
+   "vagas_total": 0,
+   "falha_dias": []
   },
   "Irigarayguindastesetransportes": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 120,
-   "vagas_total": 66,
+   "rodadas": 121,
+   "vagas_total": 67,
    "ultima_vaga": "2026-12-12",
-   "leu": 14
+   "leu": 15,
+   "falha_dias": []
   },
   "Staff RH (Selecty)": {
-   "falhas": 14,
+   "falhas": 15,
    "tentou": "2026-12-12",
-   "rodadas": 108,
+   "rodadas": 109,
    "vagas_total": 0,
-   "leu": 1
+   "leu": 1,
+   "falha_dias": [
+    "2026-12-12"
+   ]
   },
   "Dinamiza RH": {
-   "falhas": 108,
+   "falhas": 109,
    "tentou": "2026-12-12",
-   "rodadas": 108,
-   "vagas_total": 0
+   "rodadas": 109,
+   "vagas_total": 0,
+   "falha_dias": [
+    "2026-12-12"
+   ]
   },
   "Sistema FIERGS (Senai e Sesi)": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 107,
+   "rodadas": 108,
    "vagas_total": 0,
-   "leu": 7
+   "leu": 8,
+   "falha_dias": []
   },
   "Sicredi": {
    "falhas": 0,
    "tentou": "2026-12-12",
-   "rodadas": 107,
+   "rodadas": 108,
    "vagas_total": 0,
-   "leu": 15
+   "leu": 16,
+   "falha_dias": []
   },
   "Panvel": {
-   "falhas": 108,
+   "falhas": 109,
    "tentou": "2026-12-12",
-   "rodadas": 108,
-   "vagas_total": 0
+   "rodadas": 109,
+   "vagas_total": 0,
+   "falha_dias": [
+    "2026-12-12"
+   ]
   },
   "CEEE Equatorial": {
-   "falhas": 108,
+   "falhas": 109,
    "tentou": "2026-12-12",
-   "rodadas": 108,
-   "vagas_total": 0
+   "rodadas": 109,
+   "vagas_total": 0,
+   "falha_dias": [
+    "2026-12-12"
+   ]
   },
   "Jooble Brasil – gerente financeiro – Porto Alegre": {
    "falhas": 21,
