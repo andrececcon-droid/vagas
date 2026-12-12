@@ -29,7 +29,7 @@
   ],
   "url": "https://staffrh.selecty.com.br/",
   "ultima": "2026-12-12",
-  "viva_em": "2026-12-11",
+  "viva_em": "2026-12-12",
   "v": 2
  },
  "Dinamiza RH": {
@@ -2531,7 +2531,7 @@
    "2026-12-12"
   ],
   "tentativas": 16,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 4,
   "dominio": null,
@@ -2543,7 +2543,8 @@
   ],
   "url": "https://www.fgtas.rs.gov.br",
   "v": 2,
-  "ultima": "2026-12-12"
+  "ultima": "2026-12-12",
+  "viva_em": "2026-12-12"
  },
  "Unimed Porto Alegre": {
   "primeira": "2026-12-12",
@@ -2564,7 +2565,8 @@
   "url": "https://unimedpoa.com/oportunidades",
   "v": 2,
   "ultima": "2026-12-12",
-  "url_viva": "https://unimedpoa.com/oportunidades"
+  "url_viva": "https://unimedpoa.com/oportunidades",
+  "viva_em": "2026-12-12"
  },
  "Rede Marista": {
   "primeira": "2026-12-12",
@@ -2585,7 +2587,8 @@
   "url": "https://marista.edu.com/vagas",
   "v": 2,
   "ultima": "2026-12-12",
-  "url_viva": "https://marista.edu.com/vagas"
+  "url_viva": "https://marista.edu.com/vagas",
+  "viva_em": "2026-12-12"
  },
  "Infojobs POA – Coord. administrativo": {
   "primeira": "2026-12-12",

@@ -7,6 +7,20 @@
    "motivo": "a página não existe (HTTP 404)",
    "desde": "2026-12-11",
    "origem": "robô"
+  },
+  {
+   "nome": "Goldsztein",
+   "url": "https://www.goldsztein.com.br/",
+   "motivo": "o Chrome não conseguiu abrir a página em 2 coletas seguidas",
+   "desde": "2026-12-12",
+   "origem": "chrome"
+  },
+  {
+   "nome": "Integra RH",
+   "url": "https://www.integrarh.com.br",
+   "motivo": "o Chrome não conseguiu abrir a página em 2 coletas seguidas",
+   "desde": "2026-12-12",
+   "origem": "chrome"
   }
  ]
 }
