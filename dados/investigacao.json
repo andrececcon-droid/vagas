@@ -710,7 +710,7 @@
   "url": "https://fiergs.com/",
   "ultima": "2026-12-13",
   "url_viva": "https://fiergs.com/",
-  "viva_em": "2026-12-12",
+  "viva_em": "2026-12-13",
   "v": 2
  },
  "Sebrae RS": {
@@ -1540,7 +1540,7 @@
   ],
   "url": "https://www.desenvolvertalentos.com.br",
   "ultima": "2026-12-13",
-  "viva_em": "2026-12-12",
+  "viva_em": "2026-12-13",
   "v": 2
  },
  "Seleção Humana RS": {
@@ -2535,7 +2535,7 @@
   "url": "https://www.pontocurriculo.com.br",
   "v": 2,
   "ultima": "2026-12-13",
-  "viva_em": "2026-12-12"
+  "viva_em": "2026-12-13"
  },
  "Employer RH": {
   "primeira": "2026-12-11",
@@ -2558,7 +2558,7 @@
   "url": "https://www.employer.com.br",
   "v": 2,
   "ultima": "2026-12-13",
-  "viva_em": "2026-12-12"
+  "viva_em": "2026-12-13"
  },
  "Wide": {
   "primeira": "2026-12-11",
@@ -2624,7 +2624,7 @@
   "v": 2,
   "ultima": "2026-12-13",
   "url_viva": "https://unimedpoa.com/oportunidades",
-  "viva_em": "2026-12-12"
+  "viva_em": "2026-12-13"
  },
  "Rede Marista": {
   "primeira": "2026-12-12",
@@ -2688,7 +2688,8 @@
   ],
   "url": "https://jobs.dell.com/",
   "v": 2,
-  "ultima": "2026-12-13"
+  "ultima": "2026-12-13",
+  "viva_em": "2026-12-13"
  },
  "Flow Executive Finders": {
   "primeira": "2026-12-13",
@@ -2696,7 +2697,7 @@
    "2026-12-13"
   ],
   "tentativas": 14,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 8,
   "dominio": null,
@@ -2708,6 +2709,7 @@
   ],
   "url": "https://www.flowef.com.br",
   "v": 2,
-  "ultima": "2026-12-13"
+  "ultima": "2026-12-13",
+  "viva_em": "2026-12-13"
  }
 }
