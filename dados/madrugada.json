@@ -1,9 +1,10 @@
 {
- "quando": "13/12/2026 03:44",
- "testadas": 212,
+ "quando": "14/12/2026 03:11",
+ "testadas": 208,
  "abriram": 176,
  "resolveram": [
   "Recrutei – Porto Alegre",
+  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
   "Peopleware RH",
@@ -48,11 +49,11 @@
   "Hospital de Clínicas de Porto Alegre",
   "Santa Casa de Porto Alegre",
   "Hospital Ernesto Dornelles",
+  "Unimed Porto Alegre",
   "Unisinos",
   "UniRitter",
   "Senac RS",
   "Sesc RS",
-  "Fecomércio-RS",
   "CREA-RS",
   "Sicredi",
   "BRDE",
@@ -61,15 +62,9 @@
   "Lojas Renner",
   "CMPC (Guaíba)",
   "Braskem",
-  "Evermonte Executive Search",
-  "Agnis Executive Search"
+  "Evermonte Executive Search"
  ],
  "sem_sucesso": [
-  {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
   {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
@@ -94,11 +89,6 @@
    "nome": "Rhizoma RH",
    "url": "https://www.rhizomarh.com.br",
    "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Ponto Currículo",
-   "url": "https://www.pontocurriculo.com.br",
-   "erro": "Conexão recusada"
   },
   {
    "nome": "Serh Consultoria",
@@ -146,24 +136,19 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Unimed Porto Alegre",
-   "url": "https://www.unimedpoa.com.br/",
-   "erro": "HTTP 0 · 2 página(s) visitada(s) · lista: https://unimedpoa.gupy.io/ · erro: HTT"
-  },
-  {
    "nome": "Sebrae RS",
    "url": "https://www.sebrae-rs.com.br/",
+   "erro": "Demorou demais (timeout)"
+  },
+  {
+   "nome": "Fecomércio-RS",
+   "url": "https://www.fecomercio-rs.org.br/",
    "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
    "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "Dell Technologies (Eldorado do Sul)",
-   "url": "https://jobs.dell.com/",
-   "erro": "Endereço não existe (DNS)"
   },
   {
    "nome": "Sulgás",
@@ -174,11 +159,6 @@
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Flow Executive Finders",
-   "url": "https://www.flowef.com.br",
-   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Scheffel RH",
@@ -193,6 +173,11 @@
   {
    "nome": "RHF Talentos Porto Alegre",
    "url": "https://www.rhftalentos.com.br",
+   "erro": "Endereço não existe (DNS)"
+  },
+  {
+   "nome": "RH Canoas",
+   "url": "http://rhcanoas.com.br",
    "erro": "Endereço não existe (DNS)"
   },
   {
@@ -226,11 +211,6 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Desenvolver Talentos RS",
-   "url": "https://www.desenvolvertalentos.com.br",
-   "erro": "Endereço não existe (DNS)"
-  },
-  {
    "nome": "Seleção Humana RS",
    "url": "https://www.selecaohumana.com.br",
    "erro": "Endereço não existe (DNS)"
@@ -255,6 +235,7 @@
   "Abler",
   "Yellow.rec",
   "Funcional RH",
+  "Ponto Currículo",
   "Talentos do Sul",
   "Luandre RH",
   "Base RH",
@@ -265,6 +246,7 @@
   "Ritter Hotéis",
   "Iguatemi Porto Alegre",
   "Fesa Group (.com.br)",
+  "Flow Executive Finders",
   "Asset Recruitment",
   "Fortus Group RH",
   "Incentiva Recursos Humanos",
@@ -273,11 +255,12 @@
   "Meta Recursos Humanos",
   "Ser Recursos Humanos",
   "RH Estratégico RS",
-  "Premium RH"
+  "Premium RH",
+  "Solucionare"
  ],
  "modos": {
-  "cabecalho": 73,
-  "direto": 89,
-  "navegador": 5
+  "cabecalho": 91,
+  "direto": 70,
+  "navegador": 4
  }
 }
