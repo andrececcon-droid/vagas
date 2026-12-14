@@ -1,6 +1,18 @@
 {
- "gerado": "12/12/2026 23:00",
+ "gerado": "13/12/2026 22:51",
  "agora": {
+  "quando": "13/12/2026 22:51",
+  "vagas": 88,
+  "reais": 77,
+  "boas": 48,
+  "fontes": 212,
+  "fontes_ok": 16,
+  "falhou": 7,
+  "sem_lista": 2,
+  "velhas": 0,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "12/12/2026 23:00",
   "vagas": 87,
   "reais": 77,
@@ -12,31 +24,7 @@
   "velhas": 0,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "11/12/2026 08:48",
-  "vagas": 117,
-  "reais": 97,
-  "boas": 56,
-  "fontes": 257,
-  "fontes_ok": 19,
-  "falhou": 7,
-  "sem_lista": 2,
-  "velhas": 13,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "10/12/2026 15:34",
-   "vagas": 120,
-   "reais": 102,
-   "boas": 52,
-   "fontes": 257,
-   "fontes_ok": 19,
-   "falhou": 6,
-   "sem_lista": 2,
-   "velhas": 10,
-   "resgatadas": 3
-  },
   {
    "quando": "10/12/2026 16:13",
    "vagas": 120,
@@ -192,6 +180,18 @@
    "sem_lista": 2,
    "velhas": 0,
    "resgatadas": 3
+  },
+  {
+   "quando": "13/12/2026 22:51",
+   "vagas": 88,
+   "reais": 77,
+   "boas": 48,
+   "fontes": 212,
+   "fontes_ok": 16,
+   "falhou": 7,
+   "sem_lista": 2,
+   "velhas": 0,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
@@ -226,6 +226,12 @@
    "velhas": 0
   },
   {
+   "fonte": "Michael Page",
+   "vagas": 1,
+   "boas": 1,
+   "velhas": 0
+  },
+  {
    "fonte": "Glassdoor POA",
    "vagas": 4,
    "boas": 0,
@@ -248,22 +254,16 @@
    "vagas": 1,
    "boas": 0,
    "velhas": 0
-  },
-  {
-   "fonte": "Michael Page",
-   "vagas": 1,
-   "boas": 0,
-   "velhas": 0
   }
  ],
  "status_fontes": {
   "OK, com vagas compatíveis": 16,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 26,
+  "Carregou, sem vaga compatível hoje": 25,
   "Falhou": 7,
   "Carregou sem lista de vagas (JavaScript ou login)": 5,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 138,
+  "Não rodou (ritmo): descansa de dia": 135,
   "Carregou, vagas já listadas por outra fonte": 4,
   "Não achou a lista de vagas (ficou na página inicial)": 2,
   "Carregou, vagas descartadas pelos filtros": 9,
@@ -346,7 +346,7 @@
   },
   "Controller / Controladoria": {
    "vagas": 21,
-   "boas": 17
+   "boas": 18
   },
   "FP&A / planejamento financeiro": {
    "vagas": 4,
@@ -365,9 +365,9 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "10 das 87 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 77 vagas reais hoje.",
+  "11 das 88 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 77 vagas reais hoje.",
   "31 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "7 fontes falharam e 2 ficaram na página inicial de 216: é aqui que a busca mais perde vagas.",
+  "7 fontes falharam e 2 ficaram na página inicial de 212: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": []

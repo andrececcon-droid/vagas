@@ -1,16 +1,5 @@
 [
  {
-  "quando": "30/11/2026 16:35",
-  "vagas": 64,
-  "reais": 23,
-  "boas": 11,
-  "fontes": 230,
-  "fontes_ok": 22,
-  "falhou": 63,
-  "sem_lista": 38,
-  "velhas": 3
- },
- {
   "quando": "30/11/2026 17:15",
   "vagas": 65,
   "reais": 24,
@@ -1069,6 +1058,18 @@
   "reais": 77,
   "boas": 47,
   "fontes": 216,
+  "fontes_ok": 16,
+  "falhou": 7,
+  "sem_lista": 2,
+  "velhas": 0,
+  "resgatadas": 3
+ },
+ {
+  "quando": "13/12/2026 22:51",
+  "vagas": 88,
+  "reais": 77,
+  "boas": 48,
+  "fontes": 212,
   "fontes_ok": 16,
   "falhou": 7,
   "sem_lista": 2,
