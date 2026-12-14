@@ -142,7 +142,7 @@
   {
    "nome": "Grêmio",
    "url": "https://www.gremio.net/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-11"
   },
   {
@@ -168,12 +168,6 @@
    "url": "https://www.innovarecursoshumanos.com.br/#oportunidades",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
-  },
-  {
-   "nome": "Instituto de Cardiologia (ICFUC)",
-   "url": "https://www.cardiologia.org.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-14"
   },
   {
    "nome": "LHH Brasil",

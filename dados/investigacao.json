@@ -2606,7 +2606,7 @@
   "url": "https://www.employer.com.br",
   "v": 2,
   "ultima": "2026-12-14",
-  "viva_em": "2026-12-13"
+  "viva_em": "2026-12-14"
  },
  "Wide": {
   "primeira": "2026-12-11",
@@ -2766,7 +2766,7 @@
    "2026-12-14"
   ],
   "tentativas": 38,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 4,
   "dominio": "registrado",
@@ -2778,7 +2778,8 @@
   ],
   "url": "https://www.fecomercio-rs.org.br/",
   "v": 2,
-  "ultima": "2026-12-14"
+  "ultima": "2026-12-14",
+  "viva_em": "2026-12-14"
  },
  "RH Canoas": {
   "primeira": "2026-12-14",
