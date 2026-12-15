@@ -827,10 +827,23 @@ $("hsugall").addEventListener("click",function(){var n=0;HS.forEach(function(c){
 /* ---------- aba Hoje ---------- */
 var DSEM=["domingo","segunda","terça","quarta","quinta","sexta","sábado"],MES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 function nBadge(v){return (v.nota!=null&&!v.prov)?'<span class="hj-n'+(v.nota>=80?'':' md')+'">'+v.nota+'</span>':'<span class="hj-n md">e-mail</span>'}
+/* ---------- Hoje: situação da busca + decisões que dependem de você (sempre no topo) ---------- */
+function decisoesHoje(){var A=D.auditoria||{},ex=D.execucoes||[],u=ex.length?ex[ex.length-1]:null,CL=A.coletor_local||{},av=[],it=[];
+ var hc=null;if(CL.coletado_em){var ts=String(CL.coletado_em);var t=Date.parse(ts.length<=19?ts+"-03:00":ts);if(t)hc=Math.round((Date.now()-t)/36e5)}
+ var hr=null;if(u&&u.quando){var m=String(u.quando).match(/(\d{2})\/(\d{2})\/(\d{4})\s+(\d{2}):(\d{2})/);if(m){var tr=Date.parse(m[3]+"-"+m[2]+"-"+m[1]+"T"+m[4]+":"+m[5]+":00-03:00");if(tr)hr=Math.round((Date.now()-tr)/36e5)}}
+ var st='<div class="sub" style="margin:0 0 6px"><b>Busca:</b> robô '+(u?esc(u.quando)+" ("+u.fontes_ok+" fontes lidas)":"sem rodada")+' · Chrome '+(CL.coletado_em?esc(String(CL.coletado_em).slice(8,10)+"/"+String(CL.coletado_em).slice(5,7)+" "+String(CL.coletado_em).slice(11,16))+" (há "+(hc==null?"?":hc)+" h)":"sem envio")+'</div>';
+ if(hr!=null&&hr>14)av.push("O robô não roda há "+hr+" h: confira o cron-job.org e o GitHub Actions.");
+ if(hc==null||hc>30)av.push("O Chrome não envia vagas há "+(hc==null?"muito tempo":hc+" h")+": abra o Chrome e clique no ícone da extensão › ▶ Coletar agora.");
+ var np=paradasPend().length,ag=((A.agente||{}).lista||[]).filter(function(x){return /endere[cç]o novo/i.test(x.texto||"")}).length,nr=0;try{nr=revLista().length}catch(e){}
+ if(np)it.push('<button data-go="auditoria">🛑 '+np+(np===1?" fonte parada":" fontes paradas")+': excluir ou trocar o endereço</button>');
+ if(ag)it.push('<button data-go="auditoria">🔗 '+ag+(ag===1?" endereço novo achado":" endereços novos achados")+': aprovar</button>');
+ if(nr)it.push('<button data-dgo="rv">🔎 '+nr+(nr===1?" vaga nota 80+ escondida":" vagas nota 80+ escondidas")+' por você: conferir</button>');
+ if(!it.length&&!av.length)return '<div class="box">'+st+'<div class="sub">✅ Nada pendente com você.</div></div>';
+ return '<div class="box" style="border-left:4px solid #f59e0b">'+st+av.map(function(x){return '<div class="sub" style="color:#b45309">⚠ '+esc(x)+'</div>'}).join("")+(it.length?'<div style="font-weight:600;margin:6px 0 4px">Decisões que dependem de você</div><div class="hj-b" style="flex-wrap:wrap">'+it.join("")+'</div>':"")+'</div>'}
 function drawHoje(){var L=[];D.vagas.forEach(function(v,i){if(vista(v)==="")L.push([v,i])});
  var B=L.filter(function(x){return x[0].nova||(x[0].nota>=80&&!x[0].prov)});if(!B.length)B=L.slice();
  B.sort(function(a,b){return notaDe(b[0])-notaDe(a[0])||(b[0].nova?1:0)-(a[0].nova?1:0)});
- var d=new Date(),dev=(HH&&HH.ok)?HH.lista.filter(hhDevido).length:0,h='<p class="hj-d">'+DSEM[d.getDay()]+", "+d.getDate()+" de "+MES[d.getMonth()]+'</p>';
+ var d=new Date(),dev=(HH&&HH.ok)?HH.lista.filter(hhDevido).length:0,h='<p class="hj-d">'+DSEM[d.getDay()]+", "+d.getDate()+" de "+MES[d.getMonth()]+'</p>'+decisoesHoje();
  if(!B.length){h+='<div class="hj-t">Nenhuma vaga nova para ver hoje</div><div class="box sub">Quando o robô achar vagas compatíveis, as melhores aparecem aqui. Toque em “Buscar agora” lá em cima para atualizar.</div>'}
  else{h+='<div class="hj-t">'+(B.length===1?"1 vaga boa para ver hoje":B.length+" vagas boas para ver hoje")+'</div>';
   var m=B[0],v=m[0],i=m[1];
@@ -841,7 +854,7 @@ function drawHoje(){var L=[];D.vagas.forEach(function(v,i){if(vista(v)==="")L.pu
  var npar=paradasPend().length;
  h+='<div class="hj-b"><button data-go="hh">✉ '+(dev?"Hoje: "+dev+(dev===1?" head hunter":" head hunters"):"Head hunters")+'</button><button data-go="vagas">☰ Ver tudo ('+L.length+')</button>'+(npar?'<button data-go="auditoria" title="Fontes que não abrem: decidir excluir ou trocar o endereço">🛑 Fontes paradas ('+npar+')</button>':'')+'</div>';
  $("hoje").innerHTML=h}
-$("hoje").addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(g){aba(g.getAttribute("data-go"));return}
+$("hoje").addEventListener("click",function(e){var dg=e.target.closest("[data-dgo]");if(dg){aba("vagas");fm.value=dg.getAttribute("data-dgo");fm.dispatchEvent(new Event("change"));fm.dispatchEvent(new Event("input"));return}var g=e.target.closest("[data-go]");if(g){aba(g.getAttribute("data-go"));return}
  var bf=e.target.closest("[data-hf]");if(bf){falsaMarcar(D.vagas[bf.getAttribute("data-hf")]);return}var br=e.target.closest("[data-hr]");if(br){repMarcar(D.vagas[br.getAttribute("data-hr")]);return}var b=e.target.closest("[data-hi]");if(!b)return;var v=D.vagas[b.getAttribute("data-hi")];marcar(v,b.getAttribute("data-t"));salvar();draw();drawCand()});
 var _draw=draw;draw=function(){_draw();drawHoje()};
 var _hhDraw=hhDraw;hhDraw=function(){_hhDraw();drawHoje()};
