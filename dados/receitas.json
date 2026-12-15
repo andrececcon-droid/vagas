@@ -437,5 +437,16 @@
    "vagas": 3,
    "visto_em": "2026-12-15"
   }
+ ],
+ "redesul.vagas.solides.com.br": [
+  {
+   "host": "redesul.vagas.solides.com.br",
+   "pagina": "https://redesul.vagas.solides.com.br/",
+   "metodo": "GET",
+   "url": "https://apigw.solides.com.br/jobs/v3/companies/redesul/vacancies?take=12&title=&locations=&page=1",
+   "corpo": "",
+   "vagas": 4,
+   "visto_em": "2026-12-15"
+  }
  ]
 }
