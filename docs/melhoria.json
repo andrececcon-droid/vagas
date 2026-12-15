@@ -1,6 +1,18 @@
 {
- "gerado": "13/12/2026 22:51",
+ "gerado": "15/12/2026 04:36",
  "agora": {
+  "quando": "15/12/2026 04:36",
+  "vagas": 87,
+  "reais": 76,
+  "boas": 45,
+  "fontes": 187,
+  "fontes_ok": 16,
+  "falhou": 6,
+  "sem_lista": 3,
+  "velhas": 0,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "13/12/2026 22:51",
   "vagas": 88,
   "reais": 77,
@@ -12,31 +24,7 @@
   "velhas": 0,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "12/12/2026 23:00",
-  "vagas": 87,
-  "reais": 77,
-  "boas": 47,
-  "fontes": 216,
-  "fontes_ok": 16,
-  "falhou": 7,
-  "sem_lista": 2,
-  "velhas": 0,
-  "resgatadas": 3
- },
  "evolucao": [
-  {
-   "quando": "10/12/2026 16:13",
-   "vagas": 120,
-   "reais": 102,
-   "boas": 54,
-   "fontes": 257,
-   "fontes_ok": 19,
-   "falhou": 7,
-   "sem_lista": 2,
-   "velhas": 10,
-   "resgatadas": 3
-  },
   {
    "quando": "10/12/2026 17:52",
    "vagas": 120,
@@ -192,19 +180,31 @@
    "sem_lista": 2,
    "velhas": 0,
    "resgatadas": 3
+  },
+  {
+   "quando": "15/12/2026 04:36",
+   "vagas": 87,
+   "reais": 76,
+   "boas": 45,
+   "fontes": 187,
+   "fontes_ok": 16,
+   "falhou": 6,
+   "sem_lista": 3,
+   "velhas": 0,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
-   "vagas": 43,
-   "boas": 29,
+   "vagas": 44,
+   "boas": 30,
    "velhas": 0
   },
   {
    "fonte": "Gupy (API pública, Porto Alegre)",
-   "vagas": 17,
-   "boas": 15,
+   "vagas": 14,
+   "boas": 12,
    "velhas": 0
   },
   {
@@ -226,12 +226,6 @@
    "velhas": 0
   },
   {
-   "fonte": "Michael Page",
-   "vagas": 1,
-   "boas": 1,
-   "velhas": 0
-  },
-  {
    "fonte": "Glassdoor POA",
    "vagas": 4,
    "boas": 0,
@@ -244,13 +238,19 @@
    "velhas": 0
   },
   {
+   "fonte": "Page Executive",
+   "vagas": 2,
+   "boas": 0,
+   "velhas": 0
+  },
+  {
    "fonte": "Stanton Chase Brasil",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Page Executive",
+   "fonte": "Michael Page",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
@@ -259,16 +259,16 @@
  "status_fontes": {
   "OK, com vagas compatíveis": 16,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 25,
-  "Falhou": 7,
-  "Carregou sem lista de vagas (JavaScript ou login)": 5,
+  "Carregou, sem vaga compatível hoje": 24,
+  "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 135,
+  "Não rodou (ritmo): descansa de dia": 111,
+  "Falhou": 6,
   "Carregou, vagas já listadas por outra fonte": 4,
-  "Não achou a lista de vagas (ficou na página inicial)": 2,
+  "Não achou a lista de vagas (ficou na página inicial)": 3,
   "Carregou, vagas descartadas pelos filtros": 9,
   "Abriu a página, mas sem nenhuma vaga listada": 1,
-  "Carregou, só vagas fora do RS": 1
+  "Carregou, só vagas fora do RS": 2
  },
  "consertar": [
   {
@@ -286,13 +286,6 @@
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "grupo": "Favorita",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
    "nome": "VIP Desenvolvimento Humano",
    "url": "https://www.vipdh.com.br/",
    "grupo": "Favorita",
@@ -305,6 +298,13 @@
    "grupo": "Favorita",
    "status": "Falhou",
    "detalhe": "HTTP 500 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Solucionare",
+   "url": "https://www.solucionare.com.br/",
+   "grupo": "Minhas fontes",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "CEEE Equatorial",
@@ -332,7 +332,7 @@
    "url": "https://www.fiergs.org.br/",
    "grupo": "Empresa",
    "status": "Falhou",
-   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -345,29 +345,29 @@
    "boas": 7
   },
   "Controller / Controladoria": {
-   "vagas": 21,
-   "boas": 18
+   "vagas": 19,
+   "boas": 15
   },
   "FP&A / planejamento financeiro": {
    "vagas": 4,
    "boas": 4
   },
   "CFO / Diretor financeiro": {
-   "vagas": 2,
+   "vagas": 3,
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 24,
-   "boas": 18
+   "vagas": 21,
+   "boas": 15
   }
  },
  "lacunas": [],
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "11 das 88 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 77 vagas reais hoje.",
-  "31 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "7 fontes falharam e 2 ficaram na página inicial de 212: é aqui que a busca mais perde vagas.",
+  "11 das 87 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 76 vagas reais hoje.",
+  "32 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "6 fontes falharam e 3 ficaram na página inicial de 187: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": []
