@@ -558,7 +558,7 @@
   "rodadas": 142,
   "lidas_ok": 108,
   "dias_lista": 13,
-  "candidatos": 374270,
+  "candidatos": 374267,
   "aceitos": 209,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -2844,27 +2844,27 @@
    "2026-12-15"
   ],
   "rodadas": 2,
-  "lidas_ok": 1,
-  "dias_lista": 1,
-  "candidatos": 91,
-  "aceitos": 1,
+  "lidas_ok": 0,
+  "dias_lista": 0,
+  "candidatos": 0,
+  "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 5,
+    "n": 10,
     "ultimo": "2026-12-15"
    },
    "Erro de rede: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht": {
-    "n": 1,
+    "n": 2,
     "ultimo": "2026-12-15"
    }
   },
   "licoes": [
    "15/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes"
   ],
-  "dias_lista_set": [
-   "2026-12-15"
-  ],
-  "editada_para": "https://personalrh.selecty.com.br/"
+  "dias_lista_set": [],
+  "editada_para": "https://personalrh.selecty.com.br/",
+  "resgate_em": "2026-12-15",
+  "resgate_achou": false
  },
  "Interlig RH": {
   "primeiro": "2026-11-28",
@@ -3050,9 +3050,9 @@
    "2026-12-15"
   ],
   "rodadas": 2,
-  "lidas_ok": 1,
+  "lidas_ok": 2,
   "dias_lista": 1,
-  "candidatos": 15,
+  "candidatos": 30,
   "aceitos": 0,
   "erros": {
    "Demorou demais (timeout)": {
@@ -3224,14 +3224,14 @@
    "2026-12-15"
   ],
   "rodadas": 48,
-  "lidas_ok": 32,
+  "lidas_ok": 31,
   "dias_lista": 13,
   "candidatos": 571,
   "aceitos": 1,
   "erros": {
    "HTTP 520 (site com problema)": {
-    "n": 138,
-    "ultimo": "2026-12-14"
+    "n": 144,
+    "ultimo": "2026-12-15"
    },
    "Página vazia (provável JavaScript)": {
     "n": 36,
@@ -3239,12 +3239,12 @@
    }
   },
   "licoes": [
-   "01/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
    "02/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
    "11/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
    "12/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
    "13/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
-   "14/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes"
+   "14/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
+   "15/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -3574,17 +3574,17 @@
   "aceitos": 0,
   "erros": {
    "Demorou demais (timeout)": {
-    "n": 14,
-    "ultimo": "2026-12-13"
+    "n": 16,
+    "ultimo": "2026-12-15"
    }
   },
   "licoes": [
-   "06/12: falhou (Demorou demais (timeout)) e funcionou no modo “cabecalho” → agora começo por ele",
    "07/12: ainda falha (Demorou demais (timeout)) depois de 4 tentativa(s) com formas diferentes",
    "10/12: Demorou demais (timeout); outra forma de abrir resolveu",
    "11/12: falhou (Demorou demais (timeout)) e funcionou no modo “navegador” → agora começo por ele",
    "13/12: falhou (Demorou demais (timeout)) e funcionou no modo “cabecalho” → agora começo por ele",
-   "13/12: falhou (Demorou demais (timeout)) e funcionou no modo “direto” → agora começo por ele"
+   "13/12: falhou (Demorou demais (timeout)) e funcionou no modo “direto” → agora começo por ele",
+   "15/12: falhou (Demorou demais (timeout)) e funcionou no modo “direto” → agora começo por ele"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -3605,7 +3605,7 @@
    "2026-12-14",
    "2026-12-15"
   ],
-  "melhor": "cabecalho",
+  "melhor": "direto",
   "lista_url": "https://www.cieers.org.br",
   "modos_ok": [
    "cabecalho",
@@ -3837,9 +3837,9 @@
    "2026-12-15"
   ],
   "rodadas": 49,
-  "lidas_ok": 44,
+  "lidas_ok": 45,
   "dias_lista": 18,
-  "candidatos": 47,
+  "candidatos": 48,
   "aceitos": 0,
   "erros": {
    "HTTP 429 (bloqueio ao robô)": {
@@ -3903,16 +3903,11 @@
    "2026-12-15"
   ],
   "rodadas": 2,
-  "lidas_ok": 1,
+  "lidas_ok": 2,
   "dias_lista": 1,
-  "candidatos": 7,
-  "aceitos": 1,
-  "erros": {
-   "Demorou demais (timeout)": {
-    "n": 6,
-    "ultimo": "2026-12-15"
-   }
-  },
+  "candidatos": 14,
+  "aceitos": 2,
+  "erros": {},
   "licoes": [
    "15/12: achei a lista de vagas em https://rhgruppe.com.br/vagas → próxima vez abro direto",
    "15/12: ainda falha (Demorou demais (timeout)) depois de 6 tentativa(s) com formas diferentes"
@@ -5019,9 +5014,9 @@
    "2026-12-15"
   ],
   "rodadas": 48,
-  "lidas_ok": 38,
+  "lidas_ok": 39,
   "dias_lista": 17,
-  "candidatos": 110,
+  "candidatos": 112,
   "aceitos": 0,
   "erros": {
    "HTTP 500 (site com problema)": {
@@ -6462,23 +6457,23 @@
    "2026-12-15"
   ],
   "rodadas": 48,
-  "lidas_ok": 28,
+  "lidas_ok": 29,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 188,
+    "n": 186,
     "ultimo": "2026-12-15"
    }
   },
   "licoes": [
-   "11/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes",
    "12/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes",
    "13/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes",
    "14/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes",
    "15/12: falhou (HTTP 403 (bloqueio ao robô)) e funcionou no modo “navegador” → agora começo por ele",
-   "15/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes"
+   "15/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes",
+   "15/12: HTTP 403 (bloqueio ao robô); outra forma de abrir resolveu"
   ],
   "dias_lista_set": [],
   "melhor": "navegador",
@@ -6608,9 +6603,9 @@
    "2026-12-15"
   ],
   "rodadas": 49,
-  "lidas_ok": 47,
+  "lidas_ok": 48,
   "dias_lista": 18,
-  "candidatos": 47,
+  "candidatos": 48,
   "aceitos": 0,
   "erros": {
    "Demorou demais (timeout)": {
@@ -6737,8 +6732,8 @@
   "rodadas": 143,
   "lidas_ok": 143,
   "dias_lista": 18,
-  "candidatos": 1297,
-  "aceitos": 355,
+  "candidatos": 1296,
+  "aceitos": 356,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.pageexecutive.com → próxima vez abro direto"
@@ -7200,19 +7195,11 @@
   "rodadas": 47,
   "lidas_ok": 11,
   "dias_lista": 12,
-  "candidatos": 18,
+  "candidatos": 19,
   "aceitos": 0,
   "erros": {
    "Endereço não existe (DNS)": {
     "n": 216,
-    "ultimo": "2026-12-15"
-   },
-   "Conexão recusada": {
-    "n": 1,
-    "ultimo": "2026-12-15"
-   },
-   "Demorou demais (timeout)": {
-    "n": 1,
     "ultimo": "2026-12-15"
    }
   },
@@ -7940,8 +7927,8 @@
     "ultimo": "2026-12-15"
    },
    "Demorou demais (timeout)": {
-    "n": 4,
-    "ultimo": "2026-12-13"
+    "n": 5,
+    "ultimo": "2026-12-15"
    },
    "HTTP 410 (endereço mudou)": {
     "n": 8,
@@ -8263,7 +8250,7 @@
    "2026-12-15"
   ],
   "rodadas": 49,
-  "lidas_ok": 15,
+  "lidas_ok": 16,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
@@ -8819,8 +8806,8 @@
   "rodadas": 143,
   "lidas_ok": 141,
   "dias_lista": 18,
-  "candidatos": 7995,
-  "aceitos": 928,
+  "candidatos": 7996,
+  "aceitos": 929,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 12,
@@ -10039,7 +10026,7 @@
   "rodadas": 49,
   "lidas_ok": 49,
   "dias_lista": 18,
-  "candidatos": 1316,
+  "candidatos": 1315,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -10599,17 +10586,17 @@
    "2026-12-15"
   ],
   "rodadas": 138,
-  "lidas_ok": 23,
+  "lidas_ok": 22,
   "dias_lista": 14,
   "candidatos": 330,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 590,
+    "n": 595,
     "ultimo": "2026-12-15"
    },
    "Erro de rede: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht": {
-    "n": 118,
+    "n": 119,
     "ultimo": "2026-12-15"
    }
   },
@@ -10710,9 +10697,9 @@
    "2026-12-15"
   ],
   "rodadas": 137,
-  "lidas_ok": 62,
+  "lidas_ok": 63,
   "dias_lista": 18,
-  "candidatos": 130,
+  "candidatos": 132,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
