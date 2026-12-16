@@ -1,7 +1,7 @@
 {
- "quando": "15/12/2026 02:55",
- "testadas": 184,
- "abriram": 176,
+ "quando": "16/12/2026 02:57",
+ "testadas": 193,
+ "abriram": 181,
  "resolveram": [
   "Recrutei – Porto Alegre",
   "Randstad",
@@ -21,6 +21,7 @@
   "Holden RH",
   "Cursor RH (antigo)",
   "META Assessoria Empresarial (Solides)",
+  "Vagas.com – controladoria POA",
   "99jobs",
   "Resch RH",
   "INTRA",
@@ -28,16 +29,22 @@
   "ManpowerGroup Brasil",
   "Sólides Vagas (portal)",
   "Remotar (vagas remotas)",
+  "Peopleware RH (site)",
   "Interlig RH",
   "Staff RH (site)",
   "Avante RH",
-  "Vagas POA",
+  "SINE Porto Alegre / FGTAS",
   "Grupo Selpe",
+  "RPO Talentos",
+  "Talentos do Sul",
   "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
   "Employer RH",
+  "Gruphet RH",
+  "Capta RH",
   "Humanos RH",
+  "Rede Sul RH",
   "Hunt RH",
   "deBernt",
   "Wide",
@@ -48,21 +55,14 @@
   "Santa Casa de Porto Alegre",
   "Hospital Ernesto Dornelles",
   "Instituto de Cardiologia (ICFUC)",
-  "Unimed Porto Alegre",
   "Unisinos",
-  "Sistema FIERGS (Senai e Sesi)",
+  "UniRitter",
   "Senac RS",
   "Sesc RS",
   "Fecomércio-RS",
   "CREA-RS",
   "Sicredi",
-  "BRDE",
-  "Cresol",
-  "Agibank",
-  "Lojas Renner",
-  "CMPC (Guaíba)",
-  "Braskem",
-  "Evermonte Executive Search"
+  "BRDE"
  ],
  "sem_sucesso": [
   {
@@ -76,9 +76,19 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "SINE Porto Alegre / FGTAS",
-   "url": "https://www.fgtas.rs.gov.br",
+   "nome": "Personal RH",
+   "url": "https://personalrh.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
+   "nome": "Camilla Terra Consultoria",
+   "url": "https://grupocamillaterra.com.br/",
    "erro": "Demorou demais (timeout)"
+  },
+  {
+   "nome": "Ponto Currículo",
+   "url": "https://www.pontocurriculo.com.br",
+   "erro": "Conexão recusada"
   },
   {
    "nome": "Panvel",
@@ -91,9 +101,19 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "RH Canoas",
-   "url": "http://rhcanoas.com.br",
-   "erro": "Endereço não existe (DNS)"
+   "nome": "Fortus Group RH",
+   "url": "https://www.fortus.com.br",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
+   "nome": "RH Estratégico RS",
+   "url": "https://rhestrategico.com/",
+   "erro": "Conexão recusada"
+  },
+  {
+   "nome": "Seleção Humana RS",
+   "url": "https://umana.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -106,39 +126,28 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   }
  ],
- "resgatadas": 4,
- "abriram_sem_lista": 49,
- "caca_tentativas": 1982,
+ "resgatadas": 7,
+ "abriram_sem_lista": 47,
+ "caca_tentativas": 1682,
  "caca_achou": [
-  "Viver RH",
-  "Grupo Foco",
   "Abler",
   "Yellow.rec",
-  "Funcional RH",
-  "Ponto Currículo",
-  "Talentos do Sul",
-  "Luandre RH",
-  "Base RH",
+  "Vagas POA",
   "Desenvolver RH",
   "ULBRA",
-  "UniRitter",
+  "Sistema FIERGS (Senai e Sesi)",
   "Grupo Zaffari",
   "Ritter Hotéis",
-  "Fesa Group (.com.br)",
+  "Iguatemi Porto Alegre",
   "Flow Executive Finders",
-  "Asset Recruitment",
-  "Fortus Group RH",
-  "Incentiva Recursos Humanos",
-  "Cabalheiro Consultores",
-  "Resilience Assessoria",
   "Meta Recursos Humanos",
-  "Ser Recursos Humanos",
-  "RH Estratégico RS",
-  "Premium RH"
+  "Wyser (Gi Group)",
+  "Experis Brasil",
+  "Talent Group"
  ],
  "modos": {
-  "direto": 78,
-  "cabecalho": 83,
-  "navegador": 5
+  "direto": 84,
+  "cabecalho": 81,
+  "navegador": 4
  }
 }
