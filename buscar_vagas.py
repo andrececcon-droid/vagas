@@ -29,7 +29,7 @@ ALTA = ["gerente administrativo financeiro", "gerente administrativo e financeir
         "head financeiro", "head de finanças", "chief financial officer"]
 CFO_RE = re.compile(r"\bcfo\b", re.I)   # sigla CFO só como palavra inteira (não confundir com CFOP)
 MEDIA = ["financeiro", "financeira", "administrativo", "contas a pagar", "contas a receber", "contábil",
-         "contabil", "orçamento", "faturamento", "custos", "tesoureiro", "business partner financeiro", "finanças", "financas"]
+         "contabil", "orçamento", "faturamento", "custos", "cobrança", "cobranca", "tesoureiro", "business partner financeiro", "finanças", "financas"]
 SAL_MIN = 7000        # Grande POA / remoto: salário informado abaixo disso é descartado
 SAL_INTERIOR = 12000  # interior do RS só vale com salário acima disso (se informado)
 NOTA_MIN = 65   # vaga com nota menor que isso não aparece no painel (fica na Auditoria, com o motivo)
@@ -90,7 +90,7 @@ def sem_acento_min(s):
 
 # Um título só vale como vaga se tiver nome de cargo e não for link de menu ("Solicite um orçamento"...)
 # Vagas de contabilidade pura (contador, analista contábil...) ficam fora
-CONTABIL_RE = re.compile(r"\b(?:contador(?:a)?|contabilista|"
+CONTABIL_RE = re.compile(r"\b(?:contador(?:a)?|contabilista|contabilidade|cont[áa]bil|cont[áa]beis|tribut[áa]ri[oa]s?|tributarista|fiscal|fiscais|escritur[aá]ri[oa]|"
                          r"(?:analista|coordenador|coordenadora|gerente|supervisor|supervisora|especialista|"
                          r"consultor|consultora|auditor|auditora|tributarista)\s+(?:de\s+|em\s+)?(?:cont[áa]bil|contabilidade)|"
                          r"cont[áa]bil\s*(?:pleno|s[êe]nior|pl|sr)\b|cont[áa]bil\s*/\s*fiscal)", re.I)
@@ -185,6 +185,7 @@ def detectar_local(ctx, titulo=""):
 
 def nivel(titulo):
     t = titulo.lower()
+    t = re.sub(r"\([^)]*\)", " ", t)   # "(STV Segurança)": o nome da empresa entre parênteses não vale como cargo
     if EXCL_RE.search(t) or CONTABIL_RE.search(t) or NAO_VAGA.search(t) or not CARGO_RE.search(t):
         return None
     if any(x in t for x in ALTA) or CFO_RE.search(t):
@@ -2353,6 +2354,48 @@ def _norm(t):
     return re.sub(r"[^a-z0-9 ]+", " ", "".join(c for c in t if unicodedata.category(c) != "Mn"))
 
 
+def _controle_ao_vivo(lista, descartes):
+    """Teste de controle AO VIVO: toda vaga que o Chrome leu nos últimos 2 dias e cujo título é do seu perfil
+    deve estar no painel ou ter um motivo de descarte. 'Sem destino' = vaga que sumiu no caminho (defeito a corrigir)."""
+    try:
+        d = json.loads((RAIZ / "dados" / "coletor_local.json").read_text("utf-8"))
+    except Exception:
+        return None
+    hoje = dt.datetime.now().date()
+    painel_u = {v.get("url") for v in lista}
+    painel_t = {_norm(v.get("titulo", "")) + "|" + _norm(v.get("empresa", "")) for v in lista}
+    painel_tl = {_norm(v.get("titulo", "")) + "|" + _norm(v.get("local", "")) for v in lista if v.get("local")}
+    desc_u = {x.get("url"): x.get("motivo", "") for x in descartes if x.get("url")}
+    desc_t = {_norm(x.get("titulo", "")): x.get("motivo", "") for x in descartes if x.get("titulo")}
+    tot, no_painel, outra_fonte, motivos, perdidas = 0, 0, 0, {}, []
+    vistos = set()
+    for v in d.get("vagas", []):
+        dia = (v.get("visto_em") or "")[:10]
+        try:
+            if (hoje - dt.datetime.strptime(dia, "%Y-%m-%d").date()).days > 2:
+                continue
+        except Exception:
+            continue
+        tit = v.get("titulo", "")
+        if not nivel(tit) or LISTA_RE.search(tit) or v.get("url") in vistos:
+            continue
+        vistos.add(v.get("url"))
+        tot += 1
+        kt = _norm(tit) + "|" + _norm(v.get("empresa", ""))
+        if v.get("url") in painel_u:
+            no_painel += 1
+        elif kt in painel_t or (_norm(tit) + "|" + _norm(v.get("local", ""))) in painel_tl:
+            outra_fonte += 1
+        else:
+            m = desc_u.get(v.get("url")) or desc_t.get(_norm(tit))
+            if m:
+                motivos[m[:60]] = motivos.get(m[:60], 0) + 1
+            else:
+                perdidas.append((tit[:70] + " · " + (v.get("empresa") or v.get("local") or "")[:30]))
+    return {"lidas_pelo_chrome": tot, "no_painel": no_painel, "ja_no_painel_por_outra_fonte": outra_fonte,
+            "descartadas": motivos, "sem_destino": perdidas[:15], "n_sem_destino": len(perdidas)}
+
+
 def teste_controle(lista, descartes, resultado):
     """Confere vagas reais conhecidas (controle.json) contra o que o robô viu nesta rodada."""
     p = RAIZ / "controle.json"
@@ -2378,10 +2421,11 @@ def teste_controle(lista, descartes, resultado):
         saida.append({"empresa": it["empresa"], "cargo": it["cargo"], "onde_existe": it.get("onde", ""),
                       "estado": estado, "fonte": onde, "url": achou["url"] if achou else ""})
     vistas = sum(1 for s in saida if s["estado"] != "Não vista")
+    ao_vivo = _controle_ao_vivo(lista, descartes)
     lidos = sum(1 for r in resultado if r.get("grupo") == "Agregador" and (r.get("prof") or {}).get("chegou_lista"))
     return {"total": len(saida), "vistas": vistas, "no_painel": sum(1 for s in saida if s["estado"] == "No painel"),
             "agregadores_lidos": lidos, "agregadores_total": sum(1 for r in resultado if r.get("grupo") == "Agregador"),
-            "itens": saida, "data": json.loads(p.read_text("utf-8")).get("data", "")}
+            "ao_vivo": ao_vivo, "itens": saida, "data": json.loads(p.read_text("utf-8")).get("data", "")}
 
 
 def resumo_madrugada(resultado, agora):
