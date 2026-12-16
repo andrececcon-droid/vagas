@@ -1,5 +1,5 @@
 {
- "gerado": "15/12/2026 13:16",
+ "gerado": "16/12/2026 01:33",
  "modo_corrigir": true,
  "resumo": {
   "ok": 21,
@@ -89,7 +89,7 @@
    "grupo": "Painel publicado",
    "titulo": "docs/index.html",
    "status": "ok",
-   "detalhe": "painel gerado (1457 KB)",
+   "detalhe": "painel gerado (1154 KB)",
    "corrigido": false
   },
   {
@@ -103,7 +103,7 @@
    "grupo": "Painel publicado",
    "titulo": "Última rodada",
    "status": "ok",
-   "detalhe": "há 1 h (15/12/2026 12:32), 94 vaga(s)",
+   "detalhe": "há 2 h (15/12/2026 23:38), 78 vaga(s)",
    "corrigido": false
   },
   {
@@ -138,7 +138,7 @@
    "grupo": "Execução no GitHub Actions",
    "titulo": "Buscar vagas: última rodada",
    "status": "ok",
-   "detalhe": "deu certo; 14 rodada(s) bem-sucedida(s) nas últimas 24 h",
+   "detalhe": "deu certo; 15 rodada(s) bem-sucedida(s) nas últimas 24 h",
    "corrigido": false
   },
   {
@@ -159,7 +159,7 @@
    "grupo": "O planejado, na prática",
    "titulo": "Aprendizado por fonte (5 dias)",
    "status": "ok",
-   "detalhe": "funcionando: 233 fonte(s) na memória; dia 5 de 5 de observação (já pode haver sugestões de exclusão)",
+   "detalhe": "funcionando: 232 fonte(s) na memória; dia 5 de 5 de observação (já pode haver sugestões de exclusão)",
    "corrigido": false
   },
   {
