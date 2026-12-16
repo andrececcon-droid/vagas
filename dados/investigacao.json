@@ -176,7 +176,7 @@
   "url": "https://vagaspoa.com/",
   "ultima": "2026-12-16",
   "url_viva": "https://vagaspoa.com/",
-  "viva_em": "2026-12-15",
+  "viva_em": "2026-12-16",
   "v": 2
  },
  "Talentos do Sul": {
@@ -746,7 +746,8 @@
   "url": "https://rhestrategico.com/",
   "ultima": "2026-12-16",
   "url_viva": "https://rhestrategico.com/",
-  "v": 2
+  "v": 2,
+  "viva_em": "2026-12-16"
  },
  "Premium RH": {
   "primeira": "2026-12-04",
@@ -1752,7 +1753,7 @@
   "url": "https://www.pontocurriculo.com.br",
   "v": 2,
   "ultima": "2026-12-16",
-  "viva_em": "2026-12-15"
+  "viva_em": "2026-12-16"
  },
  "Employer RH": {
   "primeira": "2026-12-11",
@@ -1937,7 +1938,7 @@
    "2026-12-16"
   ],
   "tentativas": 14,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 2,
   "dominio": null,
@@ -1949,7 +1950,8 @@
   ],
   "url": "https://grupocamillaterra.com.br/",
   "v": 2,
-  "ultima": "2026-12-16"
+  "ultima": "2026-12-16",
+  "viva_em": "2026-12-16"
  },
  "Wyser (Gi Group)": {
   "primeira": "2026-12-16",
@@ -1970,7 +1972,8 @@
   "url": "https://wyser.com/",
   "v": 2,
   "ultima": "2026-12-16",
-  "url_viva": "https://wyser.com/"
+  "url_viva": "https://wyser.com/",
+  "viva_em": "2026-12-16"
  },
  "Seleção Humana RS": {
   "primeira": "2026-12-16",
