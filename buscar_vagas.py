@@ -2362,7 +2362,7 @@ def _controle_ao_vivo(lista, descartes):
     except Exception:
         return None
     hoje = dt.datetime.now().date()
-    painel_u = {v.get("url") for v in lista}
+    painel_u = {v.get("url") for v in lista} | {t.get("url") for v in lista for t in (v.get("tambem") or [])}   # inclui as repetidas juntadas a uma vaga do painel
     painel_t = {_norm(v.get("titulo", "")) + "|" + _norm(v.get("empresa", "")) for v in lista}
     painel_tl = {_norm(v.get("titulo", "")) + "|" + _norm(v.get("local", "")) for v in lista if v.get("local")}
     desc_u = {x.get("url"): x.get("motivo", "") for x in descartes if x.get("url")}
