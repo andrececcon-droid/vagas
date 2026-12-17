@@ -594,7 +594,7 @@
   "rodadas": 168,
   "lidas_ok": 131,
   "dias_lista": 15,
-  "candidatos": 462571,
+  "candidatos": 462633,
   "aceitos": 255,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -10535,17 +10535,17 @@
    "2026-12-17"
   ],
   "rodadas": 164,
-  "lidas_ok": 25,
+  "lidas_ok": 24,
   "dias_lista": 16,
   "candidatos": 384,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 710,
+    "n": 715,
     "ultimo": "2026-12-17"
    },
    "Erro de rede: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht": {
-    "n": 142,
+    "n": 143,
     "ultimo": "2026-12-17"
    }
   },
