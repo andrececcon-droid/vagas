@@ -2505,6 +2505,8 @@ def acompanhar_ausentes(vagas, status_fonte, dia, fora=()):
         if u in vistas and str(x.get("motivo", "")).startswith("Vaga encerrada"):
             enc[u] = {"v": vistas[u].get("v") or {}, "em": dia, "motivo": x["motivo"].replace("Vaga encerrada (", "").rstrip(")")}
             del vistas[u]
+        elif u in vistas and str(x.get("motivo", "")).startswith(("Salário até", "Interior do RS com salário")):
+            del vistas[u]              # o salário foi lido agora e está abaixo do mínimo: sai já, sem esperar 3 rodadas
     chaves_atuais = {chave_dup(v) for v in atuais.values() if chave_dup(v)} | {chave_tok_emp(v) for v in atuais.values() if chave_tok_emp(v)}
     carregadas, ausentes = {}, 0
     for url, rec in list(vistas.items()):
