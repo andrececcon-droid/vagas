@@ -266,6 +266,12 @@
    "desde": "2026-12-11"
   },
   {
+   "nome": "Portal de Talentos Senior",
+   "url": "https://perto.portaldetalentos.senior.com.br/jobs",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-17"
+  },
+  {
    "nome": "Premium RH",
    "url": "https://premiumrh.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -354,12 +360,6 @@
    "url": "https://www.solucaoservicos.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
-  },
-  {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-16"
   },
   {
    "nome": "Talent Group",
