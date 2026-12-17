@@ -1,7 +1,7 @@
 {
- "quando": "16/12/2026 02:57",
+ "quando": "17/12/2026 02:48",
  "testadas": 193,
- "abriram": 181,
+ "abriram": 184,
  "resolveram": [
   "Recrutei – Porto Alegre",
   "Randstad",
@@ -32,8 +32,10 @@
   "Peopleware RH (site)",
   "Interlig RH",
   "Staff RH (site)",
+  "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
+  "Vagas POA",
   "Grupo Selpe",
   "RPO Talentos",
   "Talentos do Sul",
@@ -49,6 +51,7 @@
   "deBernt",
   "Wide",
   "Page Personnel",
+  "Mindsearch",
   "Hospital Moinhos de Vento",
   "Hospital Mãe de Deus",
   "Hospital de Clínicas de Porto Alegre",
@@ -59,10 +62,7 @@
   "UniRitter",
   "Senac RS",
   "Sesc RS",
-  "Fecomércio-RS",
-  "CREA-RS",
-  "Sicredi",
-  "BRDE"
+  "Fecomércio-RS"
  ],
  "sem_sucesso": [
   {
@@ -81,14 +81,9 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Camilla Terra Consultoria",
-   "url": "https://grupocamillaterra.com.br/",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Ponto Currículo",
-   "url": "https://www.pontocurriculo.com.br",
-   "erro": "Conexão recusada"
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Panvel",
@@ -99,16 +94,6 @@
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Fortus Group RH",
-   "url": "https://www.fortus.com.br",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "RH Estratégico RS",
-   "url": "https://rhestrategico.com/",
-   "erro": "Conexão recusada"
   },
   {
    "nome": "Seleção Humana RS",
@@ -126,28 +111,27 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   }
  ],
- "resgatadas": 7,
- "abriram_sem_lista": 47,
- "caca_tentativas": 1682,
+ "resgatadas": 5,
+ "abriram_sem_lista": 46,
+ "caca_tentativas": 1615,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
-  "Vagas POA",
+  "Ponto Currículo",
+  "Luandre RH",
   "Desenvolver RH",
   "ULBRA",
-  "Sistema FIERGS (Senai e Sesi)",
-  "Grupo Zaffari",
   "Ritter Hotéis",
   "Iguatemi Porto Alegre",
   "Flow Executive Finders",
+  "Fortus Group RH",
   "Meta Recursos Humanos",
-  "Wyser (Gi Group)",
   "Experis Brasil",
   "Talent Group"
  ],
  "modos": {
-  "direto": 84,
-  "cabecalho": 81,
+  "direto": 80,
+  "cabecalho": 90,
   "navegador": 4
  }
 }
