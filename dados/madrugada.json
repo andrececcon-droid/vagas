@@ -1,12 +1,12 @@
 {
- "quando": "17/12/2026 02:48",
- "testadas": 193,
- "abriram": 184,
+ "quando": "18/12/2026 03:05",
+ "testadas": 192,
+ "abriram": 182,
  "resolveram": [
   "Recrutei – Porto Alegre",
+  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
-  "Peopleware RH",
   "Efetivar",
   "Engenha",
   "BM Vagas",
@@ -16,12 +16,15 @@
   "DNA Human Resources (Solides)",
   "Recrutei – busca Porto Alegre",
   "DRH RS",
+  "Place RH",
   "Conecta Talentos",
   "Datum (Recrut.ai)",
   "Holden RH",
   "Cursor RH (antigo)",
+  "Peopleware RH",
   "META Assessoria Empresarial (Solides)",
   "Vagas.com – controladoria POA",
+  "Vagas.com – Adecco",
   "99jobs",
   "Resch RH",
   "INTRA",
@@ -30,9 +33,7 @@
   "Sólides Vagas (portal)",
   "Remotar (vagas remotas)",
   "Peopleware RH (site)",
-  "Interlig RH",
   "Staff RH (site)",
-  "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
   "Vagas POA",
@@ -43,8 +44,6 @@
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
   "Employer RH",
-  "Gruphet RH",
-  "Capta RH",
   "Humanos RH",
   "Rede Sul RH",
   "Hunt RH",
@@ -60,15 +59,16 @@
   "Instituto de Cardiologia (ICFUC)",
   "Unisinos",
   "UniRitter",
+  "Sistema FIERGS (Senai e Sesi)",
   "Senac RS",
   "Sesc RS",
   "Fecomércio-RS"
  ],
  "sem_sucesso": [
   {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
+   "nome": "Peopleware RH",
+   "url": "https://www.peoplewarerh.com.br/",
+   "erro": "HTTP 403 · 2 página(s) visitada(s) · lista: https://peopleware-recursos-humanos."
   },
   {
    "nome": "Dinamiza RH",
@@ -81,9 +81,14 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
+   "nome": "Camilla Terra Consultoria",
+   "url": "https://grupocamillaterra.com.br/",
+   "erro": "Demorou demais (timeout)"
+  },
+  {
+   "nome": "Gruphet RH",
+   "url": "https://rhgruppe.com.br/vagas",
+   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Panvel",
@@ -112,17 +117,14 @@
   }
  ],
  "resgatadas": 5,
- "abriram_sem_lista": 46,
- "caca_tentativas": 1615,
+ "abriram_sem_lista": 44,
+ "caca_tentativas": 1582,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
-  "Ponto Currículo",
   "Luandre RH",
   "Desenvolver RH",
   "ULBRA",
-  "Ritter Hotéis",
-  "Iguatemi Porto Alegre",
   "Flow Executive Finders",
   "Fortus Group RH",
   "Meta Recursos Humanos",
@@ -131,7 +133,7 @@
  ],
  "modos": {
   "direto": 80,
-  "cabecalho": 90,
-  "navegador": 4
+  "cabecalho": 86,
+  "navegador": 6
  }
 }
