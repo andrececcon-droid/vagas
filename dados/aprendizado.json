@@ -619,7 +619,7 @@
   "rodadas": 173,
   "lidas_ok": 135,
   "dias_lista": 16,
-  "candidatos": 477498,
+  "candidatos": 477490,
   "aceitos": 267,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -685,7 +685,7 @@
   "rodadas": 346,
   "lidas_ok": 346,
   "dias_lista": 21,
-  "candidatos": 5411,
+  "candidatos": 5413,
   "aceitos": 169,
   "erros": {},
   "licoes": [
@@ -2013,8 +2013,8 @@
   "rodadas": 174,
   "lidas_ok": 174,
   "dias_lista": 21,
-  "candidatos": 690,
-  "aceitos": 428,
+  "candidatos": 696,
+  "aceitos": 427,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.vagas.com.br/vagas-de-gerente-financeiro-em-porto-alegre → próxima vez abro direto"
@@ -3928,7 +3928,7 @@
    "2026-12-18"
   ],
   "rodadas": 7,
-  "lidas_ok": 6,
+  "lidas_ok": 5,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
@@ -4043,9 +4043,9 @@
    "2026-12-18"
   ],
   "rodadas": 9,
-  "lidas_ok": 6,
-  "dias_lista": 3,
-  "candidatos": 45,
+  "lidas_ok": 7,
+  "dias_lista": 4,
+  "candidatos": 53,
   "aceitos": 2,
   "erros": {
    "Demorou demais (timeout)": {
@@ -4062,7 +4062,8 @@
   "dias_lista_set": [
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "editada_para": "https://rhgruppe.com.br/vagas",
   "melhor": "cabecalho",
@@ -6026,9 +6027,19 @@
   "dias_lista": 4,
   "candidatos": 43,
   "aceitos": 0,
-  "erros": {},
+  "erros": {
+   "HTTP 401 (bloqueio ao robô)": {
+    "n": 4,
+    "ultimo": "2026-12-18"
+   },
+   "Conexão recusada": {
+    "n": 2,
+    "ultimo": "2026-12-18"
+   }
+  },
   "licoes": [
-   "28/11: achei a lista de vagas em https://www.badesul.com.br/ → próxima vez abro direto"
+   "28/11: achei a lista de vagas em https://www.badesul.com.br/ → próxima vez abro direto",
+   "18/12: ainda falha (Conexão recusada) depois de 6 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -9292,14 +9303,14 @@
    "2026-12-18"
   ],
   "rodadas": 173,
-  "lidas_ok": 172,
+  "lidas_ok": 171,
   "dias_lista": 21,
   "candidatos": 10795,
   "aceitos": 3845,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 5,
-    "ultimo": "2026-12-03"
+    "n": 11,
+    "ultimo": "2026-12-18"
    },
    "Erro de rede: Page.evaluate: TypeError: Cannot read properties o": {
     "n": 1,
@@ -9308,7 +9319,8 @@
   },
   "licoes": [
    "28/11: achei a lista de vagas em https://www.infojobs.com.br/vagas-de-analista-financeiro-em-porto-alegre,-rs.asp → próxima vez abro direto",
-   "03/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes"
+   "03/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes",
+   "18/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -9340,7 +9352,7 @@
    "direto",
    "navegador"
   ],
-  "resgate_em": "2026-12-03",
+  "resgate_em": "2026-12-18",
   "resgate_achou": false
  },
  "Catho POA – Gerente financeiro e controller": {
@@ -10880,17 +10892,17 @@
    "2026-12-18"
   ],
   "rodadas": 169,
-  "lidas_ok": 26,
+  "lidas_ok": 25,
   "dias_lista": 17,
   "candidatos": 420,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 730,
+    "n": 735,
     "ultimo": "2026-12-18"
    },
    "Erro de rede: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht": {
-    "n": 146,
+    "n": 147,
     "ultimo": "2026-12-18"
    }
   },

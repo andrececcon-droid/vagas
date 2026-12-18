@@ -3878,7 +3878,7 @@
    "avisada": true,
    "repetida_de": "https://www.infojobs.com.br/vaga-de-analista-financeiro-em-rio-grande-do-sul__12033599.aspx",
    "titulo": "Analista Financeiro",
-   "ultima": "2026-12-03"
+   "ultima": "2026-12-18"
   },
   "https://zenvia.gupy.io/job/eyJqb2JJZCI6MTI5MzgwNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal": {
    "primeira": "2026-12-01",
@@ -7901,7 +7901,7 @@
    "fontes_ok": 41
   },
   {
-   "quando": "18/12/2026 11:34",
+   "quando": "18/12/2026 11:40",
    "vagas": 102,
    "fontes_ok": 58
   }
@@ -8509,14 +8509,12 @@
    "falha_dias": []
   },
   "Gruphet RH": {
-   "falhas": 2,
+   "falhas": 0,
    "tentou": "2026-12-18",
    "rodadas": 53,
    "vagas_total": 0,
-   "falha_dias": [
-    "2026-12-18"
-   ],
-   "leu": 6
+   "falha_dias": [],
+   "leu": 7
   },
   "RH Desenvolvimento": {
    "falhas": 47,
@@ -8829,11 +8827,13 @@
    "falha_dias": []
   },
   "Badesul": {
-   "falhas": 0,
+   "falhas": 1,
    "tentou": "2026-12-18",
    "rodadas": 107,
    "vagas_total": 0,
-   "falha_dias": []
+   "falha_dias": [
+    "2026-12-18"
+   ]
   },
   "BRDE": {
    "falhas": 0,
@@ -9431,13 +9431,15 @@
    "falha_dias": []
   },
   "Infojobs POA – Analista financeiro": {
-   "falhas": 0,
+   "falhas": 1,
    "tentou": "2026-12-18",
    "rodadas": 189,
-   "vagas_total": 1887,
+   "vagas_total": 1886,
    "ultima_vaga": "2026-12-18",
-   "leu": 76,
-   "falha_dias": []
+   "leu": 75,
+   "falha_dias": [
+    "2026-12-18"
+   ]
   },
   "Jobsora RS – Coord. financeiro/controladoria": {
    "falhas": 0,
@@ -9620,8 +9622,8 @@
    "falhas": 0,
    "tentou": "2026-12-18",
    "rodadas": 366,
-   "vagas_total": 544,
-   "ultima_vaga": "2026-12-16",
+   "vagas_total": 546,
+   "ultima_vaga": "2026-12-18",
    "leu": 151,
    "falha_dias": []
   },
@@ -9650,7 +9652,7 @@
    "falha_dias": []
   },
   "Staff RH (Selecty)": {
-   "falhas": 0,
+   "falhas": 3,
    "tentou": "2026-12-18",
    "rodadas": 169,
    "vagas_total": 0,

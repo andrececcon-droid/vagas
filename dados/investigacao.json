@@ -2002,7 +2002,7 @@
    "2026-12-18"
   ],
   "tentativas": 14,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 4,
   "dominio": null,
@@ -2014,6 +2014,7 @@
   ],
   "url": "https://rhgruppe.com.br/vagas",
   "v": 2,
-  "ultima": "2026-12-18"
+  "ultima": "2026-12-18",
+  "viva_em": "2026-12-18"
  }
 }
