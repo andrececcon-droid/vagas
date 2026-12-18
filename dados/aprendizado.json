@@ -24,10 +24,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 9518,
+  "candidatos": 9578,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -89,10 +89,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 160,
+  "rodadas": 173,
+  "lidas_ok": 161,
   "dias_lista": 16,
-  "candidatos": 3019,
+  "candidatos": 3040,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -151,8 +151,8 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 171,
-  "lidas_ok": 171,
+  "rodadas": 172,
+  "lidas_ok": 172,
   "dias_lista": 16,
   "candidatos": 0,
   "aceitos": 0,
@@ -210,11 +210,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 4302,
-  "aceitos": 691,
+  "candidatos": 4327,
+  "aceitos": 696,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.roberthalf.com/br/pt/vagas/porto-alegre/all → próxima vez abro direto"
@@ -275,7 +275,7 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
+  "rodadas": 173,
   "lidas_ok": 172,
   "dias_lista": 21,
   "candidatos": 2954,
@@ -284,11 +284,16 @@
    "HTTP 404 (endereço mudou)": {
     "n": 1,
     "ultimo": "2026-12-03"
+   },
+   "HTTP 403 (bloqueio ao robô)": {
+    "n": 6,
+    "ultimo": "2026-12-18"
    }
   },
   "licoes": [
    "28/11: achei a lista de vagas em https://www.michaelpage.com.br/jobs/rio-grande-do-sul → próxima vez abro direto",
-   "03/12: falhou (HTTP 404 (endereço mudou)) e funcionou no modo “navegador” → agora começo por ele"
+   "03/12: falhou (HTTP 404 (endereço mudou)) e funcionou no modo “navegador” → agora começo por ele",
+   "18/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -319,7 +324,9 @@
    "cabecalho",
    "direto",
    "navegador"
-  ]
+  ],
+  "resgate_em": "2026-12-18",
+  "resgate_achou": false
  },
  "Metta": {
   "primeiro": "2026-11-28",
@@ -346,7 +353,7 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
+  "rodadas": 173,
   "lidas_ok": 24,
   "dias_lista": 0,
   "candidatos": 0,
@@ -388,10 +395,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 215,
-  "lidas_ok": 214,
+  "rodadas": 216,
+  "lidas_ok": 215,
   "dias_lista": 21,
-  "candidatos": 1381,
+  "candidatos": 1387,
   "aceitos": 112,
   "erros": {
    "Demorou demais (timeout)": {
@@ -467,11 +474,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 171,
+  "rodadas": 173,
+  "lidas_ok": 172,
   "dias_lista": 21,
-  "candidatos": 3297,
-  "aceitos": 277,
+  "candidatos": 3316,
+  "aceitos": 278,
   "erros": {
    "HTTP 500 (site com problema)": {
     "n": 4,
@@ -544,10 +551,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 4028,
+  "candidatos": 4049,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -609,11 +616,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 171,
-  "lidas_ok": 133,
+  "rodadas": 172,
+  "lidas_ok": 134,
   "dias_lista": 16,
-  "candidatos": 470037,
-  "aceitos": 261,
+  "candidatos": 473757,
+  "aceitos": 264,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
     "n": 1,
@@ -675,10 +682,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 342,
-  "lidas_ok": 342,
+  "rodadas": 344,
+  "lidas_ok": 344,
   "dias_lista": 21,
-  "candidatos": 5374,
+  "candidatos": 5393,
   "aceitos": 169,
   "erros": {},
   "licoes": [
@@ -745,10 +752,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 1691,
+  "candidatos": 1702,
   "aceitos": 6,
   "erros": {
    "Demorou demais (timeout)": {
@@ -816,10 +823,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 380,
+  "candidatos": 383,
   "aceitos": 19,
   "erros": {},
   "licoes": [
@@ -881,8 +888,8 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
@@ -923,10 +930,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 171,
-  "lidas_ok": 171,
+  "rodadas": 172,
+  "lidas_ok": 172,
   "dias_lista": 21,
-  "candidatos": 1245,
+  "candidatos": 1252,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -988,10 +995,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 171,
+  "rodadas": 173,
+  "lidas_ok": 172,
   "dias_lista": 21,
-  "candidatos": 1588,
+  "candidatos": 1597,
   "aceitos": 62,
   "erros": {
    "HTTP 500 (site com problema)": {
@@ -1065,10 +1072,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 14,
-  "candidatos": 250,
+  "candidatos": 252,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -1125,10 +1132,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 9411,
+  "candidatos": 9470,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -1173,8 +1180,8 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 29,
-  "lidas_ok": 29,
+  "rodadas": 30,
+  "lidas_ok": 30,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
@@ -1216,11 +1223,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 2064,
-  "aceitos": 324,
+  "candidatos": 2076,
+  "aceitos": 325,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.tkrh.com.br/#oportunidades → próxima vez abro direto"
@@ -1281,14 +1288,14 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 1002,
+  "candidatos": 1008,
   "aceitos": 0,
   "erros": {
    "Endereço não existe (DNS)": {
-    "n": 516,
+    "n": 519,
     "ultimo": "2026-12-18"
    }
   },
@@ -1351,8 +1358,8 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 4,
   "candidatos": 744,
   "aceitos": 0,
@@ -1401,8 +1408,8 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 7,
   "candidatos": 405,
   "aceitos": 0,
@@ -1460,7 +1467,7 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 171,
+  "rodadas": 172,
   "lidas_ok": 24,
   "dias_lista": 0,
   "candidatos": 0,
@@ -1483,10 +1490,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 11,
-  "lidas_ok": 11,
+  "rodadas": 12,
+  "lidas_ok": 12,
   "dias_lista": 2,
-  "candidatos": 11,
+  "candidatos": 12,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -1530,10 +1537,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 1324,
+  "candidatos": 1332,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -1595,10 +1602,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 20,
-  "candidatos": 379,
+  "candidatos": 380,
   "aceitos": 0,
   "erros": {
    "HTTP 404 (endereço mudou)": {
@@ -1871,10 +1878,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 19,
-  "candidatos": 1725,
+  "candidatos": 1734,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -1936,11 +1943,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 171,
-  "lidas_ok": 171,
+  "rodadas": 172,
+  "lidas_ok": 172,
   "dias_lista": 21,
-  "candidatos": 773,
-  "aceitos": 343,
+  "candidatos": 779,
+  "aceitos": 345,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.vagas.com.br/vagas-de-analista-financeiro-em-porto-alegre → próxima vez abro direto"
@@ -2003,11 +2010,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 682,
-  "aceitos": 422,
+  "candidatos": 686,
+  "aceitos": 425,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.vagas.com.br/vagas-de-gerente-financeiro-em-porto-alegre → próxima vez abro direto"
@@ -2070,11 +2077,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 724,
-  "aceitos": 513,
+  "candidatos": 728,
+  "aceitos": 516,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.vagas.com.br/vagas-de-coordenador-financeiro-em-porto-alegre → próxima vez abro direto"
@@ -2204,11 +2211,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 680,
-  "aceitos": 511,
+  "candidatos": 684,
+  "aceitos": 514,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.vagas.com.br/vagas-de-controller-em-porto-alegre → próxima vez abro direto"
@@ -2630,10 +2637,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 172,
+  "candidatos": 173,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -2891,10 +2898,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 19,
-  "candidatos": 13425,
+  "candidatos": 13506,
   "aceitos": 27,
   "erros": {},
   "licoes": [
@@ -4281,10 +4288,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 344,
+  "candidatos": 346,
   "aceitos": 0,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -4617,11 +4624,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 145,
-  "lidas_ok": 117,
+  "rodadas": 146,
+  "lidas_ok": 118,
   "dias_lista": 14,
-  "candidatos": 1482,
-  "aceitos": 234,
+  "candidatos": 1494,
+  "aceitos": 236,
   "erros": {
    "Endereço não existe (DNS)": {
     "n": 162,
@@ -6421,7 +6428,7 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 117,
+  "rodadas": 118,
   "lidas_ok": 0,
   "dias_lista": 0,
   "candidatos": 0,
@@ -7013,14 +7020,20 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
+  "rodadas": 173,
   "lidas_ok": 172,
   "dias_lista": 21,
   "candidatos": 1570,
   "aceitos": 430,
-  "erros": {},
+  "erros": {
+   "HTTP 403 (bloqueio ao robô)": {
+    "n": 6,
+    "ultimo": "2026-12-18"
+   }
+  },
   "licoes": [
-   "28/11: achei a lista de vagas em https://www.pageexecutive.com → próxima vez abro direto"
+   "28/11: achei a lista de vagas em https://www.pageexecutive.com → próxima vez abro direto",
+   "18/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -7051,7 +7064,9 @@
    "cabecalho",
    "direto",
    "navegador"
-  ]
+  ],
+  "resgate_em": "2026-12-18",
+  "resgate_achou": false
  },
  "Boyden Executive Search": {
   "primeiro": "2026-11-28",
@@ -7228,11 +7243,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 340,
-  "aceitos": 271,
+  "candidatos": 341,
+  "aceitos": 272,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.stantonchase.com → próxima vez abro direto"
@@ -8896,11 +8911,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 169,
+  "rodadas": 173,
+  "lidas_ok": 170,
   "dias_lista": 21,
-  "candidatos": 9323,
-  "aceitos": 1089,
+  "candidatos": 9371,
+  "aceitos": 1095,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 18,
@@ -8972,11 +8987,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 171,
+  "rodadas": 173,
+  "lidas_ok": 172,
   "dias_lista": 21,
-  "candidatos": 7375,
-  "aceitos": 589,
+  "candidatos": 7417,
+  "aceitos": 592,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 6,
@@ -9045,11 +9060,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 171,
-  "lidas_ok": 170,
+  "rodadas": 172,
+  "lidas_ok": 171,
   "dias_lista": 21,
-  "candidatos": 9187,
-  "aceitos": 2466,
+  "candidatos": 9235,
+  "aceitos": 2479,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 5,
@@ -9122,11 +9137,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 171,
+  "rodadas": 173,
+  "lidas_ok": 172,
   "dias_lista": 21,
-  "candidatos": 7498,
-  "aceitos": 1459,
+  "candidatos": 7537,
+  "aceitos": 1466,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 11,
@@ -9200,11 +9215,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 170,
+  "rodadas": 173,
+  "lidas_ok": 171,
   "dias_lista": 21,
-  "candidatos": 2751,
-  "aceitos": 866,
+  "candidatos": 2768,
+  "aceitos": 870,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 12,
@@ -9274,11 +9289,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 171,
-  "lidas_ok": 170,
+  "rodadas": 172,
+  "lidas_ok": 171,
   "dias_lista": 21,
-  "candidatos": 10691,
-  "aceitos": 3799,
+  "candidatos": 10743,
+  "aceitos": 3822,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 5,
@@ -9416,11 +9431,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 2137,
-  "aceitos": 1813,
+  "candidatos": 2149,
+  "aceitos": 1824,
   "erros": {
    "HTTP 504 (site com problema)": {
     "n": 1,
@@ -9731,14 +9746,14 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
+  "rodadas": 173,
   "lidas_ok": 19,
   "dias_lista": 11,
   "candidatos": 867,
   "aceitos": 471,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1836,
+    "n": 1848,
     "ultimo": "2026-12-18"
    }
   },
@@ -9848,11 +9863,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 18,
-  "candidatos": 12313,
-  "aceitos": 283,
+  "candidatos": 12384,
+  "aceitos": 284,
   "erros": {},
   "licoes": [
    "01/12: achei a lista de vagas em https://www.tunni.com.br/vagas → próxima vez abro direto"
@@ -9910,11 +9925,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 628,
-  "aceitos": 387,
+  "candidatos": 636,
+  "aceitos": 389,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.roberthalf.com/br/pt/vagas/porto-alegre/gerente-financeiro → próxima vez abro direto"
@@ -9975,11 +9990,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 3589,
-  "aceitos": 1287,
+  "candidatos": 3613,
+  "aceitos": 1295,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.roberthalf.com/br/pt/vagas/porto-alegre/financas → próxima vez abro direto"
@@ -10300,10 +10315,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 170,
-  "lidas_ok": 170,
+  "rodadas": 171,
+  "lidas_ok": 171,
   "dias_lista": 16,
-  "candidatos": 133,
+  "candidatos": 134,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -10362,10 +10377,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 172,
+  "candidatos": 173,
   "aceitos": 0,
   "erros": {
    "Endereço não existe (DNS)": {
@@ -10433,10 +10448,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 855,
+  "candidatos": 860,
   "aceitos": 0,
   "erros": {
    "Página vazia (provável JavaScript)": {
@@ -10511,10 +10526,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 159,
+  "rodadas": 173,
+  "lidas_ok": 160,
   "dias_lista": 21,
-  "candidatos": 318,
+  "candidatos": 320,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -10578,11 +10593,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 344,
-  "lidas_ok": 343,
+  "rodadas": 346,
+  "lidas_ok": 345,
   "dias_lista": 21,
-  "candidatos": 2163,
-  "aceitos": 493,
+  "candidatos": 2176,
+  "aceitos": 495,
   "erros": {
    "HTTP 500 (site com problema)": {
     "n": 4,
@@ -10659,11 +10674,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 21,
-  "candidatos": 3411,
-  "aceitos": 542,
+  "candidatos": 3431,
+  "aceitos": 544,
   "erros": {
    "HTTP 500 (site com problema)": {
     "n": 1,
@@ -10732,8 +10747,8 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 4,
   "candidatos": 310,
   "aceitos": 0,
@@ -10782,11 +10797,11 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 172,
-  "lidas_ok": 172,
+  "rodadas": 173,
+  "lidas_ok": 173,
   "dias_lista": 14,
-  "candidatos": 4399,
-  "aceitos": 124,
+  "candidatos": 4435,
+  "aceitos": 125,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 6,
@@ -10862,18 +10877,18 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 167,
+  "rodadas": 168,
   "lidas_ok": 25,
   "dias_lista": 17,
   "candidatos": 402,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 725,
+    "n": 730,
     "ultimo": "2026-12-18"
    },
    "Erro de rede: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht": {
-    "n": 145,
+    "n": 146,
     "ultimo": "2026-12-18"
    }
   },
@@ -10934,14 +10949,14 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 167,
+  "rodadas": 168,
   "lidas_ok": 0,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1002,
+    "n": 1008,
     "ultimo": "2026-12-18"
    }
   },
@@ -10982,24 +10997,24 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 166,
+  "rodadas": 167,
   "lidas_ok": 74,
   "dias_lista": 21,
   "candidatos": 168,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1118,
+    "n": 1128,
     "ultimo": "2026-12-18"
    }
   },
   "licoes": [
-   "17/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 6 tentativa(s) com formas diferentes",
    "17/12: HTTP 403 (bloqueio ao robô); outra forma de abrir resolveu",
    "17/12: achei a lista de vagas em http://www.fiergs.org.br/ → próxima vez abro direto",
    "18/12: HTTP 403 (bloqueio ao robô); outra forma de abrir resolveu",
    "18/12: achei a lista de vagas em https://www.fiergs.org.br/ → próxima vez abro direto",
-   "18/12: achei a lista de vagas em http://www.fiergs.org.br/ → próxima vez abro direto"
+   "18/12: achei a lista de vagas em http://www.fiergs.org.br/ → próxima vez abro direto",
+   "18/12: ainda falha (HTTP 403 (bloqueio ao robô)) depois de 10 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -11057,10 +11072,10 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 166,
-  "lidas_ok": 166,
+  "rodadas": 167,
+  "lidas_ok": 167,
   "dias_lista": 21,
-  "candidatos": 664,
+  "candidatos": 668,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
@@ -11131,14 +11146,14 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 167,
+  "rodadas": 168,
   "lidas_ok": 0,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1002,
+    "n": 1008,
     "ultimo": "2026-12-18"
    }
   },
@@ -11179,18 +11194,18 @@
    "2026-12-17",
    "2026-12-18"
   ],
-  "rodadas": 167,
+  "rodadas": 168,
   "lidas_ok": 0,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 667,
+    "n": 671,
     "ultimo": "2026-12-18"
    },
    "Endereço não existe (DNS)": {
-    "n": 334,
+    "n": 336,
     "ultimo": "2026-12-18"
    }
   },

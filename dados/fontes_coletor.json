@@ -236,6 +236,12 @@
    "desde": "2026-12-11"
   },
   {
+   "nome": "Michael Page – Rio Grande do Sul",
+   "url": "https://www.michaelpage.com.br/jobs/rio-grande-do-sul",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-18"
+  },
+  {
    "nome": "Morbach RH",
    "url": "https://morbachrh.com.br/vagas-de-emprego",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -246,6 +252,12 @@
    "url": "https://www.neotempus.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
+  },
+  {
+   "nome": "Page Executive",
+   "url": "https://www.pageexecutive.com",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-18"
   },
   {
    "nome": "Panvel",
@@ -270,12 +282,6 @@
    "url": "https://www.pontocurriculo.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
-  },
-  {
-   "nome": "Portal de Talentos Senior",
-   "url": "https://perto.portaldetalentos.senior.com.br/jobs",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-18"
   },
   {
    "nome": "Premium RH",
@@ -354,6 +360,12 @@
    "url": "https://fiergs.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
+  },
+  {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-18"
   },
   {
    "nome": "Solução Serviços Terceirizados e RH",
