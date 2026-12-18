@@ -350,12 +350,6 @@
    "desde": "2026-12-11"
   },
   {
-   "nome": "Signium Brasil",
-   "url": "https://www.signium.com.br",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-11"
-  },
-  {
    "nome": "Sistema FIERGS (Senai e Sesi)",
    "url": "https://fiergs.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -368,10 +362,22 @@
    "desde": "2026-12-18"
   },
   {
+   "nome": "Solucionare",
+   "url": "https://www.solucionare.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-18"
+  },
+  {
    "nome": "Solução Serviços Terceirizados e RH",
    "url": "https://www.solucaoservicos.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
+  },
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-18"
   },
   {
    "nome": "Talent Group",
