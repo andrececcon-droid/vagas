@@ -336,7 +336,7 @@ function auditoriaTexto(){var A=D.auditoria||{},L=[],S=D.saude||{},B=A.busca_abe
  var CL=A.coletor_local;ln("   Coletor do PC: "+(CL&&CL.existe?("último envio "+(CL.coletado_em||"?")+" · "+CL.recebidas+" enviadas · "+CL.aceitas+" aceitas · "+(Object.keys(CL.rejeitadas||{}).map(function(k){return k+" "+CL.rejeitadas[k]}).join(" · ")||"sem recusas")):"ainda não enviou nada"));
  ((CL&&CL.recusadas)||[]).slice(0,40).forEach(function(r){ln("      recusada: "+r.t+(r.e?" · "+r.e:"")+(r.l?" · "+r.l:"")+" · "+(r.f||"")+" — "+r.m)});
  ln("   Fontes paradas aguardando sua decisão: "+((A.fontes_paradas||[]).length)+((A.fontes_paradas||[]).slice(0,12).map(function(x){return "\n      parada: "+x.nome+" — "+(x.motivo||"")}).join("")));
- ln("   Bloqueios seus (nunca mais / link inválido) no aparelho: "+BLK.length+(A.bloqueadas_painel?" · retiradas pelo robô nesta rodada: "+A.bloqueadas_painel:""));
+ ln("   Bloqueios seus (nunca mais / link inválido) no aparelho: "+BLK.length+" · repetidas guardadas: "+REPL.length+" · enviado ao robô em: "+(function(){try{return localStorage.getItem("vagas_sinc_ts")||"nunca"}catch(e){return"?"}})()+(A.bloqueadas_painel?" · retiradas pelo robô nesta rodada: "+A.bloqueadas_painel:""));
  var ag=((A.agente||{}).lista||[]).length,inv=A.investigacao&&A.investigacao.resumo;
  ln("");ln("6) DECISÕES PENDENTES COM VOCÊ: sugestões do agente "+ag+(inv?" · investigação: apagar "+inv.apagar+", bloqueadas "+inv.bloqueada:"")+" · sites para spam "+(D.spam_dominios||[]).length);
  ((A.agente||{}).lista||[]).slice(0,8).forEach(function(x){ln("   - "+x.nome+": "+x.texto)});
@@ -396,7 +396,7 @@ function repMarcar(v){var s=kSolta(v)||("u:"+nrm(v.url)),o="",melhor=0;
  toast(o?"🔁 Marquei como repetida. O robô vai aprender com isso.":"🔁 Marquei como repetida (não achei a original aqui). O robô vai aprender.")}
 function repDesfazer(v){var s=kSolta(v)||("u:"+nrm(v.url));REPL=REPL.filter(function(r){return r.s!==s});repSave();ks(v).forEach(function(x){if(E[x]==="r")delete E[x]});salvar();draw();toast("Voltou para a lista.")}
 function falsaEnviar(){var m={textContent:""};if(!tok()){toast("🚩 Foi para Spam. Para o robô aprender, abra 🔎 Revisar › Enviar (ou salve o token na engrenagem ⚙).");return}
- ghPut("bloqueios.json",revBlocoJson(),m,function(ok){toast(ok?"🚩 Vaga falsa: foi para Spam e o robô vai aprender na próxima rodada.":"🚩 Foi para Spam neste aparelho. "+m.textContent)})}
+ enviarArq("bloqueios.json",revBlocoJson(),function(ok){toast(ok?"🚩 Vaga falsa: foi para Spam e o robô vai aprender na próxima rodada.":"🚩 Foi para Spam neste aparelho, mas não consegui avisar o robô (confira o token).")})}
 function falsaMarcar(vf){var urls=[vf.url].concat((vf.tambem||[]).map(function(x){return x.url}).filter(Boolean));
   urls.forEach(function(u,k){if(!BLK.some(function(z){return nrm(z.u||"")===nrm(u)}))BLK.push(k?{u:u,m:"falsa",em:hojeLocal()}:{u:u,t:vf.titulo,e:vf.empresa||"",c:vf.local||"",m:"falsa",em:hojeLocal()})});
   ks(vf).forEach(function(x){E[x]="z"});salvar();blkSave();draw();drawCand();falsaEnviar()}
@@ -417,13 +417,11 @@ function sdDraw(){repDraw();var el=$("sdbox");if(!el)return;var L=SD.slice();
 function sdJson(){return JSON.stringify(sdLista(),null,1)}
 document.addEventListener("click",function(e){if(e.target.id==="repcopy"){var s0=repJson();(navigator.clipboard?navigator.clipboard.writeText(s0):Promise.reject()).then(function(){$("repmsg").textContent="Copiado. Crie repetidas.json no GitHub e cole."}).catch(function(){prompt("Copie:",s0)});return}
  if(e.target.id==="repenv"){var t0=tok();if(!t0){$("repmsg").textContent="Salve o token na engrenagem ⚙ ou use “Copiar JSON”.";return}
-  var u0="https://api.github.com/repos/"+REPO+"/contents/repetidas.json",h0={"Authorization":"Bearer "+t0,"Accept":"application/vnd.github+json"};$("repmsg").textContent="Enviando...";
-  fetch(u0,{headers:h0}).then(function(r){return r.status==200?r.json():(r.status==404?{}:Promise.reject(r.status))}).then(function(cur){var c={message:"Vagas repetidas (painel)",content:btoa(unescape(encodeURIComponent(repJson())))};if(cur.sha)c.sha=cur.sha;return fetch(u0,{method:"PUT",headers:h0,body:JSON.stringify(c)})}).then(function(r){if(!r.ok)return Promise.reject(r.status);$("repmsg").textContent="Enviado. O robô aprende na próxima rodada."}).catch(function(c){$("repmsg").textContent="Não consegui enviar ("+c+"). Use “Copiar JSON”."});return}
+  $("repmsg").textContent="Enviando...";enviarArq("repetidas.json",repJson(),function(ok){$("repmsg").textContent=ok?"Enviado. O robô aprende na próxima rodada (o arquivo aparece no GitHub em ~1 min).":"Não consegui enviar. Use “Copiar JSON”."});return}
  var r=e.target.closest("[data-sdrm]");if(r){e.preventDefault();var d=r.getAttribute("data-sdrm");SD=SD.filter(function(x){return x!==d});sdSave();draw();return}
  if(e.target.id==="sdcopy"){var s=sdJson();(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){$("sdmsg").textContent="Copiado. Crie spam_dominios.json no GitHub e cole."}).catch(function(){prompt("Copie:",s)});return}
  if(e.target.id==="sdenv"){var t=tok();if(!t){$("sdmsg").textContent="Salve o token na engrenagem ⚙ ou use “Copiar JSON”.";return}
-  var url="https://api.github.com/repos/"+REPO+"/contents/spam_dominios.json",hd={"Authorization":"Bearer "+t,"Accept":"application/vnd.github+json"};$("sdmsg").textContent="Enviando...";
-  fetch(url,{headers:hd}).then(function(r){return r.status==200?r.json():(r.status==404?{}:Promise.reject(r.status))}).then(function(cur){var c={message:"Sites spam (painel)",content:btoa(unescape(encodeURIComponent(sdJson())))};if(cur.sha)c.sha=cur.sha;return fetch(url,{method:"PUT",headers:hd,body:JSON.stringify(c)})}).then(function(r){if(!r.ok)return Promise.reject(r.status);$("sdmsg").textContent="Enviado. O robô usa na próxima rodada."}).catch(function(c){$("sdmsg").textContent="Não consegui enviar ("+c+"). Use “Copiar JSON”."})}});
+  $("sdmsg").textContent="Enviando...";enviarArq("spam_dominios.json",sdJson(),function(ok){$("sdmsg").textContent=ok?"Enviado. O robô usa na próxima rodada.":"Não consegui enviar. Use “Copiar JSON”."})}});
 /* ---------- Revisar: vagas boas escondidas como repetida / não aplicável ---------- */
 function revLista(){var A=[];D.vagas.forEach(function(v,i){var s=vista(v);if((s==="r"||s==="n")&&!RVOK[ks(v)[0]]&&((v.nota||0)>=80||RVTODAS))A.push([v,i])});A.sort(function(a,b){return (b[0].nota||0)-(a[0].nota||0)});return A}
 function revOriginal(v){var s=kSolta(v),r=s&&REPM[s];if(!r||!r.o)return null;var w=null;D.vagas.forEach(function(x){if(!w&&nrm(x.url)===r.o&&x!==v)w=x});return w||{url:r.o,titulo:"(abrir a original)",empresa:""}}
@@ -444,6 +442,13 @@ function revHtml(){var A=revLista(),CL=(D.auditoria||{}).coletor_local||{},RC=CL
  if(BLK.length)h+='<details class="box" style="margin-top:12px"><summary><b>🚫 Bloqueadas por você ('+BLK.length+')</b></summary><div style="margin-top:8px">'+BLK.map(function(b,k){return '<div class="meta">• '+esc(b.t||b.u||"")+(b.e?' · '+esc(b.e):'')+' — '+(b.m==="link"?"link inválido":"nunca mais")+' <a href="#" data-bu="'+k+'">desfazer</a></div>'}).join("")+'</div></details>';
  return h}
 function revBlocoJson(){return JSON.stringify(BLK,null,1)}
+/* v19/12: o token do painel só tem permissão de Actions e não grava arquivo: sem isso os bloqueios/repetidas/spam nunca chegavam ao robô. Plano B: workflow salvar-aprendizado.yml grava o arquivo (compactado) */
+function hsh(t){var h=5381;for(var i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))|0;return String(h)}
+function gz64(txt){if(!window.CompressionStream)return Promise.resolve("RAW:"+btoa(unescape(encodeURIComponent(txt))));var cs=new CompressionStream("gzip"),w=cs.writable.getWriter();w.write(new TextEncoder().encode(txt));w.close();
+ return new Response(cs.readable).arrayBuffer().then(function(b){var a=new Uint8Array(b),s="";for(var i=0;i<a.length;i+=8192)s+=String.fromCharCode.apply(null,a.subarray(i,i+8192));return"GZ:"+btoa(s)})}
+function dispArq(nome,texto){return gz64(texto).then(function(d){return fetch("https://api.github.com/repos/"+REPO+"/actions/workflows/salvar-aprendizado.yml/dispatches",{method:"POST",headers:{Authorization:"Bearer "+tok(),Accept:"application/vnd.github+json"},body:JSON.stringify({ref:"main",inputs:{arquivo:nome,dados:d}})}).then(function(r){return r.status})})}
+function enviarArq(nome,texto,fim){ghPut(nome,texto,{textContent:""},function(ok){var fin=function(o){if(o){try{localStorage.setItem("vagas_sinc_"+nome,hsh(texto));localStorage.setItem("vagas_sinc_ts",new Date().toISOString())}catch(e){}}fim(o)};if(ok){fin(true);return}dispArq(nome,texto).then(function(st){fin(st===204)}).catch(function(){fin(false)})})}
+function sincAprend(){if(!tok())return;[["bloqueios.json",revBlocoJson()],["repetidas.json",repJson()],["spam_dominios.json",sdJson()]].forEach(function(p){if(!p[1]||p[1]==="[]")return;var k="";try{k=localStorage.getItem("vagas_sinc_"+p[0])||""}catch(e){}if(k===hsh(p[1]))return;enviarArq(p[0],p[1],function(o){if(o)toast("🧠 Enviei ao robô o que você decidiu ("+p[0].replace(".json","")+"). Ele aprende na próxima rodada.")})})}
 function ghPut(nome,texto,msg,fim){var t0=tok();if(!t0){msg.textContent="Salve o token na engrenagem ⚙ ou use “Copiar JSON”.";return}
  var u0="https://api.github.com/repos/"+REPO+"/contents/"+nome,h0={"Authorization":"Bearer "+t0,"Accept":"application/vnd.github+json"};
  fetch(u0,{headers:h0}).then(function(r){return r.status==200?r.json():(r.status==404?{}:Promise.reject(r.status))}).then(function(cur){var c={message:"Painel: "+nome,content:btoa(unescape(encodeURIComponent(texto)))};if(cur.sha)c.sha=cur.sha;return fetch(u0,{method:"PUT",headers:h0,body:JSON.stringify(c)})}).then(function(r){if(!r.ok)return Promise.reject(r.status);fim(true)}).catch(function(c){msg.textContent="Não consegui enviar ("+c+"). Use “Copiar JSON”.";fim(false)})}
@@ -457,7 +462,7 @@ function revClique(e){var u=e.target.closest("[data-bu]");if(u){e.preventDefault
 document.addEventListener("click",function(e){
  if(e.target.id==="rvtodas"){RVTODAS=e.target.checked;draw();return}
  if(e.target.id==="rvcopy"){var s0=revBlocoJson();(navigator.clipboard?navigator.clipboard.writeText(s0):Promise.reject()).then(function(){$("rvmsg").textContent="Copiado. Crie bloqueios.json no GitHub e cole."}).catch(function(){prompt("Copie:",s0)});return}
- if(e.target.id==="rvenv"){var m=$("rvmsg");m.textContent="Enviando...";ghPut("bloqueios.json",revBlocoJson(),m,function(ok1){if(!ok1)return;ghPut("repetidas.json",repJson(),m,function(ok2){if(ok2)m.textContent="Enviado. O robô aprende na próxima rodada."})});return}
+ if(e.target.id==="rvenv"){var m=$("rvmsg");m.textContent="Enviando...";enviarArq("bloqueios.json",revBlocoJson(),function(ok1){if(!ok1){m.textContent="Não consegui enviar. Use “Copiar JSON”.";return}enviarArq("repetidas.json",repJson(),function(ok2){m.textContent=ok2?"Enviado. O robô aprende na próxima rodada (o arquivo aparece no GitHub em ~1 min).":"Bloqueios enviados, mas as repetidas não. Tente de novo."})});return}
  var ir=e.target.closest("#irrev");if(ir){fm.value="rv";draw();window.scrollTo(0,0)}});
 $("lista").addEventListener("click",revClique);
 $("lista").addEventListener("click",cliqueCartao);$("lspam").addEventListener("click",cliqueCartao);
@@ -1041,7 +1046,7 @@ function acomp(t0){var n=0;(function ciclo(){n++;fetch(API+"/runs?per_page=5&eve
 up.addEventListener("click",function(){var t=tok();if(!t){$("cfg").hidden=false;toast("Cole o token do GitHub em Configurações.");return}if(G.url&&G.key)lerEmails(false);
  up.disabled=true;msg("Pedindo ao GitHub para buscar…");var t0=Date.now();
  fetch(API+"/dispatches",{method:"POST",headers:{Authorization:"Bearer "+t,Accept:"application/vnd.github+json"},body:JSON.stringify({ref:"main"})}).then(function(r){
-  if(r.status==204){msg("Busca iniciada. Pedindo também a coleta do Chrome…");acomp(t0);pedirChrome()}else{up.disabled=false;msg(r.status==401||r.status==403||r.status==404?"O token não funcionou (confira se tem permissão Actions: leitura e escrita).":"O GitHub recusou ("+r.status+").")}
+  if(r.status==204){msg("Busca iniciada. Pedindo também a coleta do Chrome…");acomp(t0);pedirChrome();sincAprend()}else{up.disabled=false;msg(r.status==401||r.status==403||r.status==404?"O token não funcionou (confira se tem permissão Actions: leitura e escrita).":"O GitHub recusou ("+r.status+").")}
  }).catch(function(){up.disabled=false;msg("Sem conexão com o GitHub.")})});
 
 /* ---------- início ---------- */
