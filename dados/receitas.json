@@ -211,55 +211,55 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-18T05:20:19.896Z",
+   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-19T05:21:31.677Z",
+   "corpo": "",
+   "vagas": 24,
+   "visto_em": "2026-12-19"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-19T05:21:32.525Z",
+   "corpo": "",
+   "vagas": 4,
+   "visto_em": "2026-12-19"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-19T05:21:33.019Z",
+   "corpo": "",
+   "vagas": 8,
+   "visto_em": "2026-12-19"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-19T05:21:33.596Z",
+   "corpo": "",
+   "vagas": 18,
+   "visto_em": "2026-12-19"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-19T05:21:34.126Z",
    "corpo": "",
    "vagas": 26,
-   "visto_em": "2026-12-18"
+   "visto_em": "2026-12-19"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-18T05:20:20.631Z",
+   "url": "https://api.remotar.com.br/timeline?page=7&firstFetchTs=2026-12-19T05:21:34.712Z",
    "corpo": "",
-   "vagas": 20,
-   "visto_em": "2026-12-18"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-18T05:20:21.039Z",
-   "corpo": "",
-   "vagas": 15,
-   "visto_em": "2026-12-18"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=7&firstFetchTs=2026-12-18T05:20:21.532Z",
-   "corpo": "",
-   "vagas": 20,
-   "visto_em": "2026-12-18"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=8&firstFetchTs=2026-12-18T05:20:22.003Z",
-   "corpo": "",
-   "vagas": 22,
-   "visto_em": "2026-12-18"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-18T05:20:48.419Z",
-   "corpo": "",
-   "vagas": 29,
-   "visto_em": "2026-12-18"
+   "vagas": 32,
+   "visto_em": "2026-12-19"
   }
  ],
  "www.avanterh.com.br": [

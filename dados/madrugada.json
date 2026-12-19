@@ -1,12 +1,12 @@
 {
- "quando": "18/12/2026 03:05",
- "testadas": 192,
- "abriram": 182,
+ "quando": "19/12/2026 02:56",
+ "testadas": 191,
+ "abriram": 180,
  "resolveram": [
   "Recrutei – Porto Alegre",
-  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
+  "Peopleware RH",
   "Efetivar",
   "Engenha",
   "BM Vagas",
@@ -34,16 +34,16 @@
   "Remotar (vagas remotas)",
   "Peopleware RH (site)",
   "Staff RH (site)",
+  "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
   "Vagas POA",
   "Grupo Selpe",
-  "RPO Talentos",
   "Talentos do Sul",
   "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
-  "Employer RH",
+  "Gruphet RH",
   "Humanos RH",
   "Rede Sul RH",
   "Hunt RH",
@@ -56,19 +56,19 @@
   "Hospital de Clínicas de Porto Alegre",
   "Santa Casa de Porto Alegre",
   "Hospital Ernesto Dornelles",
-  "Instituto de Cardiologia (ICFUC)",
   "Unisinos",
   "UniRitter",
-  "Sistema FIERGS (Senai e Sesi)",
   "Senac RS",
   "Sesc RS",
-  "Fecomércio-RS"
+  "Fecomércio-RS",
+  "CREA-RS",
+  "Sicredi"
  ],
  "sem_sucesso": [
   {
-   "nome": "Peopleware RH",
-   "url": "https://www.peoplewarerh.com.br/",
-   "erro": "HTTP 403 · 2 página(s) visitada(s) · lista: https://peopleware-recursos-humanos."
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Dinamiza RH",
@@ -81,14 +81,14 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Camilla Terra Consultoria",
-   "url": "https://grupocamillaterra.com.br/",
+   "nome": "Employer RH",
+   "url": "https://www.employer.com.br",
    "erro": "Demorou demais (timeout)"
   },
   {
-   "nome": "Gruphet RH",
-   "url": "https://rhgruppe.com.br/vagas",
-   "erro": "Demorou demais (timeout)"
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Panvel",
@@ -99,6 +99,11 @@
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "erro": "Endereço não existe (DNS)"
+  },
+  {
+   "nome": "Wyser (Gi Group)",
+   "url": "https://www.wyser.com.br",
+   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Seleção Humana RS",
@@ -118,13 +123,14 @@
  ],
  "resgatadas": 5,
  "abriram_sem_lista": 44,
- "caca_tentativas": 1582,
+ "caca_tentativas": 1549,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
   "Luandre RH",
   "Desenvolver RH",
   "ULBRA",
+  "Iguatemi Porto Alegre",
   "Flow Executive Finders",
   "Fortus Group RH",
   "Meta Recursos Humanos",
@@ -132,8 +138,8 @@
   "Talent Group"
  ],
  "modos": {
-  "direto": 80,
-  "cabecalho": 86,
-  "navegador": 6
+  "direto": 86,
+  "cabecalho": 81,
+  "navegador": 3
  }
 }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18",
+ "gerado_em": "2026-12-19",
  "fontes": [
   {
    "nome": "Abler",
@@ -182,6 +182,12 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Instituto de Cardiologia (ICFUC)",
+   "url": "https://www.cardiologia.org.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-19"
+  },
+  {
    "nome": "LHH Brasil",
    "url": "https://www.lhh.com/br/pt/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -252,12 +258,6 @@
    "url": "https://www.panvel.com/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
-  },
-  {
-   "nome": "Peopleware RH",
-   "url": "https://www.peoplewarerh.com.br/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-18"
   },
   {
    "nome": "Personal RH",
@@ -344,10 +344,22 @@
    "desde": "2026-12-11"
   },
   {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-19"
+  },
+  {
    "nome": "Solução Serviços Terceirizados e RH",
    "url": "https://www.solucaoservicos.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
+  },
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-19"
   },
   {
    "nome": "Talent Group",
