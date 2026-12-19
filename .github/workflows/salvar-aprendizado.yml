@@ -1,0 +1,60 @@
+name: Salvar o que o painel aprendeu
+# O painel (token só com permissão de Actions, que não grava arquivo) chama este workflow para entregar ao robô
+# os bloqueios, as vagas repetidas e os sites de spam que você decidiu. O robô lê esses arquivos na próxima rodada.
+on:
+  workflow_dispatch:
+    inputs:
+      arquivo:
+        description: "bloqueios.json, repetidas.json ou spam_dominios.json"
+        required: true
+      dados:
+        description: "conteúdo compactado (GZ:base64) ou simples (RAW:base64)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: salvar-aprendizado
+  cancel-in-progress: false
+
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir e gravar
+        env:
+          ARQUIVO: ${{ inputs.arquivo }}
+          DADOS: ${{ inputs.dados }}
+        run: |
+          python3 - <<'PY'
+          import os, sys, json, base64, gzip
+          nome = os.environ["ARQUIVO"].strip()
+          if nome not in ("bloqueios.json", "repetidas.json", "spam_dominios.json"):
+              sys.exit("arquivo não permitido: " + nome)
+          d = os.environ["DADOS"].strip()
+          modo, _, b64 = d.partition(":")
+          raw = base64.b64decode(b64)
+          if modo == "GZ":
+              raw = gzip.decompress(raw)
+          elif modo != "RAW":
+              sys.exit("formato desconhecido")
+          lista = json.loads(raw.decode("utf-8"))
+          if not isinstance(lista, list) or len(lista) > 5000:
+              sys.exit("conteúdo inválido (precisa ser uma lista com até 5000 itens)")
+          open(nome, "w", encoding="utf-8").write(json.dumps(lista, ensure_ascii=False, indent=1) + "\n")
+          print(nome, len(lista), "itens")
+          PY
+      - name: Guardar no GitHub
+        run: |
+          git config user.name "painel-aprendizado"
+          git config user.email "painel@users.noreply.github.com"
+          git add bloqueios.json repetidas.json spam_dominios.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -m "Painel: decisões suas para o robô (${{ inputs.arquivo }})"
+          for i in 1 2 3 4; do
+            if git push; then exit 0; fi
+            git pull --rebase -X theirs || true
+            sleep $((i*5))
+          done
+          exit 1
