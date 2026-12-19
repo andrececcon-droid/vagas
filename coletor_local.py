@@ -15,7 +15,7 @@ from pathlib import Path
 VALIDADE_DIAS = 5          # vaga não revista pelo coletor há mais que isso sai sozinha (a página pode ter sido encerrada)
 MAX_VAGAS = 600            # era 120: com o Chrome mandando 300+ vagas, as compatíveis depois da 120ª sumiam sem aviso
 MAX_LIDAS = 1500           # trava de segurança do arquivo (a extensão guarda até 500)
-LISTA_RE = re.compile(r"^\s*[\d.]+\s+vagas?\b|^\s*vagas?\s*:", re.I)      # "34 Vagas para…", "Vagas: controladoria…" = página de lista, não é vaga
+LISTA_RE = re.compile(r"^\s*[\d.]+\s+vagas?\b|^\s*vagas?\s*:|exemplos?\s+de\s+curr[ií]culo|modelos?\s+de\s+curr[ií]culo|perguntas\s+e\s+respostas|^\s*como\s+(?:ser|se\s+tornar)\b", re.I)      # "34 Vagas para…", "Vagas: controladoria…" = página de lista, não é vaga
 SO_RS_RE = re.compile(r"^\s*(?:rio grande do sul|rs)(?:\s*[,-]\s*(?:brasil|brazil|br))?\s*$", re.I)
 
 
@@ -106,7 +106,7 @@ def buscar(h, caminho, hoje):
         if LISTA_RE.search(titulo):
             nao("página de lista, não é vaga")
             continue
-        n = h["nivel"](titulo)
+        n = None if re.match(r"\s*aux\b\.?", titulo, re.I) else h["nivel"](titulo)      # "Aux. Administrativo" = Auxiliar
         if not n:
             nao("título não é cargo do perfil")
             continue
