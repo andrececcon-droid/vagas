@@ -211,55 +211,55 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-19T05:21:31.677Z",
+   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-20T05:20:20.410Z",
    "corpo": "",
-   "vagas": 24,
-   "visto_em": "2026-12-19"
+   "vagas": 27,
+   "visto_em": "2026-12-20"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-19T05:21:32.525Z",
+   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-20T05:20:21.208Z",
    "corpo": "",
-   "vagas": 4,
-   "visto_em": "2026-12-19"
+   "vagas": 6,
+   "visto_em": "2026-12-20"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-19T05:21:33.019Z",
+   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-20T05:20:21.636Z",
    "corpo": "",
-   "vagas": 8,
-   "visto_em": "2026-12-19"
+   "vagas": 7,
+   "visto_em": "2026-12-20"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-19T05:21:33.596Z",
+   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-20T05:20:22.233Z",
    "corpo": "",
-   "vagas": 18,
-   "visto_em": "2026-12-19"
+   "vagas": 19,
+   "visto_em": "2026-12-20"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-19T05:21:34.126Z",
+   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-20T05:20:22.893Z",
    "corpo": "",
-   "vagas": 26,
-   "visto_em": "2026-12-19"
+   "vagas": 22,
+   "visto_em": "2026-12-20"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=7&firstFetchTs=2026-12-19T05:21:34.712Z",
+   "url": "https://api.remotar.com.br/timeline?page=7&firstFetchTs=2026-12-20T05:20:23.394Z",
    "corpo": "",
-   "vagas": 32,
-   "visto_em": "2026-12-19"
+   "vagas": 30,
+   "visto_em": "2026-12-20"
   }
  ],
  "www.avanterh.com.br": [
@@ -343,12 +343,12 @@
  "ats.abler.com.br": [
   {
    "host": "ats.abler.com.br",
-   "pagina": "https://ats.abler.com.br/jobs/elg",
+   "pagina": "https://ats.abler.com.br/jobs/solucionare",
    "metodo": "GET",
-   "url": "https://ats.abler.com.br/api/company/v1/careers_pages/elg/vacancies?highlight=true&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
+   "url": "https://ats.abler.com.br/api/company/v1/careers_pages/solucionare/vacancies?per_page=10&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 4,
-   "visto_em": "2026-12-14"
+   "visto_em": "2026-12-20"
   },
   {
    "host": "ats.abler.com.br",
@@ -357,7 +357,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/lyx/vacancies?highlight=true&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 5,
-   "visto_em": "2026-12-14"
+   "visto_em": "2026-12-20"
   },
   {
    "host": "ats.abler.com.br",
@@ -365,8 +365,8 @@
    "metodo": "GET",
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/lyx/vacancies?per_page=5&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
-   "vagas": 10,
-   "visto_em": "2026-12-14"
+   "vagas": 6,
+   "visto_em": "2026-12-20"
   },
   {
    "host": "ats.abler.com.br",
@@ -375,7 +375,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/wit/vacancies?per_page=9&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 9,
-   "visto_em": "2026-12-14"
+   "visto_em": "2026-12-20"
   },
   {
    "host": "ats.abler.com.br",
@@ -384,7 +384,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/5251/vacancies?per_page=10&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 3,
-   "visto_em": "2026-12-14"
+   "visto_em": "2026-12-20"
   },
   {
    "host": "ats.abler.com.br",
@@ -393,7 +393,7 @@
    "url": "https://ats.abler.com.br/api/company/v1/careers_pages/5252/vacancies?per_page=10&highlight=false&include=team,company,area_of_formation,level_of_interest,area_of_interests,vacancies_benefits,vacancies_benefits.benefit,vacancies_languages,vacancies_languages.language,complementary_formations,vacancy_analysts,address,questions,questions.question_options,questions.candidate_questions,questions.candidate_questions.candidate_question_options",
    "corpo": "",
    "vagas": 5,
-   "visto_em": "2026-12-14"
+   "visto_em": "2026-12-20"
   }
  ],
  "vagas.manpowergroup.com.br": [

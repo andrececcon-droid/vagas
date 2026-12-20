@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19",
+ "gerado_em": "2026-12-20",
  "fontes": [
   {
    "nome": "Abler",
@@ -154,7 +154,7 @@
   {
    "nome": "Grêmio",
    "url": "https://www.gremio.net/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-11"
   },
   {
@@ -180,12 +180,6 @@
    "url": "https://www.innovarecursoshumanos.com.br/#oportunidades",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
-  },
-  {
-   "nome": "Instituto de Cardiologia (ICFUC)",
-   "url": "https://www.cardiologia.org.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-19"
   },
   {
    "nome": "LHH Brasil",
@@ -242,12 +236,6 @@
    "desde": "2026-12-11"
   },
   {
-   "nome": "Mindsearch",
-   "url": "https://www.mindsearch.com.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-19"
-  },
-  {
    "nome": "Morbach RH",
    "url": "https://morbachrh.com.br/vagas-de-emprego",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -264,6 +252,12 @@
    "url": "https://www.panvel.com/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Personal RH",
+   "url": "https://personalrh.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-20"
   },
   {
    "nome": "Ponto Currículo",
@@ -326,12 +320,6 @@
    "desde": "2026-12-10"
   },
   {
-   "nome": "Seleção Humana RS",
-   "url": "https://umana.selecty.com.br/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-15"
-  },
-  {
    "nome": "Ser Recursos Humanos",
    "url": "https://serrh.com/vagas",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -344,10 +332,22 @@
    "desde": "2026-12-11"
   },
   {
+   "nome": "Solucionare",
+   "url": "https://www.solucionare.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-20"
+  },
+  {
    "nome": "Solução Serviços Terceirizados e RH",
    "url": "https://www.solucaoservicos.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
+  },
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-20"
   },
   {
    "nome": "Talent Group",
