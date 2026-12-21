@@ -1,7 +1,7 @@
 {
- "quando": "20/12/2026 03:08",
+ "quando": "21/12/2026 03:07",
  "testadas": 190,
- "abriram": 176,
+ "abriram": 178,
  "resolveram": [
   "Recrutei – Porto Alegre",
   "Randstad",
@@ -32,15 +32,15 @@
   "ManpowerGroup Brasil",
   "Sólides Vagas (portal)",
   "Remotar (vagas remotas)",
+  "Peopleware RH (site)",
   "Staff RH (site)",
   "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
-  "Vagas POA",
   "Grupo Selpe",
   "Talentos do Sul",
+  "CIEE-RS",
   "Randstad Brasil (POA)",
-  "Gi Group Brasil",
   "Employer RH",
   "Gruphet RH",
   "Humanos RH",
@@ -62,7 +62,7 @@
   "Fecomércio-RS",
   "CREA-RS",
   "Sicredi",
-  "BRDE"
+  "Cresol"
  ],
  "sem_sucesso": [
   {
@@ -76,18 +76,13 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Peopleware RH (site)",
-   "url": "https://www.peoplewarerh.com.br/vagas",
-   "erro": "HTTP 429 (bloqueio ao robô)"
-  },
-  {
    "nome": "Personal RH",
    "url": "https://personalrh.selecty.com.br/",
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "CIEE-RS",
-   "url": "https://www.cieers.org.br",
+   "nome": "Gi Group Brasil",
+   "url": "https://www.gigroup.com.br",
    "erro": "Demorou demais (timeout)"
   },
   {
@@ -111,24 +106,14 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Grêmio",
-   "url": "https://www.gremio.net/",
+   "nome": "Conexão RH Porto Alegre",
+   "url": "https://www.conexaorh.com.br",
+   "erro": "HTTP 409"
+  },
+  {
+   "nome": "Seleção Humana RS",
+   "url": "https://umana.selecty.com.br/",
    "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "Evermonte Executive Search",
-   "url": "https://evermonte.com",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Wyser (Gi Group)",
-   "url": "https://www.wyser.com.br",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Target Recursos Humanos",
-   "url": "https://www.targetrh.com.br",
-   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -142,26 +127,26 @@
   }
  ],
  "resgatadas": 5,
- "abriram_sem_lista": 42,
- "caca_tentativas": 1483,
+ "abriram_sem_lista": 44,
+ "caca_tentativas": 1549,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
+  "Vagas POA",
   "Luandre RH",
   "Desenvolver RH",
   "ULBRA",
   "Sistema FIERGS (Senai e Sesi)",
+  "BRDE",
   "Iguatemi Porto Alegre",
   "Flow Executive Finders",
   "Fortus Group RH",
-  "Meta Recursos Humanos",
   "Experis Brasil",
-  "Talent Group",
-  "Solucionare"
+  "Talent Group"
  ],
  "modos": {
-  "direto": 84,
   "cabecalho": 79,
+  "direto": 85,
   "navegador": 3
  }
 }
