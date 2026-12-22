@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21",
+ "gerado_em": "2026-12-22",
  "fontes": [
   {
    "nome": "Abler",
@@ -44,6 +44,12 @@
    "desde": "2026-12-11"
   },
   {
+   "nome": "Base RH",
+   "url": "https://baserh.net/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-22"
+  },
+  {
    "nome": "BRDE",
    "url": "https://brde.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -86,6 +92,18 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Employer RH",
+   "url": "https://employer.com/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-22"
+  },
+  {
+   "nome": "Evermonte Executive Search",
+   "url": "https://evermonte.com",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-22"
+  },
+  {
    "nome": "Exclusiva RH",
    "url": "https://www.exclusivarh.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -118,7 +136,7 @@
   {
    "nome": "Feevale",
    "url": "https://feevale.br/oportunidades",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
   },
   {
@@ -136,18 +154,6 @@
   {
    "nome": "Funcional RH",
    "url": "https://funcionalrh.com/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-11"
-  },
-  {
-   "nome": "Gi Group Brasil",
-   "url": "https://www.gigroup.com.br",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-21"
-  },
-  {
-   "nome": "Grupo Cia de Talentos",
-   "url": "https://www.ciadetalentos.com.br/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
   },

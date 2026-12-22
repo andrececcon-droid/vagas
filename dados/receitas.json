@@ -211,24 +211,6 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-21T05:20:55.530Z",
-   "corpo": "",
-   "vagas": 29,
-   "visto_em": "2026-12-21"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-21T05:20:56.455Z",
-   "corpo": "",
-   "vagas": 7,
-   "visto_em": "2026-12-21"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
    "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-21T05:20:57.398Z",
    "corpo": "",
    "vagas": 6,
@@ -260,18 +242,27 @@
    "corpo": "",
    "vagas": 20,
    "visto_em": "2026-12-21"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-22T05:19:48.619Z",
+   "corpo": "",
+   "vagas": 25,
+   "visto_em": "2026-12-22"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-22T05:20:20.254Z",
+   "corpo": "",
+   "vagas": 25,
+   "visto_em": "2026-12-22"
   }
  ],
  "www.avanterh.com.br": [
-  {
-   "host": "www.avanterh.com.br",
-   "pagina": "https://www.avanterh.com.br",
-   "metodo": "GET",
-   "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%2214bcded7-0066-7c35-14d7-466cb3f09103%22%3A%221335%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.TextInputAutoFillFix%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.customImageDomain%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.isClassNameToRootEnabledNext%2C.splitSlotSelectors%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useWowImageInFastGallery%2CmenuDropdownHugContent%2CplatformGhostSlotChildren%2CtpaBrandFonts&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5711.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.avanterh.net&fileId=8a4262bf.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=true&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=true&language=pt&locale=pt-br&metaSiteId=31ff26ed-97cc-449c-bc7c-83bbcc803298&module=thunderbolt-platform&originalLanguage=pt&pageId=d54b3e_024ac2f423c1a1fb564afc09857605f3_10629.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15723.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15723.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=6dfe740b-f7af-4f4f-b128-78fe56e4cb80&siteRevision=10629&staticHTMLComponentUrl=https%3A%2F%2Fwww-avanterh-net.filesusr.com%2F&viewMode=desktop",
-   "corpo": "",
-   "vagas": 14,
-   "visto_em": "2026-12-09"
-  },
   {
    "host": "www.avanterh.com.br",
    "pagina": "https://www.avanterh.com.br",
@@ -316,6 +307,15 @@
    "corpo": "",
    "vagas": 14,
    "visto_em": "2026-12-18"
+  },
+  {
+   "host": "www.avanterh.com.br",
+   "pagina": "https://www.avanterh.com.br",
+   "metodo": "GET",
+   "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%2214bcded7-0066-7c35-14d7-466cb3f09103%22%3A%221335%22%7D&beckyExperiments=.DatePickerPortal%2C.FreemiumBannerOdeditor%2C.TextInputAutoFillFix%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.splitSlotSelectors%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useWowImageInFastGallery%2CmenuDropdownHugContent%2CplatformGhostSlotChildren%2CtpaBrandFonts&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5721.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.avanterh.net&fileId=a93dc6ce.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=true&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=true&language=pt&locale=pt-br&metaSiteId=31ff26ed-97cc-449c-bc7c-83bbcc803298&module=thunderbolt-platform&originalLanguage=pt&pageId=d54b3e_98e293bf4412a55d5bd94c7864529c29_10674.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15761.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15761.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=6dfe740b-f7af-4f4f-b128-78fe56e4cb80&siteRevision=10674&staticHTMLComponentUrl=https%3A%2F%2Fwww-avanterh-net.filesusr.com%2F&viewMode=desktop",
+   "corpo": "",
+   "vagas": 14,
+   "visto_em": "2026-12-22"
   }
  ],
  "safehire.doc9hub.com": [
@@ -456,6 +456,62 @@
    "corpo": "",
    "vagas": 4,
    "visto_em": "2026-12-15"
+  }
+ ],
+ "evermonte.com": [
+  {
+   "host": "evermonte.com",
+   "pagina": "https://evermonte.com/recrutamento-executivo-campinas/",
+   "metodo": "GET",
+   "url": "https://4gu72y2m.api.sanity.io/v2025-02-19/data/query/production?query=*%5B_type+%3D%3D+%22post%22+%26%26+slug.current+in+%5B%24slug%2C+%24encodedSlug%5D%5D%5B0%5D%7B%0A++%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%2C%0A++modifiedAt%2C%0A++%22body%22%3A+body%5B%5D%7B...%2C+_type+%3D%3D+%22image%22+%3D%3E+%7B%22url%22%3A+asset-%3Eurl%2C+alt%2C+caption%7D%7D%2C%0A++legacyHtml%2C%0A++seo%2C%0A++%22author%22%3A+author-%3E%7Bname%2C+%22slug%22%3A+slug.current%2C+%22photo%22%3A+photo.asset-%3Eurl%7D%2C%0A++%22topics%22%3A+*%5B_type+%3D%3D+%22category%22+%26%26+internal+%21%3D+true%5D+%7C+order%28title+asc%29+%7Btitle%2C+%22slug%22%3A+slug.current%7D%2C%0A++%22related%22%3A+*%5B%0A++++_type+%3D%3D+%22post%22+%26%26+_id+%21%3D+%5E._id+%26%26+defined%28slug.current%29+%26%26%0A++++count%28categories%5B%40._ref+in+%5E.categories%5B%5D._ref%5D%29+%3E+0%0A++%5D+%7C+order%28publishedAt+desc%29%5B0...4%5D+%7B%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%7D%0A%7D&%24slug=%22recrutamento-executivo-campinas%22&%24encodedSlug=%22recrutamento-executivo-campinas%22&returnQuery=false&perspective=published",
+   "corpo": "",
+   "vagas": 4,
+   "visto_em": "2026-12-22"
+  },
+  {
+   "host": "evermonte.com",
+   "pagina": "https://evermonte.com/recrutamento-executivo-centro-oeste/",
+   "metodo": "GET",
+   "url": "https://4gu72y2m.api.sanity.io/v2025-02-19/data/query/production?query=*%5B_type+%3D%3D+%22post%22+%26%26+slug.current+in+%5B%24slug%2C+%24encodedSlug%5D%5D%5B0%5D%7B%0A++%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%2C%0A++modifiedAt%2C%0A++%22body%22%3A+body%5B%5D%7B...%2C+_type+%3D%3D+%22image%22+%3D%3E+%7B%22url%22%3A+asset-%3Eurl%2C+alt%2C+caption%7D%7D%2C%0A++legacyHtml%2C%0A++seo%2C%0A++%22author%22%3A+author-%3E%7Bname%2C+%22slug%22%3A+slug.current%2C+%22photo%22%3A+photo.asset-%3Eurl%7D%2C%0A++%22topics%22%3A+*%5B_type+%3D%3D+%22category%22+%26%26+internal+%21%3D+true%5D+%7C+order%28title+asc%29+%7Btitle%2C+%22slug%22%3A+slug.current%7D%2C%0A++%22related%22%3A+*%5B%0A++++_type+%3D%3D+%22post%22+%26%26+_id+%21%3D+%5E._id+%26%26+defined%28slug.current%29+%26%26%0A++++count%28categories%5B%40._ref+in+%5E.categories%5B%5D._ref%5D%29+%3E+0%0A++%5D+%7C+order%28publishedAt+desc%29%5B0...4%5D+%7B%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%7D%0A%7D&%24slug=%22recrutamento-executivo-centro-oeste%22&%24encodedSlug=%22recrutamento-executivo-centro-oeste%22&returnQuery=false&perspective=published",
+   "corpo": "",
+   "vagas": 4,
+   "visto_em": "2026-12-22"
+  },
+  {
+   "host": "evermonte.com",
+   "pagina": "https://evermonte.com/recrutamento-executivo-santa-catarina/",
+   "metodo": "GET",
+   "url": "https://4gu72y2m.api.sanity.io/v2025-02-19/data/query/production?query=*%5B_type+%3D%3D+%22post%22+%26%26+slug.current+in+%5B%24slug%2C+%24encodedSlug%5D%5D%5B0%5D%7B%0A++%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%2C%0A++modifiedAt%2C%0A++%22body%22%3A+body%5B%5D%7B...%2C+_type+%3D%3D+%22image%22+%3D%3E+%7B%22url%22%3A+asset-%3Eurl%2C+alt%2C+caption%7D%7D%2C%0A++legacyHtml%2C%0A++seo%2C%0A++%22author%22%3A+author-%3E%7Bname%2C+%22slug%22%3A+slug.current%2C+%22photo%22%3A+photo.asset-%3Eurl%7D%2C%0A++%22topics%22%3A+*%5B_type+%3D%3D+%22category%22+%26%26+internal+%21%3D+true%5D+%7C+order%28title+asc%29+%7Btitle%2C+%22slug%22%3A+slug.current%7D%2C%0A++%22related%22%3A+*%5B%0A++++_type+%3D%3D+%22post%22+%26%26+_id+%21%3D+%5E._id+%26%26+defined%28slug.current%29+%26%26%0A++++count%28categories%5B%40._ref+in+%5E.categories%5B%5D._ref%5D%29+%3E+0%0A++%5D+%7C+order%28publishedAt+desc%29%5B0...4%5D+%7B%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%7D%0A%7D&%24slug=%22recrutamento-executivo-santa-catarina%22&%24encodedSlug=%22recrutamento-executivo-santa-catarina%22&returnQuery=false&perspective=published",
+   "corpo": "",
+   "vagas": 4,
+   "visto_em": "2026-12-22"
+  },
+  {
+   "host": "evermonte.com",
+   "pagina": "https://evermonte.com/recrutamento-executivo-interior-sao-paulo/",
+   "metodo": "GET",
+   "url": "https://4gu72y2m.api.sanity.io/v2025-02-19/data/query/production?query=*%5B_type+%3D%3D+%22post%22+%26%26+slug.current+in+%5B%24slug%2C+%24encodedSlug%5D%5D%5B0%5D%7B%0A++%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%2C%0A++modifiedAt%2C%0A++%22body%22%3A+body%5B%5D%7B...%2C+_type+%3D%3D+%22image%22+%3D%3E+%7B%22url%22%3A+asset-%3Eurl%2C+alt%2C+caption%7D%7D%2C%0A++legacyHtml%2C%0A++seo%2C%0A++%22author%22%3A+author-%3E%7Bname%2C+%22slug%22%3A+slug.current%2C+%22photo%22%3A+photo.asset-%3Eurl%7D%2C%0A++%22topics%22%3A+*%5B_type+%3D%3D+%22category%22+%26%26+internal+%21%3D+true%5D+%7C+order%28title+asc%29+%7Btitle%2C+%22slug%22%3A+slug.current%7D%2C%0A++%22related%22%3A+*%5B%0A++++_type+%3D%3D+%22post%22+%26%26+_id+%21%3D+%5E._id+%26%26+defined%28slug.current%29+%26%26%0A++++count%28categories%5B%40._ref+in+%5E.categories%5B%5D._ref%5D%29+%3E+0%0A++%5D+%7C+order%28publishedAt+desc%29%5B0...4%5D+%7B%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%7D%0A%7D&%24slug=%22recrutamento-executivo-interior-sao-paulo%22&%24encodedSlug=%22recrutamento-executivo-interior-sao-paulo%22&returnQuery=false&perspective=published",
+   "corpo": "",
+   "vagas": 4,
+   "visto_em": "2026-12-22"
+  },
+  {
+   "host": "evermonte.com",
+   "pagina": "https://evermonte.com/tendencias-de-recrutamento-executivo-para-2022/",
+   "metodo": "GET",
+   "url": "https://4gu72y2m.api.sanity.io/v2025-02-19/data/query/production?query=*%5B_type+%3D%3D+%22post%22+%26%26+slug.current+in+%5B%24slug%2C+%24encodedSlug%5D%5D%5B0%5D%7B%0A++%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%2C%0A++modifiedAt%2C%0A++%22body%22%3A+body%5B%5D%7B...%2C+_type+%3D%3D+%22image%22+%3D%3E+%7B%22url%22%3A+asset-%3Eurl%2C+alt%2C+caption%7D%7D%2C%0A++legacyHtml%2C%0A++seo%2C%0A++%22author%22%3A+author-%3E%7Bname%2C+%22slug%22%3A+slug.current%2C+%22photo%22%3A+photo.asset-%3Eurl%7D%2C%0A++%22topics%22%3A+*%5B_type+%3D%3D+%22category%22+%26%26+internal+%21%3D+true%5D+%7C+order%28title+asc%29+%7Btitle%2C+%22slug%22%3A+slug.current%7D%2C%0A++%22related%22%3A+*%5B%0A++++_type+%3D%3D+%22post%22+%26%26+_id+%21%3D+%5E._id+%26%26+defined%28slug.current%29+%26%26%0A++++count%28categories%5B%40._ref+in+%5E.categories%5B%5D._ref%5D%29+%3E+0%0A++%5D+%7C+order%28publishedAt+desc%29%5B0...4%5D+%7B%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%7D%0A%7D&%24slug=%22tendencias-de-recrutamento-executivo-para-2022%22&%24encodedSlug=%22tendencias-de-recrutamento-executivo-para-2022%22&returnQuery=false&perspective=published",
+   "corpo": "",
+   "vagas": 4,
+   "visto_em": "2026-12-22"
+  },
+  {
+   "host": "evermonte.com",
+   "pagina": "https://evermonte.com/recrutamento-executivo-interior-rio-grande-do-sul/",
+   "metodo": "GET",
+   "url": "https://4gu72y2m.api.sanity.io/v2025-02-19/data/query/production?query=*%5B_type+%3D%3D+%22post%22+%26%26+slug.current+in+%5B%24slug%2C+%24encodedSlug%5D%5D%5B0%5D%7B%0A++%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%2C%0A++modifiedAt%2C%0A++%22body%22%3A+body%5B%5D%7B...%2C+_type+%3D%3D+%22image%22+%3D%3E+%7B%22url%22%3A+asset-%3Eurl%2C+alt%2C+caption%7D%7D%2C%0A++legacyHtml%2C%0A++seo%2C%0A++%22author%22%3A+author-%3E%7Bname%2C+%22slug%22%3A+slug.current%2C+%22photo%22%3A+photo.asset-%3Eurl%7D%2C%0A++%22topics%22%3A+*%5B_type+%3D%3D+%22category%22+%26%26+internal+%21%3D+true%5D+%7C+order%28title+asc%29+%7Btitle%2C+%22slug%22%3A+slug.current%7D%2C%0A++%22related%22%3A+*%5B%0A++++_type+%3D%3D+%22post%22+%26%26+_id+%21%3D+%5E._id+%26%26+defined%28slug.current%29+%26%26%0A++++count%28categories%5B%40._ref+in+%5E.categories%5B%5D._ref%5D%29+%3E+0%0A++%5D+%7C+order%28publishedAt+desc%29%5B0...4%5D+%7B%0A++%22id%22%3A+_id%2C%0A++title%2C%0A++%22slug%22%3A+slug.current%2C%0A++excerpt%2C%0A++publishedAt%2C%0A++%22image%22%3A+featuredImage.asset-%3Eurl%2C%0A++%22imageAlt%22%3A+featuredImage.alt%2C%0A++%22categories%22%3A+categories%5B%5D-%3E%7Btitle%2C+%22slug%22%3A+slug.current%7D%0A%7D%0A%7D&%24slug=%22recrutamento-executivo-interior-rio-grande-do-sul%22&%24encodedSlug=%22recrutamento-executivo-interior-rio-grande-do-sul%22&returnQuery=false&perspective=published",
+   "corpo": "",
+   "vagas": 4,
+   "visto_em": "2026-12-22"
   }
  ]
 }

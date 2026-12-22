@@ -1,5 +1,5 @@
 {
- "quando": "21/12/2026 03:07",
+ "quando": "22/12/2026 02:55",
  "testadas": 190,
  "abriram": 178,
  "resolveram": [
@@ -30,6 +30,7 @@
   "INTRA",
   "Adecco Brasil",
   "ManpowerGroup Brasil",
+  "Grupo Cia de Talentos",
   "Sólides Vagas (portal)",
   "Remotar (vagas remotas)",
   "Peopleware RH (site)",
@@ -41,7 +42,7 @@
   "Talentos do Sul",
   "CIEE-RS",
   "Randstad Brasil (POA)",
-  "Employer RH",
+  "Gi Group Brasil",
   "Gruphet RH",
   "Humanos RH",
   "Rede Sul RH",
@@ -61,8 +62,7 @@
   "Sesc RS",
   "Fecomércio-RS",
   "CREA-RS",
-  "Sicredi",
-  "Cresol"
+  "Sicredi"
  ],
  "sem_sucesso": [
   {
@@ -81,19 +81,19 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Gi Group Brasil",
-   "url": "https://www.gigroup.com.br",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
    "nome": "Wide",
    "url": "https://wide.works/",
    "erro": "Demorou demais (timeout)"
   },
   {
-   "nome": "Banrisul",
-   "url": "https://www.banrisul.com.br/",
-   "erro": "Demorou demais (timeout)"
+   "nome": "Feevale",
+   "url": "https://feevale.br/oportunidades",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
+   "nome": "Badesul",
+   "url": "https://www.badesul.com.br/",
+   "erro": "Conexão recusada"
   },
   {
    "nome": "Panvel",
@@ -106,9 +106,9 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Conexão RH Porto Alegre",
-   "url": "https://www.conexaorh.com.br",
-   "erro": "HTTP 409"
+   "nome": "Fortus Group RH",
+   "url": "https://www.fortus.com.br",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Seleção Humana RS",
@@ -127,26 +127,28 @@
   }
  ],
  "resgatadas": 5,
- "abriram_sem_lista": 44,
- "caca_tentativas": 1549,
+ "abriram_sem_lista": 45,
+ "caca_tentativas": 1583,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
   "Vagas POA",
   "Luandre RH",
+  "Employer RH",
+  "Base RH",
   "Desenvolver RH",
   "ULBRA",
   "Sistema FIERGS (Senai e Sesi)",
   "BRDE",
   "Iguatemi Porto Alegre",
   "Flow Executive Finders",
-  "Fortus Group RH",
+  "Meta Recursos Humanos",
   "Experis Brasil",
   "Talent Group"
  ],
  "modos": {
-  "cabecalho": 79,
-  "direto": 85,
-  "navegador": 3
+  "direto": 81,
+  "cabecalho": 85,
+  "navegador": 2
  }
 }
