@@ -2203,7 +2203,7 @@
    "2026-12-22"
   ],
   "tentativas": 32,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 4,
   "dominio": "registrado",
@@ -2215,6 +2215,7 @@
   ],
   "url": "https://www.badesul.com.br/",
   "v": 2,
-  "ultima": "2026-12-22"
+  "ultima": "2026-12-22",
+  "viva_em": "2026-12-22"
  }
 }
