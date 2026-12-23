@@ -760,7 +760,7 @@
   "ultima": "2026-12-23",
   "url_viva": "https://rhestrategico.com/",
   "v": 2,
-  "viva_em": "2026-12-22"
+  "viva_em": "2026-12-23"
  },
  "Premium RH": {
   "primeira": "2026-12-04",
@@ -2259,7 +2259,7 @@
    "2026-12-23"
   ],
   "tentativas": 14,
-  "viva": false,
+  "viva": true,
   "bloqueia": false,
   "dns_ok": 8,
   "dominio": null,
@@ -2271,6 +2271,7 @@
   ],
   "url": "https://flowef.com.br/trabalhe-conosco/",
   "v": 2,
-  "ultima": "2026-12-23"
+  "ultima": "2026-12-23",
+  "viva_em": "2026-12-23"
  }
 }
