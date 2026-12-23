@@ -1,6 +1,18 @@
 {
- "gerado": "22/12/2026 14:34",
+ "gerado": "23/12/2026 14:22",
  "agora": {
+  "quando": "23/12/2026 14:22",
+  "vagas": 78,
+  "reais": 70,
+  "boas": 37,
+  "fontes": 192,
+  "fontes_ok": 15,
+  "falhou": 7,
+  "sem_lista": 3,
+  "velhas": 0,
+  "resgatadas": 2
+ },
+ "anterior": {
   "quando": "22/12/2026 14:34",
   "vagas": 79,
   "reais": 71,
@@ -12,31 +24,7 @@
   "velhas": 0,
   "resgatadas": 2
  },
- "anterior": {
-  "quando": "21/12/2026 16:14",
-  "vagas": 73,
-  "reais": 65,
-  "boas": 34,
-  "fontes": 194,
-  "fontes_ok": 14,
-  "falhou": 7,
-  "sem_lista": 3,
-  "velhas": 0,
-  "resgatadas": 2
- },
  "evolucao": [
-  {
-   "quando": "11/12/2026 08:15",
-   "vagas": 129,
-   "reais": 108,
-   "boas": 61,
-   "fontes": 257,
-   "fontes_ok": 20,
-   "falhou": 7,
-   "sem_lista": 2,
-   "velhas": 13,
-   "resgatadas": 3
-  },
   {
    "quando": "11/12/2026 08:26",
    "vagas": 127,
@@ -192,12 +180,24 @@
    "sem_lista": 3,
    "velhas": 0,
    "resgatadas": 2
+  },
+  {
+   "quando": "23/12/2026 14:22",
+   "vagas": 78,
+   "reais": 70,
+   "boas": 37,
+   "fontes": 192,
+   "fontes_ok": 15,
+   "falhou": 7,
+   "sem_lista": 3,
+   "velhas": 0,
+   "resgatadas": 2
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
-   "vagas": 38,
+   "vagas": 37,
    "boas": 21,
    "velhas": 0
   },
@@ -244,23 +244,23 @@
    "velhas": 0
   },
   {
-   "fonte": "RPO Talentos",
+   "fonte": "Page Executive",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 14,
+  "OK, com vagas compatíveis": 15,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 29,
+  "Carregou, sem vaga compatível hoje": 27,
+  "Falhou": 7,
   "Carregou, vagas já listadas por outra fonte": 5,
   "Carregou sem lista de vagas (JavaScript ou login)": 4,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 116,
-  "Falhou": 5,
+  "Não rodou (ritmo): descansa de dia": 115,
   "Não achou a lista de vagas (ficou na página inicial)": 3,
-  "Carregou, vagas descartadas pelos filtros": 9,
+  "Carregou, vagas descartadas pelos filtros": 8,
   "Abriu a página, mas sem nenhuma vaga listada": 1
  },
  "consertar": [
@@ -277,6 +277,13 @@
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "grupo": "Favorita",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "VIP Desenvolvimento Humano",
@@ -319,6 +326,13 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -327,11 +341,11 @@
    "boas": 5
   },
   "Coordenador adm-financeiro": {
-   "vagas": 8,
+   "vagas": 7,
    "boas": 5
   },
   "Controller / Controladoria": {
-   "vagas": 25,
+   "vagas": 24,
    "boas": 16
   },
   "FP&A / planejamento financeiro": {
@@ -339,7 +353,7 @@
    "boas": 3
   },
   "CFO / Diretor financeiro": {
-   "vagas": 1,
+   "vagas": 2,
    "boas": 0
   },
   "Analista pleno/sênior": {
@@ -351,9 +365,9 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "8 das 79 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 71 vagas reais hoje.",
-  "30 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "5 fontes falharam e 3 ficaram na página inicial de 193: é aqui que a busca mais perde vagas.",
+  "8 das 78 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 70 vagas reais hoje.",
+  "31 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "7 fontes falharam e 3 ficaram na página inicial de 192: é aqui que a busca mais perde vagas.",
   "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Talenses Group."
  ],
  "velhas": []
