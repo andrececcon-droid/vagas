@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "fontes": [
   {
    "nome": "Abler",
@@ -40,7 +40,7 @@
   {
    "nome": "Base RH",
    "url": "https://baserh.com/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
   },
   {
@@ -98,12 +98,6 @@
    "desde": "2026-12-22"
   },
   {
-   "nome": "Evermonte Executive Search",
-   "url": "https://evermonte.com",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-22"
-  },
-  {
    "nome": "Exclusiva RH",
    "url": "https://www.exclusivarh.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -136,7 +130,7 @@
   {
    "nome": "Feevale",
    "url": "https://feevale.br/oportunidades",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
   },
   {
@@ -198,6 +192,12 @@
    "url": "https://www.innovarecursoshumanos.com.br/#oportunidades",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Instituto de Cardiologia (ICFUC)",
+   "url": "https://www.cardiologia.org.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-23"
   },
   {
    "nome": "LHH Brasil",
@@ -270,6 +270,12 @@
    "url": "https://www.panvel.com/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Peopleware RH (site)",
+   "url": "https://www.peoplewarerh.com.br/vagas",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-23"
   },
   {
    "nome": "Personal RH",
@@ -366,12 +372,6 @@
    "url": "https://staffrh.selecty.com.br/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-22"
-  },
-  {
-   "nome": "Talent Group",
-   "url": "https://www.talentgroup.com.br",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-15"
   },
   {
    "nome": "Talent.com Brasil – controller – Porto Alegre",
