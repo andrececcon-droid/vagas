@@ -727,8 +727,8 @@
   "rodadas": 223,
   "lidas_ok": 184,
   "dias_lista": 21,
-  "candidatos": 658803,
-  "aceitos": 413,
+  "candidatos": 658750,
+  "aceitos": 412,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
     "n": 1,
@@ -12439,9 +12439,9 @@
    "2026-12-23"
   ],
   "rodadas": 219,
-  "lidas_ok": 34,
+  "lidas_ok": 35,
   "dias_lista": 22,
-  "candidatos": 582,
+  "candidatos": 600,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {

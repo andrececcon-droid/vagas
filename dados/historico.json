@@ -8123,7 +8123,7 @@
    "fontes_ok": 42
   },
   {
-   "quando": "23/12/2026 16:14",
+   "quando": "23/12/2026 16:21",
    "vagas": 78,
    "fontes_ok": 43
   }
@@ -8207,8 +8207,8 @@
    "falhas": 0,
    "tentou": "2026-12-23",
    "rodadas": 274,
-   "vagas_total": 16,
-   "ultima_vaga": "2026-12-23",
+   "vagas_total": 15,
+   "ultima_vaga": "2026-12-22",
    "leu": 122,
    "falha_dias": []
   },
@@ -9882,14 +9882,12 @@
    "falha_dias": []
   },
   "Staff RH (Selecty)": {
-   "falhas": 3,
+   "falhas": 0,
    "tentou": "2026-12-23",
    "rodadas": 219,
    "vagas_total": 0,
-   "leu": 23,
-   "falha_dias": [
-    "2026-12-23"
-   ]
+   "leu": 24,
+   "falha_dias": []
   },
   "Dinamiza RH": {
    "falhas": 219,
