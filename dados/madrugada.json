@@ -1,9 +1,10 @@
 {
- "quando": "23/12/2026 02:58",
- "testadas": 189,
- "abriram": 177,
+ "quando": "24/12/2026 03:03",
+ "testadas": 187,
+ "abriram": 176,
  "resolveram": [
   "Recrutei – Porto Alegre",
+  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
   "Peopleware RH",
@@ -33,8 +34,8 @@
   "Grupo Cia de Talentos",
   "Sólides Vagas (portal)",
   "Remotar (vagas remotas)",
+  "Peopleware RH (site)",
   "Staff RH (site)",
-  "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
   "Vagas POA",
@@ -43,8 +44,6 @@
   "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
-  "Employer RH",
-  "Gruphet RH",
   "Humanos RH",
   "Rede Sul RH",
   "Hunt RH",
@@ -56,6 +55,7 @@
   "Hospital de Clínicas de Porto Alegre",
   "Santa Casa de Porto Alegre",
   "Hospital Ernesto Dornelles",
+  "Instituto de Cardiologia (ICFUC)",
   "Unisinos",
   "UniRitter",
   "Senac RS",
@@ -66,24 +66,29 @@
  ],
  "sem_sucesso": [
   {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Peopleware RH (site)",
-   "url": "https://www.peoplewarerh.com.br/vagas",
-   "erro": "HTTP 403 (bloqueio ao robô)"
+   "nome": "Camilla Terra Consultoria",
+   "url": "https://grupocamillaterra.com.br/",
+   "erro": "Demorou demais (timeout)"
   },
   {
-   "nome": "Personal RH",
-   "url": "https://personalrh.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
+   "nome": "Employer RH",
+   "url": "https://www.employer.com.br",
+   "erro": "Demorou demais (timeout)"
+  },
+  {
+   "nome": "Gruphet RH",
+   "url": "https://rhgruppe.com.br/vagas",
+   "erro": "Demorou demais (timeout)"
+  },
+  {
+   "nome": "Banrisul",
+   "url": "https://www.banrisul.com.br/",
+   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "Panvel",
@@ -96,19 +101,9 @@
    "erro": "Endereço não existe (DNS)"
   },
   {
-   "nome": "Flow Executive Finders",
-   "url": "https://flowef.com.br/trabalhe-conosco/",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Fortus Group RH",
-   "url": "https://www.fortus.com.br",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "RH Estratégico RS",
-   "url": "https://rhestrategico.com/",
-   "erro": "Conexão recusada"
+   "nome": "Conexão RH Porto Alegre",
+   "url": "https://www.conexaorh.com.br",
+   "erro": "HTTP 409"
   },
   {
    "nome": "Seleção Humana RS",
@@ -127,22 +122,24 @@
   }
  ],
  "resgatadas": 6,
- "abriram_sem_lista": 43,
- "caca_tentativas": 1484,
+ "abriram_sem_lista": 41,
+ "caca_tentativas": 1450,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
+  "Luandre RH",
   "Desenvolver RH",
   "ULBRA",
   "Sistema FIERGS (Senai e Sesi)",
   "BRDE",
   "Iguatemi Porto Alegre",
+  "Flow Executive Finders",
   "Meta Recursos Humanos",
   "Experis Brasil"
  ],
  "modos": {
-  "direto": 79,
-  "cabecalho": 87,
+  "cabecalho": 94,
+  "direto": 69,
   "navegador": 2
  }
 }
