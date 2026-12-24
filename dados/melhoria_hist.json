@@ -1,17 +1,5 @@
 [
  {
-  "quando": "02/12/2026 09:24",
-  "vagas": 92,
-  "reais": 67,
-  "boas": 16,
-  "fontes": 267,
-  "fontes_ok": 22,
-  "falhou": 83,
-  "sem_lista": 61,
-  "velhas": 8,
-  "resgatadas": 0
- },
- {
   "quando": "02/12/2026 11:12",
   "vagas": 135,
   "reais": 105,
@@ -1074,6 +1062,18 @@
   "boas": 37,
   "fontes": 192,
   "fontes_ok": 15,
+  "falhou": 7,
+  "sem_lista": 3,
+  "velhas": 0,
+  "resgatadas": 2
+ },
+ {
+  "quando": "24/12/2026 14:15",
+  "vagas": 81,
+  "reais": 73,
+  "boas": 39,
+  "fontes": 192,
+  "fontes_ok": 14,
   "falhou": 7,
   "sem_lista": 3,
   "velhas": 0,
