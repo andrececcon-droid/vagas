@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24",
+ "gerado_em": "2026-12-25",
  "fontes": [
   {
    "nome": "Abler",
@@ -248,6 +248,12 @@
    "desde": "2026-12-11"
   },
   {
+   "nome": "Mindsearch",
+   "url": "https://www.mindsearch.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-25"
+  },
+  {
    "nome": "Morbach RH",
    "url": "https://morbachrh.com.br/vagas-de-emprego",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -330,6 +336,12 @@
    "url": "https://safehire.doc9hub.com/vagas",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
+  },
+  {
+   "nome": "Seleção Humana RS",
+   "url": "https://umana.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-25"
   },
   {
    "nome": "Ser Recursos Humanos",

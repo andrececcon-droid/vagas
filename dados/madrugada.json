@@ -1,10 +1,9 @@
 {
- "quando": "24/12/2026 03:03",
- "testadas": 187,
- "abriram": 176,
+ "quando": "25/12/2026 02:55",
+ "testadas": 188,
+ "abriram": 179,
  "resolveram": [
   "Recrutei – Porto Alegre",
-  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
   "Peopleware RH",
@@ -36,20 +35,22 @@
   "Remotar (vagas remotas)",
   "Peopleware RH (site)",
   "Staff RH (site)",
+  "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
-  "Vagas POA",
   "Grupo Selpe",
+  "RPO Talentos",
   "Talentos do Sul",
   "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
+  "Employer RH",
+  "Gruphet RH",
   "Humanos RH",
   "Rede Sul RH",
   "Hunt RH",
   "deBernt",
   "Page Personnel",
-  "Mindsearch",
   "Hospital Moinhos de Vento",
   "Hospital Mãe de Deus",
   "Hospital de Clínicas de Porto Alegre",
@@ -57,33 +58,27 @@
   "Hospital Ernesto Dornelles",
   "Instituto de Cardiologia (ICFUC)",
   "Unisinos",
+  "ULBRA",
   "UniRitter",
   "Senac RS",
   "Sesc RS",
-  "Fecomércio-RS",
-  "CREA-RS",
-  "Sicredi"
+  "Fecomércio-RS"
  ],
  "sem_sucesso": [
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
   {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Camilla Terra Consultoria",
-   "url": "https://grupocamillaterra.com.br/",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Employer RH",
-   "url": "https://www.employer.com.br",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Gruphet RH",
-   "url": "https://rhgruppe.com.br/vagas",
-   "erro": "Demorou demais (timeout)"
+   "nome": "Personal RH",
+   "url": "https://personalrh.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Banrisul",
@@ -99,11 +94,6 @@
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Conexão RH Porto Alegre",
-   "url": "https://www.conexaorh.com.br",
-   "erro": "HTTP 409"
   },
   {
    "nome": "Seleção Humana RS",
@@ -122,14 +112,14 @@
   }
  ],
  "resgatadas": 6,
- "abriram_sem_lista": 41,
- "caca_tentativas": 1450,
+ "abriram_sem_lista": 44,
+ "caca_tentativas": 1516,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
+  "Vagas POA",
   "Luandre RH",
   "Desenvolver RH",
-  "ULBRA",
   "Sistema FIERGS (Senai e Sesi)",
   "BRDE",
   "Iguatemi Porto Alegre",
@@ -138,8 +128,8 @@
   "Experis Brasil"
  ],
  "modos": {
-  "cabecalho": 94,
-  "direto": 69,
+  "direto": 88,
+  "cabecalho": 78,
   "navegador": 2
  }
 }
