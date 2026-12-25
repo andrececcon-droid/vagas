@@ -1,6 +1,18 @@
 {
- "gerado": "24/12/2026 14:15",
+ "gerado": "25/12/2026 12:14",
  "agora": {
+  "quando": "25/12/2026 12:14",
+  "vagas": 81,
+  "reais": 73,
+  "boas": 39,
+  "fontes": 191,
+  "fontes_ok": 16,
+  "falhou": 12,
+  "sem_lista": 30,
+  "velhas": 0,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "24/12/2026 14:15",
   "vagas": 81,
   "reais": 73,
@@ -12,31 +24,7 @@
   "velhas": 0,
   "resgatadas": 2
  },
- "anterior": {
-  "quando": "23/12/2026 14:22",
-  "vagas": 78,
-  "reais": 70,
-  "boas": 37,
-  "fontes": 192,
-  "fontes_ok": 15,
-  "falhou": 7,
-  "sem_lista": 3,
-  "velhas": 0,
-  "resgatadas": 2
- },
  "evolucao": [
-  {
-   "quando": "11/12/2026 08:48",
-   "vagas": 117,
-   "reais": 97,
-   "boas": 56,
-   "fontes": 257,
-   "fontes_ok": 19,
-   "falhou": 7,
-   "sem_lista": 2,
-   "velhas": 13,
-   "resgatadas": 3
-  },
   {
    "quando": "12/12/2026 23:00",
    "vagas": 87,
@@ -192,6 +180,18 @@
    "sem_lista": 3,
    "velhas": 0,
    "resgatadas": 2
+  },
+  {
+   "quando": "25/12/2026 12:14",
+   "vagas": 81,
+   "reais": 73,
+   "boas": 39,
+   "fontes": 191,
+   "fontes_ok": 16,
+   "falhou": 12,
+   "sem_lista": 30,
+   "velhas": 0,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
@@ -226,14 +226,20 @@
    "velhas": 0
   },
   {
-   "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
-   "vagas": 2,
+   "fonte": "Portal de Talentos Senior",
+   "vagas": 1,
    "boas": 1,
    "velhas": 0
   },
   {
    "fonte": "Glassdoor POA",
    "vagas": 8,
+   "boas": 0,
+   "velhas": 0
+  },
+  {
+   "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
+   "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
@@ -251,17 +257,17 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 14,
+  "OK, com vagas compatíveis": 16,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 27,
-  "Falhou": 7,
+  "Carregou, sem vaga compatível hoje": 34,
+  "Falhou": 12,
   "Carregou, vagas já listadas por outra fonte": 5,
-  "Carregou sem lista de vagas (JavaScript ou login)": 4,
+  "Carregou sem lista de vagas (JavaScript ou login)": 6,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 116,
-  "Não achou a lista de vagas (ficou na página inicial)": 3,
+  "Não rodou (ritmo): descansa de dia": 69,
+  "Não achou a lista de vagas (ficou na página inicial)": 30,
   "Carregou, vagas descartadas pelos filtros": 8,
-  "Abriu a página, mas sem nenhuma vaga listada": 1
+  "Abriu a página, mas sem nenhuma vaga listada": 4
  },
  "consertar": [
   {
@@ -272,11 +278,25 @@
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
+   "nome": "Grupo Foco",
+   "url": "https://grupofoco.com/",
+   "grupo": "Favorita",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
    "nome": "InNova RH",
    "url": "https://www.innovarecursoshumanos.com.br/#oportunidades",
    "grupo": "Favorita",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Place RH",
+   "url": "https://www.placerh.com.br/",
+   "grupo": "Favorita",
+   "status": "Falhou",
+   "detalhe": "HTTP 500 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Staff RH (Selecty)",
@@ -300,11 +320,102 @@
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
+   "nome": "Placerh",
+   "url": "https://www.placerh.com.br/oportunidades",
+   "grupo": "Minhas fontes",
+   "status": "Falhou",
+   "detalhe": "HTTP 500 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Abler",
+   "url": "https://abler.com.br/",
+   "grupo": "Outra fonte",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Amrop Brasil",
+   "url": "https://www.amrop.com.br",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Asset Recruitment",
+   "url": "https://assetrecruitment.com/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Badesul",
+   "url": "https://www.badesul.com.br/",
+   "grupo": "Empresa",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Base RH",
+   "url": "https://baserh.com/",
+   "grupo": "Outra fonte",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Conexão RH Porto Alegre",
+   "url": "https://www.conexaorh.com.br",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Desenvolver RH",
+   "url": "https://desenvolverrh.com/",
+   "grupo": "Outra fonte",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 3 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Exclusiva RH",
+   "url": "https://www.exclusivarh.com.br",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Exec",
+   "url": "https://www.exec.com.br/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Experis Brasil",
+   "url": "https://vagas.manpowergroup.com.br/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Flow Executive Finders",
+   "url": "https://flowef.com.br/trabalhe-conosco/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Funcional RH",
+   "url": "https://funcionalrh.com/",
+   "grupo": "Outra fonte",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Glassdoor POA – Controller",
@@ -321,9 +432,100 @@
    "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
+   "nome": "Grêmio",
+   "url": "https://www.gremio.net/",
+   "grupo": "Empresa",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Iguatemi Porto Alegre",
+   "url": "https://www.iguatemi.com.br/portoalegre",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Incentiva Recursos Humanos",
+   "url": "https://incentivarh.com/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "LHH Brasil",
+   "url": "https://www.lhh.com/br/pt/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Lydians RH",
+   "url": "https://www.lydians.com.br",
+   "grupo": "Outra fonte",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Metta Capital Humano",
+   "url": "https://www.mettacapitalhumano.com.br",
+   "grupo": "Outra fonte",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Neo Tempus RH",
+   "url": "https://www.neotempus.com.br",
+   "grupo": "Outra fonte",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
    "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Personal RH",
+   "url": "https://personalrh.selecty.com.br/",
+   "grupo": "Outra fonte",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Premium RH",
+   "url": "https://premiumrh.com/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "RH Estratégico RS",
+   "url": "https://rhestrategico.com/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Resilience Assessoria",
+   "url": "https://resiliencerh.com/",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Right Management Brasil",
+   "url": "https://www.rightmanagement.com.br",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Seleção Humana RS",
+   "url": "https://umana.selecty.com.br/",
+   "grupo": "Recrutamento",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
@@ -333,6 +535,20 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Solução Serviços Terceirizados e RH",
+   "url": "https://www.solucaoservicos.com.br",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Target Recursos Humanos",
+   "url": "https://www.targetrh.com.br",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -367,8 +583,8 @@
  "recomendacoes": [
   "8 das 81 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 73 vagas reais hoje.",
   "32 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "7 fontes falharam e 3 ficaram na página inicial de 192: é aqui que a busca mais perde vagas.",
-  "2 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Talenses Group."
+  "12 fontes falharam e 30 ficaram na página inicial de 191: é aqui que a busca mais perde vagas.",
+  "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": []
 }
