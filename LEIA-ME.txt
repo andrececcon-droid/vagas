@@ -1,5 +1,4 @@
-PASSO 24/12 — 3 arquivos na RAIZ do repositório (Add file > Upload files > Commit changes)
- 1) modelo.html        painel: junta bloqueios do aparelho com os do GitHub (não sobrescreve); teste ao vivo diz "bloqueada por você"
- 2) coletor_local.py   recusa anúncios em massa do Adzuna sem empresa ("- Recrutamento Aberto", "– PORTO ALEGRE – RS", "Cód 123") e empresa "BuscarVagas"
- 3) fontes.json        +12 fontes: Empregos.com.br (8 cargos POA), Agrobase, Robert Half POA (todas e Tesoureiro), Grendene e 3tentos (páginas no Indeed, lidas pelo Chrome)
-A extensão não muda (1.10.1). Contém tudo do PASSO-21 e PASSO-22.
+PASSO 26/12 — 2 arquivos na RAIZ do repositório (Add file > Upload files > Commit changes)
+ 1) coletor_local.py  vaga do Chrome com "Local" vazio não é mais recusada se o título diz "em Porto Alegre"/POA ou a fonte é de POA/RS (ex.: Robert Half POA, Michael Page – Rio Grande do Sul)
+ 2) modelo.html       auditoria: "arquivos no repositório" mostra "não conferido" em vez de "NÃO" quando o painel ainda não checou
+Depois de subir: rodar "Buscar vagas" e mandar a auditoria nova.

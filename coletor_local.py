@@ -122,6 +122,14 @@ def buscar(h, caminho, hoje):
         loc, reg = h["detectar_local"]((str(it.get("local") or "") + " " + desc[:3500]), titulo)
         if reg == "?" and SO_RS_RE.match(str(it.get("local") or "")):
             loc, reg = "Rio Grande do Sul", "rs"          # o anúncio só diz o estado: entra com a regra de salário do interior
+        if reg == "?":          # o Local veio vazio: vale o que o título ("Vaga em Porto Alegre | Robert Half") ou o nome da fonte ("Michael Page – Rio Grande do Sul") já dizem
+            l2, r2 = h["detectar_local"](titulo + " " + str(it.get("fonte") or ""))
+            if r2 in ("poa", "rs", "remoto"):
+                loc, reg = l2, r2
+            elif re.search(r"\bpoa\b", titulo + " " + str(it.get("fonte") or ""), re.I):
+                loc, reg = "Porto Alegre", "poa"
+            elif re.search(r"rio grande do sul|\bRS\b", str(it.get("fonte") or ""), re.I):
+                loc, reg = "Rio Grande do Sul", "rs"
         if reg in ("poa", "rs") and h["detectar_local"](str(it.get("local") or ""))[1] == "fora":
             reg = "fora"          # o campo Local diz outro estado; "Porto Alegre" só aparecia no rodapé do site
         if reg not in ("poa", "rs", "remoto"):
