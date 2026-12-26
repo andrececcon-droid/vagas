@@ -260,6 +260,12 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Personal RH",
+   "url": "https://personalrh.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-26"
+  },
+  {
    "nome": "Ponto Currículo",
    "url": "https://www.pontocurriculo.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -348,12 +354,6 @@
    "url": "https://www.solucaoservicos.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
-  },
-  {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-24"
   },
   {
    "nome": "Talent.com Brasil – controller – Porto Alegre",
