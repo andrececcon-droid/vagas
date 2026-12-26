@@ -86,6 +86,12 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Efetivar",
+   "url": "https://efetivar.com/vagas",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-26"
+  },
+  {
    "nome": "Employer RH",
    "url": "https://employer.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -350,10 +356,22 @@
    "desde": "2026-12-26"
   },
   {
+   "nome": "Solucionare",
+   "url": "https://www.solucionare.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2026-12-26"
+  },
+  {
    "nome": "Solução Serviços Terceirizados e RH",
    "url": "https://www.solucaoservicos.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
+  },
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-26"
   },
   {
    "nome": "Talent.com Brasil – controller – Porto Alegre",
