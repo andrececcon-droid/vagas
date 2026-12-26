@@ -1,6 +1,18 @@
 {
- "gerado": "25/12/2026 12:14",
+ "gerado": "26/12/2026 12:15",
  "agora": {
+  "quando": "26/12/2026 12:15",
+  "vagas": 117,
+  "reais": 109,
+  "boas": 61,
+  "fontes": 203,
+  "fontes_ok": 22,
+  "falhou": 12,
+  "sem_lista": 29,
+  "velhas": 0,
+  "resgatadas": 3
+ },
+ "anterior": {
   "quando": "25/12/2026 12:14",
   "vagas": 81,
   "reais": 73,
@@ -12,31 +24,7 @@
   "velhas": 0,
   "resgatadas": 3
  },
- "anterior": {
-  "quando": "24/12/2026 14:15",
-  "vagas": 81,
-  "reais": 73,
-  "boas": 39,
-  "fontes": 192,
-  "fontes_ok": 14,
-  "falhou": 7,
-  "sem_lista": 3,
-  "velhas": 0,
-  "resgatadas": 2
- },
  "evolucao": [
-  {
-   "quando": "12/12/2026 23:00",
-   "vagas": 87,
-   "reais": 77,
-   "boas": 47,
-   "fontes": 216,
-   "fontes_ok": 16,
-   "falhou": 7,
-   "sem_lista": 2,
-   "velhas": 0,
-   "resgatadas": 3
-  },
   {
    "quando": "13/12/2026 22:51",
    "vagas": 88,
@@ -192,13 +180,31 @@
    "sem_lista": 30,
    "velhas": 0,
    "resgatadas": 3
+  },
+  {
+   "quando": "26/12/2026 12:15",
+   "vagas": 117,
+   "reais": 109,
+   "boas": 61,
+   "fontes": 203,
+   "fontes_ok": 22,
+   "falhou": 12,
+   "sem_lista": 29,
+   "velhas": 0,
+   "resgatadas": 3
   }
  ],
  "placar_fontes": [
   {
+   "fonte": "Empregos.com.br POA",
+   "vagas": 50,
+   "boas": 30,
+   "velhas": 0
+  },
+  {
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
-   "vagas": 40,
-   "boas": 23,
+   "vagas": 26,
+   "boas": 15,
    "velhas": 0
   },
   {
@@ -226,20 +232,14 @@
    "velhas": 0
   },
   {
-   "fonte": "Portal de Talentos Senior",
-   "vagas": 1,
+   "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
+   "vagas": 2,
    "boas": 1,
    "velhas": 0
   },
   {
    "fonte": "Glassdoor POA",
    "vagas": 8,
-   "boas": 0,
-   "velhas": 0
-  },
-  {
-   "fonte": "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)",
-   "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
@@ -257,17 +257,17 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 16,
+  "OK, com vagas compatíveis": 22,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 34,
-  "Falhou": 12,
-  "Carregou, vagas já listadas por outra fonte": 5,
-  "Carregou sem lista de vagas (JavaScript ou login)": 6,
+  "Carregou, sem vaga compatível hoje": 36,
+  "Carregou, vagas já listadas por outra fonte": 8,
+  "Carregou sem lista de vagas (JavaScript ou login)": 7,
   "Não lida (exige login ou bloqueia robôs)": 6,
-  "Não rodou (ritmo): descansa de dia": 69,
-  "Não achou a lista de vagas (ficou na página inicial)": 30,
-  "Carregou, vagas descartadas pelos filtros": 8,
-  "Abriu a página, mas sem nenhuma vaga listada": 4
+  "Não rodou (ritmo): descansa de dia": 70,
+  "Falhou": 12,
+  "Não achou a lista de vagas (ficou na página inicial)": 29,
+  "Carregou, vagas descartadas pelos filtros": 9,
+  "Abriu a página, mas sem nenhuma vaga listada": 3
  },
  "consertar": [
   {
@@ -292,20 +292,6 @@
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Place RH",
-   "url": "https://www.placerh.com.br/",
-   "grupo": "Favorita",
-   "status": "Falhou",
-   "detalhe": "HTTP 500 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "grupo": "Favorita",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
    "nome": "VIP Desenvolvimento Humano",
    "url": "https://www.vipdh.com.br/",
    "grupo": "Favorita",
@@ -320,11 +306,11 @@
    "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
-   "nome": "Placerh",
-   "url": "https://www.placerh.com.br/oportunidades",
-   "grupo": "Minhas fontes",
+   "nome": "3tentos (vagas no Indeed)",
+   "url": "https://br.indeed.com/cmp/3tentos",
+   "grupo": "Empresa",
    "status": "Falhou",
-   "detalhe": "HTTP 500 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Abler",
@@ -372,8 +358,8 @@
    "nome": "Conexão RH Porto Alegre",
    "url": "https://www.conexaorh.com.br",
    "grupo": "Recrutamento",
-   "status": "Não achou a lista de vagas (ficou na página inicial)",
-   "detalhe": "HTTP 200 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+   "status": "Falhou",
+   "detalhe": "HTTP 409 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Desenvolver RH",
@@ -430,6 +416,13 @@
    "grupo": "Agregador",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 2 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Grendene (vagas no Indeed)",
+   "url": "https://br.indeed.com/cmp/Grendene/jobs",
+   "grupo": "Empresa",
+   "status": "Falhou",
+   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   },
   {
    "nome": "Grêmio",
@@ -549,31 +542,38 @@
    "grupo": "Recrutamento",
    "status": "Não achou a lista de vagas (ficou na página inicial)",
    "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
+  },
+  {
+   "nome": "Valor Humano Consultoria",
+   "url": "https://www.valorhumano.com.br",
+   "grupo": "Recrutamento",
+   "status": "Não achou a lista de vagas (ficou na página inicial)",
+   "detalhe": "HTTP 200 · 7 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
   "Gerente adm-financeiro": {
-   "vagas": 7,
-   "boas": 5
+   "vagas": 17,
+   "boas": 13
   },
   "Coordenador adm-financeiro": {
-   "vagas": 7,
-   "boas": 5
+   "vagas": 16,
+   "boas": 13
   },
   "Controller / Controladoria": {
-   "vagas": 24,
-   "boas": 16
+   "vagas": 33,
+   "boas": 19
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 4,
-   "boas": 3
+   "vagas": 5,
+   "boas": 4
   },
   "CFO / Diretor financeiro": {
    "vagas": 2,
    "boas": 0
   },
   "Analista pleno/sênior": {
-   "vagas": 23,
+   "vagas": 27,
    "boas": 16
   }
  },
@@ -581,9 +581,9 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "8 das 81 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 73 vagas reais hoje.",
-  "32 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "12 fontes falharam e 30 ficaram na página inicial de 191: é aqui que a busca mais perde vagas.",
+  "8 das 117 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 109 vagas reais hoje.",
+  "67 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "12 fontes falharam e 29 ficaram na página inicial de 203: é aqui que a busca mais perde vagas.",
   "3 fontes que não abriam a lista foram resgatadas hoje (sitemap ou busca na web), por exemplo: META Assessoria Empresarial (Solides), Remotar (vagas remotas), Talenses Group."
  ],
  "velhas": []
