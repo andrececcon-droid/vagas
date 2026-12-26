@@ -2617,6 +2617,9 @@ def montar(parciais, fontes):
 
     for u in [u for u in vagas if "jobsora" in u.lower() or "jobrapido" in u.lower()]:
         del vagas[u]          # Jobsora e Jobrapido não são usados (pedido do André)
+    for u in [u for u, v in vagas.items() if (re.search(r"empregos\.com\.br", u, re.I) and not re.search(r"empregos\.com\.br/vaga/\d+", u, re.I))
+              or re.search(r"/profissao/|/formulario-curriculo|/empresa/", u, re.I) or re.match(r"\s*o que faz\b", str(v.get("titulo", "")), re.I)]:
+        del vagas[u]          # Empregos.com.br: só /vaga/<número> é vaga; /vagas/<cargo> é lista, /profissao/ é artigo, /empresa/ é página da empresa
     bl_urls, bl_firmes = bloqueios_aprendidos()
     bloqueadas_n = 0
     for u in list(vagas):

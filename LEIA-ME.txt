@@ -1,4 +1,3 @@
-PASSO 26/12 — 2 arquivos na RAIZ do repositório (Add file > Upload files > Commit changes)
- 1) coletor_local.py  vaga do Chrome com "Local" vazio não é mais recusada se o título diz "em Porto Alegre"/POA ou a fonte é de POA/RS (ex.: Robert Half POA, Michael Page – Rio Grande do Sul)
- 2) modelo.html       auditoria: "arquivos no repositório" mostra "não conferido" em vez de "NÃO" quando o painel ainda não checou
-Depois de subir: rodar "Buscar vagas" e mandar a auditoria nova.
+PASSO 27 — 2 arquivos na RAIZ do repositório (Add file > Upload files > Commit changes)
+ 1) buscar_vagas.py  Empregos.com.br: só link /vaga/<número> é vaga. Tira do painel as ~42 páginas de lista (/vagas/cargo), artigos "O que faz o..." (/profissao/), páginas de empresa e formulário de currículo
+ 2) modelo.html      teste ao vivo explica "Recrutamento Aberto"/"– PORTO ALEGRE – RS" sem empresa como "recusado pelo robô" (antes aparecia como "sem destino")
