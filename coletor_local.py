@@ -16,6 +16,8 @@ VALIDADE_DIAS = 5          # vaga não revista pelo coletor há mais que isso sa
 MAX_VAGAS = 600            # era 120: com o Chrome mandando 300+ vagas, as compatíveis depois da 120ª sumiam sem aviso
 MAX_LIDAS = 1500           # trava de segurança do arquivo (a extensão guarda até 500)
 LISTA_RE = re.compile(r"^\s*[\d.]+\s+vagas?\b|^\s*vagas?\s*:|exemplos?\s+de\s+curr[ií]culo|modelos?\s+de\s+curr[ií]culo|perguntas\s+e\s+respostas|^\s*como\s+(?:ser|se\s+tornar)\b", re.I)      # "34 Vagas para…", "Vagas: controladoria…" = página de lista, não é vaga
+GENERICO_RE = re.compile(r"[-–]\s*recrutamento\s+aberto\s*$|[-–]\s*(?:porto\s+alegre|poa)\s*[-–]\s*rs\s*$|\bc[óo]d\.?\s*\d+\s*$", re.I)      # anúncio em massa do Adzuna, sem empresa (você já bloqueou dezenas um a um)
+MASSA_EMP_RE = re.compile(r"^\s*buscarvagas\b", re.I)
 SO_RS_RE = re.compile(r"^\s*(?:rio grande do sul|rs)(?:\s*[,-]\s*(?:brasil|brazil|br))?\s*$", re.I)
 
 
@@ -105,6 +107,13 @@ def buscar(h, caminho, hoje):
             continue
         if LISTA_RE.search(titulo):
             nao("página de lista, não é vaga")
+            continue
+        emp0 = str(it.get("empresa") or "").strip()
+        if GENERICO_RE.search(titulo) and not emp0:
+            nao("anúncio genérico sem empresa (Recrutamento Aberto)")
+            continue
+        if MASSA_EMP_RE.match(emp0):
+            nao("anúncio em massa de consultoria (BuscarVagas)")
             continue
         n = None if re.match(r"\s*aux\b\.?", titulo, re.I) else h["nivel"](titulo)      # "Aux. Administrativo" = Auxiliar
         if not n:

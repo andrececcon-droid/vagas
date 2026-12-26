@@ -309,7 +309,8 @@ var al="",tx=((v.titulo||"")+" "+(v.descricao||"")).toLowerCase();
  if(/(taxa|pagamento|pix|dep[óo]sito|kit|uniforme|curso)[^.]{0,50}(inscri|admiss|contrata|treinamento|material|come[çc]ar)/.test(tx)||/baix(e|ar) (o )?(arquivo|aplicativo|app|programa)|execut(e|ar) (o )?(c[óo]digo|script)|somente (por )?whatsapp/.test(tx))al='<span class="md" title="Recrutador de verdade não cobra para contratar">⚠️ possível golpe: pede pagamento, arquivo ou só WhatsApp</span>';
  else if(/confidencial/i.test(v.empresa||""))al='<span class="sm">🕵️ empresa confidencial: pesquise antes de enviar documentos</span>';
  return '<div class="dst">'+sal+cp+al+'</div>'}
-function svExp(x){x=String(x||"");if(/^\s*aux\b/i.test(x))return"cargo fora do perfil (Auxiliar)";if(/^\s*[\d.]+\s+vagas?\b|exemplos?\s+de\s+curr|modelos?\s+de\s+curr|perguntas\s+e\s+respostas|^\s*como\s+(ser|se\s+tornar)\b/i.test(x))return"não é vaga (página de lista ou de currículo)";if(/·\s*(santa catarina|são paulo|paraná|minas gerais|rio de janeiro|bahia|goiás|distrito federal|sc|sp|pr|mg|rj)\s*$/i.test(x))return"fora do RS";return""}
+function svBlq(x){var p=String(x||"").split(" · "),t=tb(p[0]),e=sem(p.slice(1).join(" ")).trim();if(!t)return false;return BLK.some(function(b){if(!b.t||tb(b.t)!==t)return false;var be=sem(b.e||"").trim();return !e||!be||be.indexOf(e)===0||e.indexOf(be.slice(0,e.length))===0})}
+function svExp(x){x=String(x||"");if(svBlq(x))return"bloqueada por você";if(/^\s*aux\b/i.test(x))return"cargo fora do perfil (Auxiliar)";if(/^\s*[\d.]+\s+vagas?\b|exemplos?\s+de\s+curr|modelos?\s+de\s+curr|perguntas\s+e\s+respostas|^\s*como\s+(ser|se\s+tornar)\b/i.test(x))return"não é vaga (página de lista ou de currículo)";if(/·\s*(santa catarina|são paulo|paraná|minas gerais|rio de janeiro|bahia|goiás|distrito federal|sc|sp|pr|mg|rj)\s*$/i.test(x))return"fora do RS";return""}
 function svSep(av){var l=av.sem_destino||[],ex=[],re=[];l.forEach(function(x){(svExp(x)?ex:re).push(x)});return{ex:ex,re:re,n:Math.max(0,(av.n_sem_destino||0)-ex.length)}}
 function auditoriaTexto(){var A=D.auditoria||{},L=[],S=D.saude||{},B=A.busca_aberta||{},NM={"":"para ver",c:"me candidatei",n:"não aplicável",r:"repetida",z:"spam",o:"oculta por regra"},cnt={},i;
  function ln(t){L.push(t)}
@@ -447,7 +448,17 @@ function hsh(t){var h=5381;for(var i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i
 function gz64(txt){if(!window.CompressionStream)return Promise.resolve("RAW:"+btoa(unescape(encodeURIComponent(txt))));var cs=new CompressionStream("gzip"),w=cs.writable.getWriter();w.write(new TextEncoder().encode(txt));w.close();
  return new Response(cs.readable).arrayBuffer().then(function(b){var a=new Uint8Array(b),s="";for(var i=0;i<a.length;i+=8192)s+=String.fromCharCode.apply(null,a.subarray(i,i+8192));return"GZ:"+btoa(s)})}
 function dispArq(nome,texto){return gz64(texto).then(function(d){return fetch("https://api.github.com/repos/"+REPO+"/actions/workflows/salvar-aprendizado.yml/dispatches",{method:"POST",headers:{Authorization:"Bearer "+tok(),Accept:"application/vnd.github+json"},body:JSON.stringify({ref:"main",inputs:{arquivo:nome,dados:d}})}).then(function(r){return r.status})})}
-function enviarArq(nome,texto,fim){ghPut(nome,texto,{textContent:""},function(ok){var fin=function(o){if(o){try{localStorage.setItem("vagas_sinc2_"+nome,hsh(texto));localStorage.setItem("vagas_sinc_ts",new Date().toISOString())}catch(e){}}fim(o)};if(ok){fin(true);return}dispArq(nome,texto).then(function(st){fin(st===204)}).catch(function(){fin(false)})})}
+/* v22/12: aparelho que nunca enviou (outro navegador/celular) não pode sobrescrever o arquivo do robô com uma lista menor: junta com o que já está no GitHub */
+function chaveArq(o){return typeof o==="string"?o:(o.s||o.u||((o.t||"")+"|"+(o.e||"")))}
+function lerRemoto(nome){return fetch("https://api.github.com/repos/"+REPO+"/contents/"+nome).then(function(r){if(r.status===404)return[];if(r.status!==200)return Promise.reject(r.status);return r.json().then(function(j){var l=JSON.parse(decodeURIComponent(escape(atob(String(j.content||"").replace(/\s/g,"")))));return Array.isArray(l)?l:[]})})}
+function prepArq(nome,texto){var k="";try{k=localStorage.getItem("vagas_sinc2_"+nome)||""}catch(e){}
+ if(k)return Promise.resolve({t:texto,n:0});
+ return lerRemoto(nome).then(function(rem){var loc=JSON.parse(texto),ch={},out=[],n=0;rem.forEach(function(o){ch[chaveArq(o)]=1;out.push(o)});loc.forEach(function(o){var c=chaveArq(o);if(!ch[c]){ch[c]=1;out.push(o);n++}});return{t:JSON.stringify(out,null,1),n:n,rem:1,all:out}}).catch(function(){return{falha:1}})}
+function adotaArq(nome,l){if(nome==="bloqueios.json"){BLK=l;blkSave()}else if(nome==="repetidas.json"){REPL=l;repSave()}else if(nome==="spam_dominios.json"){SD=l.map(String);sdSave()}try{draw()}catch(e){}}
+function enviarArq(nome,texto,fim){prepArq(nome,texto).then(function(p){if(p.falha){fim(false);return}var tx=p.t;
+ var fin=function(o){if(o){try{localStorage.setItem("vagas_sinc2_"+nome,hsh(tx));localStorage.setItem("vagas_sinc_ts",new Date().toISOString())}catch(e){}if(p.all)adotaArq(nome,p.all)}fim(o)};
+ if(p.rem&&!p.n){fin(true);return}
+ ghPut(nome,tx,{textContent:""},function(ok){if(ok){fin(true);return}dispArq(nome,tx).then(function(st){fin(st===204)}).catch(function(){fin(false)})})})}
 var ARQOK={};
 function arqExiste(n){return fetch("https://api.github.com/repos/"+REPO+"/contents/"+n).then(function(r){ARQOK[n]=r.status===200;return ARQOK[n]}).catch(function(){return null})}
 function arqCheck(){["bloqueios.json","repetidas.json","spam_dominios.json"].forEach(arqExiste)}

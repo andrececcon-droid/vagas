@@ -1,1 +1,5 @@
-Suba: modelo.html e buscar_vagas.py (raiz) e .github/workflows/pedido-coleta.yml (pasta .github/workflows). Depois clique em Buscar agora.
+PASSO 24/12 — 3 arquivos na RAIZ do repositório (Add file > Upload files > Commit changes)
+ 1) modelo.html        painel: junta bloqueios do aparelho com os do GitHub (não sobrescreve); teste ao vivo diz "bloqueada por você"
+ 2) coletor_local.py   recusa anúncios em massa do Adzuna sem empresa ("- Recrutamento Aberto", "– PORTO ALEGRE – RS", "Cód 123") e empresa "BuscarVagas"
+ 3) fontes.json        +9 fontes: Empregos.com.br (8 cargos, Porto Alegre) e Agrobase Empregos
+A extensão não muda (1.10.1). Contém tudo do PASSO-21 e PASSO-22.
