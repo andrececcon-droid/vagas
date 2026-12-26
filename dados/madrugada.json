@@ -1,6 +1,6 @@
 {
- "quando": "25/12/2026 02:55",
- "testadas": 188,
+ "quando": "26/12/2026 02:55",
+ "testadas": 186,
  "abriram": 179,
  "resolveram": [
   "Recrutei – Porto Alegre",
@@ -38,6 +38,7 @@
   "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
+  "Vagas POA",
   "Grupo Selpe",
   "RPO Talentos",
   "Talentos do Sul",
@@ -51,6 +52,7 @@
   "Hunt RH",
   "deBernt",
   "Page Personnel",
+  "Mindsearch",
   "Hospital Moinhos de Vento",
   "Hospital Mãe de Deus",
   "Hospital de Clínicas de Porto Alegre",
@@ -60,9 +62,7 @@
   "Unisinos",
   "ULBRA",
   "UniRitter",
-  "Senac RS",
-  "Sesc RS",
-  "Fecomércio-RS"
+  "Senac RS"
  ],
  "sem_sucesso": [
   {
@@ -76,14 +76,9 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Personal RH",
-   "url": "https://personalrh.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
-   "nome": "Banrisul",
-   "url": "https://www.banrisul.com.br/",
-   "erro": "Demorou demais (timeout)"
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "erro": "HTTP 200 · 1 página(s) visitada(s) · lista: http://www.fiergs.org.br/ · madrugad"
   },
   {
    "nome": "Panvel",
@@ -112,15 +107,13 @@
   }
  ],
  "resgatadas": 6,
- "abriram_sem_lista": 44,
- "caca_tentativas": 1516,
+ "abriram_sem_lista": 41,
+ "caca_tentativas": 1417,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
-  "Vagas POA",
   "Luandre RH",
   "Desenvolver RH",
-  "Sistema FIERGS (Senai e Sesi)",
   "BRDE",
   "Iguatemi Porto Alegre",
   "Flow Executive Finders",
@@ -128,8 +121,8 @@
   "Experis Brasil"
  ],
  "modos": {
-  "direto": 88,
-  "cabecalho": 78,
-  "navegador": 2
+  "cabecalho": 99,
+  "direto": 67,
+  "navegador": 3
  }
 }

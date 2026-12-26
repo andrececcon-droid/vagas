@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25",
+ "gerado_em": "2026-12-26",
  "fontes": [
   {
    "nome": "Abler",
@@ -242,12 +242,6 @@
    "desde": "2026-12-11"
   },
   {
-   "nome": "Mindsearch",
-   "url": "https://www.mindsearch.com.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-25"
-  },
-  {
    "nome": "Morbach RH",
    "url": "https://morbachrh.com.br/vagas-de-emprego",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -264,12 +258,6 @@
    "url": "https://www.panvel.com/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
    "desde": "2026-12-10"
-  },
-  {
-   "nome": "Personal RH",
-   "url": "https://personalrh.selecty.com.br/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-24"
   },
   {
    "nome": "Ponto Currículo",
@@ -348,12 +336,6 @@
    "url": "https://fiergs.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-23"
   },
   {
    "nome": "Solução Serviços Terceirizados e RH",
