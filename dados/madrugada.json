@@ -1,9 +1,10 @@
 {
- "quando": "26/12/2026 02:55",
- "testadas": 186,
- "abriram": 179,
+ "quando": "27/12/2026 02:56",
+ "testadas": 199,
+ "abriram": 192,
  "resolveram": [
   "Recrutei – Porto Alegre",
+  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
   "Peopleware RH",
@@ -38,7 +39,6 @@
   "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
-  "Vagas POA",
   "Grupo Selpe",
   "RPO Talentos",
   "Talentos do Sul",
@@ -52,7 +52,6 @@
   "Hunt RH",
   "deBernt",
   "Page Personnel",
-  "Mindsearch",
   "Hospital Moinhos de Vento",
   "Hospital Mãe de Deus",
   "Hospital de Clínicas de Porto Alegre",
@@ -62,28 +61,24 @@
   "Unisinos",
   "ULBRA",
   "UniRitter",
-  "Senac RS"
+  "Senac RS",
+  "Sesc RS"
  ],
  "sem_sucesso": [
-  {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
   {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "erro": "HTTP 200 · 1 página(s) visitada(s) · lista: http://www.fiergs.org.br/ · madrugad"
+   "nome": "Personal RH",
+   "url": "https://personalrh.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
+   "erro": "Demorou demais (timeout)"
   },
   {
    "nome": "CEEE Equatorial",
@@ -107,22 +102,26 @@
   }
  ],
  "resgatadas": 6,
- "abriram_sem_lista": 41,
- "caca_tentativas": 1417,
+ "abriram_sem_lista": 45,
+ "caca_tentativas": 1549,
  "caca_achou": [
   "Abler",
   "Yellow.rec",
+  "Vagas POA",
   "Luandre RH",
   "Desenvolver RH",
+  "Sistema FIERGS (Senai e Sesi)",
   "BRDE",
   "Iguatemi Porto Alegre",
   "Flow Executive Finders",
   "Meta Recursos Humanos",
-  "Experis Brasil"
+  "Experis Brasil",
+  "Grendene (vagas no Indeed)",
+  "3tentos (vagas no Indeed)"
  ],
  "modos": {
-  "cabecalho": 99,
-  "direto": 67,
-  "navegador": 3
+  "cabecalho": 83,
+  "direto": 95,
+  "navegador": 2
  }
 }
