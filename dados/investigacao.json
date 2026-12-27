@@ -555,50 +555,6 @@
   "v": 2,
   "viva_em": "2026-12-27"
  },
- "Fortus Group RH": {
-  "primeira": "2026-12-04",
-  "noites": [
-   "2026-12-04",
-   "2026-12-05",
-   "2026-12-06",
-   "2026-12-07",
-   "2026-12-08",
-   "2026-12-09",
-   "2026-12-10",
-   "2026-12-11",
-   "2026-12-13",
-   "2026-12-14",
-   "2026-12-15",
-   "2026-12-16",
-   "2026-12-17",
-   "2026-12-18",
-   "2026-12-19",
-   "2026-12-20",
-   "2026-12-21",
-   "2026-12-22",
-   "2026-12-23"
-  ],
-  "tentativas": 400,
-  "viva": true,
-  "bloqueia": true,
-  "dns_ok": 4,
-  "dominio": "registrado",
-  "wayback": true,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "18/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "19/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "20/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "21/12: 22 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "22/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga sim · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "23/12: 16 tentativas · endereços que existem 4/10 · domínio registrado · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://www.fortus.com.br",
-  "ultima": "2026-12-23",
-  "url_viva": "https://fortus.net/",
-  "v": 2
- },
  "Incentiva Recursos Humanos": {
   "primeira": "2026-12-04",
   "noites": [
@@ -1803,33 +1759,6 @@
   "viva_em": "2026-12-27",
   "url_viva": "https://employer.com/"
  },
- "Wide": {
-  "primeira": "2026-12-11",
-  "noites": [
-   "2026-12-11",
-   "2026-12-20",
-   "2026-12-21",
-   "2026-12-22"
-  ],
-  "tentativas": 40,
-  "viva": true,
-  "bloqueia": false,
-  "dns_ok": 6,
-  "dominio": null,
-  "wayback": null,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "11/12: 10 tentativas · endereços que existem 6/8 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "20/12: 10 tentativas · endereços que existem 6/8 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "21/12: 10 tentativas · endereços que existem 6/8 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "22/12: 10 tentativas · endereços que existem 6/8 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://wide.works/",
-  "v": 2,
-  "ultima": "2026-12-22",
-  "viva_em": "2026-12-19"
- },
  "SINE Porto Alegre / FGTAS": {
   "primeira": "2026-12-12",
   "noites": [
@@ -2080,33 +2009,6 @@
   "v": 2,
   "ultima": "2026-12-24",
   "viva_em": "2026-12-27"
- },
- "Banrisul": {
-  "primeira": "2026-12-20",
-  "noites": [
-   "2026-12-20",
-   "2026-12-21",
-   "2026-12-24",
-   "2026-12-25"
-  ],
-  "tentativas": 40,
-  "viva": true,
-  "bloqueia": false,
-  "dns_ok": 4,
-  "dominio": null,
-  "wayback": null,
-  "agreg": 0,
-  "proprios": [],
-  "provas": [
-   "20/12: 10 tentativas · endereços que existem 4/6 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "21/12: 10 tentativas · endereços que existem 4/6 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "24/12: 10 tentativas · endereços que existem 4/6 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores",
-   "25/12: 10 tentativas · endereços que existem 4/6 · domínio sem resposta · cópia antiga não · 0 buscas responderam, 0 site(s) próprio(s), 0 em agregadores"
-  ],
-  "url": "https://www.banrisul.com.br/",
-  "v": 2,
-  "ultima": "2026-12-25",
-  "viva_em": "2026-12-23"
  },
  "Grêmio": {
   "primeira": "2026-12-20",
