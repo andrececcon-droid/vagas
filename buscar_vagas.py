@@ -1305,7 +1305,15 @@ def baixar_com_variantes(url, browser):
                             ok_modos[outro] = (st2, h2, ms2, u)
                         else:
                             _evento(outro, u, False, tipo_erro(status=st2, vazia=0 < st2 < 400))
-                    mm = min(ok_modos, key=lambda k: ok_modos[k][2])
+                    # escolhe pelo CONTEÚDO, não só pela velocidade: site em JavaScript (ex.: Morbach) abre "direto" só com a casca da página;
+                    # o navegador desenha a lista. Vence o modo que entrega bem mais links; empate -> o mais rápido.
+                    def _links(k):
+                        return len(re.findall(r"<a\s", ok_modos[k][1] or "", re.I))
+                    rapido = min(ok_modos, key=lambda k: ok_modos[k][2])
+                    mm = rapido
+                    rico = max(ok_modos, key=lambda k: (_links(k), -ok_modos[k][2]))
+                    if rico != rapido and _links(rico) >= _links(rapido) + 10 and _links(rico) >= 1.3 * max(1, _links(rapido)):
+                        mm = rico
                     CTX["melhor"] = mm
                     CTX["modos_ok"] = sorted(ok_modos)
                     return ok_modos[mm]
