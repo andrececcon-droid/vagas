@@ -338,6 +338,12 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Seleção Humana RS",
+   "url": "https://umana.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-27"
+  },
+  {
    "nome": "Ser Recursos Humanos",
    "url": "https://serrh.com/vagas",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
