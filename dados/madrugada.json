@@ -1,10 +1,8 @@
 {
- "quando": "27/12/2026 02:56",
- "testadas": 199,
- "abriram": 192,
+ "quando": "28/12/2026 03:01",
+ "testadas": 200,
+ "abriram": 188,
  "resolveram": [
-  "Recrutei – Porto Alegre",
-  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
   "Peopleware RH",
@@ -15,8 +13,8 @@
   "Acessa RH",
   "RHF Talentos (Pandapé)",
   "DNA Human Resources (Solides)",
-  "Recrutei – busca Porto Alegre",
   "DRH RS",
+  "Morbach RH",
   "Place RH",
   "Conecta Talentos",
   "Datum (Recrut.ai)",
@@ -42,7 +40,6 @@
   "Grupo Selpe",
   "RPO Talentos",
   "Talentos do Sul",
-  "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
   "Employer RH",
@@ -52,6 +49,7 @@
   "Hunt RH",
   "deBernt",
   "Page Personnel",
+  "Mindsearch",
   "Hospital Moinhos de Vento",
   "Hospital Mãe de Deus",
   "Hospital de Clínicas de Porto Alegre",
@@ -59,12 +57,19 @@
   "Hospital Ernesto Dornelles",
   "Instituto de Cardiologia (ICFUC)",
   "Unisinos",
+  "Feevale",
   "ULBRA",
   "UniRitter",
   "Senac RS",
-  "Sesc RS"
+  "Sesc RS",
+  "Fecomércio-RS"
  ],
  "sem_sucesso": [
+  {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
   {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
@@ -76,6 +81,21 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
+   "nome": "CIEE-RS",
+   "url": "https://www.cieers.org.br",
+   "erro": "Demorou demais (timeout)"
+  },
+  {
+   "nome": "Wide",
+   "url": "https://wide.works/cidade/rio-grande-do-sul/",
+   "erro": "Conexão recusada"
+  },
+  {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
    "erro": "Demorou demais (timeout)"
@@ -84,6 +104,11 @@
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "erro": "Endereço não existe (DNS)"
+  },
+  {
+   "nome": "RH Estratégico RS",
+   "url": "https://rhestrategico.com/",
+   "erro": "Conexão recusada"
   },
   {
    "nome": "Seleção Humana RS",
@@ -101,27 +126,26 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   }
  ],
- "resgatadas": 6,
- "abriram_sem_lista": 45,
- "caca_tentativas": 1549,
+ "resgatadas": 2,
+ "abriram_sem_lista": 34,
+ "caca_tentativas": 1153,
  "caca_achou": [
-  "Abler",
+  "Recrutei – Porto Alegre",
+  "Recrutei – busca Porto Alegre",
   "Yellow.rec",
   "Vagas POA",
   "Luandre RH",
   "Desenvolver RH",
-  "Sistema FIERGS (Senai e Sesi)",
   "BRDE",
   "Iguatemi Porto Alegre",
-  "Flow Executive Finders",
   "Meta Recursos Humanos",
-  "Experis Brasil",
+  "Empregos.com.br POA – Gerente adm-financeiro",
   "Grendene (vagas no Indeed)",
   "3tentos (vagas no Indeed)"
  ],
  "modos": {
-  "cabecalho": 83,
-  "direto": 95,
-  "navegador": 2
+  "cabecalho": 80,
+  "direto": 71,
+  "navegador": 26
  }
 }

@@ -1,12 +1,6 @@
 {
- "gerado_em": "2026-12-27",
+ "gerado_em": "2026-12-28",
  "fontes": [
-  {
-   "nome": "Abler",
-   "url": "https://abler.com.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-11"
-  },
   {
    "nome": "Amrop Brasil",
    "url": "https://www.amrop.com.br",
@@ -22,12 +16,6 @@
   {
    "nome": "Asset Recruitment",
    "url": "https://assetrecruitment.com/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-11"
-  },
-  {
-   "nome": "Badesul",
-   "url": "https://www.badesul.com.br/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
   },
@@ -110,20 +98,8 @@
    "desde": "2026-12-11"
   },
   {
-   "nome": "Experis Brasil",
-   "url": "https://vagas.manpowergroup.com.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-16"
-  },
-  {
    "nome": "Feevale",
    "url": "https://www.feevale.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-10"
-  },
-  {
-   "nome": "Feevale",
-   "url": "https://feevale.br/oportunidades",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-10"
   },
@@ -218,12 +194,6 @@
    "desde": "2026-12-11"
   },
   {
-   "nome": "Melnick",
-   "url": "https://melnick.inhire.app/vagas/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-10"
-  },
-  {
    "nome": "Meta Recursos Humanos",
    "url": "https://www.metarh.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -244,24 +214,6 @@
   {
    "nome": "Metta Capital Humano",
    "url": "https://www.mettacapitalhumano.com.br",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-11"
-  },
-  {
-   "nome": "Mindsearch",
-   "url": "https://www.mindsearch.com.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-27"
-  },
-  {
-   "nome": "Morbach RH",
-   "url": "https://morbachrh.com.br/vagas-de-emprego",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-10"
-  },
-  {
-   "nome": "Neo Tempus RH",
-   "url": "https://www.neotempus.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
   },
@@ -332,12 +284,6 @@
    "desde": "2026-12-16"
   },
   {
-   "nome": "Safehire",
-   "url": "https://safehire.doc9hub.com/vagas",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-10"
-  },
-  {
    "nome": "Seleção Humana RS",
    "url": "https://umana.selecty.com.br/",
    "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
@@ -354,6 +300,12 @@
    "url": "https://fiergs.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
+  },
+  {
+   "nome": "Sistema FIERGS (Senai e Sesi)",
+   "url": "https://www.fiergs.org.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-28"
   },
   {
    "nome": "Solução Serviços Terceirizados e RH",
@@ -448,12 +400,6 @@
   {
    "nome": "Vagas POA",
    "url": "https://vagaspoa.com/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-11"
-  },
-  {
-   "nome": "Valor Humano Consultoria",
-   "url": "https://www.valorhumano.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
   },
