@@ -183,9 +183,16 @@ def detectar_local(ctx, titulo=""):
     return "", "?"
 
 
+FORA_AREA_RE = re.compile(r"planejamento\s+(?:de\s+|em\s+)?(?:marketing|produ[çc][ãa]o|vendas|comercial|log[ií]stica|demanda|m[ií]dia|campanhas?|pcp|obras?|opera[çc][õo]es)|"
+                          r"(?:controladoria|controller)\s+jur[ií]dic[ao]|jur[ií]dic[ao]\s+(?:controller|controladoria)|"
+                          r"\brestaurante\b|\b(?:de|da|na|em)\s+lojas?\b|\blojas?\s*[-–/]|\bmotorista\b", re.I)      # outra área: planejamento de marketing/produção, jurídico, restaurante/loja
+
+
 def nivel(titulo):
     t = titulo.lower()
-    t = re.sub(r"\([^)]*\)", " ", t)   # "(STV Segurança)": o nome da empresa entre parênteses não vale como cargo
+    t = re.sub(r"\([^)]*\)", " ", t)
+    if FORA_AREA_RE.search(t):
+        return None   # "(STV Segurança)": o nome da empresa entre parênteses não vale como cargo
     if EXCL_RE.search(t) or CONTABIL_RE.search(t) or NAO_VAGA.search(t) or not CARGO_RE.search(t):
         return None
     if any(x in t for x in ALTA) or CFO_RE.search(t):

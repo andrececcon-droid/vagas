@@ -79,7 +79,8 @@ def buscar(h, caminho, hoje):
 
     def nao(motivo):
         rej[motivo] = rej.get(motivo, 0) + 1
-        if len(resumo["recusadas"]) < 80 and atual.get("t"):        # amostra para a auditoria: o André confere se o filtro cortou vaga boa
+        interessa = motivo != "título não é cargo do perfil" or re.search(r"financ|controll|controlad|gerente|coordenador|administrativ|tesour|fp&a|planejamento", atual.get("t", ""), re.I)
+        if len(resumo["recusadas"]) < 80 and atual.get("t") and interessa:        # amostra para a auditoria: o André confere se o filtro cortou vaga boa (cargos que nada têm a ver com o perfil não ocupam a amostra)
             resumo["recusadas"].append({"t": atual["t"][:90], "e": atual.get("e", "")[:40], "l": atual.get("l", "")[:40], "f": atual.get("f", "")[:20], "m": motivo[:50]})
 
     vistos, achadas = set(), []
