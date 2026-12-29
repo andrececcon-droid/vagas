@@ -1,7 +1,7 @@
 {
- "quando": "28/12/2026 03:01",
- "testadas": 200,
- "abriram": 188,
+ "quando": "29/12/2026 02:52",
+ "testadas": 198,
+ "abriram": 190,
  "resolveram": [
   "Randstad",
   "Hays",
@@ -31,15 +31,16 @@
   "ManpowerGroup Brasil",
   "Grupo Cia de Talentos",
   "Sólides Vagas (portal)",
-  "Remotar (vagas remotas)",
   "Peopleware RH (site)",
   "Staff RH (site)",
   "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
+  "Vagas POA",
   "Grupo Selpe",
   "RPO Talentos",
   "Talentos do Sul",
+  "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
   "Employer RH",
@@ -61,8 +62,7 @@
   "ULBRA",
   "UniRitter",
   "Senac RS",
-  "Sesc RS",
-  "Fecomércio-RS"
+  "Sesc RS"
  ],
  "sem_sucesso": [
   {
@@ -81,21 +81,6 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "CIEE-RS",
-   "url": "https://www.cieers.org.br",
-   "erro": "Demorou demais (timeout)"
-  },
-  {
-   "nome": "Wide",
-   "url": "https://wide.works/cidade/rio-grande-do-sul/",
-   "erro": "Conexão recusada"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
-  },
-  {
    "nome": "Panvel",
    "url": "https://www.panvel.com/",
    "erro": "Demorou demais (timeout)"
@@ -104,11 +89,6 @@
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "RH Estratégico RS",
-   "url": "https://rhestrategico.com/",
-   "erro": "Conexão recusada"
   },
   {
    "nome": "Seleção Humana RS",
@@ -127,25 +107,27 @@
   }
  ],
  "resgatadas": 2,
- "abriram_sem_lista": 34,
- "caca_tentativas": 1153,
+ "abriram_sem_lista": 35,
+ "caca_tentativas": 1252,
  "caca_achou": [
   "Recrutei – Porto Alegre",
   "Recrutei – busca Porto Alegre",
   "Yellow.rec",
-  "Vagas POA",
   "Luandre RH",
   "Desenvolver RH",
+  "Sistema FIERGS (Senai e Sesi)",
   "BRDE",
+  "Lojas Renner",
   "Iguatemi Porto Alegre",
+  "Flow Executive Finders",
   "Meta Recursos Humanos",
-  "Empregos.com.br POA – Gerente adm-financeiro",
+  "Estágio Sul",
   "Grendene (vagas no Indeed)",
   "3tentos (vagas no Indeed)"
  ],
  "modos": {
-  "cabecalho": 80,
-  "direto": 71,
+  "cabecalho": 60,
+  "direto": 94,
   "navegador": 26
  }
 }

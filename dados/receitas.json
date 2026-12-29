@@ -211,55 +211,55 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-28T05:20:01.689Z",
+   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-29T05:23:00.736Z",
    "corpo": "",
-   "vagas": 8,
-   "visto_em": "2026-12-28"
+   "vagas": 18,
+   "visto_em": "2026-12-29"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-28T05:20:02.250Z",
+   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-29T05:23:01.564Z",
    "corpo": "",
-   "vagas": 7,
-   "visto_em": "2026-12-28"
+   "vagas": 32,
+   "visto_em": "2026-12-29"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-28T05:20:02.715Z",
-   "corpo": "",
-   "vagas": 6,
-   "visto_em": "2026-12-28"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=7&firstFetchTs=2026-12-28T05:20:03.302Z",
-   "corpo": "",
-   "vagas": 29,
-   "visto_em": "2026-12-28"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=8&firstFetchTs=2026-12-28T05:20:04.001Z",
-   "corpo": "",
-   "vagas": 34,
-   "visto_em": "2026-12-28"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-28T15:11:49.900Z",
+   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-29T05:23:02.139Z",
    "corpo": "",
    "vagas": 23,
-   "visto_em": "2026-12-28"
+   "visto_em": "2026-12-29"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-29T05:23:02.769Z",
+   "corpo": "",
+   "vagas": 25,
+   "visto_em": "2026-12-29"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-29T05:23:03.561Z",
+   "corpo": "",
+   "vagas": 31,
+   "visto_em": "2026-12-29"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=7&firstFetchTs=2026-12-29T05:23:04.202Z",
+   "corpo": "",
+   "vagas": 7,
+   "visto_em": "2026-12-29"
   }
  ],
  "www.avanterh.com.br": [
@@ -445,6 +445,15 @@
    "corpo": "{\"ids\":[\"e887654e-73f0-453d-95c8-2e7041cd468e\",\"72b84087-d661-4f52-8a0a-d669a271b35c\",\"c26ebc1c-b41b-4baf-b241-153a4dd141c7\",\"8dbee463-7ba7-4452-9aaa-c479294d7d5e\",\"ecd86dcc-9012-4c85-9f07-0b91647e4b7b\",\"7efb7c83-7096-40fe-bec5-5e28a5762d2b\",\"60b09394-e039-4fad-86bc-461b4b33f221\",\"905639b6-e97d-4375-8139-68d58713bdfd\",\"22874cc9-5541-4d65-b064-399aa3fa6c1f\",\"82a55834-36ad-4806-ae3e-6dcf4811d81a\"]}",
    "vagas": 3,
    "visto_em": "2026-12-15"
+  },
+  {
+   "host": "www.senacrs.com.br",
+   "pagina": "https://www.senacrs.com.br/",
+   "metodo": "POST",
+   "url": "https://api.senacrs.com.br/bff/site-senac/v1/api/course/getByIds",
+   "corpo": "{\"ids\":[\"50021599-f898-44dd-9813-7e8ce6965169\",\"82a55834-36ad-4806-ae3e-6dcf4811d81a\",\"0838f8cd-673d-4755-8c3e-229913234c6f\",\"22874cc9-5541-4d65-b064-399aa3fa6c1f\",\"ab1741b1-deb2-4bcb-81f3-578fba05238d\",\"8dbee463-7ba7-4452-9aaa-c479294d7d5e\",\"4e9c546f-b3b1-4b5e-86cf-cd8d558712c2\",\"e887654e-73f0-453d-95c8-2e7041cd468e\"]}",
+   "vagas": 3,
+   "visto_em": "2026-12-29"
   }
  ],
  "redesul.vagas.solides.com.br": [
