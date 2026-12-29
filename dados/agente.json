@@ -1,186 +1,54 @@
 {
  "Gupy (API pública, Porto Alegre)": {
   "primeira": "2026-12-04",
-  "tentativas": 234,
+  "tentativas": 235,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Plataformas de recrutamento (APIs: Greenhouse, Lever, Recruitee, Quickin, Solides)": {
   "primeira": "2026-12-04",
-  "tentativas": 234,
+  "tentativas": 235,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Recrutei – Porto Alegre": {
   "primeira": "2026-12-04",
-  "tentativas": 594,
+  "tentativas": 602,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": "https://recrutei.com.br/",
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28",
+  "ultimo": "2026-12-29",
   "achou_v2": true
  },
  "Staff RH (Selecty)": {
   "primeira": "2026-12-04",
-  "tentativas": 1422,
+  "tentativas": 1429,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Randstad": {
-  "primeira": "2026-12-04",
-  "tentativas": 512,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Hays": {
-  "primeira": "2026-12-04",
-  "tentativas": 1972,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Robert Half – Porto Alegre": {
-  "primeira": "2026-12-04",
-  "tentativas": 512,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Michael Page – Rio Grande do Sul": {
-  "primeira": "2026-12-04",
-  "tentativas": 540,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Metta": {
-  "primeira": "2026-12-04",
-  "tentativas": 1238,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Catho": {
-  "primeira": "2026-12-04",
-  "tentativas": 234,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Solucionare RH (Pandapé)": {
-  "primeira": "2026-12-04",
-  "tentativas": 517,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Efetivar": {
-  "primeira": "2026-12-04",
-  "tentativas": 512,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Dinamiza RH": {
-  "primeira": "2026-12-04",
-  "tentativas": 1638,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Portal de Talentos Senior": {
-  "primeira": "2026-12-04",
-  "tentativas": 239,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 234,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Engenha": {
-  "primeira": "2026-12-04",
-  "tentativas": 1021,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 467,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "BM Vagas": {
   "primeira": "2026-12-04",
   "tentativas": 514,
   "noites": [],
@@ -188,25 +56,157 @@
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
- "Corsan / Aegea (Gupy)": {
+ "Hays": {
   "primeira": "2026-12-04",
-  "tentativas": 512,
+  "tentativas": 1978,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
+ },
+ "Robert Half – Porto Alegre": {
+  "primeira": "2026-12-04",
+  "tentativas": 514,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Michael Page – Rio Grande do Sul": {
+  "primeira": "2026-12-04",
+  "tentativas": 542,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Metta": {
+  "primeira": "2026-12-04",
+  "tentativas": 1240,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Catho": {
+  "primeira": "2026-12-04",
+  "tentativas": 235,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Solucionare RH (Pandapé)": {
+  "primeira": "2026-12-04",
+  "tentativas": 519,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Efetivar": {
+  "primeira": "2026-12-04",
+  "tentativas": 514,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Dinamiza RH": {
+  "primeira": "2026-12-04",
+  "tentativas": 1645,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Portal de Talentos Senior": {
+  "primeira": "2026-12-04",
+  "tentativas": 240,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Engenha": {
+  "primeira": "2026-12-04",
+  "tentativas": 1025,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 469,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "BM Vagas": {
+  "primeira": "2026-12-04",
+  "tentativas": 516,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Corsan / Aegea (Gupy)": {
+  "primeira": "2026-12-04",
+  "tentativas": 514,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
  },
  "InNova RH": {
   "primeira": "2026-12-04",
-  "tentativas": 1238,
+  "tentativas": 1240,
   "noites": [],
   "banco": 10,
   "banco_dias": [
@@ -223,25 +223,13 @@
   ],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Acessa RH": {
   "primeira": "2026-12-04",
-  "tentativas": 508,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 233,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "RHF Talentos (Pandapé)": {
-  "primeira": "2026-12-04",
-  "tentativas": 517,
+  "tentativas": 510,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
@@ -249,11 +237,23 @@
   "achou": null,
   "rodadas": 234,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
+ },
+ "RHF Talentos (Pandapé)": {
+  "primeira": "2026-12-04",
+  "tentativas": 519,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
  },
  "DNA Human Resources (Solides)": {
   "primeira": "2026-12-04",
-  "tentativas": 816,
+  "tentativas": 819,
   "noites": [],
   "banco": 1,
   "banco_dias": [
@@ -264,181 +264,181 @@
    "https://ajuda.solides.com.br/hc/pt-br"
   ],
   "achou": "https://vagas.solides.com.br/",
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Recrutei – busca Porto Alegre": {
   "primeira": "2026-12-04",
-  "tentativas": 594,
+  "tentativas": 602,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": "https://recrutei.com.br/",
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28",
+  "ultimo": "2026-12-29",
   "achou_v2": true
  },
  "Viver RH": {
   "primeira": "2026-12-15",
-  "tentativas": 802,
+  "tentativas": 804,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 133,
+  "rodadas": 134,
   "email_rh": [],
   "editada_para": "https://rhviver.com/",
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "TKRH": {
   "primeira": "2026-12-04",
-  "tentativas": 512,
+  "tentativas": 514,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "DRH RS": {
   "primeira": "2026-12-04",
-  "tentativas": 1170,
+  "tentativas": 1175,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Morbach RH": {
   "primeira": "2026-12-04",
-  "tentativas": 1205,
+  "tentativas": 1207,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [
    "contato@morbachrh.com.br"
   ],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "VIP Desenvolvimento Humano": {
   "primeira": "2026-12-04",
-  "tentativas": 1516,
+  "tentativas": 1519,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Recrutei – Prime RH": {
   "primeira": "2026-12-04",
-  "tentativas": 1201,
+  "tentativas": 1203,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 233,
+  "rodadas": 234,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Conecta Talentos": {
   "primeira": "2026-12-04",
-  "tentativas": 512,
+  "tentativas": 514,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Datum (Recrut.ai)": {
   "primeira": "2026-12-04",
-  "tentativas": 839,
+  "tentativas": 841,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Peopleware RH": {
   "primeira": "2026-12-04",
-  "tentativas": 614,
+  "tentativas": 616,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 255,
+  "rodadas": 256,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Indeed": {
   "primeira": "2026-12-04",
-  "tentativas": 234,
+  "tentativas": 235,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Infojobs": {
   "primeira": "2026-12-04",
-  "tentativas": 234,
+  "tentativas": 235,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "iNeed": {
   "primeira": "2026-12-04",
-  "tentativas": 234,
+  "tentativas": 235,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Glassdoor": {
   "primeira": "2026-12-04",
-  "tentativas": 234,
+  "tentativas": 235,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Infojobs POA – Gerente financeiro": {
   "primeira": "2026-12-04",
@@ -454,7 +454,19 @@
  },
  "Infojobs POA – Gerente administrativo": {
   "primeira": "2026-12-04",
-  "tentativas": 527,
+  "tentativas": 529,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
+ },
+ "Infojobs POA – Coordenador financeiro": {
+  "primeira": "2026-12-04",
+  "tentativas": 520,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
@@ -462,31 +474,19 @@
   "achou": null,
   "rodadas": 234,
   "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Infojobs POA – Coordenador financeiro": {
-  "primeira": "2026-12-04",
-  "tentativas": 518,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 233,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Infojobs POA – Coord. administrativo": {
   "primeira": "2026-12-04",
-  "tentativas": 528,
+  "tentativas": 530,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": "https://infojobs.com/vagas",
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28",
+  "ultimo": "2026-12-29",
   "achou_v2": true
  },
  "Infojobs POA – Controller": {
@@ -503,27 +503,27 @@
  },
  "Infojobs POA – Analista financeiro": {
   "primeira": "2026-12-04",
-  "tentativas": 537,
+  "tentativas": 539,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Catho POA – Coordenador financeiro": {
   "primeira": "2026-12-04",
-  "tentativas": 513,
+  "tentativas": 515,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Catho POA – Gerente adm-financeiro": {
   "primeira": "2026-12-04",
@@ -539,100 +539,100 @@
  },
  "Glassdoor POA – Gerente adm-financeiro": {
   "primeira": "2026-12-04",
-  "tentativas": 2917,
+  "tentativas": 2930,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Tunni (vagas, salário a partir de R$ 7 mil)": {
   "primeira": "2026-12-04",
-  "tentativas": 790,
+  "tentativas": 793,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Place RH": {
   "primeira": "2026-12-17",
-  "tentativas": 334,
+  "tentativas": 336,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 125,
+  "rodadas": 126,
   "email_rh": [],
   "editada_para": "https://www.placerh.com.br/",
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "META Assessoria Empresarial (Solides)": {
   "primeira": "2026-12-04",
-  "tentativas": 512,
+  "tentativas": 514,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Vagas.com – analista financeiro POA": {
   "primeira": "2026-12-04",
-  "tentativas": 541,
+  "tentativas": 543,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Vagas.com – gerente financeiro POA": {
   "primeira": "2026-12-04",
-  "tentativas": 545,
+  "tentativas": 547,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Vagas.com – coordenador financeiro POA": {
   "primeira": "2026-12-04",
-  "tentativas": 545,
+  "tentativas": 547,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Vagas.com – controller POA": {
   "primeira": "2026-12-04",
-  "tentativas": 546,
+  "tentativas": 548,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Adecco Brasil": {
   "primeira": "2026-12-04",
@@ -721,32 +721,20 @@
  },
  "Sistema FIERGS (Senai e Sesi)": {
   "primeira": "2026-12-04",
-  "tentativas": 2385,
+  "tentativas": 2387,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": "https://fiergs.com/",
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28",
+  "ultimo": "2026-12-29",
   "achou_v2": true
  },
  "Sicredi": {
   "primeira": "2026-12-04",
-  "tentativas": 508,
-  "noites": [],
-  "banco": 0,
-  "banco_dias": [],
-  "ats": [],
-  "achou": null,
-  "rodadas": 233,
-  "email_rh": [],
-  "ultimo": "2026-12-28"
- },
- "Panvel": {
-  "primeira": "2026-12-04",
-  "tentativas": 1637,
+  "tentativas": 510,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
@@ -754,7 +742,19 @@
   "achou": null,
   "rodadas": 234,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
+ },
+ "Panvel": {
+  "primeira": "2026-12-04",
+  "tentativas": 1644,
+  "noites": [],
+  "banco": 0,
+  "banco_dias": [],
+  "ats": [],
+  "achou": null,
+  "rodadas": 235,
+  "email_rh": [],
+  "ultimo": "2026-12-29"
  },
  "Melnick": {
   "primeira": "2026-12-06",
@@ -774,39 +774,39 @@
  },
  "CEEE Equatorial": {
   "primeira": "2026-12-04",
-  "tentativas": 1636,
+  "tentativas": 1643,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Page Executive": {
   "primeira": "2026-12-04",
-  "tentativas": 532,
+  "tentativas": 534,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Stanton Chase Brasil": {
   "primeira": "2026-12-04",
-  "tentativas": 513,
+  "tentativas": 515,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Talent Group": {
   "primeira": "2026-12-04",
@@ -823,128 +823,128 @@
  },
  "LinkedIn": {
   "primeira": "2026-12-04",
-  "tentativas": 234,
+  "tentativas": 235,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Robert Half POA – Gerente financeiro": {
   "primeira": "2026-12-04",
-  "tentativas": 512,
+  "tentativas": 514,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Robert Half POA – Finanças": {
   "primeira": "2026-12-04",
-  "tentativas": 512,
+  "tentativas": 514,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Talentosdosul": {
   "primeira": "2026-12-04",
-  "tentativas": 508,
+  "tentativas": 510,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 233,
+  "rodadas": 234,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Santannaagenciadeempregos": {
   "primeira": "2026-12-04",
-  "tentativas": 512,
+  "tentativas": 514,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Agenciapublicoalvo": {
   "primeira": "2026-12-04",
-  "tentativas": 848,
+  "tentativas": 851,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Solucionare": {
   "primeira": "2026-12-04",
-  "tentativas": 578,
+  "tentativas": 580,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": "https://ats.abler.com.br/jobs/solucionare",
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28",
+  "ultimo": "2026-12-29",
   "achou_v2": true
  },
  "Muvrh": {
   "primeira": "2026-12-04",
-  "tentativas": 1029,
+  "tentativas": 1033,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 468,
+  "rodadas": 470,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Placerh": {
   "primeira": "2026-12-04",
-  "tentativas": 553,
+  "tentativas": 555,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Safehire": {
   "primeira": "2026-12-04",
-  "tentativas": 1184,
+  "tentativas": 1186,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Irigarayguindastesetransportes": {
   "primeira": "2026-12-04",
-  "tentativas": 866,
+  "tentativas": 869,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
@@ -953,9 +953,9 @@
    "https://chat.pandape.com//js/chatbotLoader.js"
   ],
   "achou": "https://irigarayguindastesetransportes.pandape.infojobs.com.br/Detail/3941041",
-  "rodadas": 234,
+  "rodadas": 235,
   "email_rh": [],
-  "ultimo": "2026-12-28",
+  "ultimo": "2026-12-29",
   "achou_v2": true
  },
  "Gi Group Brasil": {
@@ -1189,7 +1189,7 @@
  },
  "Interlig RH": {
   "primeira": "2026-12-05",
-  "tentativas": 310,
+  "tentativas": 313,
   "noites": [],
   "banco": 1,
   "banco_dias": [
@@ -1199,11 +1199,11 @@
    "https://interligrh.pandape.infojobs.com.br"
   ],
   "achou": null,
-  "rodadas": 61,
+  "rodadas": 62,
   "email_rh": [
    "contato@interligrh.com.br"
   ],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Neo Tempus RH": {
   "primeira": "2026-12-05",
@@ -1450,15 +1450,15 @@
  },
  "Talenses Group": {
   "primeira": "2026-12-05",
-  "tentativas": 512,
+  "tentativas": 514,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 213,
+  "rodadas": 214,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Instituto de Cardiologia (ICFUC)": {
   "primeira": "2026-12-05",
@@ -1835,16 +1835,16 @@
  },
  "Scheffel RH": {
   "primeira": "2026-12-15",
-  "tentativas": 200,
+  "tentativas": 202,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 87,
+  "rodadas": 88,
   "email_rh": [],
   "editada_para": "https://scheffelrh.pandape.infojobs.com.br/",
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "HUNT IT": {
   "primeira": "2026-12-05",
@@ -2212,15 +2212,15 @@
  },
  "Glassdoor POA – Controller": {
   "primeira": "2026-12-05",
-  "tentativas": 1531,
+  "tentativas": 1544,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 129,
+  "rodadas": 130,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Robert Half POA – Diretor financeiro": {
   "primeira": "2026-12-05",
@@ -2810,15 +2810,15 @@
  },
  "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)": {
   "primeira": "2026-12-09",
-  "tentativas": 205,
+  "tentativas": 206,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 205,
+  "rodadas": 206,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Jooble Brasil – gerente financeiro – Rio Grande do Sul": {
   "primeira": "2026-12-11",
@@ -2834,99 +2834,99 @@
  },
  "Empregos.com.br POA – Gerente financeiro": {
   "primeira": "2026-12-26",
-  "tentativas": 56,
+  "tentativas": 58,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 26,
+  "rodadas": 27,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Empregos.com.br POA – Coordenador financeiro": {
   "primeira": "2026-12-26",
-  "tentativas": 56,
+  "tentativas": 58,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 26,
+  "rodadas": 27,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Empregos.com.br POA – Controller": {
   "primeira": "2026-12-26",
-  "tentativas": 61,
+  "tentativas": 63,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 26,
+  "rodadas": 27,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Empregos.com.br POA – Analista financeiro": {
   "primeira": "2026-12-26",
-  "tentativas": 56,
+  "tentativas": 58,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 26,
+  "rodadas": 27,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Empregos.com.br POA – Gerente administrativo": {
   "primeira": "2026-12-26",
-  "tentativas": 56,
+  "tentativas": 58,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 26,
+  "rodadas": 27,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Empregos.com.br POA – Coordenador administrativo": {
   "primeira": "2026-12-26",
-  "tentativas": 56,
+  "tentativas": 58,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 26,
+  "rodadas": 27,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Empregos.com.br POA – Analista de controladoria": {
   "primeira": "2026-12-26",
-  "tentativas": 56,
+  "tentativas": 58,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": null,
-  "rodadas": 26,
+  "rodadas": 27,
   "email_rh": [],
-  "ultimo": "2026-12-28"
+  "ultimo": "2026-12-29"
  },
  "Empregos.com.br POA – Gerente adm-financeiro": {
   "primeira": "2026-12-26",
-  "tentativas": 71,
+  "tentativas": 73,
   "noites": [],
   "banco": 0,
   "banco_dias": [],
   "ats": [],
   "achou": "https://www.empregos.com.br/vagas",
-  "rodadas": 26,
+  "rodadas": 27,
   "email_rh": [],
-  "ultimo": "2026-12-28",
+  "ultimo": "2026-12-29",
   "achou_v2": true
  },
  "Agrobase Empregos (agro RS)": {
