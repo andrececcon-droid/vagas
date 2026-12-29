@@ -188,10 +188,29 @@ FORA_AREA_RE = re.compile(r"planejamento\s+(?:de\s+|em\s+)?(?:marketing|produ[ç
                           r"\brestaurante\b|\b(?:de|da|na|em)\s+lojas?\b|\blojas?\s*[-–/]|\bmotorista\b", re.I)      # outra área: planejamento de marketing/produção, jurídico, restaurante/loja
 
 
+EN_EXCL_RE = re.compile(r"\b(?:junior|jr\.?|intern|internship|trainee|assistant|apprentice|clerk)\b")
+EN_PT = [(r"(?:financial|finance)\s+analyst", "analista financeiro"), (r"(?:financial|finance)\s+(?:manager)|head of finance|manager of finance", "gerente financeiro"),
+         (r"(?:financial|finance)\s+coordinator", "coordenador financeiro"), (r"(?:financial|finance)\s+supervisor", "supervisor financeiro"),
+         (r"(?:financial|finance)\s+specialist", "especialista financeiro"), (r"treasury\s+analyst", "analista de tesouraria"),
+         (r"treasury\s+manager", "gerente de tesouraria"), (r"accounts\s+payable\s+manager", "gerente de contas a pagar"),
+         (r"administrative\s+manager", "gerente administrativo"), (r"administrative\s+coordinator", "coordenador administrativo"),
+         (r"financial\s+planning\s+analyst", "analista de planejamento financeiro"), (r"cost\s+analyst", "analista de custos")]
+
+
+def titulo_pt(t):
+    """Título em inglês (Financial Analyst, Finance Manager…) vira o equivalente em português para as mesmas regras de cargo; júnior/estágio/assistente em inglês saem."""
+    if EN_EXCL_RE.search(t):
+        return None
+    for rx, pt in EN_PT:
+        t = re.sub(rx, pt, t)
+    return t
+
+
 def nivel(titulo):
     t = titulo.lower()
     t = re.sub(r"\([^)]*\)", " ", t)
-    if FORA_AREA_RE.search(t):
+    t = titulo_pt(t)
+    if t is None or FORA_AREA_RE.search(t):
         return None   # "(STV Segurança)": o nome da empresa entre parênteses não vale como cargo
     if EXCL_RE.search(t) or CONTABIL_RE.search(t) or NAO_VAGA.search(t) or not CARGO_RE.search(t):
         return None
