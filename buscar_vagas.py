@@ -857,6 +857,18 @@ def _nu(u):
     return re.sub(r"^https?://(www\.)?", "", str(u or "").strip().lower()).rstrip("/")
 
 
+_PARAM_VALE = {"jk", "vjk", "id", "vaga", "job", "jobid", "gh_jid", "jid", "codigo", "cod", "vagaid", "idvaga"}
+
+
+def _nuc(u):
+    """Endereço comparável: sem http/https, sem www, sem #, sem barra final e sem parâmetros de rastreio (utm_, ref, fbclid...); só ficam os que identificam a vaga (jk, id...)."""
+    u = str(u or "").strip().split("#")[0]
+    base, _, q = u.partition("?")
+    base = re.sub(r"^https?://(www\.|m\.|br\.)?", "", base.lower()).rstrip("/")
+    keep = [p for p in q.split("&") if p.split("=")[0].lower() in _PARAM_VALE]
+    return base + ("?" + "&".join(sorted(keep)) if keep else "")
+
+
 def carregar_paradas():
     try:
         return [x for x in (json.loads(PARADAS_P.read_text("utf-8")).get("fontes") or []) if isinstance(x, dict) and x.get("url")]
@@ -971,7 +983,8 @@ def auditar_link(v, final, info, texto):
         v["link_status"] = "ok" if (achou_info or (palavras and all(w in corpo for w in palavras))) else "incerto"
 
 
-SAL_CTX = re.compile(r"(?:sal[áa]rio|remunera[çc][ãa]o|faixa salarial|proventos|ganhos)[^\n]{0,60}", re.I)
+SAL_CTX = re.compile(r"(?:sal[áa]rio|remunera[çc][ãa]o|faixa salarial|proventos|ganhos|bruto\s+mensal|mensal\s+bruto)[^\n]{0,60}|"
+                     r"R\$\s*[\d.]+(?:,\d{2})?(?:\s*(?:a|à|até|-|–)\s*R\$\s*[\d.]+(?:,\d{2})?)?\s*(?:brutos?\s*)?(?:mensais|por\s+m[eê]s|ao\s+m[eê]s|/\s*m[eê]s|mensal\b)", re.I)      # também "R$ 8.000 por mês", "bruto mensal"
 SAL_VAL = re.compile(r"R\$\s*([\d]{1,3}(?:\.\d{3})+|\d{4,6})(?:,\d{2})?(?:\s*(?:a|à|até|-|–)\s*(?:R\$\s*)?([\d]{1,3}(?:\.\d{3})+|\d{4,6}))?|(\d{1,3})\s*(?:mil|k)\b", re.I)
 PCD_RE = re.compile(r"\bpcd\b|pessoas? com defici[êe]ncia|vagas? exclusivas? (?:para )?(?:pessoas? com )?(?:pcd|defici)", re.I)
 
@@ -2533,6 +2546,10 @@ def acompanhar_ausentes(vagas, status_fonte, dia, fora=()):
     for _d in (vistas, enc):      # Jobsora/Jobrapido excluídos: some também da memória das vagas já vistas
         for _u in [u for u in _d if "jobsora" in u.lower() or "jobrapido" in u.lower()]:
             del _d[_u]
+    _bu, _ = bloqueios_aprendidos()
+    _bn = {_nuc(x) for x in _bu}
+    for _u in [u for u in list(vistas) if _nuc(u) in _bn]:
+        del vistas[_u]          # você bloqueou esta vaga (mesmo que o link venha escrito de outro jeito): sai também da memória de vagas já vistas
     atuais = dict(vagas)
     for x in fora:     # vaga que você já tinha visto e que agora a página diz estar encerrada
         u = x.get("url")
@@ -2552,6 +2569,14 @@ def acompanhar_ausentes(vagas, status_fonte, dia, fora=()):
             continue
         if (chave_dup(antiga) and chave_dup(antiga) in chaves_atuais) or (chave_tok_emp(antiga) and chave_tok_emp(antiga) in chaves_atuais):
             del vistas[url]          # é a mesma vaga com outro endereço: já está na lista
+            continue
+        try:
+            _sem = (dt.date.fromisoformat(dia) - dt.date.fromisoformat(str(rec.get("ult") or dia)[:10])).days
+        except ValueError:
+            _sem = 0
+        if _sem > 7:
+            enc[url] = {"v": antiga, "em": dia, "motivo": f"sem confirmação da fonte há {_sem} dias"}
+            del vistas[url]
             continue
         if fonte_abriu(status_fonte.get(antiga.get("fonte", ""), "")):
             rec["aus"] = rec.get("aus", 0) + 1
@@ -2655,10 +2680,11 @@ def montar(parciais, fontes):
               or re.search(r"/profissao/|/formulario-curriculo|/empresa/", u, re.I) or re.match(r"\s*o que faz\b", str(v.get("titulo", "")), re.I)]:
         del vagas[u]          # Empregos.com.br: só /vaga/<número> é vaga; /vagas/<cargo> é lista, /profissao/ é artigo, /empresa/ é página da empresa
     bl_urls, bl_firmes = bloqueios_aprendidos()
+    bl_nuc = {_nuc(x) for x in bl_urls}
     bloqueadas_n = 0
     for u in list(vagas):
         v = vagas[u]
-        if u.split("#")[0] in bl_urls or (bl_firmes and chave_dup(v) in bl_firmes):
+        if u.split("#")[0] in bl_urls or _nuc(u) in bl_nuc or (bl_firmes and chave_dup(v) in bl_firmes):
             del vagas[u]                # o André mandou nunca mais mostrar / link inválido (bloqueios.json)
             bloqueadas_n += 1
     vagas, encerradas_lista, ausentes_n = acompanhar_ausentes(vagas, resultado_por_nome(por_ordem), dia, fora)
