@@ -537,6 +537,78 @@ def extrair(html, base):
     return len(links), achadas, {"candidatos": candidatos, "descartes": descartes}
 
 
+# --- VIP Desenvolvimento Humano: o painel de vagas é uma lista de blocos de texto (sem página própria por vaga), em várias páginas (/painel-de-vagas, /9, /18...) ---
+VIPDH_BASE = "https://www.vipdh.com.br/painel-de-vagas"
+
+
+def vipdh_ler_html(html):
+    """Texto da página -> [{'t': título, 'c': cidade, 's': salário, 'b': bloco}]. Cada bloco: TÍTULO, 'Indique para um amigo', 'Cidade:', 'Requisitos da Vaga:', 'Escolaridade:', 'Salário:', 'Candidatar'."""
+    soup = BeautifulSoup(html, "html.parser")
+    for x in soup(["script", "style", "noscript"]):
+        x.decompose()
+    linhas = [" ".join(l.split()) for l in soup.get_text("\n").split("\n")]
+    linhas = [l for l in linhas if l]
+    marcas = [i for i, l in enumerate(linhas) if re.search(r"indique para um amigo", l, re.I)]
+    out = []
+    for n, i in enumerate(marcas):
+        antes = re.sub(r"\s*indique para um amigo.*$", "", linhas[i], flags=re.I).strip()
+        titulo = antes if len(antes) >= 4 else (linhas[i - 1] if i > 0 else "")
+        fim = (marcas[n + 1] - (1 if len(re.sub(r"\s*indique para um amigo.*$", "", linhas[marcas[n + 1]], flags=re.I).strip()) < 4 else 0)) if n + 1 < len(marcas) else len(linhas)
+        bloco = " ".join(linhas[i + 1:fim])
+        cid = re.search(r"Cidade:\s*(.+?)(?:\s+Requisitos|\s+Escolaridade|\s+Sal[áa]rio|\s+Candidatar|$)", bloco, re.I)
+        sal = re.search(r"Sal[áa]rio:\s*(.+?)(?:\s+Candidatar|$)", bloco, re.I)
+        if titulo:
+            out.append({"t": titulo.strip(" :-"), "c": (cid.group(1).strip() if cid else ""), "s": (sal.group(1).strip() if sal else ""), "b": bloco})
+    return out
+
+
+def vipdh_fonte(h):
+    """Lê todas as páginas do painel da VIP DH. Devolve (total lido, vagas compatíveis, erro)."""
+    vistos, achadas, total, paginas, erro = set(), [], 0, 0, None
+    offs, i = [0], 0
+    while i < len(offs) and i < 15:
+        off = offs[i]
+        i += 1
+        url = VIPDH_BASE + (f"/{off}" if off else "")
+        html = None
+        for modo in ("direto", "cabecalho"):
+            try:
+                st, ht, _ms = baixar_modo(url, None, modo)
+                if 0 < st < 400 and len(ht) > 600:
+                    html = ht
+                    break
+            except Exception as e:  # noqa
+                erro = str(e)[:80]
+        if html is None:
+            if off == 0:
+                return total, achadas, erro or "não abriu o painel da VIP DH"
+            continue
+        paginas += 1
+        for m in re.finditer(r"/painel-de-vagas/(\d+)", html):
+            o = int(m.group(1))
+            if o not in offs and o <= 200:
+                offs.append(o)
+        for b in vipdh_ler_html(html):
+            slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", (b["t"] + " " + b["c"]).lower()).encode("ascii", "ignore").decode()).strip("-")
+            if slug in vistos:
+                continue
+            vistos.add(slug)
+            total += 1
+            n = h["nivel"](b["t"])
+            if not n:
+                continue
+            cid = b["c"]
+            loc, reg = h["detectar_local"](cid, "")
+            if reg == "?" and re.search(r"vale dos sinos|vale do sinos|grande porto alegre|regi[ãa]o metropolitana", cid, re.I):
+                loc, reg = cid, "poa"
+            if reg not in ("poa", "rs", "remoto"):
+                continue
+            desc = (("Salário: " + b["s"] + ". ") if b["s"] else "") + b["b"]
+            achadas.append({"titulo": b["t"][:140], "empresa": "VIP Desenvolvimento Humano", "url": f"{VIPDH_BASE}{('/' + str(off)) if off else ''}?vaga={slug[:80]}",
+                            "nivel": n, "data": None, "data_iso": None, "local": loc or cid, "regiao": reg, "descricao": desc[:1500]})
+    return total, achadas, erro if not paginas else None
+
+
 GUPY_APIS = [("https://portal.gupy.io/api/job-search/jobs", "jobName"),  # endereço atual (desde out/2026)
              ("https://employability-portal.gupy.io/api/v1/jobs", "jobName"),
              ("https://portal.api.gupy.io/api/v1/jobs", "name")]
@@ -2155,6 +2227,15 @@ def processar_fonte(f, browser, hist_fontes=None):
                 r["prof"] = {"links": tot, "candidatos": tot, "paginas": 1, "aceitos": len(achadas), "visitadas": 1, "chegou_lista": True}
                 r["trilha"] = [{"passo": "API Selecty (/backend/vacancy)", "url": f["url"], "status": 200, "links": tot, "candidatos": tot,
                                 "aceitos": len(achadas), "titulo": "", "amostra": [a["titulo"] for a in achadas[:3]], "ms": 0}]
+        elif re.search(r"vipdh\.com\.br", f.get("url", "")) and f["tipo"] in ("alerta", "pagina"):
+            tot, achadas, erro = vipdh_fonte({"nivel": nivel, "detectar_local": detectar_local})
+            if not erro or tot:
+                via_api = tot
+                r["status"] = "OK, com vagas compatíveis" if achadas else "Carregou, sem vaga compatível hoje"
+                r["detalhe"] = f"{tot} vagas lidas no painel da VIP DH (blocos de texto, várias páginas); {len(achadas)} compatível(is) com o seu perfil"
+                r["prof"] = {"links": tot, "candidatos": tot, "paginas": 1, "aceitos": len(achadas), "visitadas": 1, "chegou_lista": True}
+                r["trilha"] = [{"passo": "Painel de vagas VIP DH", "url": VIPDH_BASE, "status": 200, "links": tot, "candidatos": tot,
+                                "aceitos": len(achadas), "titulo": "", "amostra": [a["titulo"] for a in achadas[:3]], "ms": 0}]
         elif re.search(r"portaldetalentos\.senior\.com\.br", f.get("url", "")) and f["tipo"] in ("alerta", "pagina"):
             import plataformas        # Portal de Talentos Senior: lista pública por API (3 mil vagas de todas as empresas do sistema)
             tot, achadas, erro = plataformas.senior_buscar({"nivel": nivel, "detectar_local": detectar_local})
@@ -2166,7 +2247,7 @@ def processar_fonte(f, browser, hist_fontes=None):
                 r["trilha"] = [{"passo": "API Senior (searchVacancies)", "url": f["url"], "status": 200, "links": tot, "candidatos": tot,
                                 "aceitos": len(achadas), "titulo": "", "amostra": [a["titulo"] for a in achadas[:3]], "ms": 0}]
         if via_api is not None:
-            r["plataforma"] = "selecty" if "selecty" in f.get("url", "") else "senior_talentos"
+            r["plataforma"] = "selecty" if "selecty" in f.get("url", "") else ("vipdh" if "vipdh" in f.get("url", "") else "senior_talentos")
         elif f["tipo"] == "alerta" and not tentar_mesmo_assim(f):
             r["status"] = "Não lida (exige login ou bloqueia robôs)"
             r["detalhe"] = f.get("nota") or "Use alerta por e-mail nesse site"
