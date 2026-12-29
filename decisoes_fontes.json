@@ -275,12 +275,6 @@
    "quando": "2026-12-15"
   },
   {
-   "nome": "Base RH",
-   "url_antiga": "https://www.baserh.com.br",
-   "url_nova": "https://baserh.com/",
-   "quando": "2026-12-15"
-  },
-  {
    "nome": "Meta Recursos Humanos",
    "url_antiga": "https://www.metarh.com.br",
    "url_nova": "https://metarh.com.br/trabalhe-conosco/",
@@ -357,6 +351,12 @@
    "url_antiga": "https://wide.works/",
    "url_nova": "https://wide.works/cidade/rio-grande-do-sul/",
    "quando": "2026-12-27"
+  },
+  {
+   "nome": "Base RH",
+   "url_antiga": "https://baserh.com/",
+   "url_nova": "https://baserh.net/",
+   "quando": "2026-12-29"
   }
  ],
  "sugestoes_tratadas": []
