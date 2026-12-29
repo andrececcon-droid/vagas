@@ -35,10 +35,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 263,
+  "rodadas": 284,
+  "lidas_ok": 264,
   "dias_lista": 32,
-  "candidatos": 15029,
+  "candidatos": 15091,
   "aceitos": 0,
   "erros": {
    "HTTP 502 (site com problema)": {
@@ -138,10 +138,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 271,
+  "rodadas": 284,
+  "lidas_ok": 272,
   "dias_lista": 27,
-  "candidatos": 5424,
+  "candidatos": 5446,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -222,8 +222,8 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 282,
-  "lidas_ok": 282,
+  "rodadas": 283,
+  "lidas_ok": 283,
   "dias_lista": 27,
   "candidatos": 0,
   "aceitos": 0,
@@ -315,11 +315,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 7077,
-  "aceitos": 1165,
+  "candidatos": 7102,
+  "aceitos": 1169,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.roberthalf.com/br/pt/vagas/porto-alegre/all → próxima vez abro direto"
@@ -402,11 +402,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 278,
+  "rodadas": 284,
+  "lidas_ok": 279,
   "dias_lista": 32,
-  "candidatos": 4968,
-  "aceitos": 553,
+  "candidatos": 4987,
+  "aceitos": 555,
   "erros": {
    "HTTP 404 (endereço mudou)": {
     "n": 1,
@@ -509,7 +509,7 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
+  "rodadas": 284,
   "lidas_ok": 24,
   "dias_lista": 0,
   "candidatos": 0,
@@ -562,10 +562,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 337,
-  "lidas_ok": 336,
+  "rodadas": 338,
+  "lidas_ok": 337,
   "dias_lista": 32,
-  "candidatos": 2194,
+  "candidatos": 2201,
   "aceitos": 112,
   "erros": {
    "Demorou demais (timeout)": {
@@ -663,11 +663,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 282,
+  "rodadas": 284,
+  "lidas_ok": 283,
   "dias_lista": 32,
-  "candidatos": 5406,
-  "aceitos": 466,
+  "candidatos": 5425,
+  "aceitos": 468,
   "erros": {
    "HTTP 500 (site com problema)": {
     "n": 4,
@@ -762,10 +762,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 6338,
+  "candidatos": 6359,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -851,11 +851,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 282,
-  "lidas_ok": 243,
+  "rodadas": 283,
+  "lidas_ok": 244,
   "dias_lista": 27,
-  "candidatos": 879636,
-  "aceitos": 581,
+  "candidatos": 883514,
+  "aceitos": 583,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
     "n": 1,
@@ -939,11 +939,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 564,
-  "lidas_ok": 564,
+  "rodadas": 566,
+  "lidas_ok": 566,
   "dias_lista": 32,
-  "candidatos": 8741,
-  "aceitos": 226,
+  "candidatos": 8802,
+  "aceitos": 229,
   "erros": {},
   "licoes": [
    "27/12: achei a lista de vagas em https://engenha.com/ → próxima vez abro direto",
@@ -1031,11 +1031,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 2747,
-  "aceitos": 7,
+  "candidatos": 2758,
+  "aceitos": 8,
   "erros": {
    "Demorou demais (timeout)": {
     "n": 2,
@@ -1124,11 +1124,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 843,
-  "aceitos": 20,
+  "candidatos": 849,
+  "aceitos": 21,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://vagascorsanaegea.gupy.io/ → próxima vez abro direto"
@@ -1211,8 +1211,8 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
@@ -1264,10 +1264,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 282,
-  "lidas_ok": 282,
+  "rodadas": 283,
+  "lidas_ok": 283,
   "dias_lista": 32,
-  "candidatos": 2022,
+  "candidatos": 2029,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -1351,10 +1351,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 282,
+  "rodadas": 284,
+  "lidas_ok": 283,
   "dias_lista": 32,
-  "candidatos": 2659,
+  "candidatos": 2670,
   "aceitos": 62,
   "erros": {
    "HTTP 500 (site com problema)": {
@@ -1450,10 +1450,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 25,
-  "candidatos": 472,
+  "candidatos": 474,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -1532,10 +1532,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 263,
+  "rodadas": 284,
+  "lidas_ok": 264,
   "dias_lista": 32,
-  "candidatos": 14901,
+  "candidatos": 14963,
   "aceitos": 0,
   "erros": {
    "HTTP 502 (site com problema)": {
@@ -1618,8 +1618,8 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 140,
-  "lidas_ok": 140,
+  "rodadas": 141,
+  "lidas_ok": 141,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
@@ -1679,11 +1679,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 3396,
-  "aceitos": 435,
+  "candidatos": 3408,
+  "aceitos": 436,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.tkrh.com.br/#oportunidades → próxima vez abro direto"
@@ -1766,14 +1766,14 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 1668,
+  "candidatos": 1674,
   "aceitos": 0,
   "erros": {
    "Endereço não existe (DNS)": {
-    "n": 849,
+    "n": 852,
     "ultimo": "2026-12-29"
    }
   },
@@ -1858,10 +1858,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 6,
-  "candidatos": 1239,
+  "candidatos": 1272,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -1921,11 +1921,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 8,
-  "candidatos": 690,
-  "aceitos": 9,
+  "candidatos": 785,
+  "aceitos": 12,
   "erros": {
    "Demorou demais (timeout)": {
     "n": 1,
@@ -1992,7 +1992,7 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 282,
+  "rodadas": 283,
   "lidas_ok": 24,
   "dias_lista": 0,
   "candidatos": 0,
@@ -2026,10 +2026,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 133,
-  "lidas_ok": 125,
+  "rodadas": 134,
+  "lidas_ok": 126,
   "dias_lista": 13,
-  "candidatos": 125,
+  "candidatos": 126,
   "aceitos": 0,
   "erros": {
    "HTTP 500 (site com problema)": {
@@ -2103,10 +2103,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 2238,
+  "candidatos": 2247,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -2190,10 +2190,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 31,
-  "candidatos": 560,
+  "candidatos": 566,
   "aceitos": 0,
   "erros": {
    "HTTP 404 (endereço mudou)": {
@@ -2508,10 +2508,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 30,
-  "candidatos": 2948,
+  "candidatos": 2973,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -2595,11 +2595,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 282,
-  "lidas_ok": 282,
+  "rodadas": 283,
+  "lidas_ok": 283,
   "dias_lista": 32,
-  "candidatos": 1369,
-  "aceitos": 600,
+  "candidatos": 1373,
+  "aceitos": 603,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.vagas.com.br/vagas-de-analista-financeiro-em-porto-alegre → próxima vez abro direto"
@@ -2684,11 +2684,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 1147,
-  "aceitos": 752,
+  "candidatos": 1151,
+  "aceitos": 755,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.vagas.com.br/vagas-de-gerente-financeiro-em-porto-alegre → próxima vez abro direto"
@@ -2773,11 +2773,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 1188,
-  "aceitos": 845,
+  "candidatos": 1192,
+  "aceitos": 848,
   "erros": {
    "HTTP 504 (site com problema)": {
     "n": 1,
@@ -2957,11 +2957,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 1124,
-  "aceitos": 844,
+  "candidatos": 1128,
+  "aceitos": 847,
   "erros": {
    "HTTP 504 (site com problema)": {
     "n": 2,
@@ -4090,11 +4090,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 97,
-  "lidas_ok": 97,
+  "rodadas": 98,
+  "lidas_ok": 98,
   "dias_lista": 25,
-  "candidatos": 941,
-  "aceitos": 80,
+  "candidatos": 954,
+  "aceitos": 82,
   "erros": {},
   "licoes": [
    "05/12: achei a lista de vagas em https://interligrh.pandape.infojobs.com.br/ → próxima vez abro direto"
@@ -6087,11 +6087,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 256,
-  "lidas_ok": 228,
+  "rodadas": 257,
+  "lidas_ok": 229,
   "dias_lista": 25,
-  "candidatos": 2970,
-  "aceitos": 471,
+  "candidatos": 2992,
+  "aceitos": 474,
   "erros": {
    "Endereço não existe (DNS)": {
     "n": 162,
@@ -9208,11 +9208,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 279,
+  "rodadas": 284,
+  "lidas_ok": 280,
   "dias_lista": 32,
-  "candidatos": 2581,
-  "aceitos": 710,
+  "candidatos": 2591,
+  "aceitos": 713,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 24,
@@ -9514,11 +9514,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 451,
-  "aceitos": 382,
+  "candidatos": 452,
+  "aceitos": 383,
   "erros": {
    "Demorou demais (timeout)": {
     "n": 1,
@@ -9655,11 +9655,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 94,
-  "lidas_ok": 94,
+  "rodadas": 95,
+  "lidas_ok": 95,
   "dias_lista": 15,
-  "candidatos": 1594,
-  "aceitos": 98,
+  "candidatos": 1611,
+  "aceitos": 99,
   "erros": {},
   "licoes": [
    "15/12: achei a lista de vagas em https://scheffelrh.pandape.infojobs.com.br/ → próxima vez abro direto"
@@ -11194,11 +11194,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 238,
-  "lidas_ok": 235,
+  "rodadas": 239,
+  "lidas_ok": 236,
   "dias_lista": 32,
-  "candidatos": 12841,
-  "aceitos": 1501,
+  "candidatos": 12934,
+  "aceitos": 1508,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 24,
@@ -11292,11 +11292,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 280,
+  "rodadas": 284,
+  "lidas_ok": 281,
   "dias_lista": 32,
-  "candidatos": 11948,
-  "aceitos": 922,
+  "candidatos": 11990,
+  "aceitos": 926,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 18,
@@ -11388,11 +11388,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 282,
-  "lidas_ok": 280,
+  "rodadas": 283,
+  "lidas_ok": 281,
   "dias_lista": 32,
-  "candidatos": 14782,
-  "aceitos": 3888,
+  "candidatos": 14875,
+  "aceitos": 3909,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 11,
@@ -11488,11 +11488,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 281,
+  "rodadas": 284,
+  "lidas_ok": 282,
   "dias_lista": 32,
-  "candidatos": 11881,
-  "aceitos": 2160,
+  "candidatos": 11922,
+  "aceitos": 2167,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 17,
@@ -11685,11 +11685,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 282,
-  "lidas_ok": 277,
+  "rodadas": 283,
+  "lidas_ok": 278,
   "dias_lista": 32,
-  "candidatos": 17470,
-  "aceitos": 6610,
+  "candidatos": 17598,
+  "aceitos": 6654,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 35,
@@ -11874,11 +11874,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 3560,
-  "aceitos": 3125,
+  "candidatos": 3574,
+  "aceitos": 3138,
   "erros": {
    "HTTP 504 (site com problema)": {
     "n": 1,
@@ -12233,14 +12233,14 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
+  "rodadas": 284,
   "lidas_ok": 19,
   "dias_lista": 11,
   "candidatos": 867,
   "aceitos": 471,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 3168,
+    "n": 3180,
     "ultimo": "2026-12-29"
    }
   },
@@ -12309,14 +12309,14 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 164,
+  "rodadas": 165,
   "lidas_ok": 1,
   "dias_lista": 1,
   "candidatos": 54,
   "aceitos": 23,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1653,
+    "n": 1665,
     "ultimo": "2026-12-29"
    }
   },
@@ -12372,10 +12372,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 29,
-  "candidatos": 20435,
+  "candidatos": 20506,
   "aceitos": 315,
   "erros": {},
   "licoes": [
@@ -12456,11 +12456,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 1516,
-  "aceitos": 609,
+  "candidatos": 1524,
+  "aceitos": 611,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.roberthalf.com/br/pt/vagas/porto-alegre/gerente-financeiro → próxima vez abro direto"
@@ -12543,11 +12543,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 6172,
-  "aceitos": 2094,
+  "candidatos": 6195,
+  "aceitos": 2101,
   "erros": {},
   "licoes": [
    "28/11: achei a lista de vagas em https://www.roberthalf.com/br/pt/vagas/porto-alegre/financas → próxima vez abro direto"
@@ -12978,10 +12978,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 281,
-  "lidas_ok": 281,
+  "rodadas": 282,
+  "lidas_ok": 282,
   "dias_lista": 27,
-  "candidatos": 244,
+  "candidatos": 245,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -13062,10 +13062,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 283,
+  "candidatos": 284,
   "aceitos": 0,
   "erros": {
    "Endereço não existe (DNS)": {
@@ -13155,10 +13155,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 32,
-  "candidatos": 1410,
+  "candidatos": 1415,
   "aceitos": 0,
   "erros": {
    "Página vazia (provável JavaScript)": {
@@ -13255,10 +13255,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 249,
+  "rodadas": 284,
+  "lidas_ok": 250,
   "dias_lista": 32,
-  "candidatos": 498,
+  "candidatos": 500,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -13344,11 +13344,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 566,
-  "lidas_ok": 565,
+  "rodadas": 568,
+  "lidas_ok": 567,
   "dias_lista": 32,
-  "candidatos": 3608,
-  "aceitos": 715,
+  "candidatos": 3622,
+  "aceitos": 717,
   "erros": {
    "HTTP 500 (site com problema)": {
     "n": 4,
@@ -13447,11 +13447,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 275,
+  "rodadas": 284,
+  "lidas_ok": 276,
   "dias_lista": 32,
-  "candidatos": 5471,
-  "aceitos": 748,
+  "candidatos": 5491,
+  "aceitos": 750,
   "erros": {
    "HTTP 500 (site com problema)": {
     "n": 49,
@@ -13543,10 +13543,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 6,
-  "candidatos": 475,
+  "candidatos": 486,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -13606,11 +13606,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 283,
-  "lidas_ok": 283,
+  "rodadas": 284,
+  "lidas_ok": 284,
   "dias_lista": 25,
-  "candidatos": 8412,
-  "aceitos": 234,
+  "candidatos": 8448,
+  "aceitos": 235,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
     "n": 12,
@@ -13709,18 +13709,18 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 278,
+  "rodadas": 279,
   "lidas_ok": 45,
   "dias_lista": 27,
   "candidatos": 780,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1185,
+    "n": 1190,
     "ultimo": "2026-12-29"
    },
    "Erro de rede: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht": {
-    "n": 237,
+    "n": 238,
     "ultimo": "2026-12-29"
    }
   },
@@ -13802,14 +13802,14 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 278,
+  "rodadas": 279,
   "lidas_ok": 0,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1668,
+    "n": 1674,
     "ultimo": "2026-12-29"
    }
   },
@@ -13861,14 +13861,14 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 277,
+  "rodadas": 278,
   "lidas_ok": 104,
   "dias_lista": 30,
   "candidatos": 240,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1942,
+    "n": 1948,
     "ultimo": "2026-12-29"
    }
   },
@@ -13958,10 +13958,10 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 277,
-  "lidas_ok": 277,
+  "rodadas": 278,
+  "lidas_ok": 278,
   "dias_lista": 32,
-  "candidatos": 1108,
+  "candidatos": 1112,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
@@ -14054,18 +14054,18 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 278,
+  "rodadas": 279,
   "lidas_ok": 0,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1617,
+    "n": 1621,
     "ultimo": "2026-12-29"
    },
    "Demorou demais (timeout)": {
-    "n": 50,
+    "n": 52,
     "ultimo": "2026-12-29"
    }
   },
@@ -14117,18 +14117,18 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 278,
+  "rodadas": 279,
   "lidas_ok": 0,
   "dias_lista": 0,
   "candidatos": 0,
   "aceitos": 0,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 1110,
+    "n": 1114,
     "ultimo": "2026-12-29"
    },
    "Endereço não existe (DNS)": {
-    "n": 556,
+    "n": 558,
     "ultimo": "2026-12-29"
    }
   },
@@ -15576,11 +15576,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 33,
-  "lidas_ok": 33,
+  "rodadas": 34,
+  "lidas_ok": 34,
   "dias_lista": 4,
-  "candidatos": 5848,
-  "aceitos": 1539,
+  "candidatos": 6027,
+  "aceitos": 1586,
   "erros": {},
   "licoes": [
    "26/12: achei a lista de vagas em https://www.empregos.com.br/vagas/gerente-financeiro-em-porto-alegre-rs → próxima vez abro direto"
@@ -15607,11 +15607,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 33,
-  "lidas_ok": 33,
+  "rodadas": 34,
+  "lidas_ok": 34,
   "dias_lista": 4,
-  "candidatos": 4447,
-  "aceitos": 913,
+  "candidatos": 4567,
+  "aceitos": 938,
   "erros": {},
   "licoes": [
    "26/12: achei a lista de vagas em https://www.empregos.com.br/vagas/coordenador-financeiro-em-porto-alegre-rs → próxima vez abro direto"
@@ -15638,11 +15638,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 33,
-  "lidas_ok": 32,
+  "rodadas": 34,
+  "lidas_ok": 33,
   "dias_lista": 4,
-  "candidatos": 865,
-  "aceitos": 534,
+  "candidatos": 894,
+  "aceitos": 552,
   "erros": {
    "HTTP 429 (bloqueio ao robô)": {
     "n": 6,
@@ -15677,11 +15677,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 33,
-  "lidas_ok": 33,
+  "rodadas": 34,
+  "lidas_ok": 34,
   "dias_lista": 4,
-  "candidatos": 6402,
-  "aceitos": 1437,
+  "candidatos": 6596,
+  "aceitos": 1482,
   "erros": {},
   "licoes": [
    "26/12: achei a lista de vagas em https://www.empregos.com.br/vagas/analista-financeiro-em-porto-alegre-rs → próxima vez abro direto"
@@ -15708,11 +15708,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 33,
-  "lidas_ok": 33,
+  "rodadas": 34,
+  "lidas_ok": 34,
   "dias_lista": 4,
-  "candidatos": 5782,
-  "aceitos": 799,
+  "candidatos": 5959,
+  "aceitos": 822,
   "erros": {},
   "licoes": [
    "26/12: achei a lista de vagas em https://www.empregos.com.br/vagas/gerente-administrativo-em-porto-alegre-rs → próxima vez abro direto"
@@ -15739,11 +15739,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 33,
-  "lidas_ok": 33,
+  "rodadas": 34,
+  "lidas_ok": 34,
   "dias_lista": 4,
-  "candidatos": 3828,
-  "aceitos": 603,
+  "candidatos": 3944,
+  "aceitos": 620,
   "erros": {},
   "licoes": [
    "26/12: achei a lista de vagas em https://www.empregos.com.br/vagas/coordenador-administrativo-em-porto-alegre-rs → próxima vez abro direto"
@@ -15770,11 +15770,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 33,
-  "lidas_ok": 33,
+  "rodadas": 34,
+  "lidas_ok": 34,
   "dias_lista": 4,
-  "candidatos": 3894,
-  "aceitos": 825,
+  "candidatos": 4012,
+  "aceitos": 850,
   "erros": {},
   "licoes": [
    "26/12: achei a lista de vagas em https://www.empregos.com.br/vagas/analista-de-controladoria-em-porto-alegre-rs → próxima vez abro direto"
@@ -15801,11 +15801,11 @@
    "2026-12-28",
    "2026-12-29"
   ],
-  "rodadas": 33,
-  "lidas_ok": 30,
+  "rodadas": 34,
+  "lidas_ok": 31,
   "dias_lista": 4,
-  "candidatos": 5172,
-  "aceitos": 1234,
+  "candidatos": 5351,
+  "aceitos": 1278,
   "erros": {
    "HTTP 429 (bloqueio ao robô)": {
     "n": 18,
