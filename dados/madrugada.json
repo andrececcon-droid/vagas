@@ -1,18 +1,18 @@
 {
- "quando": "29/12/2026 02:52",
- "testadas": 198,
- "abriram": 190,
+ "quando": "30/12/2026 02:45",
+ "testadas": 192,
+ "abriram": 184,
  "resolveram": [
+  "Recrutei – Porto Alegre",
   "Randstad",
   "Hays",
   "Peopleware RH",
   "Efetivar",
   "Engenha",
-  "BM Vagas",
-  "Corsan / Aegea (Gupy)",
   "Acessa RH",
   "RHF Talentos (Pandapé)",
   "DNA Human Resources (Solides)",
+  "Recrutei – busca Porto Alegre",
   "DRH RS",
   "Morbach RH",
   "Place RH",
@@ -24,6 +24,7 @@
   "META Assessoria Empresarial (Solides)",
   "Vagas.com – controladoria POA",
   "Vagas.com – Adecco",
+  "Abler",
   "99jobs",
   "Resch RH",
   "INTRA",
@@ -31,6 +32,7 @@
   "ManpowerGroup Brasil",
   "Grupo Cia de Talentos",
   "Sólides Vagas (portal)",
+  "Remotar (vagas remotas)",
   "Peopleware RH (site)",
   "Staff RH (site)",
   "Camilla Terra Consultoria",
@@ -57,12 +59,10 @@
   "Santa Casa de Porto Alegre",
   "Hospital Ernesto Dornelles",
   "Instituto de Cardiologia (ICFUC)",
+  "Unimed Porto Alegre",
   "Unisinos",
   "Feevale",
-  "ULBRA",
-  "UniRitter",
-  "Senac RS",
-  "Sesc RS"
+  "ULBRA"
  ],
  "sem_sucesso": [
   {
@@ -107,27 +107,23 @@
   }
  ],
  "resgatadas": 2,
- "abriram_sem_lista": 35,
- "caca_tentativas": 1252,
+ "abriram_sem_lista": 26,
+ "caca_tentativas": 923,
  "caca_achou": [
-  "Recrutei – Porto Alegre",
-  "Recrutei – busca Porto Alegre",
   "Yellow.rec",
   "Luandre RH",
   "Desenvolver RH",
   "Sistema FIERGS (Senai e Sesi)",
   "BRDE",
-  "Lojas Renner",
   "Iguatemi Porto Alegre",
   "Flow Executive Finders",
   "Meta Recursos Humanos",
-  "Estágio Sul",
   "Grendene (vagas no Indeed)",
   "3tentos (vagas no Indeed)"
  ],
  "modos": {
-  "cabecalho": 60,
-  "direto": 94,
-  "navegador": 26
+  "cabecalho": 82,
+  "direto": 70,
+  "navegador": 25
  }
 }
