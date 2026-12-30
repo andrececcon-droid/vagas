@@ -211,34 +211,43 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-30T17:38:52.177Z",
+   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-30T21:31:46.354Z",
    "corpo": "",
-   "vagas": 22,
+   "vagas": 24,
    "visto_em": "2026-12-30"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-30T17:38:52.722Z",
+   "url": "https://api.remotar.com.br/timeline?page=2&firstFetchTs=2026-12-30T21:31:49.025Z",
    "corpo": "",
-   "vagas": 18,
+   "vagas": 21,
    "visto_em": "2026-12-30"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-30T17:38:53.203Z",
+   "url": "https://api.remotar.com.br/timeline?page=3&firstFetchTs=2026-12-30T21:31:49.567Z",
    "corpo": "",
-   "vagas": 28,
+   "vagas": 25,
    "visto_em": "2026-12-30"
   },
   {
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-30T17:38:53.994Z",
+   "url": "https://api.remotar.com.br/timeline?page=4&firstFetchTs=2026-12-30T21:31:50.026Z",
+   "corpo": "",
+   "vagas": 17,
+   "visto_em": "2026-12-30"
+  },
+  {
+   "host": "remotar.com.br",
+   "pagina": "https://remotar.com.br/",
+   "metodo": "GET",
+   "url": "https://api.remotar.com.br/timeline?page=5&firstFetchTs=2026-12-30T21:31:50.852Z",
    "corpo": "",
    "vagas": 23,
    "visto_em": "2026-12-30"
@@ -247,18 +256,9 @@
    "host": "remotar.com.br",
    "pagina": "https://remotar.com.br/",
    "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-30T17:38:54.530Z",
+   "url": "https://api.remotar.com.br/timeline?page=6&firstFetchTs=2026-12-30T21:31:51.384Z",
    "corpo": "",
-   "vagas": 15,
-   "visto_em": "2026-12-30"
-  },
-  {
-   "host": "remotar.com.br",
-   "pagina": "https://remotar.com.br/",
-   "metodo": "GET",
-   "url": "https://api.remotar.com.br/timeline?page=1&firstFetchTs=2026-12-30T19:11:14.134Z",
-   "corpo": "",
-   "vagas": 26,
+   "vagas": 24,
    "visto_em": "2026-12-30"
   }
  ],
