@@ -1,6 +1,18 @@
 {
- "gerado": "30/12/2026 14:41",
+ "gerado": "31/12/2026 14:54",
  "agora": {
+  "quando": "31/12/2026 14:54",
+  "vagas": 74,
+  "reais": 56,
+  "boas": 27,
+  "fontes": 197,
+  "fontes_ok": 23,
+  "falhou": 7,
+  "sem_lista": 2,
+  "velhas": 0,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "30/12/2026 14:41",
   "vagas": 70,
   "reais": 53,
@@ -12,31 +24,7 @@
   "velhas": 0,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "29/12/2026 14:59",
-  "vagas": 66,
-  "reais": 52,
-  "boas": 27,
-  "fontes": 197,
-  "fontes_ok": 19,
-  "falhou": 7,
-  "sem_lista": 3,
-  "velhas": 0,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "17/12/2026 12:46",
-   "vagas": 89,
-   "reais": 78,
-   "boas": 44,
-   "fontes": 197,
-   "fontes_ok": 18,
-   "falhou": 11,
-   "sem_lista": 36,
-   "velhas": 0,
-   "resgatadas": 4
-  },
   {
    "quando": "18/12/2026 12:17",
    "vagas": 102,
@@ -192,6 +180,18 @@
    "sem_lista": 2,
    "velhas": 0,
    "resgatadas": 0
+  },
+  {
+   "quando": "31/12/2026 14:54",
+   "vagas": 74,
+   "reais": 56,
+   "boas": 27,
+   "fontes": 197,
+   "fontes_ok": 23,
+   "falhou": 7,
+   "sem_lista": 2,
+   "velhas": 0,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
@@ -250,19 +250,25 @@
    "velhas": 0
   },
   {
+   "fonte": "Page Executive",
+   "vagas": 3,
+   "boas": 0,
+   "velhas": 0
+  },
+  {
    "fonte": "Michael Page",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Talenses Group",
+   "fonte": "Vagas POA",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Page Executive",
+   "fonte": "Talenses Group",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
@@ -275,17 +281,17 @@
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 22,
+  "OK, com vagas compatíveis": 23,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 23,
+  "Carregou, sem vaga compatível hoje": 24,
   "Falhou": 7,
   "Carregou sem lista de vagas (JavaScript ou login)": 2,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 114,
-  "Carregou, vagas já listadas por outra fonte": 10,
-  "Carregou, só vagas fora do RS": 2,
+  "Carregou, vagas já listadas por outra fonte": 9,
   "Carregou, vagas descartadas pelos filtros": 8,
-  "Não achou a lista de vagas (ficou na página inicial)": 2
+  "Não achou a lista de vagas (ficou na página inicial)": 2,
+  "Carregou, só vagas fora do RS": 1
  },
  "consertar": [
   {
@@ -370,7 +376,7 @@
    "boas": 2
   },
   "CFO / Diretor financeiro": {
-   "vagas": 2,
+   "vagas": 4,
    "boas": 0
   },
   "Analista pleno/sênior": {
@@ -382,8 +388,8 @@
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "17 das 70 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 53 vagas reais hoje.",
-  "18 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
+  "18 das 74 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 56 vagas reais hoje.",
+  "21 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
   "7 fontes falharam e 2 ficaram na página inicial de 197: é aqui que a busca mais perde vagas."
  ],
  "velhas": []
