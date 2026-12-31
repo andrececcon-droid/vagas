@@ -254,6 +254,12 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Personal RH",
+   "url": "https://personalrh.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-31"
+  },
+  {
    "nome": "Ponto Currículo",
    "url": "https://www.pontocurriculo.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -306,6 +312,12 @@
    "url": "https://www.ritterhoteis.com.br/trabalhe-conosco",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-16"
+  },
+  {
+   "nome": "Seleção Humana RS",
+   "url": "https://umana.selecty.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2026-12-31"
   },
   {
    "nome": "Ser Recursos Humanos",
