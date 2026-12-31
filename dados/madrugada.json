@@ -1,6 +1,6 @@
 {
- "quando": "30/12/2026 02:45",
- "testadas": 192,
+ "quando": "31/12/2026 02:46",
+ "testadas": 190,
  "abriram": 184,
  "resolveram": [
   "Recrutei – Porto Alegre",
@@ -9,10 +9,10 @@
   "Peopleware RH",
   "Efetivar",
   "Engenha",
+  "BM Vagas",
   "Acessa RH",
   "RHF Talentos (Pandapé)",
   "DNA Human Resources (Solides)",
-  "Recrutei – busca Porto Alegre",
   "DRH RS",
   "Morbach RH",
   "Place RH",
@@ -38,14 +38,12 @@
   "Camilla Terra Consultoria",
   "Avante RH",
   "SINE Porto Alegre / FGTAS",
-  "Vagas POA",
   "Grupo Selpe",
   "RPO Talentos",
   "Talentos do Sul",
   "CIEE-RS",
   "Randstad Brasil (POA)",
   "Gi Group Brasil",
-  "Employer RH",
   "Gruphet RH",
   "Humanos RH",
   "Rede Sul RH",
@@ -62,7 +60,9 @@
   "Unimed Porto Alegre",
   "Unisinos",
   "Feevale",
-  "ULBRA"
+  "ULBRA",
+  "UniRitter",
+  "Senac RS"
  ],
  "sem_sucesso": [
   {
@@ -76,9 +76,9 @@
    "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
-   "nome": "Personal RH",
-   "url": "https://personalrh.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
+   "nome": "Employer RH",
+   "url": "https://www.employer.com.br",
+   "erro": "HTTP 429 (bloqueio ao robô)"
   },
   {
    "nome": "Panvel",
@@ -89,11 +89,6 @@
    "nome": "CEEE Equatorial",
    "url": "https://rs.equatorialenergia.com.br/",
    "erro": "Endereço não existe (DNS)"
-  },
-  {
-   "nome": "Seleção Humana RS",
-   "url": "https://umana.selecty.com.br/",
-   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Glassdoor POA – Gerente adm-financeiro",
@@ -107,8 +102,8 @@
   }
  ],
  "resgatadas": 2,
- "abriram_sem_lista": 26,
- "caca_tentativas": 923,
+ "abriram_sem_lista": 27,
+ "caca_tentativas": 956,
  "caca_achou": [
   "Yellow.rec",
   "Luandre RH",
@@ -122,8 +117,8 @@
   "3tentos (vagas no Indeed)"
  ],
  "modos": {
-  "cabecalho": 82,
-  "direto": 70,
-  "navegador": 25
+  "direto": 92,
+  "cabecalho": 58,
+  "navegador": 27
  }
 }
