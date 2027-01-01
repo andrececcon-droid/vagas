@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31",
+ "gerado_em": "2027-01-01",
  "fontes": [
   {
    "nome": "Amrop Brasil",
@@ -84,12 +84,6 @@
    "url": "https://employer.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-22"
-  },
-  {
-   "nome": "Employer RH",
-   "url": "https://www.employer.com.br",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2026-12-31"
   },
   {
    "nome": "Exclusiva RH",
@@ -200,6 +194,12 @@
    "desde": "2026-12-10"
   },
   {
+   "nome": "Instituto de Cardiologia (ICFUC)",
+   "url": "https://www.cardiologia.org.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2027-01-01"
+  },
+  {
    "nome": "LHH Brasil",
    "url": "https://www.lhh.com/br/pt/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -246,6 +246,12 @@
    "url": "https://www.mettacapitalhumano.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
+  },
+  {
+   "nome": "Mindsearch",
+   "url": "https://www.mindsearch.com.br/",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2027-01-01"
   },
   {
    "nome": "Panvel",
@@ -342,12 +348,6 @@
    "url": "https://www.solucaoservicos.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
-  },
-  {
-   "nome": "Staff RH (Selecty)",
-   "url": "https://staffrh.selecty.com.br/",
-   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
-   "desde": "2026-12-30"
   },
   {
    "nome": "Talent.com Brasil – controller – Porto Alegre",
