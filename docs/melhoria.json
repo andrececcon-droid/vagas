@@ -1,6 +1,18 @@
 {
- "gerado": "31/12/2026 14:54",
+ "gerado": "01/01/2027 15:12",
  "agora": {
+  "quando": "01/01/2027 15:12",
+  "vagas": 75,
+  "reais": 58,
+  "boas": 26,
+  "fontes": 197,
+  "fontes_ok": 22,
+  "falhou": 6,
+  "sem_lista": 2,
+  "velhas": 0,
+  "resgatadas": 0
+ },
+ "anterior": {
   "quando": "31/12/2026 14:54",
   "vagas": 74,
   "reais": 56,
@@ -12,31 +24,7 @@
   "velhas": 0,
   "resgatadas": 0
  },
- "anterior": {
-  "quando": "30/12/2026 14:41",
-  "vagas": 70,
-  "reais": 53,
-  "boas": 27,
-  "fontes": 197,
-  "fontes_ok": 22,
-  "falhou": 7,
-  "sem_lista": 2,
-  "velhas": 0,
-  "resgatadas": 0
- },
  "evolucao": [
-  {
-   "quando": "18/12/2026 12:17",
-   "vagas": 102,
-   "reais": 93,
-   "boas": 50,
-   "fontes": 195,
-   "fontes_ok": 16,
-   "falhou": 16,
-   "sem_lista": 34,
-   "velhas": 0,
-   "resgatadas": 4
-  },
   {
    "quando": "19/12/2026 11:59",
    "vagas": 104,
@@ -192,12 +180,24 @@
    "sem_lista": 2,
    "velhas": 0,
    "resgatadas": 0
+  },
+  {
+   "quando": "01/01/2027 15:12",
+   "vagas": 75,
+   "reais": 58,
+   "boas": 26,
+   "fontes": 197,
+   "fontes_ok": 22,
+   "falhou": 6,
+   "sem_lista": 2,
+   "velhas": 0,
+   "resgatadas": 0
   }
  ],
  "placar_fontes": [
   {
    "fonte": "Coletor do meu PC (Indeed, Glassdoor, LinkedIn e outros que bloqueiam o GitHub)",
-   "vagas": 24,
+   "vagas": 26,
    "boas": 13,
    "velhas": 0
   },
@@ -209,7 +209,7 @@
   },
   {
    "fonte": "Empregos.com.br POA",
-   "vagas": 6,
+   "vagas": 7,
    "boas": 2,
    "velhas": 0
   },
@@ -222,12 +222,6 @@
   {
    "fonte": "Robert Half POA",
    "vagas": 3,
-   "boas": 1,
-   "velhas": 0
-  },
-  {
-   "fonte": "Remotar (vagas remotas)",
-   "vagas": 2,
    "boas": 1,
    "velhas": 0
   },
@@ -262,13 +256,13 @@
    "velhas": 0
   },
   {
-   "fonte": "Vagas POA",
+   "fonte": "Talenses Group",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
   },
   {
-   "fonte": "Talenses Group",
+   "fonte": "Remotar (vagas remotas)",
    "vagas": 1,
    "boas": 0,
    "velhas": 0
@@ -278,17 +272,23 @@
    "vagas": 1,
    "boas": 0,
    "velhas": 0
+  },
+  {
+   "fonte": "Vagas POA",
+   "vagas": 1,
+   "boas": 0,
+   "velhas": 0
   }
  ],
  "status_fontes": {
-  "OK, com vagas compatíveis": 23,
+  "OK, com vagas compatíveis": 22,
   "Não rodou: falta cadastrar a chave da API": 1,
-  "Carregou, sem vaga compatível hoje": 24,
-  "Falhou": 7,
+  "Carregou, sem vaga compatível hoje": 25,
+  "Falhou": 6,
   "Carregou sem lista de vagas (JavaScript ou login)": 2,
   "Não lida (exige login ou bloqueia robôs)": 6,
   "Não rodou (ritmo): descansa de dia": 114,
-  "Carregou, vagas já listadas por outra fonte": 9,
+  "Carregou, vagas já listadas por outra fonte": 10,
   "Carregou, vagas descartadas pelos filtros": 8,
   "Não achou a lista de vagas (ficou na página inicial)": 2,
   "Carregou, só vagas fora do RS": 1
@@ -349,13 +349,6 @@
    "grupo": "Empresa",
    "status": "Falhou",
    "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
-  },
-  {
-   "nome": "Sistema FIERGS (Senai e Sesi)",
-   "url": "https://www.fiergs.org.br/",
-   "grupo": "Empresa",
-   "status": "Falhou",
-   "detalhe": "HTTP 403 · 1 página(s) visitada(s) · lista: não encontrada · resgate já feito na madrugada (de dia só confere)"
   }
  ],
  "cobertura_cargos": {
@@ -369,28 +362,28 @@
   },
   "Controller / Controladoria": {
    "vagas": 11,
-   "boas": 9
+   "boas": 8
   },
   "FP&A / planejamento financeiro": {
-   "vagas": 2,
-   "boas": 2
+   "vagas": 1,
+   "boas": 1
   },
   "CFO / Diretor financeiro": {
-   "vagas": 4,
+   "vagas": 3,
    "boas": 0
   },
   "Analista pleno/sênior": {
    "vagas": 19,
-   "boas": 12
+   "boas": 11
   }
  },
  "lacunas": [],
  "termos_que_deram_retorno": [],
  "empresas_com_entrevista": [],
  "recomendacoes": [
-  "18 das 74 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 56 vagas reais hoje.",
+  "17 das 75 vagas da lista vêm de Infojobs/Catho/Vagas.com.br (spam). Elas não contam como busca real: só 58 vagas reais hoje.",
   "21 vagas sem nome de empresa (comum em Robert Half e Michael Page): abrir a vaga para ler a empresa.",
-  "7 fontes falharam e 2 ficaram na página inicial de 197: é aqui que a busca mais perde vagas."
+  "6 fontes falharam e 2 ficaram na página inicial de 197: é aqui que a busca mais perde vagas."
  ],
  "velhas": []
 }
