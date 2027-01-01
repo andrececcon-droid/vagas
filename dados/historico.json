@@ -661,7 +661,7 @@
   "https://www.vagas.com.br/vagas-de-gerente-administrativo": {
    "primeira": "2026-11-06",
    "titulo": "Gerente Administrativo",
-   "ultima": "2026-12-18",
+   "ultima": "2027-01-01",
    "avisada": true
   },
   "https://www.vagas.com.br/vagas-de-controller": {
@@ -8542,6 +8542,13 @@
    "primeira": "2026-12-31",
    "titulo": "Commercial Finance Manager",
    "ultima": "2027-01-01"
+  },
+  "https://www.adzuna.com.br/details/6027018068": {
+   "primeira": "2026-11-24",
+   "avisada": true,
+   "repetida_de": "https://www.infojobs.com.br/vaga-de-analista-controladoria-recebimento-em-rio-grande-do-sul__12194712.aspx",
+   "titulo": "Analista de Controladoria - Recebimento",
+   "ultima": "2027-01-01"
   }
  },
  "execucoes": [
@@ -8841,9 +8848,9 @@
    "fontes_ok": 48
   },
   {
-   "quando": "01/01/2027 12:18",
-   "vagas": 72,
-   "fontes_ok": 58
+   "quando": "01/01/2027 12:26",
+   "vagas": 73,
+   "fontes_ok": 59
   }
  ],
  "fontes": {
@@ -9141,8 +9148,8 @@
    "falhas": 0,
    "tentou": "2027-01-01",
    "rodadas": 362,
-   "vagas_total": 246,
-   "ultima_vaga": "2026-12-31",
+   "vagas_total": 247,
+   "ultima_vaga": "2027-01-01",
    "leu": 212,
    "falha_dias": []
   },
@@ -9261,7 +9268,7 @@
    ]
   },
   "Personal RH": {
-   "falhas": 0,
+   "falhas": 3,
    "tentou": "2027-01-01",
    "rodadas": 143,
    "vagas_total": 0,
@@ -9336,12 +9343,14 @@
    "falha_dias": []
   },
   "Vagas POA": {
-   "falhas": 0,
+   "falhas": 1,
    "tentou": "2027-01-01",
    "rodadas": 85,
    "vagas_total": 4,
-   "leu": 22,
-   "falha_dias": [],
+   "leu": 21,
+   "falha_dias": [
+    "2027-01-01"
+   ],
    "ultima_vaga": "2027-01-01"
   },
   "Metta Capital Humano": {
@@ -10579,7 +10588,7 @@
    "tentou": "2027-01-01",
    "rodadas": 320,
    "vagas_total": 0,
-   "leu": 181,
+   "leu": 182,
    "falha_dias": []
   },
   "Muvrh": {
@@ -10922,7 +10931,7 @@
    "tentou": "2027-01-01",
    "falha_dias": [],
    "rodadas": 61,
-   "vagas_total": 260,
+   "vagas_total": 261,
    "leu": 61,
    "ultima_vaga": "2027-01-01"
   },
@@ -10949,7 +10958,7 @@
    "tentou": "2027-01-01",
    "falha_dias": [],
    "rodadas": 61,
-   "vagas_total": 58,
+   "vagas_total": 55,
    "leu": 61,
    "ultima_vaga": "2027-01-01"
   },
@@ -10976,7 +10985,7 @@
    "tentou": "2027-01-01",
    "falha_dias": [],
    "rodadas": 61,
-   "vagas_total": 35,
+   "vagas_total": 36,
    "leu": 61,
    "ultima_vaga": "2027-01-01"
   },

@@ -912,7 +912,7 @@
   "rodadas": 310,
   "lidas_ok": 271,
   "dias_lista": 30,
-  "candidatos": 982620,
+  "candidatos": 982616,
   "aceitos": 637,
   "erros": {
    "Erro de rede: Page.evaluate: Execution context was destroyed, mo": {
@@ -1006,8 +1006,8 @@
   "rodadas": 620,
   "lidas_ok": 620,
   "dias_lista": 35,
-  "candidatos": 10571,
-  "aceitos": 314,
+  "candidatos": 10552,
+  "aceitos": 313,
   "erros": {},
   "licoes": [
    "30/12: achei a lista de vagas em https://engenha.com/ → próxima vez abro direto",
@@ -4318,17 +4318,17 @@
    "2027-01-01"
   ],
   "rodadas": 49,
-  "lidas_ok": 8,
-  "dias_lista": 8,
-  "candidatos": 767,
-  "aceitos": 8,
+  "lidas_ok": 7,
+  "dias_lista": 7,
+  "candidatos": 671,
+  "aceitos": 7,
   "erros": {
    "HTTP 403 (bloqueio ao robô)": {
-    "n": 205,
+    "n": 210,
     "ultimo": "2027-01-01"
    },
    "Erro de rede: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht": {
-    "n": 41,
+    "n": 42,
     "ultimo": "2027-01-01"
    }
   },
@@ -4929,14 +4929,14 @@
    "2027-01-01"
   ],
   "rodadas": 73,
-  "lidas_ok": 53,
+  "lidas_ok": 52,
   "dias_lista": 25,
   "candidatos": 954,
   "aceitos": 5,
   "erros": {
    "HTTP 520 (site com problema)": {
-    "n": 198,
-    "ultimo": "2026-12-28"
+    "n": 204,
+    "ultimo": "2027-01-01"
    },
    "Página vazia (provável JavaScript)": {
     "n": 72,
@@ -4944,12 +4944,12 @@
    }
   },
   "licoes": [
-   "11/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
    "12/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
    "13/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
    "14/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
    "15/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
-   "18/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes"
+   "18/12: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes",
+   "01/01: ainda falha (HTTP 520 (site com problema)) depois de 6 tentativa(s) com formas diferentes"
   ],
   "dias_lista_set": [
    "2026-11-28",
@@ -4980,7 +4980,7 @@
   ],
   "melhor": "cabecalho",
   "lista_url": "https://www.vagaspoa.com.br/",
-  "resgate_em": "2026-12-28",
+  "resgate_em": "2027-01-01",
   "resgate_achou": false,
   "modos_ok": [
    "cabecalho",
@@ -14224,9 +14224,9 @@
    "2027-01-01"
   ],
   "rodadas": 311,
-  "lidas_ok": 272,
+  "lidas_ok": 273,
   "dias_lista": 35,
-  "candidatos": 555,
+  "candidatos": 557,
   "aceitos": 0,
   "erros": {},
   "licoes": [
@@ -16640,8 +16640,8 @@
   "rodadas": 61,
   "lidas_ok": 60,
   "dias_lista": 7,
-  "candidatos": 8056,
-  "aceitos": 1720,
+  "candidatos": 8174,
+  "aceitos": 1724,
   "erros": {
    "HTTP 429 (bloqueio ao robô)": {
     "n": 6,
@@ -16878,8 +16878,8 @@
   "rodadas": 61,
   "lidas_ok": 58,
   "dias_lista": 7,
-  "candidatos": 10024,
-  "aceitos": 2422,
+  "candidatos": 10142,
+  "aceitos": 2432,
   "erros": {
    "HTTP 429 (bloqueio ao robô)": {
     "n": 18,
