@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01",
+ "gerado_em": "2027-01-02",
  "fontes": [
   {
    "nome": "Amrop Brasil",
@@ -36,6 +36,12 @@
    "url": "https://brde.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-21"
+  },
+  {
+   "nome": "BRDE",
+   "url": "https://www.brde.com.br/",
+   "motivo": "o site bloqueia o robô do GitHub (HTTP 403)",
+   "desde": "2027-01-02"
   },
   {
    "nome": "CEEE Equatorial",
@@ -152,6 +158,12 @@
    "desde": "2026-12-31"
   },
   {
+   "nome": "Grendene (vagas no Indeed)",
+   "url": "https://grendene.com.br/vagas",
+   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
+   "desde": "2027-01-02"
+  },
+  {
    "nome": "Grupo Foco",
    "url": "https://grupofoco.com/",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
@@ -246,12 +258,6 @@
    "url": "https://www.mettacapitalhumano.com.br",
    "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
    "desde": "2026-12-11"
-  },
-  {
-   "nome": "Mindsearch",
-   "url": "https://www.mindsearch.com.br/",
-   "motivo": "o robô não achou a lista de vagas (JavaScript, login ou só página inicial)",
-   "desde": "2027-01-01"
   },
   {
    "nome": "Panvel",

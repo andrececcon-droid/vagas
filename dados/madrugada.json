@@ -1,10 +1,9 @@
 {
- "quando": "01/01/2027 03:00",
+ "quando": "02/01/2027 02:57",
  "testadas": 192,
- "abriram": 183,
+ "abriram": 180,
  "resolveram": [
   "Recrutei – Porto Alegre",
-  "Staff RH (Selecty)",
   "Randstad",
   "Hays",
   "Peopleware RH",
@@ -19,11 +18,11 @@
   "Place RH",
   "Conecta Talentos",
   "Datum (Recrut.ai)",
-  "Holden RH",
   "Cursor RH (antigo)",
   "Peopleware RH",
   "META Assessoria Empresarial (Solides)",
   "Vagas.com – controladoria POA",
+  "Vagas.com – controller POA",
   "Vagas.com – Adecco",
   "Abler",
   "99jobs",
@@ -49,6 +48,7 @@
   "Hunt RH",
   "deBernt",
   "Page Personnel",
+  "Mindsearch",
   "Hospital Moinhos de Vento",
   "Hospital Mãe de Deus",
   "Hospital de Clínicas de Porto Alegre",
@@ -66,9 +66,19 @@
  ],
  "sem_sucesso": [
   {
+   "nome": "Staff RH (Selecty)",
+   "url": "https://staffrh.selecty.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
    "nome": "Dinamiza RH",
    "url": "https://www.dinamizarh.com.br/oportunidades",
    "erro": "HTTP 403 (bloqueio ao robô)"
+  },
+  {
+   "nome": "Holden RH",
+   "url": "https://holdenrh.com.br/",
+   "erro": "Endereço não existe (DNS)"
   },
   {
    "nome": "Personal RH",
@@ -84,6 +94,11 @@
    "nome": "Humanos RH",
    "url": "https://www.humanosrh.com.br",
    "erro": "HTTP 522 (site com problema)"
+  },
+  {
+   "nome": "BRDE",
+   "url": "https://www.brde.com.br/",
+   "erro": "HTTP 403 (bloqueio ao robô)"
   },
   {
    "nome": "Panvel",
@@ -112,22 +127,24 @@
   }
  ],
  "resgatadas": 2,
- "abriram_sem_lista": 28,
- "caca_tentativas": 1021,
+ "abriram_sem_lista": 27,
+ "caca_tentativas": 989,
  "caca_achou": [
   "Yellow.rec",
+  "Vagas POA",
   "Desenvolver RH",
   "Sistema FIERGS (Senai e Sesi)",
-  "BRDE",
   "Iguatemi Porto Alegre",
   "Flow Executive Finders",
+  "Meta Recursos Humanos",
+  "Infojobs POA – Coordenador financeiro",
   "Grendene (vagas no Indeed)",
   "3tentos (vagas no Indeed)",
   "Solucionare"
  ],
  "modos": {
-  "direto": 81,
-  "cabecalho": 68,
+  "cabecalho": 59,
+  "direto": 87,
   "navegador": 26
  }
 }
